@@ -17,17 +17,17 @@ python3 scripts/verify_results.py --check-manifest
 python3 scripts/verify_codex_reference.py
 ```
 
-The main comparison used the same Qwen3.8-27B deployment and the same available source texts for both systems. Across eight first-run tasks, the report generator met the required content and output constraints in **8/8** runs, compared with **3/8** for native Hermes. Including four prespecified repeats per system gives **12/12** versus **4/12**.
+The studies draw on 64 quarterly releases from 24 companies. The held-out comparison uses eight releases from four of those companies. The report generator and native Hermes received the same available source texts and used the same Qwen3.8-27B deployment. On the combined content-and-output measure, the generator passed **8/8** first attempts and Hermes passed **3/8**. Including four prespecified repeats per system gives **12/12** and **4/12**. Cross-source comparison, period and measurement interpretation, and explanatory depth were scored separately.
 
 The Codex CLI reference arm used GPT-5.6 Sol on the same tasks and sources. Equivalent numeric formats were checked across all three systems. All rows except the first include the prespecified repeats. Six reports per system had a 600-word limit.
 
 | Metric | Report generator + Qwen | Hermes + Qwen | Codex + GPT-5.6 Sol |
 | --- | ---: | ---: | ---: |
-| All required content and constraints met, first attempt on each of 8 tasks | 8/8 | 3/8 | 7/8 |
-| All required content and constraints met, including 4 prespecified repeats | 12/12 | 4/12 | 9/12 |
+| Combined content-and-output measure, first attempt on each of 8 tasks | 8/8 | 3/8 | 7/8 |
+| Combined content-and-output measure, including 4 prespecified repeats | 12/12 | 4/12 | 9/12 |
 | Quarterly revenue and corresponding source correct | 44/44 | 44/44 | 44/44 |
 | H2 revenue summed from displayed values, or correctly reported as unavailable | 24/24 | 18/24 | 21/24 |
-| Quarter-on-quarter change calculated from unrounded amounts, or correctly reported as unavailable | 24/24 | 24/24 | 24/24 |
+| Quarter-on-quarter change matches the reference from unrounded amounts, or is correctly reported as unavailable | 24/24 | 24/24 | 24/24 |
 | Reports within the requested 600-word limit | 6/6 | 1/6 | 6/6 |
 
 The companies form two pairs. Codex used a different model and native response budget. Business-topic coverage used an anonymised model judge and source review. The frozen extractor and the format audit are both documented. [Codex reports and scoring](replication/codex_sol56_01/README.md) · [Original two-system results, including narrative consistency](results/main_results.csv) · [Supplementary three-system table](replication/codex_sol56_01/comparison_results.csv) · [Reproduction notes](REPRODUCE.md)

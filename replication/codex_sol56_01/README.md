@@ -2,7 +2,7 @@
 
 Codex CLI 0.172.0 used high reasoning effort on the [eight original tasks](../heldout_comparison_14/tasks.json), with the same permitted material and four prespecified repeats. The two historical arms used Qwen3.8-27B. All three had 900 seconds per run. Codex used its native response and output budgets. It recorded 10–24 responses per run, with three runs above 16. These results compare complete systems on two company pairs.
 
-The table shows whether each report met all requested content, calculation and output constraints. The frozen extractor scored Codex 2/8 on first attempts and 3/12 overall. It missed values with a USD prefix, typographic apostrophes in Lowe’s, and answers in an explicitly labelled Result column following a formula. Checking those formats across all 36 reports gave 7/8 and 9/12 for Codex, with identical scores for both historical systems. See the [item-level extraction changes](format_audit.json).
+The table shows whether each report passed the combined content-and-output measure. Cross-source comparison, period and measurement interpretation, and explanatory depth were assessed separately. The frozen extractor scored Codex 2/8 on first attempts and 3/12 overall. It missed values with a USD prefix, typographic apostrophes in Lowe’s, and answers in an explicitly labelled Result column following a formula. Checking those formats across all 36 reports gave 7/8 and 9/12 for Codex, with identical scores for both historical systems. See the [item-level extraction changes](format_audit.json).
 
 | Task | Attempt | Frozen extraction | Format-checked | Report |
 | --- | ---: | --- | --- | --- |

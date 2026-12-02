@@ -1,8 +1,8 @@
 # Main comparison by task and run
 
-First attempts and prespecified repeats each have their own row. A pass in the fourth column requires every explicit content and output constraint. Narrative consistency is scored separately. Open the scoring record for the individual checks, anonymous judge, final audit and any changes.
+First attempts and prespecified repeats each have their own row. The fourth column reports the combined content-and-output measure for quarterly facts and sources, missing data, business topics, calculations, precision, structure, stylistic form and any word cap. The scoring records also give separate judgements on cross-source comparison, period and measurement interpretation, explanatory depth and narrative consistency. Open the scoring record for the individual checks, anonymous judge, final audit and any changes.
 
-| Task | System | Attempt | Required constraints | Report | Scoring record |
+| Task | System | Attempt | Combined measure | Report | Scoring record |
 |---|---|---:|---|---|---|
 | homedepot_lowes_brief | hermes_agent | 1 | Fail | [Read](runs/homedepot_lowes_brief_hermes_agent_1/evaluated_report.md) | [Inspect](runs/homedepot_lowes_brief_hermes_agent_1/scoring.json) |
 | homedepot_lowes_brief | report_system | 1 | Pass | [Read](runs/homedepot_lowes_brief_report_system_1/evaluated_report.md) | [Inspect](runs/homedepot_lowes_brief_report_system_1/scoring.json) |

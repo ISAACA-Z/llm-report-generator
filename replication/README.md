@@ -2,11 +2,11 @@
 
 [逐次查看主对照的报告和评分 / Browse the 24 main reports and their scores](heldout_comparison_14/README.md) · [Report Studio demo](../walkthroughs/README.md) · [中文演示说明](../walkthroughs/README.zh-CN.md)
 
-主对照取自 4 家公司的 8 份季度财报。两个系统收到相同的任务和相同的可用原文。8 个不同任务覆盖两对公司及四种写作或材料条件。每组另外重复 4 次预先选定的任务，两组合计 24 次。全部实验累计使用的 64 份材料列在[跨实验来源清单](../results/source_inventory.json)中。
+主对照取自 4 家公司的 8 份季度财报。两个系统收到相同的任务和相同的可用原文。8 个不同任务覆盖两对公司及四种写作或材料条件。每组另外重复 4 次预先选定的任务，两组合计 24 次。全部实验累计使用的 24 家公司的 64 份材料列在[跨实验来源清单](../results/source_inventory.json)中。
 
 ## 从一份报告核查主结果
 
-以 ServiceNow 与 Intuit 的简报任务为例。打开 [Hermes 的报告](heldout_comparison_14/runs/servicenow_intuit_brief_hermes_agent_1/evaluated_report.md)和[该次运行的评分及评审理由](heldout_comparison_14/runs/servicenow_intuit_brief_hermes_agent_1/scoring.json)，再查看[同一任务中报告系统的输出](heldout_comparison_14/runs/servicenow_intuit_brief_report_system_1/evaluated_report.md)。ServiceNow 两季原始收入为 2,797 和 2,957 百万美元。任务要求半年合计用展示值相加，即 2.80 + 2.96 = 5.76 十亿美元；环比增长则使用原始值，得到 5.7%。可以据此核查两份报告的差异。
+以 ServiceNow 与 Intuit 的简报任务为例。打开 [Hermes 的报告](heldout_comparison_14/runs/servicenow_intuit_brief_hermes_agent_1/evaluated_report.md)和[该次运行的评分及评审理由](heldout_comparison_14/runs/servicenow_intuit_brief_hermes_agent_1/scoring.json)，再查看[同一任务中报告系统的输出](heldout_comparison_14/runs/servicenow_intuit_brief_report_system_1/evaluated_report.md)。ServiceNow 两季原始收入为 2,797 和 2,957 百万美元。任务要求半年合计用展示值相加，即 2.80 + 2.96 = 5.76 十亿美元；环比增长的参考值为 5.7%。原始金额与展示金额算出的增长率保留一位小数后均为 5.7%。半年合计可以区分这两种算法。
 
 - [冻结的任务设计](heldout_comparison_14/protocol.json) 和 [8 份完整任务](heldout_comparison_14/tasks.json)给出了共同提示、来源条件、输出要求与计算口径。生成时向模型提供的是 `common_input` 和相应材料。任务文件里的 `expected`、`growth` 和 `highlights` 供评价使用。
 - [来源与指纹](heldout_comparison_14/source_records.json)、[财报数值与证据行](heldout_comparison_14/source_gold.json)和[各报告的引用对应表](heldout_comparison_14/citation_map.json)用于找到每个数值的原始出处。每份报告的引用编号在该报告内解释。
@@ -42,6 +42,8 @@ The script fetches publisher copies, extracts text, and reconstructs the four co
 The main tasks retain their historical `evidence_path`. Its basename identifies the file in the restored `evidence/` directory. For a fresh generation study, use each task's `common_input`, its corresponding evidence packet, the native Hermes commit and the per-arm budgets in the protocol. The original orchestration is in [heldout_report_comparison.py](../experiments/heldout_report_comparison.py). Running either model anew requires the matching model service and the report system requires a separately authorised AutoResearch runtime. The historical runner also checks its original source-tree and input fingerprints. The public checkout includes portability edits. Offline verification and input restoration can run independently of those services.
 
 ## Chapter 6 evidence
+
+The shared-planning experiment used 32 quarterly releases for its four-quarter tasks. Each configuration produced 16 reports, with four quarterly revenues per report. Both configurations correctly reported all 64 quarterly revenue observations. Of the 64 derived results, 57 were correct with planning alone and 64 with the calculator and its instructions. In the separate calculation-and-validation experiment, 8/16 reports passed all scored checks with the mechanisms disabled and 16/16 with them enabled.
 
 | Thesis result | Protocol and individual observations | Recorded result |
 |---|---|---|
