@@ -18,8 +18,9 @@ if args.check_manifest:
     bad=[n for n,h in manifest.items() if not(BASE/n).is_file() or hashlib.sha256((BASE/n).read_bytes()).hexdigest()!=h]
     if bad:raise SystemExit('Hash mismatch or missing: '+', '.join(bad[:8]))
     print(f'OK: {len(manifest)} packaged files match their manifest')
-if args.reference_root:
-    full=read(args.reference_root/'artifacts/report_study/heldout_comparison_14/final_results.json')
+study = ((args.reference_root / 'artifacts/report_study') if args.reference_root else (BASE / 'replication')) / 'heldout_comparison_14'
+if study.is_dir() or args.reference_root:
+    full=read(study/'final_results.json')
     rows=[]
     for r in full:
         lens=[x for x in r['customization']['items'] if x['id']=='depth_words']
@@ -31,6 +32,8 @@ if args.reference_root:
           missing=[bool(x['source_supported']) for x in r['facts'] if x['value'] is None],
           length=[bool(x['passed']) for x in lens],narrative=bool(r['semantic']['narrative_consistency']),
           report_sha256=r['report_sha256']))
+    compact=read(BASE/'results/main_run_decisions.json')
+    assert sorted(rows,key=lambda row:row['run_id']) == sorted(compact,key=lambda row:row['run_id']), 'Per-run decisions differ'
 else:rows=read(BASE/'results/main_run_decisions.json')
 assert len(rows)==24 and len({r['run_id'] for r in rows})==24
 assert len({r['task_id'] for r in rows})==8
@@ -48,8 +51,7 @@ for first in [True,False]:
       'no_major_narrative_contradictions':fraction([r['narrative'] for r in rs])})
 expected=read(BASE/'results/main_expected_counts.json')
 assert records==expected,'Rebuilt table differs from expected counts'
-if args.reference_root:
-    study=args.reference_root/'artifacts/report_study/heldout_comparison_14'
+if study.is_dir():
     for r in rows:
         p=study/'runs'/r['run_id']/'evaluated_report.md'
         assert hashlib.sha256(p.read_bytes()).hexdigest()==r['report_sha256'],p

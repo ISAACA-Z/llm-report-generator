@@ -1,0 +1,319 @@
+{
+  "utc": "2026-10-26T17:03:11.654216+00:00",
+  "planned_runs": 16,
+  "completed_runs": 16,
+  "groups": {
+    "off": {
+      "reports": 8,
+      "delivered": 8,
+      "complete_reports": 6,
+      "all_requested_items": 64,
+      "grounded_items_completed": 55,
+      "available_requirements": 55,
+      "correct_abstentions": 9,
+      "absent_requirements": 9,
+      "available_quarter_correct": 29,
+      "available_quarter_requirements": 29,
+      "available_derived_correct": 26,
+      "available_derived_requirements": 26,
+      "unsupported_required_rows": 0,
+      "wrong_year_admitted": 21,
+      "web_pages": 51,
+      "web_chars": 273112,
+      "total_tokens": 518162,
+      "input_tokens": 496533,
+      "output_tokens": 21629,
+      "mean_model_calls": 4.375,
+      "mean_elapsed_seconds": 29.75,
+      "calculator_calls": 9,
+      "save_rejected_reports": 1,
+      "repaired_reports": 1,
+      "source_rejected_inputs": 1
+    },
+    "enforce": {
+      "reports": 8,
+      "delivered": 8,
+      "complete_reports": 6,
+      "all_requested_items": 64,
+      "grounded_items_completed": 55,
+      "available_requirements": 55,
+      "correct_abstentions": 9,
+      "absent_requirements": 9,
+      "available_quarter_correct": 29,
+      "available_quarter_requirements": 29,
+      "available_derived_correct": 26,
+      "available_derived_requirements": 26,
+      "unsupported_required_rows": 0,
+      "wrong_year_admitted": 0,
+      "web_pages": 16,
+      "web_chars": 90993,
+      "total_tokens": 327708,
+      "input_tokens": 304696,
+      "output_tokens": 23012,
+      "mean_model_calls": 4.5,
+      "mean_elapsed_seconds": 27.77,
+      "calculator_calls": 8,
+      "save_rejected_reports": 3,
+      "repaired_reports": 3,
+      "source_rejected_inputs": 0
+    }
+  },
+  "acquisition": {
+    "broad": {
+      "queries": 16,
+      "top3_target_candidates": 14,
+      "target_pages_opened": 6,
+      "target_revenue_text": 6,
+      "per_query": [
+        {
+          "query_id": "alphabet_2024_q3",
+          "top3_target_candidate": true,
+          "target_period_page_opened": false,
+          "target_revenue_text": false
+        },
+        {
+          "query_id": "alphabet_2024_q4",
+          "top3_target_candidate": true,
+          "target_period_page_opened": false,
+          "target_revenue_text": false
+        },
+        {
+          "query_id": "amazon_2024_q3",
+          "top3_target_candidate": true,
+          "target_period_page_opened": false,
+          "target_revenue_text": false
+        },
+        {
+          "query_id": "amazon_2024_q4",
+          "top3_target_candidate": true,
+          "target_period_page_opened": true,
+          "target_revenue_text": true
+        },
+        {
+          "query_id": "amd_2024_q3",
+          "top3_target_candidate": true,
+          "target_period_page_opened": true,
+          "target_revenue_text": true
+        },
+        {
+          "query_id": "amd_2024_q4",
+          "top3_target_candidate": true,
+          "target_period_page_opened": true,
+          "target_revenue_text": true
+        },
+        {
+          "query_id": "apple_2024_q3",
+          "top3_target_candidate": true,
+          "target_period_page_opened": false,
+          "target_revenue_text": false
+        },
+        {
+          "query_id": "apple_2024_q4",
+          "top3_target_candidate": true,
+          "target_period_page_opened": true,
+          "target_revenue_text": true
+        },
+        {
+          "query_id": "intel_2024_q3",
+          "top3_target_candidate": true,
+          "target_period_page_opened": false,
+          "target_revenue_text": false
+        },
+        {
+          "query_id": "intel_2024_q4",
+          "top3_target_candidate": true,
+          "target_period_page_opened": true,
+          "target_revenue_text": true
+        },
+        {
+          "query_id": "meta_2024_q3",
+          "top3_target_candidate": true,
+          "target_period_page_opened": false,
+          "target_revenue_text": false
+        },
+        {
+          "query_id": "meta_2024_q4",
+          "top3_target_candidate": true,
+          "target_period_page_opened": false,
+          "target_revenue_text": false
+        },
+        {
+          "query_id": "microsoft_2024_q3",
+          "top3_target_candidate": false,
+          "target_period_page_opened": false,
+          "target_revenue_text": false
+        },
+        {
+          "query_id": "microsoft_2024_q4",
+          "top3_target_candidate": false,
+          "target_period_page_opened": false,
+          "target_revenue_text": false
+        },
+        {
+          "query_id": "nvidia_2025_q3",
+          "top3_target_candidate": true,
+          "target_period_page_opened": false,
+          "target_revenue_text": false
+        },
+        {
+          "query_id": "nvidia_2025_q4",
+          "top3_target_candidate": true,
+          "target_period_page_opened": true,
+          "target_revenue_text": true
+        }
+      ]
+    },
+    "strict": {
+      "queries": 16,
+      "top3_target_candidates": 15,
+      "target_pages_opened": 14,
+      "target_revenue_text": 13,
+      "per_query": [
+        {
+          "query_id": "alphabet_2024_q3",
+          "top3_target_candidate": false,
+          "target_period_page_opened": false,
+          "target_revenue_text": false
+        },
+        {
+          "query_id": "alphabet_2024_q4",
+          "top3_target_candidate": true,
+          "target_period_page_opened": true,
+          "target_revenue_text": false
+        },
+        {
+          "query_id": "amazon_2024_q3",
+          "top3_target_candidate": true,
+          "target_period_page_opened": false,
+          "target_revenue_text": false
+        },
+        {
+          "query_id": "amazon_2024_q4",
+          "top3_target_candidate": true,
+          "target_period_page_opened": true,
+          "target_revenue_text": true
+        },
+        {
+          "query_id": "amd_2024_q3",
+          "top3_target_candidate": true,
+          "target_period_page_opened": true,
+          "target_revenue_text": true
+        },
+        {
+          "query_id": "amd_2024_q4",
+          "top3_target_candidate": true,
+          "target_period_page_opened": true,
+          "target_revenue_text": true
+        },
+        {
+          "query_id": "apple_2024_q3",
+          "top3_target_candidate": true,
+          "target_period_page_opened": true,
+          "target_revenue_text": true
+        },
+        {
+          "query_id": "apple_2024_q4",
+          "top3_target_candidate": true,
+          "target_period_page_opened": true,
+          "target_revenue_text": true
+        },
+        {
+          "query_id": "intel_2024_q3",
+          "top3_target_candidate": true,
+          "target_period_page_opened": true,
+          "target_revenue_text": true
+        },
+        {
+          "query_id": "intel_2024_q4",
+          "top3_target_candidate": true,
+          "target_period_page_opened": true,
+          "target_revenue_text": true
+        },
+        {
+          "query_id": "meta_2024_q3",
+          "top3_target_candidate": true,
+          "target_period_page_opened": true,
+          "target_revenue_text": true
+        },
+        {
+          "query_id": "meta_2024_q4",
+          "top3_target_candidate": true,
+          "target_period_page_opened": true,
+          "target_revenue_text": true
+        },
+        {
+          "query_id": "microsoft_2024_q3",
+          "top3_target_candidate": true,
+          "target_period_page_opened": true,
+          "target_revenue_text": true
+        },
+        {
+          "query_id": "microsoft_2024_q4",
+          "top3_target_candidate": true,
+          "target_period_page_opened": true,
+          "target_revenue_text": true
+        },
+        {
+          "query_id": "nvidia_2025_q3",
+          "top3_target_candidate": true,
+          "target_period_page_opened": true,
+          "target_revenue_text": true
+        },
+        {
+          "query_id": "nvidia_2025_q4",
+          "top3_target_candidate": true,
+          "target_period_page_opened": true,
+          "target_revenue_text": true
+        }
+      ]
+    }
+  },
+  "all_queries": 40,
+  "all_fetch_attempts": 73,
+  "fetch_errors": [
+    {
+      "stage": "strict",
+      "query_id": "amazon_2024_q3",
+      "role": "target",
+      "rank": 1,
+      "source_url": "https://ir.aboutamazon.com/news-release/news-release-details/2024/Amazon-com-Announces-Third-Quarter-Results/",
+      "document_id": null,
+      "error": "JSONDecodeError",
+      "raw_file": "strict/acquisition/amazon_2024_q3/fetch_1.json"
+    },
+    {
+      "stage": "strict",
+      "query_id": "amazon_2024_q3",
+      "role": "target",
+      "rank": 2,
+      "source_url": "https://ir.aboutamazon.com/files/doc_financials/2024/q3/AMZN-Q3-2024-Earnings-Release.pdf?_sp=8811ac56-284d-45d8-aba5-44852ef21c37",
+      "document_id": null,
+      "error": "ValueError: host is outside the invocation allowlist",
+      "raw_file": "strict/acquisition/amazon_2024_q3/fetch_2.json"
+    }
+  ],
+  "unique_opened_urls": 51,
+  "source_roles": {
+    "index_page": 8,
+    "event_page": 2,
+    "quarter_release": 36,
+    "preannouncement": 1,
+    "release_landing_without_body": 1,
+    "supporting_statement": 3
+  },
+  "period_filter": {
+    "keep": 16,
+    "exclude": 21,
+    "quarantine": 14,
+    "matching_review": 51,
+    "total": 51
+  },
+  "unresolved_parser_reviews": [],
+  "limitations": [
+    "Scripted network acquisition plus replayed agent report comparison, not autonomous live agent benchmark.",
+    "Broad-query fetch policy excludes SEC/CDN and takes first2issuer hits; retrieval deficits are not solely search-engine failures.",
+    "Source review and classifier development use the same pages; not held-out accuracy.",
+    "Correct-period entry page may lack financial content; AlphabetQ4 confirms this distinction.",
+    "Filtering does not recover missing AlphabetQ3Q4 or AmazonQ3 numeric evidence."
+  ]
+}

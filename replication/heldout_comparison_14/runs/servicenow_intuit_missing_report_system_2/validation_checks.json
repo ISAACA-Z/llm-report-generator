@@ -1,0 +1,66 @@
+[
+  {
+    "candidate": "validation_checks/001_candidate.md",
+    "sha256": "c6a93d332cc76e1ddb7e7093eb872df09fb137fbccae8f5696641759bee43d0f",
+    "passed": true,
+    "issues": [],
+    "labelled_result_checks": [
+      {
+        "label": "ServiceNow Q3 revenue",
+        "line": 24,
+        "passed": true
+      },
+      {
+        "label": "ServiceNow Q4 revenue",
+        "line": 25,
+        "passed": true
+      },
+      {
+        "label": "Intuit Q3 revenue",
+        "line": 26,
+        "passed": true
+      },
+      {
+        "label": "Intuit Q4 revenue",
+        "line": 27,
+        "passed": true
+      },
+      {
+        "label": "ServiceNow H2 revenue",
+        "line": 29,
+        "passed": true
+      },
+      {
+        "label": "Intuit H2 revenue",
+        "line": 30,
+        "passed": true
+      },
+      {
+        "label": "ServiceNow Q4 revenue change",
+        "line": 33,
+        "passed": true
+      },
+      {
+        "label": "Intuit Q4 revenue change",
+        "line": 34,
+        "passed": true
+      }
+    ],
+    "bound_labels": [
+      "intuit h2 revenue",
+      "intuit q3 revenue",
+      "intuit q4 revenue",
+      "intuit q4 revenue change",
+      "servicenow h2 revenue",
+      "servicenow q3 revenue",
+      "servicenow q4 revenue",
+      "servicenow q4 revenue change"
+    ],
+    "source_policy": {
+      "own_quarter_release": true,
+      "origin": "explicit_user_request",
+      "matched_text": "company's own release for that quarter"
+    },
+    "scope": "Canonical table results (labelled lines when no table exists) and explicit own-quarter-release rule; not unrestricted prose entailment or input-value truth."
+  }
+]

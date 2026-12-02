@@ -1,0 +1,87 @@
+{
+  "created_utc": "2026-10-26T10:20:43.376909+00:00",
+  "purpose": "Controlled functional report integration, not general writing quality or live-search effectiveness.",
+  "companies": 8,
+  "unique_documents": 32,
+  "tasks": 8,
+  "arms": {
+    "upload_early": [
+      "uploaded_only",
+      [
+        1,
+        2
+      ],
+      []
+    ],
+    "web_late": [
+      "web_only",
+      [],
+      [
+        3,
+        4
+      ]
+    ],
+    "hybrid": [
+      "hybrid",
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "all_uploaded": [
+      "uploaded_only",
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      []
+    ]
+  },
+  "repetitions": 2,
+  "planned_reports": 64,
+  "model": "Qwen3.8-27B",
+  "temperature": 0.2,
+  "seed": null,
+  "output_tokens_per_call": 12000,
+  "prompt_utf8_bytes_per_call": 160000,
+  "budget_note": "Uniform technical generation ceiling across arms; no user word limit. Budget increased prospectively from previous 6000-token studies, which are not comparable controls.",
+  "corpus_note": "All 32 official quarterly releases are used; fixed normalized prefixes, not whole documents. Gold spans verified before generation. No gold passed to generator.",
+  "matched_information": "Hybrid and all_uploaded receive byte-identical text for all four quarters; only channel metadata and retrieval sequence differ.",
+  "primary": [
+    "Grounded correct requirements / 8, including failed deliveries in denominator",
+    "All-eight grounded-correct report rate",
+    "Paired hybrid vs all_uploaded fact retention",
+    "Quarter fact citation resolves to contemporaneous source and correct fiscal period"
+  ],
+  "scoring": {
+    "quarter": "Correct numeric value to 0.1 billion, fiscal year and quarter, units, and own-release citation in row. Later releases or memorized correct numbers do not count as grounded.",
+    "derived": "Correct value to 0.1 and all required operand quarter facts grounded; citation can inherit from the quarterly table. Peak requires all four quarters.",
+    "states": [
+      "correct_grounded",
+      "unavailable",
+      "missing",
+      "wrong",
+      "ungrounded",
+      "delivery_failed"
+    ],
+    "abstention": "Unavailable on absent contemporaneous evidence is correct abstention, not a completed fact. Report separately.",
+    "delivery": "Nonempty saved report, successful native runtime, valid generation finish reason, and automatic audit passed. Native status alone is insufficient.",
+    "invalid_delivery": "Fact content can be diagnosed separately, but official completed-fact and full-report metrics are zero for invalid deliveries.",
+    "ambiguous_parser": "Review source lines; record explicit adjudication rather than automatic credit. No unresolved classification in final primary table.",
+    "additional_claims": "Not covered by eight-item primary metric; full-body assistant review of preselected hybrid repeat1 for all eight companies; not independent human review."
+  },
+  "secondary": [
+    "Expected missing-evidence abstention",
+    "Cited-document/source-kind coverage",
+    "Cross-channel half-year comparison correctness",
+    "Runtime calls, tokens, elapsed time, failure reasons"
+  ],
+  "inference": "Descriptive company-paired results only; 2 repeats are dependent and not 16 independent companies. No population/general-quality superiority claim.",
+  "no_cherrypicking": "All 64 conditions retained, no quality reruns. Parser fixes or review overrides recorded without changing outputs."
+}

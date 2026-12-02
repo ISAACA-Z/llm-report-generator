@@ -1,0 +1,130 @@
+{
+  "updated_utc": "2026-10-27T17:00:12.043698+00:00",
+  "completed_runs": 24,
+  "unresolved": 0,
+  "unresolved_items": [],
+  "groups": {
+    "report_system": {
+      "reports": 12,
+      "delivered": 12,
+      "source_numeric_complete": 12,
+      "quarter_facts_supported": 44,
+      "quarter_facts_available": 44,
+      "missing_correct": 4,
+      "missing_items": 4,
+      "business_topics_passed": 24,
+      "business_topics": 24,
+      "structure_passed": 12,
+      "format_passed": 12,
+      "precision_complete": 12,
+      "combined_completion": 12,
+      "word_limit_passed": 6,
+      "word_limit_tasks": 6,
+      "derived_correct": 24,
+      "derived_items": 24,
+      "tokens": 2481203,
+      "usage_missing": [],
+      "mean_seconds": 79.33,
+      "mean_calls": 6.33,
+      "semantic": {
+        "business_A": 12,
+        "business_B": 12,
+        "cross_source_synthesis": 12,
+        "period_scope": 11,
+        "requested_depth": 12,
+        "narrative_consistency": 5
+      },
+      "profiles": {
+        "brief": {
+          "reports": 2,
+          "delivered": 2,
+          "content_complete": 2,
+          "format_passed": 2,
+          "combined_completion": 2
+        },
+        "standard": {
+          "reports": 4,
+          "delivered": 4,
+          "content_complete": 4,
+          "format_passed": 4,
+          "combined_completion": 4
+        },
+        "detailed": {
+          "reports": 2,
+          "delivered": 2,
+          "content_complete": 2,
+          "format_passed": 2,
+          "combined_completion": 2
+        },
+        "missing": {
+          "reports": 4,
+          "delivered": 4,
+          "content_complete": 4,
+          "format_passed": 4,
+          "combined_completion": 4
+        }
+      }
+    },
+    "hermes_agent": {
+      "reports": 12,
+      "delivered": 12,
+      "source_numeric_complete": 12,
+      "quarter_facts_supported": 44,
+      "quarter_facts_available": 44,
+      "missing_correct": 4,
+      "missing_items": 4,
+      "business_topics_passed": 24,
+      "business_topics": 24,
+      "structure_passed": 12,
+      "format_passed": 7,
+      "precision_complete": 12,
+      "combined_completion": 7,
+      "word_limit_passed": 1,
+      "word_limit_tasks": 6,
+      "derived_correct": 18,
+      "derived_items": 24,
+      "tokens": 4378660,
+      "usage_missing": [],
+      "mean_seconds": 120.8,
+      "mean_calls": 10.92,
+      "semantic": {
+        "business_A": 12,
+        "business_B": 12,
+        "cross_source_synthesis": 12,
+        "period_scope": 8,
+        "requested_depth": 12,
+        "narrative_consistency": 2
+      },
+      "profiles": {
+        "brief": {
+          "reports": 2,
+          "delivered": 2,
+          "content_complete": 2,
+          "format_passed": 0,
+          "combined_completion": 0
+        },
+        "standard": {
+          "reports": 4,
+          "delivered": 4,
+          "content_complete": 4,
+          "format_passed": 4,
+          "combined_completion": 4
+        },
+        "detailed": {
+          "reports": 2,
+          "delivered": 2,
+          "content_complete": 2,
+          "format_passed": 2,
+          "combined_completion": 2
+        },
+        "missing": {
+          "reports": 4,
+          "delivered": 4,
+          "content_complete": 4,
+          "format_passed": 1,
+          "combined_completion": 1
+        }
+      }
+    }
+  }
+}

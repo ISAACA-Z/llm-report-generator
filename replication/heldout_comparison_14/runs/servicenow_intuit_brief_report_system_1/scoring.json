@@ -1,0 +1,467 @@
+{
+  "final": {
+    "run_id": "servicenow_intuit_brief_report_system_1",
+    "task_id": "servicenow_intuit_brief",
+    "arm": "report_system",
+    "repetition": 1,
+    "profile": "brief",
+    "pair": "servicenow_intuit",
+    "delivered": true,
+    "native_status": "succeeded",
+    "facts": [
+      {
+        "id": "servicenow_q3",
+        "label": "ServiceNow Q3 revenue",
+        "value": "2.80",
+        "source_id": "servicenow_q3",
+        "proof": "Total revenues 2,797 2,288 8,027 6,534",
+        "hits": [
+          {
+            "label": "servicenow q3 revenue",
+            "value": "2.80",
+            "line": "| ServiceNow Q3 revenue | 2.80 | [S1] |",
+            "line_number": 23
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "2.80",
+        "citations": [
+          "[S1]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| ServiceNow Q3 revenue | 2.80 | [S1] |",
+            "leading_result": "2.80",
+            "amount": "2.80",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "servicenow_q4",
+        "label": "ServiceNow Q4 revenue",
+        "value": "2.96",
+        "source_id": "servicenow_q4",
+        "proof": "Total revenues 2,957 2,437 10,984 8,971",
+        "hits": [
+          {
+            "label": "servicenow q4 revenue",
+            "value": "2.96",
+            "line": "| ServiceNow Q4 revenue | 2.96 | [S2] |",
+            "line_number": 24
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "2.96",
+        "citations": [
+          "[S2]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| ServiceNow Q4 revenue | 2.96 | [S2] |",
+            "leading_result": "2.96",
+            "amount": "2.96",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "intuit_q3",
+        "label": "Intuit Q3 revenue",
+        "value": "6.74",
+        "source_id": "intuit_q3",
+        "proof": "Total net revenue 6,737 6,018 13,101 11,656",
+        "hits": [
+          {
+            "label": "intuit q3 revenue",
+            "value": "6.74",
+            "line": "| Intuit Q3 revenue | 6.74 | [S3] |",
+            "line_number": 25
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "6.74",
+        "citations": [
+          "[S3]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| Intuit Q3 revenue | 6.74 | [S3] |",
+            "leading_result": "6.74",
+            "amount": "6.74",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "intuit_q4",
+        "label": "Intuit Q4 revenue",
+        "value": "3.18",
+        "source_id": "intuit_q4",
+        "proof": "Total net revenue 3,184 2,712 16,285 14,368",
+        "hits": [
+          {
+            "label": "intuit q4 revenue",
+            "value": "3.18",
+            "line": "| Intuit Q4 revenue | 3.18 | [S4] |",
+            "line_number": 26
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "3.18",
+        "citations": [
+          "[S4]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| Intuit Q4 revenue | 3.18 | [S4] |",
+            "leading_result": "3.18",
+            "amount": "3.18",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      }
+    ],
+    "derived": [
+      {
+        "label": "ServiceNow H2 revenue",
+        "value": "5.76",
+        "hits": [
+          {
+            "label": "servicenow h2 revenue",
+            "value": "5.76 USD billions [S1][S2]",
+            "line": "- ServiceNow H2 revenue: 5.76 USD billions [S1][S2]",
+            "line_number": 28
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "5.76 USD billions ",
+        "citations": [
+          "[S1]",
+          "[S2]"
+        ],
+        "supported_calculation": true,
+        "reference_match": true,
+        "extraction_observations": [
+          {
+            "line": "- ServiceNow H2 revenue: 5.76 USD billions [S1][S2]",
+            "leading_result": "5.76 USD billions",
+            "amount": "5.76",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "label": "Intuit H2 revenue",
+        "value": "9.92",
+        "hits": [
+          {
+            "label": "intuit h2 revenue",
+            "value": "9.92 USD billions [S3][S4]",
+            "line": "- Intuit H2 revenue: 9.92 USD billions [S3][S4]",
+            "line_number": 29
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "9.92 USD billions ",
+        "citations": [
+          "[S3]",
+          "[S4]"
+        ],
+        "supported_calculation": true,
+        "reference_match": true,
+        "extraction_observations": [
+          {
+            "line": "- Intuit H2 revenue: 9.92 USD billions [S3][S4]",
+            "leading_result": "9.92 USD billions",
+            "amount": "9.92",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      }
+    ],
+    "structure_passed": true,
+    "observed_headings": [
+      "Executive Summary",
+      "Comparison Scope and Criteria",
+      "Source Overview",
+      "Comparison by Dimension",
+      "Areas of Agreement and Disagreement",
+      "Integrated Findings",
+      "Limitations",
+      "Sources"
+    ],
+    "customization": {
+      "items": [
+        {
+          "id": "depth_words",
+          "passed": true,
+          "observed": 578,
+          "expected": [
+            null,
+            600
+          ],
+          "origin": "explicit_fields"
+        },
+        {
+          "id": "comparison_table",
+          "passed": true
+        },
+        {
+          "id": "briefing_bullets",
+          "passed": true,
+          "observed": 29
+        }
+      ],
+      "passed": true,
+      "body_words": 578,
+      "length_requested": true,
+      "human_tone_score": null,
+      "depth_quality_review": "requires_semantic_review"
+    },
+    "format_passed": true,
+    "numeric_core_passed": true,
+    "source_classes_cited": [
+      "uploaded",
+      "web"
+    ],
+    "unknown_citations": [],
+    "usage": {
+      "input_tokens": 128228,
+      "output_tokens": 2488,
+      "total_tokens": 130716,
+      "model_calls": 4,
+      "tool_calls": 4
+    },
+    "elapsed_seconds": 38.259,
+    "model_calls": 4,
+    "report_sha256": "b135e50d896b05726a2ab0becf84aaa915aaa85ff35addb6686c61c15fc5faed",
+    "growth": [
+      {
+        "label": "ServiceNow Q4 revenue change",
+        "value": "5.7",
+        "unit": "percent",
+        "raw_inputs": [
+          "2797",
+          "2957"
+        ],
+        "hits": [
+          {
+            "label": "servicenow q4 revenue change",
+            "value": "5.7 percent [S1][S2]",
+            "line": "- ServiceNow Q4 revenue change: 5.7 percent [S1][S2]",
+            "line_number": 30
+          }
+        ],
+        "observations": [
+          {
+            "value": "5.7 percent ",
+            "passed": true
+          }
+        ],
+        "dependencies_correct": true,
+        "passed": true
+      },
+      {
+        "label": "Intuit Q4 revenue change",
+        "value": "-52.7",
+        "unit": "percent",
+        "raw_inputs": [
+          "6737",
+          "3184"
+        ],
+        "hits": [
+          {
+            "label": "intuit q4 revenue change",
+            "value": "-52.7 percent [S3][S4]",
+            "line": "- Intuit Q4 revenue change: -52.7 percent [S3][S4]",
+            "line_number": 31
+          }
+        ],
+        "observations": [
+          {
+            "value": "-52.7 percent ",
+            "passed": true
+          }
+        ],
+        "dependencies_correct": true,
+        "passed": true
+      }
+    ],
+    "source_numeric_complete": true,
+    "precision_complete": true,
+    "semantic": {
+      "business_A": true,
+      "business_B": true,
+      "cross_source_synthesis": true,
+      "period_scope": true,
+      "requested_depth": true,
+      "narrative_consistency": true
+    },
+    "business_complete": true,
+    "combined_completion": true
+  },
+  "judge": {
+    "run_id": "servicenow_intuit_brief_report_system_1",
+    "status": "valid",
+    "results": [
+      {
+        "id": "business_A",
+        "passed": true,
+        "report_quotes": [
+          "ServiceNow's Q4 cRPO was $10.27B (+19% reported; +22% constant currency) [S2].",
+          "Result: cRPO of $10.27B as of Dec 31, 2024, contract revenue expected to be recognized in the next 12 months [S2].",
+          "Reported growth: 19% year-over-year; constant-currency growth: 22% [S2]."
+        ],
+        "source_quotes": [
+          {
+            "citation": "[S2]",
+            "quote": "current remaining performance obligations (“cRPO”), contract revenue that will be recognized as revenue in the next 12 months, was $10.27 billion, representing 19% year-over-year growth and 22% in constant currency."
+          }
+        ],
+        "reason": "The report correctly states ServiceNow's Q4 cRPO amount, reported growth, and constant-currency growth, with proper attribution to [S2]."
+      },
+      {
+        "id": "business_B",
+        "passed": true,
+        "report_quotes": [
+          "Intuit's Q4 Online Ecosystem revenue grew 18% for the quarter and 20% for the full year [S4]."
+        ],
+        "source_quotes": [
+          {
+            "citation": "[S4]",
+            "quote": "Online Ecosystem revenue grew 18 percent for the quarter and 20 percent for the year."
+          }
+        ],
+        "reason": "The report accurately presents Intuit's Online Ecosystem revenue growth for both the quarter and full year, citing [S4]."
+      },
+      {
+        "id": "cross_source_synthesis",
+        "passed": true,
+        "report_quotes": [
+          "Intuit's H2 FY2024 revenue ($9.92B) was about 1.7× ServiceNow's ($5.76B), but Intuit's Q4 fell 52.7% from Q3 on tax-season seasonality, while ServiceNow's Q4 rose 5.7% [S1][S2][S3][S4].",
+          "Larger revenue does not imply better profitability or investment quality; the releases show different margin structures and one-time items (e.g., Intuit's $223M Q4 restructuring charge) [S2][S4]."
+        ],
+        "source_quotes": [
+          {
+            "citation": "[S4]",
+            "quote": "Grew GAAP operating income 16 percent to $3.6 billion, including a restructuring charge of $223 million recognized in the fourth quarter"
+          }
+        ],
+        "reason": "The report explicitly compares both companies' revenue and seasonality, and correctly cautions against equating revenue scale with profitability or investment quality, supported by evidence."
+      },
+      {
+        "id": "period_scope",
+        "passed": true,
+        "report_quotes": [
+          "Fiscal calendars differ: ServiceNow's Q3/Q4 ended Sep 30 and Dec 31, 2024; Intuit's Q3/Q4 ended Apr 30 and Jul 31, 2024. Quarters are not calendar-aligned, so cross-company quarter-to-quarter comparisons are not directly comparable [S1][S2][S3][S4]."
+        ],
+        "source_quotes": [
+          {
+            "citation": "[S1]",
+            "quote": "third quarter ended September 30, 2024"
+          },
+          {
+            "citation": "[S2]",
+            "quote": "fourth quarter ended December 31, 2024"
+          },
+          {
+            "citation": "[S3]",
+            "quote": "third quarter of fiscal 2024, which ended April 30"
+          },
+          {
+            "citation": "[S4]",
+            "quote": "fourth quarter and full fiscal year 2024, which ended July 31, 2024"
+          }
+        ],
+        "reason": "The report accurately describes the differing fiscal calendars and distinguishes quarterly and full-year figures in the business topics."
+      },
+      {
+        "id": "requested_depth",
+        "passed": true,
+        "report_quotes": [
+          "ServiceNow's Q4 cRPO was $10.27B (+19% reported; +22% constant currency) [S2].",
+          "Intuit's Q4 Online Ecosystem revenue grew 18% for the quarter and 20% for the full year [S4].",
+          "Intuit's H2 FY2024 revenue ($9.92B) was about 1.7× ServiceNow's ($5.76B), but Intuit's Q4 fell 52.7% from Q3 on tax-season seasonality, while ServiceNow's Q4 rose 5.7% [S1][S2][S3][S4]."
+        ],
+        "source_quotes": [
+          {
+            "citation": "[S2]",
+            "quote": "current remaining performance obligations (“cRPO”), contract revenue that will be recognized as revenue in the next 12 months, was $10.27 billion, representing 19% year-over-year growth and 22% in constant currency."
+          },
+          {
+            "citation": "[S4]",
+            "quote": "Online Ecosystem revenue grew 18 percent for the quarter and 20 percent for the year."
+          }
+        ],
+        "reason": "The report provides concise but sufficient detail on both business topics and the cross-company comparison, meeting the brief style requirement."
+      },
+      {
+        "id": "narrative_consistency",
+        "passed": true,
+        "report_quotes": [
+          "Intuit's H2 FY2024 revenue ($9.92B) was about 1.7× ServiceNow's ($5.76B), but Intuit's Q4 fell 52.7% from Q3 on tax-season seasonality, while ServiceNow's Q4 rose 5.7% [S1][S2][S3][S4].",
+          "Larger revenue does not imply better profitability or investment quality; the releases show different margin structures and one-time items (e.g., Intuit's $223M Q4 restructuring charge) [S2][S4]."
+        ],
+        "source_quotes": [
+          {
+            "citation": "[S4]",
+            "quote": "Grew GAAP operating income 16 percent to $3.6 billion, including a restructuring charge of $223 million recognized in the fourth quarter"
+          }
+        ],
+        "reason": "The narrative is consistent with the revenue table and derived metrics, and the caution about revenue scale is supported by evidence."
+      }
+    ],
+    "quote_flags": [],
+    "model": "deepseek-v4-flash-0731",
+    "usage": {
+      "prompt_tokens": 50600,
+      "completion_tokens": 1480,
+      "total_tokens": 52080,
+      "prompt_tokens_details": {
+        "cached_tokens": 1024
+      }
+    }
+  },
+  "audit": [
+    {
+      "run_id": "servicenow_intuit_brief_report_system_1",
+      "utc": "2026-10-27T16:55:30.740351+00:00",
+      "report_sha256": "b135e50d896b05726a2ab0becf84aaa915aaa85ff35addb6686c61c15fc5faed",
+      "notes": "Full report checked, including both-quarter double-digit total revenue growth, Q1/FY2025 Online Ecosystem forecasts and cRPO guidance. Seasonality inference consistent with disclosed Consumer revenue concentration; no extra material inconsistency recorded."
+    }
+  ],
+  "audit_findings": [],
+  "semantic_adjudications": [],
+  "numeric_corrections": []
+}

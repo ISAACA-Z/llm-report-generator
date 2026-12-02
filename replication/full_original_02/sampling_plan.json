@@ -1,0 +1,20 @@
+{
+  "documents": [
+    "adobe_q4",
+    "salesforce_q4",
+    "qualcomm_q4",
+    "netflix_q4"
+  ],
+  "selection": "Four previously acquired Q4PDFs fixed before generation; three have balance sheets within30000chars and one beyond, retain all as boundary controls. No claim representative prevalence.",
+  "arms": [
+    "prefix",
+    "worker_workspace",
+    "full_original"
+  ],
+  "repetitions": 2,
+  "planned_reports": 24,
+  "generator": "Qwen3.8-27B",
+  "source_acquisition": "Existing originalPDFbytes preserved; no new document counts. Controlled replay plus bounded live downloader smoke separated.",
+  "primary": "Cash, totalassets, reportingdate andunit; value correctness and exact cited passage support separately.",
+  "scope": "Evidence access; no new semantic save gate, no mainbenchmark rerun."
+}

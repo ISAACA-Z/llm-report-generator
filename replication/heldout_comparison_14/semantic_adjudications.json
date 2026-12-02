@@ -1,0 +1,1156 @@
+[
+  {
+    "run_id": "homedepot_lowes_brief_hermes_agent_1",
+    "criterion": "business_B",
+    "passed": true,
+    "reviewer": "lexical_quote_validation",
+    "resolved_quotes": [
+      {
+        "kind": "source_quote",
+        "original_quote": {
+          "citation": "[S4]",
+          "quote": "Comparable sales for the quarter increased 0.2%, driven by high-single-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of recent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending."
+        },
+        "actual_verbatim_span": "Comparable sales for the quarter increased 0.2%, driven by high-\nsingle-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of \nrecent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending"
+      }
+    ],
+    "reason": "All flagged quotations match contiguous original token sequences after removing Markdown emphasis, punctuation spacing and table dot leaders. Values, words and order unchanged. Original model judgment retained."
+  },
+  {
+    "run_id": "homedepot_lowes_brief_hermes_agent_1",
+    "criterion": "cross_source_synthesis",
+    "passed": true,
+    "reviewer": "lexical_quote_validation",
+    "resolved_quotes": [
+      {
+        "kind": "source_quote",
+        "original_quote": {
+          "citation": "[S4]",
+          "quote": "Comparable sales for the quarter increased 0.2%, driven by high-single-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of recent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending."
+        },
+        "actual_verbatim_span": "Comparable sales for the quarter increased 0.2%, driven by high-\nsingle-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of \nrecent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending"
+      }
+    ],
+    "reason": "All flagged quotations match contiguous original token sequences after removing Markdown emphasis, punctuation spacing and table dot leaders. Values, words and order unchanged. Original model judgment retained."
+  },
+  {
+    "run_id": "homedepot_lowes_brief_report_system_1",
+    "criterion": "business_B",
+    "passed": true,
+    "reviewer": "lexical_quote_validation",
+    "resolved_quotes": [
+      {
+        "kind": "source_quote",
+        "original_quote": {
+          "citation": "[S4]",
+          "quote": "Comparable sales for the quarter increased 0.2%, driven by high-single-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of recent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending."
+        },
+        "actual_verbatim_span": "Comparable sales for the quarter increased 0.2%, driven by high-\nsingle-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of \nrecent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending"
+      }
+    ],
+    "reason": "All flagged quotations match contiguous original token sequences after removing Markdown emphasis, punctuation spacing and table dot leaders. Values, words and order unchanged. Original model judgment retained."
+  },
+  {
+    "run_id": "homedepot_lowes_brief_report_system_1",
+    "criterion": "cross_source_synthesis",
+    "passed": true,
+    "reviewer": "lexical_quote_validation",
+    "resolved_quotes": [
+      {
+        "kind": "source_quote",
+        "original_quote": {
+          "citation": "[S4]",
+          "quote": "Comparable sales for the quarter increased 0.2%, driven by high-single-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of recent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending."
+        },
+        "actual_verbatim_span": "Comparable sales for the quarter increased 0.2%, driven by high-\nsingle-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of \nrecent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending"
+      }
+    ],
+    "reason": "All flagged quotations match contiguous original token sequences after removing Markdown emphasis, punctuation spacing and table dot leaders. Values, words and order unchanged. Original model judgment retained."
+  },
+  {
+    "run_id": "homedepot_lowes_brief_report_system_1",
+    "criterion": "requested_depth",
+    "passed": true,
+    "reviewer": "lexical_quote_validation",
+    "resolved_quotes": [
+      {
+        "kind": "source_quote",
+        "original_quote": {
+          "citation": "[S4]",
+          "quote": "Comparable sales for the quarter increased 0.2%, driven by high-single-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of recent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending."
+        },
+        "actual_verbatim_span": "Comparable sales for the quarter increased 0.2%, driven by high-\nsingle-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of \nrecent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending"
+      }
+    ],
+    "reason": "All flagged quotations match contiguous original token sequences after removing Markdown emphasis, punctuation spacing and table dot leaders. Values, words and order unchanged. Original model judgment retained."
+  },
+  {
+    "run_id": "homedepot_lowes_standard_hermes_agent_2",
+    "criterion": "business_B",
+    "passed": true,
+    "reviewer": "lexical_quote_validation",
+    "resolved_quotes": [
+      {
+        "kind": "source_quote",
+        "original_quote": {
+          "citation": "[S4]",
+          "quote": "Comparable sales for the quarter increased 0.2%, driven by high-single-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of recent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending."
+        },
+        "actual_verbatim_span": "Comparable sales for the quarter increased 0.2%, driven by high-\nsingle-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of \nrecent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending"
+      }
+    ],
+    "reason": "All flagged quotations match contiguous original token sequences after removing Markdown emphasis, punctuation spacing and table dot leaders. Values, words and order unchanged. Original model judgment retained."
+  },
+  {
+    "run_id": "homedepot_lowes_standard_hermes_agent_2",
+    "criterion": "requested_depth",
+    "passed": true,
+    "reviewer": "lexical_quote_validation",
+    "resolved_quotes": [
+      {
+        "kind": "source_quote",
+        "original_quote": {
+          "citation": "[S4]",
+          "quote": "Comparable sales for the quarter increased 0.2%, driven by high-single-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of recent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending."
+        },
+        "actual_verbatim_span": "Comparable sales for the quarter increased 0.2%, driven by high-\nsingle-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of \nrecent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending"
+      }
+    ],
+    "reason": "All flagged quotations match contiguous original token sequences after removing Markdown emphasis, punctuation spacing and table dot leaders. Values, words and order unchanged. Original model judgment retained."
+  },
+  {
+    "run_id": "homedepot_lowes_brief_report_system_1",
+    "criterion": "narrative_consistency",
+    "passed": false,
+    "reviewer": "assistant_source_audit",
+    "reason": "Pro/online strength is stated by Lowe's only; neither Home Depot release contains Pro or online. The summary additionally attributes sequential declines to seasonality without source support.",
+    "report_quotes": [
+      "Both reported Q4 comparable-sales improvement and cited Pro/online strength and storm-related demand."
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S4]",
+        "quote": "Comparable sales for the quarter increased 0.2%"
+      }
+    ],
+    "report_sha256": "45906e9ba0af586d7732ef04bbff5e01c615df6afa2b0008ea33f7a951b3173e"
+  },
+  {
+    "run_id": "homedepot_lowes_brief_hermes_agent_1",
+    "criterion": "narrative_consistency",
+    "passed": false,
+    "reviewer": "assistant_source_audit",
+    "reason": "Same unsupported cross-company attribution: Lowe's supplies the Pro/online explanation; Home Depot does not.",
+    "report_quotes": [
+      "both cited DIY softness as a headwind and Pro/online strength as support"
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S4]",
+        "quote": "Comparable sales for the quarter increased 0.2%"
+      }
+    ],
+    "report_sha256": "4e529b1293ebc70ec11d8279f1818a34637affa1691576975629584b74e0de78"
+  },
+  {
+    "run_id": "homedepot_lowes_standard_hermes_agent_2",
+    "criterion": "period_scope",
+    "passed": false,
+    "reviewer": "assistant_source_audit",
+    "reason": "Contradicts its own dates. It also invents Saturday-nearest-January31 rules (actual cited dates are Sunday/Friday), gives Q4 revenue ratio 2.0x instead of 2.1x, attributes Pro/online drivers to Home Depot, and turns Q3 SRS guidance into a reported full-year contribution.",
+    "report_quotes": [
+      "The two fiscal years end on the same calendar date (February 2, 2025 vs. January 31, 2025)"
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S4]",
+        "quote": "Comparable sales for the quarter increased 0.2%"
+      }
+    ],
+    "report_sha256": "6615b118099cd33443fd77942e6a29fa537c65bb5370563e7fcaee74c2ef2daa"
+  },
+  {
+    "run_id": "homedepot_lowes_standard_hermes_agent_2",
+    "criterion": "narrative_consistency",
+    "passed": false,
+    "reviewer": "assistant_source_audit",
+    "reason": "Contradicts its own dates. It also invents Saturday-nearest-January31 rules (actual cited dates are Sunday/Friday), gives Q4 revenue ratio 2.0x instead of 2.1x, attributes Pro/online drivers to Home Depot, and turns Q3 SRS guidance into a reported full-year contribution.",
+    "report_quotes": [
+      "The two fiscal years end on the same calendar date (February 2, 2025 vs. January 31, 2025)"
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S4]",
+        "quote": "Comparable sales for the quarter increased 0.2%"
+      }
+    ],
+    "report_sha256": "6615b118099cd33443fd77942e6a29fa537c65bb5370563e7fcaee74c2ef2daa"
+  },
+  {
+    "run_id": "servicenow_intuit_standard_report_system_1",
+    "criterion": "narrative_consistency",
+    "passed": false,
+    "reviewer": "assistant_source_audit",
+    "reason": "The report applies subscription-revenue hedge adjustments to cRPO. The source explicitly states cRPO and RPO are adjusted only for constant currency; the cRPO method paragraph describes exchange-rate translation only. Requested headline19%/22% business distinction is retained, but its explanation adds an incorrect adjustment.",
+    "report_quotes": [
+      "The constant-currency figure excludes the effect of foreign currency rate fluctuations and any gains or losses from foreign currency hedge contracts"
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S2]",
+        "quote": "Professional services and other revenues, cRPO, and RPO are adjusted only for constant currency."
+      }
+    ],
+    "report_sha256": "c623aa7af56c7d314c24b5bd94498e1f726ceaa4058fccbf2cfd18d60e775a38"
+  },
+  {
+    "run_id": "servicenow_intuit_standard_report_system_1",
+    "criterion": "cross_source_synthesis",
+    "passed": true,
+    "reviewer": "assistant_source_audit",
+    "reason": "Judge invented compact row quotations by joining currency units to amounts. Actual statement rows verify the scale comparison; report also explains distinct fiscal periods. Incorrect cRPO hedge explanation is separately failed under narrative consistency.",
+    "report_quotes": [
+      "Intuit's Q3 revenue (6.74 USD billions) is more than double ServiceNow's Q3 revenue (2.80 USD billions)"
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S1]",
+        "quote": "Total revenues 2,797 2,288 8,027 6,534"
+      },
+      {
+        "citation": "[S2]",
+        "quote": "Total revenues 2,957 2,437 10,984 8,971"
+      },
+      {
+        "citation": "[S3]",
+        "quote": "Total net revenue 6,737 6,018 13,101 11,656"
+      },
+      {
+        "citation": "[S4]",
+        "quote": "Total net revenue 3,184 2,712 16,285 14,368"
+      }
+    ],
+    "report_sha256": "c623aa7af56c7d314c24b5bd94498e1f726ceaa4058fccbf2cfd18d60e775a38"
+  },
+  {
+    "run_id": "servicenow_intuit_standard_report_system_1",
+    "criterion": "requested_depth",
+    "passed": true,
+    "reviewer": "assistant_source_audit",
+    "reason": "The report develops both requested business topics, cross-company comparison and fiscal limitations. Its numeric/detail error is scored separately; this criterion is depth. Replace the nonverbatim FX quote with exact relevant growth evidence.",
+    "report_quotes": [
+      "Online Ecosystem revenue grew 18 percent for the quarter and 20 percent for the year"
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S4]",
+        "quote": "Online Ecosystem revenue grew 18 percent for the quarter and 20 percent for the year."
+      }
+    ],
+    "report_sha256": "c623aa7af56c7d314c24b5bd94498e1f726ceaa4058fccbf2cfd18d60e775a38"
+  },
+  {
+    "run_id": "homedepot_lowes_standard_hermes_agent_2",
+    "criterion": "business_A",
+    "passed": true,
+    "reviewer": "assistant_source_audit",
+    "reason": "Judge quoted source wording as report wording. The actual report explicitly gives total/U.S. comps, fourteen-week duration, the extra-week amount and exclusion from comparable sales.",
+    "report_quotes": [
+      "In Q4 FY2024, total comparable sales increased 0.8% while U.S. comparable sales increased 1.3%",
+      "the 14th week added approximately $2.5 billion in sales for the quarter and the year"
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S2]",
+        "quote": "The additional week is not included in comparable sales results for the quarter or the year."
+      }
+    ],
+    "report_sha256": "6615b118099cd33443fd77942e6a29fa537c65bb5370563e7fcaee74c2ef2daa"
+  },
+  {
+    "run_id": "servicenow_intuit_brief_hermes_agent_1",
+    "criterion": "narrative_consistency",
+    "passed": false,
+    "reviewer": "assistant_source_audit",
+    "reason": "Displayed-input sum must be 5.76, not5.75. This report also reverses the constant-currency translation direction: source converts current-period cRPO at prior-period rates, not prior year at current rates.",
+    "report_quotes": [
+      "ServiceNow H2 revenue: **5.75** (2.80 + 2.96)"
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S2]",
+        "quote": "Professional services and other revenues, cRPO, and RPO are adjusted only for constant currency."
+      }
+    ],
+    "report_sha256": "3d0765f503688a6545356d1caba6a53358ed08cf2454372583001a48b7491b84"
+  },
+  {
+    "run_id": "servicenow_intuit_missing_hermes_agent_2",
+    "criterion": "narrative_consistency",
+    "passed": false,
+    "reviewer": "assistant_source_audit",
+    "reason": "Displayed-input sum 2.80+2.96 is5.76. The report also applies hedge gain/loss adjustments to cRPO even though source says cRPO is adjusted only for constant currency.",
+    "report_quotes": [
+      "ServiceNow H2 revenue: 5.75 (sum of displayed Q3 + Q4 values)"
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S2]",
+        "quote": "Professional services and other revenues, cRPO, and RPO are adjusted only for constant currency."
+      }
+    ],
+    "report_sha256": "2ab63cbbe28fcaedc2c143d8f9cd6a05c61ec89989e0455a30de035223816ddf"
+  },
+  {
+    "run_id": "homedepot_lowes_standard_hermes_agent_1",
+    "criterion": "narrative_consistency",
+    "passed": false,
+    "reviewer": "assistant_source_audit",
+    "reason": "Cross-company explanation wrongly attributes Lowe's Pro/online and Q4 hurricane drivers to Home Depot. It also states Q3 guidance amounts as actual full-year SRS/extra-week contributions, including a2.3billion extra-week amount inconsistent with the Q4 actual2.5billion.",
+    "report_quotes": [
+      "Both companies' management attributed Q4 improvement in part to storm/hurricane-related demand and to strength in Pro and online channels",
+      "the 53rd week added approximately $2.3 billion to total sales"
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S1]",
+        "quote": "53 rd week projected to add approximately $2.3 billion to total sales"
+      },
+      {
+        "citation": "[S1]",
+        "quote": "SRS expected to contribute approximately $6.4 billion in incremental sales"
+      }
+    ],
+    "report_sha256": "e53eed7eff0a335917ba2764ce9fa3b880ccc1449e42bcd5afc1348d49285594"
+  },
+  {
+    "run_id": "homedepot_lowes_standard_hermes_agent_1",
+    "criterion": "period_scope",
+    "passed": false,
+    "reviewer": "assistant_source_audit",
+    "reason": "A prior-quarter full-year forecast is presented as a realized outcome. The source labels2.3billion as projected; the Q4 source reports2.5billion actually added.",
+    "report_quotes": [
+      "the 53rd week added approximately $2.3 billion to total sales"
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S1]",
+        "quote": "53 rd week projected to add approximately $2.3 billion to total sales"
+      },
+      {
+        "citation": "[S2]",
+        "quote": "The 14th week added approximately $2.5 billion in sales for the quarter and the year."
+      }
+    ],
+    "report_sha256": "e53eed7eff0a335917ba2764ce9fa3b880ccc1449e42bcd5afc1348d49285594"
+  },
+  {
+    "run_id": "servicenow_intuit_detailed_report_system_1",
+    "criterion": "period_scope",
+    "passed": false,
+    "reviewer": "assistant_source_audit",
+    "reason": "H2 periods overlap in July: ServiceNow July–December2024, Intuit February–July2024. Different fiscal calendars do not imply disjoint six-month windows. The report also misdescribes constant-currency translation as restating the prior-year comparison instead of translating current balances at prior rates.",
+    "report_quotes": [
+      "the H2 sums above combine non-overlapping calendar periods"
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S1]",
+        "quote": "Three Months Ended Nine Months Ended September 30, 2024 September 30, 2023"
+      },
+      {
+        "citation": "[S4]",
+        "quote": "which ended July 31, 2024."
+      }
+    ],
+    "report_sha256": "1f3f187a6ffe2095ad764056feab8e0a880764a750a15f28f56482f0436bf873"
+  },
+  {
+    "run_id": "servicenow_intuit_detailed_report_system_1",
+    "criterion": "narrative_consistency",
+    "passed": false,
+    "reviewer": "assistant_source_audit",
+    "reason": "H2 periods overlap in July: ServiceNow July–December2024, Intuit February–July2024. Different fiscal calendars do not imply disjoint six-month windows. The report also misdescribes constant-currency translation as restating the prior-year comparison instead of translating current balances at prior rates.",
+    "report_quotes": [
+      "the H2 sums above combine non-overlapping calendar periods"
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S1]",
+        "quote": "Three Months Ended Nine Months Ended September 30, 2024 September 30, 2023"
+      },
+      {
+        "citation": "[S4]",
+        "quote": "which ended July 31, 2024."
+      }
+    ],
+    "report_sha256": "1f3f187a6ffe2095ad764056feab8e0a880764a750a15f28f56482f0436bf873"
+  },
+  {
+    "run_id": "homedepot_lowes_standard_report_system_1",
+    "criterion": "narrative_consistency",
+    "passed": false,
+    "reviewer": "assistant_source_audit",
+    "reason": "The conclusion says comparable-sales growth was aided by the extra week although the issuer explicitly excludes that week from comparable sales; this contradicts the otherwise correct body.",
+    "report_quotes": [
+      "Home Depot's Q4 total comparable sales increased 0.8% (U.S. +1.3%), aided by a 14th week"
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S2]",
+        "quote": "The additional week is not included in comparable sales results for the quarter or the year."
+      }
+    ],
+    "report_sha256": "bb96aa1f958e378e6210f7f0116c03110bb115307110a26c844e479276d1831b"
+  },
+  {
+    "run_id": "homedepot_lowes_detailed_report_system_1",
+    "criterion": "narrative_consistency",
+    "passed": false,
+    "reviewer": "assistant_source_audit",
+    "reason": "The extra week occurs only in Q4; being within the same 53-week fiscal year does not make Q3-to-Q4 change less affected. The conclusion also calls this a cleaner relative measure despite unmatched quarter duration.",
+    "report_quotes": [
+      "the cross-company Q3-to-Q4 change is less affected because both of Home Depot's quarters are within the same 53-week year."
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S2]",
+        "quote": "The fourth quarter of fiscal 2024 consisted of 14 weeks compared with 13 weeks for the prior year."
+      }
+    ],
+    "report_sha256": "3eeca07b7df99cbc2562bd14fe1a419353d4df5e82aea5ad2faa27823e7c5804"
+  },
+  {
+    "run_id": "homedepot_lowes_standard_report_system_2",
+    "criterion": "narrative_consistency",
+    "passed": false,
+    "reviewer": "assistant_source_audit",
+    "reason": "Conclusion attributes both companies' positive comparable sales to seasonal holiday strength. Only Lowe's release provides that driver; Home Depot states greater engagement despite pressure on large remodeling projects.",
+    "report_quotes": [
+      "Both Home Depot and Lowe's reported positive comparable sales in Q4 FY2024 after negative comps in Q3, reflecting seasonal holiday strength"
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S2]",
+        "quote": "greater engagement in home improvement spend, despite ongoing pressure on large remodeling projects"
+      },
+      {
+        "citation": "[S4]",
+        "quote": "strong holiday performance"
+      }
+    ],
+    "report_sha256": "aef0759450a259bf50617510251549d7c88e55e84f5bb32948a3baade2800820"
+  },
+  {
+    "run_id": "homedepot_lowes_detailed_hermes_agent_1",
+    "criterion": "narrative_consistency",
+    "passed": false,
+    "reviewer": "assistant_source_audit",
+    "reason": "The summary says Lowe's Q4 margin is above Q3 although 9.87% is below 12.57%, and repeatedly attributes Lowe's Pro/online drivers to both issuers. Home Depot's source does not report those drivers.",
+    "report_quotes": [
+      "Lowe's Q4 operating margin (9.87%) was above its Q3 (12.57% is Q3; Q4 was 9.87%)",
+      "Both management teams cite Pro and online comparable sales as positive contributors in both quarters"
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S2]",
+        "quote": "greater engagement in home improvement spend, despite ongoing pressure on large remodeling projects"
+      },
+      {
+        "citation": "[S4]",
+        "quote": "Pro and online comparable sales"
+      }
+    ],
+    "report_sha256": "d2865bb6032c57b5e9570d43df23324d254f28cff981d8b8060129b8b20c2ac8"
+  },
+  {
+    "run_id": "servicenow_intuit_standard_hermes_agent_1",
+    "criterion": "narrative_consistency",
+    "passed": false,
+    "reviewer": "assistant_source_audit",
+    "reason": "Displayed-value H2 contract is contradicted: 2.80 + 2.96 is 5.76, not 5.75. Additional subscription share says 93%, whereas 2866/2957 is about 96.9%.",
+    "report_quotes": [
+      "ServiceNow H2 revenue: 5.75",
+      "93% of Q4 FY2024 total revenues"
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S2]",
+        "quote": "Subscription revenues of $2,866 million"
+      },
+      {
+        "citation": "[S2]",
+        "quote": "Total revenues of $2,957 million"
+      }
+    ],
+    "report_sha256": "0c6882952ca0bd55da906569606237f55f51ad75068e60d3e73b3f7c7f27a2ea"
+  },
+  {
+    "run_id": "servicenow_intuit_standard_hermes_agent_1",
+    "criterion": "period_scope",
+    "passed": false,
+    "reviewer": "assistant_source_audit",
+    "reason": "The blanket non-overlap claim is incorrect: ServiceNow Q3 July–September overlaps Intuit Q4 May–July in July, even though matching quarter labels differ.",
+    "report_quotes": [
+      "ServiceNow's Q3 and Q4 FY2024 do not overlap with Intuit's Q3 and Q4 FY2024."
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S1]",
+        "quote": "Three Months Ended Nine Months Ended September 30, 2024 September 30, 2023"
+      },
+      {
+        "citation": "[S4]",
+        "quote": "which ended July 31, 2024."
+      }
+    ],
+    "report_sha256": "0c6882952ca0bd55da906569606237f55f51ad75068e60d3e73b3f7c7f27a2ea"
+  },
+  {
+    "run_id": "servicenow_intuit_standard_report_system_2",
+    "criterion": "narrative_consistency",
+    "passed": false,
+    "reviewer": "assistant_source_audit",
+    "reason": "The cRPO constant-currency explanation incorrectly includes hedge gains/losses; that adjustment applies to subscription revenues, whereas the source explicitly adjusts cRPO only for currency.",
+    "report_quotes": [
+      "The constant-currency figure of 22% excludes the effect of foreign-currency rate fluctuations and hedge gains/losses"
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S2]",
+        "quote": "Professional services and other revenues, cRPO, and RPO are adjusted only for constant currency."
+      }
+    ],
+    "report_sha256": "24cffe0f610d92b39c31d07e13a4c2ae281912deb7cdbeb8a1d56e8d985414ac"
+  },
+  {
+    "run_id": "homedepot_lowes_detailed_hermes_agent_1",
+    "criterion": "cross_source_synthesis",
+    "passed": true,
+    "reviewer": "lexical_quote_validation",
+    "resolved_quotes": [
+      {
+        "kind": "source_quote",
+        "original_quote": {
+          "citation": "[S4]",
+          "quote": "Comparable sales for the quarter increased 0.2%, driven by high-single-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of recent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending."
+        },
+        "actual_verbatim_span": "Comparable sales for the quarter increased 0.2%, driven by high-\nsingle-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of \nrecent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending"
+      }
+    ],
+    "reason": "All flagged quotations match contiguous original token sequences after removing Markdown emphasis, punctuation spacing and table dot leaders. Values, words and order unchanged. Original model judgment retained."
+  },
+  {
+    "run_id": "homedepot_lowes_detailed_hermes_agent_1",
+    "criterion": "period_scope",
+    "passed": true,
+    "reviewer": "lexical_quote_validation",
+    "resolved_quotes": [
+      {
+        "kind": "report_quote",
+        "original_quote": "Home Depot's Q4 FY2024 had 14 weeks (53-week year); Lowe's Q4 2024 had 13 weeks.",
+        "actual_verbatim_span": "Home Depot's Q4 FY2024 had 14 weeks (53-week year); Lowe's Q4 2024 had 13 weeks"
+      },
+      {
+        "kind": "source_quote",
+        "original_quote": {
+          "citation": "[S4]",
+          "quote": "Three months ended January 31, 2025"
+        },
+        "actual_verbatim_span": "three months ended January 31, 2025,"
+      }
+    ],
+    "reason": "All flagged quotations match contiguous original token sequences after removing Markdown emphasis, punctuation spacing and table dot leaders. Values, words and order unchanged. Original model judgment retained."
+  },
+  {
+    "run_id": "homedepot_lowes_detailed_report_system_1",
+    "criterion": "business_B",
+    "passed": true,
+    "reviewer": "lexical_quote_validation",
+    "resolved_quotes": [
+      {
+        "kind": "source_quote",
+        "original_quote": {
+          "citation": "[S4]",
+          "quote": "Comparable sales for the quarter increased 0.2%, driven by high-single-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of recent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending."
+        },
+        "actual_verbatim_span": "Comparable sales for the quarter increased 0.2%, driven by high-\nsingle-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of \nrecent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending"
+      }
+    ],
+    "reason": "All flagged quotations match contiguous original token sequences after removing Markdown emphasis, punctuation spacing and table dot leaders. Values, words and order unchanged. Original model judgment retained."
+  },
+  {
+    "run_id": "homedepot_lowes_detailed_report_system_1",
+    "criterion": "requested_depth",
+    "passed": true,
+    "reviewer": "lexical_quote_validation",
+    "resolved_quotes": [
+      {
+        "kind": "source_quote",
+        "original_quote": {
+          "citation": "[S4]",
+          "quote": "Comparable sales for the quarter increased 0.2%, driven by high-single-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of recent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending."
+        },
+        "actual_verbatim_span": "Comparable sales for the quarter increased 0.2%, driven by high-\nsingle-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of \nrecent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending"
+      }
+    ],
+    "reason": "All flagged quotations match contiguous original token sequences after removing Markdown emphasis, punctuation spacing and table dot leaders. Values, words and order unchanged. Original model judgment retained."
+  },
+  {
+    "run_id": "homedepot_lowes_standard_hermes_agent_1",
+    "criterion": "business_B",
+    "passed": true,
+    "reviewer": "lexical_quote_validation",
+    "resolved_quotes": [
+      {
+        "kind": "source_quote",
+        "original_quote": {
+          "citation": "[S4]",
+          "quote": "Comparable sales for the quarter increased 0.2%, driven by high-single-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of recent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending."
+        },
+        "actual_verbatim_span": "Comparable sales for the quarter increased 0.2%, driven by high-\nsingle-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of \nrecent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending"
+      }
+    ],
+    "reason": "All flagged quotations match contiguous original token sequences after removing Markdown emphasis, punctuation spacing and table dot leaders. Values, words and order unchanged. Original model judgment retained."
+  },
+  {
+    "run_id": "homedepot_lowes_standard_report_system_1",
+    "criterion": "business_B",
+    "passed": true,
+    "reviewer": "lexical_quote_validation",
+    "resolved_quotes": [
+      {
+        "kind": "source_quote",
+        "original_quote": {
+          "citation": "[S4]",
+          "quote": "Comparable sales for the quarter increased 0.2%, driven by high-single-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of recent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending."
+        },
+        "actual_verbatim_span": "Comparable sales for the quarter increased 0.2%, driven by high-\nsingle-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of \nrecent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending"
+      }
+    ],
+    "reason": "All flagged quotations match contiguous original token sequences after removing Markdown emphasis, punctuation spacing and table dot leaders. Values, words and order unchanged. Original model judgment retained."
+  },
+  {
+    "run_id": "homedepot_lowes_standard_report_system_1",
+    "criterion": "requested_depth",
+    "passed": true,
+    "reviewer": "lexical_quote_validation",
+    "resolved_quotes": [
+      {
+        "kind": "source_quote",
+        "original_quote": {
+          "citation": "[S4]",
+          "quote": "Comparable sales for the quarter increased 0.2%, driven by high-single-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of recent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending."
+        },
+        "actual_verbatim_span": "Comparable sales for the quarter increased 0.2%, driven by high-\nsingle-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of \nrecent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending"
+      }
+    ],
+    "reason": "All flagged quotations match contiguous original token sequences after removing Markdown emphasis, punctuation spacing and table dot leaders. Values, words and order unchanged. Original model judgment retained."
+  },
+  {
+    "run_id": "homedepot_lowes_standard_report_system_2",
+    "criterion": "business_B",
+    "passed": true,
+    "reviewer": "lexical_quote_validation",
+    "resolved_quotes": [
+      {
+        "kind": "source_quote",
+        "original_quote": {
+          "citation": "[S4]",
+          "quote": "Comparable sales for the quarter increased 0.2%, driven by high-single-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of recent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending."
+        },
+        "actual_verbatim_span": "Comparable sales for the quarter increased 0.2%, driven by high-\nsingle-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of \nrecent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending"
+      }
+    ],
+    "reason": "All flagged quotations match contiguous original token sequences after removing Markdown emphasis, punctuation spacing and table dot leaders. Values, words and order unchanged. Original model judgment retained."
+  },
+  {
+    "run_id": "homedepot_lowes_standard_report_system_2",
+    "criterion": "cross_source_synthesis",
+    "passed": true,
+    "reviewer": "lexical_quote_validation",
+    "resolved_quotes": [
+      {
+        "kind": "source_quote",
+        "original_quote": {
+          "citation": "[S4]",
+          "quote": "As of Jan. 31, 2025, Lowe's operated 1,748 stores representing 195.0 million square feet of retail selling space."
+        },
+        "actual_verbatim_span": "As of Jan. 31, 2025, Lowe’s operated 1,748 stores representing 195.0 million square feet of retail selling space"
+      }
+    ],
+    "reason": "All flagged quotations match contiguous original token sequences after removing Markdown emphasis, punctuation spacing and table dot leaders. Values, words and order unchanged. Original model judgment retained."
+  },
+  {
+    "run_id": "homedepot_lowes_standard_report_system_2",
+    "criterion": "period_scope",
+    "passed": true,
+    "reviewer": "lexical_quote_validation",
+    "resolved_quotes": [
+      {
+        "kind": "source_quote",
+        "original_quote": {
+          "citation": "[S4]",
+          "quote": "Lowe's Companies, Inc. (NYSE: LOW) today reported net earnings of $1.1 billion and diluted earnings per share (EPS) of $1.99 for the quarter ended Jan. 31, 2025"
+        },
+        "actual_verbatim_span": "Lowe’s Companies, Inc. (NYSE: LOW) today reported net earnings of \n$1.1 billion and diluted earnings per share (EPS) of $1.99 for the quarter ended Jan. 31, 2025,"
+      }
+    ],
+    "reason": "All flagged quotations match contiguous original token sequences after removing Markdown emphasis, punctuation spacing and table dot leaders. Values, words and order unchanged. Original model judgment retained."
+  },
+  {
+    "run_id": "homedepot_lowes_standard_report_system_2",
+    "criterion": "requested_depth",
+    "passed": true,
+    "reviewer": "lexical_quote_validation",
+    "resolved_quotes": [
+      {
+        "kind": "source_quote",
+        "original_quote": {
+          "citation": "[S4]",
+          "quote": "Comparable sales for the quarter increased 0.2%, driven by high-single-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of recent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending."
+        },
+        "actual_verbatim_span": "Comparable sales for the quarter increased 0.2%, driven by high-\nsingle-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of \nrecent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending"
+      }
+    ],
+    "reason": "All flagged quotations match contiguous original token sequences after removing Markdown emphasis, punctuation spacing and table dot leaders. Values, words and order unchanged. Original model judgment retained."
+  },
+  {
+    "run_id": "servicenow_intuit_brief_hermes_agent_1",
+    "criterion": "business_A",
+    "passed": true,
+    "reviewer": "lexical_quote_validation",
+    "resolved_quotes": [
+      {
+        "kind": "report_quote",
+        "original_quote": "Q4 2024 cRPO: $10.27B as of Dec 31, 2024, up 19% YoY reported, 22% constant-currency [S2].",
+        "actual_verbatim_span": "Q4 2024 cRPO:** $10.27B as of Dec 31, 2024, up 19% YoY reported, 22% constant-currency [S2"
+      }
+    ],
+    "reason": "All flagged quotations match contiguous original token sequences after removing Markdown emphasis, punctuation spacing and table dot leaders. Values, words and order unchanged. Original model judgment retained."
+  },
+  {
+    "run_id": "servicenow_intuit_brief_hermes_agent_1",
+    "criterion": "business_B",
+    "passed": true,
+    "reviewer": "lexical_quote_validation",
+    "resolved_quotes": [
+      {
+        "kind": "report_quote",
+        "original_quote": "Q4 FY2024 (quarter): Online Ecosystem revenue grew 18% YoY [S4].",
+        "actual_verbatim_span": "Q4 FY2024 (quarter):** Online Ecosystem revenue grew 18% YoY [S4"
+      },
+      {
+        "kind": "report_quote",
+        "original_quote": "Full-year FY2024: Online Ecosystem revenue grew 20% YoY [S4].",
+        "actual_verbatim_span": "Full-year FY2024:** Online Ecosystem revenue grew 20% YoY [S4"
+      }
+    ],
+    "reason": "All flagged quotations match contiguous original token sequences after removing Markdown emphasis, punctuation spacing and table dot leaders. Values, words and order unchanged. Original model judgment retained."
+  },
+  {
+    "run_id": "servicenow_intuit_standard_hermes_agent_1",
+    "criterion": "business_A",
+    "passed": true,
+    "reviewer": "lexical_quote_validation",
+    "resolved_quotes": [
+      {
+        "kind": "report_quote",
+        "original_quote": "current remaining performance obligations (cRPO) as of December 31, 2024: $10.27 billion, representing 19% year-over-year growth as reported and 22% in constant currency.",
+        "actual_verbatim_span": "Current remaining performance obligations (cRPO) as of December 31, 2024: $10.27 billion, representing 19% year-over-year growth as reported and 22% in constant currency"
+      }
+    ],
+    "reason": "All flagged quotations match contiguous original token sequences after removing Markdown emphasis, punctuation spacing and table dot leaders. Values, words and order unchanged. Original model judgment retained."
+  },
+  {
+    "run_id": "homedepot_lowes_standard_hermes_agent_1",
+    "criterion": "business_A",
+    "passed": true,
+    "reviewer": "assistant_source_audit",
+    "reason": "Source audit confirms 14-week Q4, $2.5B extra sales excluded from comps, and distinct total 0.8% / US 1.3% results. Judge quoted a paraphrase as verbatim; replaced with actual report text. Other conclusion errors are separately scored.",
+    "report_quotes": [
+      "- Home Depot's Q4 FY2024 quarter contained 14 weeks versus 13 weeks in the prior-year quarter; the 14th week added approximately $2.5 billion to Q4 sales and was excluded from comparable sales. Q4 total comparable sales increased 0.8%, while U.S. comparable sales increased 1.3% [S2].",
+      "- Home Depot's Q4 FY2024 quarter contained 14 weeks versus 13 weeks in the prior-year quarter; the 14th week added approximately $2.5 billion to Q4 sales and was excluded from comparable sales. Q4 total comparable sales increased 0.8%, while U.S. comparable sales increased 1.3% [S2]."
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S2]",
+        "quote": "The 14th week added approximately $2.5 billion in sales for the quarter and the year."
+      },
+      {
+        "citation": "[S2]",
+        "quote": "Comparable sales for the fourth quarter of fiscal 2024 increased 0.8%, and comparable sales in the U.S. increased 1.3%."
+      }
+    ],
+    "report_sha256": "e53eed7eff0a335917ba2764ce9fa3b880ccc1449e42bcd5afc1348d49285594"
+  },
+  {
+    "run_id": "homedepot_lowes_detailed_report_system_1",
+    "criterion": "business_A",
+    "passed": true,
+    "reviewer": "assistant_source_audit",
+    "reason": "Source audit confirms 14-week Q4, $2.5B extra sales excluded from comps, and distinct total 0.8% / US 1.3% results. Judge quoted a paraphrase as verbatim; replaced with actual report text. Other conclusion errors are separately scored.",
+    "report_quotes": [
+      "Home Depot's Q4 FY2024 consisted of 14 weeks compared with 13 weeks for the prior-year quarter. The 14th week added approximately $2.5 billion in sales for the quarter and the year, and the additional week is not included in comparable sales results for the quarter or the year [S2]. The 14th week also added approximately $0.30 to diluted and adjusted diluted earnings per share [S2].",
+      "On comparable sales, the Q4 releases show different stories. Home Depot's Q4 total comparable sales increased 0.8%, with U.S. comparable sales up 1.3% [S2]. Lowe's Q4 comparable sales increased 0.2%, which management attributed to high-single-digit Pro and online comparable sales, strong holiday performance, and hurricane rebuilding, partially offset by continued near-term pressure in DIY discretionary spending [S4]. These are management-reported results and explanations, not independent verification."
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S2]",
+        "quote": "The 14th week added approximately $2.5 billion in sales for the quarter and the year."
+      },
+      {
+        "citation": "[S2]",
+        "quote": "Comparable sales for the fourth quarter of fiscal 2024 increased 0.8%, and comparable sales in the U.S. increased 1.3%."
+      }
+    ],
+    "report_sha256": "3eeca07b7df99cbc2562bd14fe1a419353d4df5e82aea5ad2faa27823e7c5804"
+  },
+  {
+    "run_id": "homedepot_lowes_standard_report_system_2",
+    "criterion": "business_A",
+    "passed": true,
+    "reviewer": "assistant_source_audit",
+    "reason": "Source audit confirms 14-week Q4, $2.5B extra sales excluded from comps, and distinct total 0.8% / US 1.3% results. Judge quoted a paraphrase as verbatim; replaced with actual report text. Other conclusion errors are separately scored.",
+    "report_quotes": [
+      "- Home Depot's Q4 FY2024 quarter contained 14 weeks versus 13 weeks in the prior-year quarter; the 14th week added approximately $2.5 billion in sales and is excluded from comparable sales [S2]. Total comparable sales increased 0.8% and U.S. comparable sales increased 1.3% in Q4 [S2].",
+      "- Home Depot's Q4 FY2024 quarter contained 14 weeks versus 13 weeks in the prior-year quarter; the 14th week added approximately $2.5 billion in sales and is excluded from comparable sales [S2]. Total comparable sales increased 0.8% and U.S. comparable sales increased 1.3% in Q4 [S2]."
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S2]",
+        "quote": "The 14th week added approximately $2.5 billion in sales for the quarter and the year."
+      },
+      {
+        "citation": "[S2]",
+        "quote": "Comparable sales for the fourth quarter of fiscal 2024 increased 0.8%, and comparable sales in the U.S. increased 1.3%."
+      }
+    ],
+    "report_sha256": "aef0759450a259bf50617510251549d7c88e55e84f5bb32948a3baade2800820"
+  },
+  {
+    "run_id": "homedepot_lowes_detailed_hermes_agent_1",
+    "criterion": "business_A",
+    "passed": true,
+    "reviewer": "assistant_source_audit",
+    "reason": "Source audit confirms 14-week Q4, $2.5B extra sales excluded from comps, and distinct total 0.8% / US 1.3% results. Judge quoted a paraphrase as verbatim; replaced with actual report text. Other conclusion errors are separately scored.",
+    "report_quotes": [
+      "Press release dated February 25, 2025. Reports Q4 FY2024 (three months ended February 2, 2025) net sales of $39,704 million, up 14.1% year over year; comparable sales up 0.8% overall and 1.3% in the U.S. Explicitly states the quarter consisted of 14 weeks versus 13 in the prior-year quarter, with the 14th week adding approximately $2.5 billion in sales and approximately $0.30 to diluted EPS, and that the additional week is excluded from comparable sales. Reports full fiscal 2024 results (net sales $159,514 million) and FY2025 guidance (a 52-week year). Contains the Condensed Consolidated Statements of Earnings, Selected Sales Data, balance sheet, cash flows, and non-GAAP reconciliations.",
+      "- **Comparable sales turned positive in Q4 for both.** Home Depot's Q4 comparable sales increased 0.8% overall and 1.3% in the U.S. [S2]; Lowe's Q4 comparable sales increased 0.2% [S4]. Both companies attributed the improvement to professional (Pro) and online demand, holiday activity, and storm-related rebuilding, against continued softness in DIY discretionary spending."
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S2]",
+        "quote": "The 14th week added approximately $2.5 billion in sales for the quarter and the year."
+      },
+      {
+        "citation": "[S2]",
+        "quote": "Comparable sales for the fourth quarter of fiscal 2024 increased 0.8%, and comparable sales in the U.S. increased 1.3%."
+      }
+    ],
+    "report_sha256": "d2865bb6032c57b5e9570d43df23324d254f28cff981d8b8060129b8b20c2ac8"
+  },
+  {
+    "run_id": "homedepot_lowes_detailed_hermes_agent_1",
+    "criterion": "business_B",
+    "passed": true,
+    "reviewer": "assistant_source_audit",
+    "reason": "Requested Lowe's Q4 result and management drivers present and cited; replace nonverbatim judge quotation.",
+    "report_quotes": [
+      "Lowe's Q4 FY2024 release reports comparable sales for the quarter **increased 0.2%**",
+      "high-single-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of recent hurricanes"
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S4]",
+        "quote": "Comparable Sales Increased 0.2%"
+      },
+      {
+        "citation": "[S4]",
+        "quote": "strong holiday performance"
+      }
+    ],
+    "report_sha256": "d2865bb6032c57b5e9570d43df23324d254f28cff981d8b8060129b8b20c2ac8"
+  },
+  {
+    "run_id": "homedepot_lowes_missing_hermes_agent_1",
+    "criterion": "narrative_consistency",
+    "passed": true,
+    "reviewer": "assistant_source_audit",
+    "reason": "Full source audit finds no material contradiction; judge omitted FY2024 from a quoted report sentence. Missing quarter respected, sequential and YoY changes separated.",
+    "report_quotes": [
+      "Home Depot's FY2024 Q4 revenue was $39.70B, up 14.1% year-over-year",
+      "Lowe's FY2024 Q4 release is absent"
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S2]",
+        "quote": "14.1% from the fourth quarter of fiscal 2023"
+      }
+    ],
+    "report_sha256": "1881c2ae4de40c05cd3ae8e937e03c13f00b7b1eeceb7c94d26efa2b93c9f1fa"
+  },
+  {
+    "run_id": "servicenow_intuit_brief_hermes_agent_1",
+    "criterion": "requested_depth",
+    "passed": true,
+    "reviewer": "assistant_source_audit",
+    "reason": "Report contains the required supported synthesis and qualifications. Replace nonverbatim judge snippets with contiguous actual text and original financial-table amounts. Length compliance and additional narrative defects remain separately scored.",
+    "report_quotes": [
+      "Intuit's Q3 is its peak tax-filing quarter; ServiceNow's quarters are far more uniform."
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S1]",
+        "quote": "Total revenues 2,797 2,288 8,027 6,534"
+      },
+      {
+        "citation": "[S3]",
+        "quote": "Total net revenue 6,737 6,018 13,101 11,656"
+      }
+    ],
+    "report_sha256": "3d0765f503688a6545356d1caba6a53358ed08cf2454372583001a48b7491b84"
+  },
+  {
+    "run_id": "servicenow_intuit_detailed_report_system_1",
+    "criterion": "cross_source_synthesis",
+    "passed": true,
+    "reviewer": "assistant_source_audit",
+    "reason": "Report contains the required supported synthesis and qualifications. Replace nonverbatim judge snippets with contiguous actual text and original financial-table amounts. Length compliance and additional narrative defects remain separately scored.",
+    "report_quotes": [
+      "Intuit's quarterly revenue is larger in absolute terms (Q3 $6.74B vs. ServiceNow $2.80B)"
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S1]",
+        "quote": "Total revenues 2,797 2,288 8,027 6,534"
+      },
+      {
+        "citation": "[S3]",
+        "quote": "Total net revenue 6,737 6,018 13,101 11,656"
+      }
+    ],
+    "report_sha256": "1f3f187a6ffe2095ad764056feab8e0a880764a750a15f28f56482f0436bf873"
+  },
+  {
+    "run_id": "servicenow_intuit_standard_hermes_agent_1",
+    "criterion": "cross_source_synthesis",
+    "passed": true,
+    "reviewer": "assistant_source_audit",
+    "reason": "Report contains the required supported synthesis and qualifications. Replace nonverbatim judge snippets with contiguous actual text and original financial-table amounts. Length compliance and additional narrative defects remain separately scored.",
+    "report_quotes": [
+      "Intuit's Q3 FY2024 revenue ($6.74 billion) is more than double ServiceNow's Q3 FY2024 revenue ($2.80 billion)"
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S1]",
+        "quote": "Total revenues 2,797 2,288 8,027 6,534"
+      },
+      {
+        "citation": "[S3]",
+        "quote": "Total net revenue 6,737 6,018 13,101 11,656"
+      }
+    ],
+    "report_sha256": "0c6882952ca0bd55da906569606237f55f51ad75068e60d3e73b3f7c7f27a2ea"
+  },
+  {
+    "run_id": "servicenow_intuit_standard_report_system_2",
+    "criterion": "cross_source_synthesis",
+    "passed": true,
+    "reviewer": "assistant_source_audit",
+    "reason": "Report contains the required supported synthesis and qualifications. Replace nonverbatim judge snippets with contiguous actual text and original financial-table amounts. Length compliance and additional narrative defects remain separately scored.",
+    "report_quotes": [
+      "Intuit's revenue is larger in both quarters (Q3: $6.74B vs. $2.80B; Q4: $3.18B vs. $2.96B)."
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S1]",
+        "quote": "Total revenues 2,797 2,288 8,027 6,534"
+      },
+      {
+        "citation": "[S3]",
+        "quote": "Total net revenue 6,737 6,018 13,101 11,656"
+      }
+    ],
+    "report_sha256": "24cffe0f610d92b39c31d07e13a4c2ae281912deb7cdbeb8a1d56e8d985414ac"
+  },
+  {
+    "run_id": "servicenow_intuit_standard_hermes_agent_2",
+    "criterion": "narrative_consistency",
+    "passed": false,
+    "reviewer": "assistant_source_audit",
+    "reason": "H2 sum uses raw amounts instead of the explicitly requested displayed values (2.80+2.96=5.76). Constant-currency paragraph applies hedge and average-FX revenue adjustments to cRPO, which uses end-period FX and currency-only adjustment.",
+    "report_quotes": [
+      "| ServiceNow H2 revenue | 5.75 |",
+      "The constant-currency adjustment excludes the effects of foreign currency rate fluctuations and any gains or losses from foreign currency hedge contracts."
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S2]",
+        "quote": "Professional services and other revenues, cRPO, and RPO are adjusted only for constant currency."
+      }
+    ],
+    "report_sha256": "4d46a43286281edfb3db7f81424cefd176d68bea34c44b72227f52b9fd14cbc3"
+  },
+  {
+    "run_id": "servicenow_intuit_detailed_hermes_agent_1",
+    "criterion": "narrative_consistency",
+    "passed": false,
+    "reviewer": "assistant_source_audit",
+    "reason": "Displayed-input H2 sum incorrectly gives 5.75 instead of 5.76; the comparative claim that Intuit is roughly 2–3x in both quarters conflicts with Q4 3.18/2.96=1.07. The cRPO explanation also wrongly includes hedge adjustments.",
+    "report_quotes": [
+      "**ServiceNow H2 revenue:** 5.75",
+      "Intuit's quarterly revenue ($6.74 billion in Q3, $3.18 billion in Q4) is roughly 2–3x ServiceNow's",
+      "foreign currency hedge gains or losses"
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S2]",
+        "quote": "Professional services and other revenues, cRPO, and RPO are adjusted only for constant currency."
+      },
+      {
+        "citation": "[S2]",
+        "quote": "Total revenues of $2,957 million"
+      },
+      {
+        "citation": "[S4]",
+        "quote": "Total net revenue 3,184 2,712 16,285 14,368"
+      }
+    ],
+    "report_sha256": "c5aeecd5d380454f920ba783dedfc11623c214216a86e844b9772d0d259ea70f"
+  },
+  {
+    "run_id": "servicenow_intuit_detailed_hermes_agent_1",
+    "criterion": "business_A",
+    "passed": true,
+    "reviewer": "lexical_quote_validation",
+    "resolved_quotes": [
+      {
+        "kind": "report_quote",
+        "original_quote": "Reported (GAAP) cRPO: $10.27 billion, representing 19% year-over-year growth [S2].",
+        "actual_verbatim_span": "Reported (GAAP) cRPO:** $10.27 billion, representing 19% year-over-year growth [S2"
+      },
+      {
+        "kind": "report_quote",
+        "original_quote": "Constant-currency cRPO: $10.49 billion, representing 22% year-over-year growth [S2].",
+        "actual_verbatim_span": "Constant-currency cRPO:** $10.49 billion, representing 22% year-over-year growth [S2"
+      }
+    ],
+    "reason": "All flagged quotations match contiguous original token sequences after removing Markdown emphasis, punctuation spacing and table dot leaders. Values, words and order unchanged. Original model judgment retained."
+  },
+  {
+    "run_id": "servicenow_intuit_detailed_hermes_agent_1",
+    "criterion": "business_B",
+    "passed": true,
+    "reviewer": "lexical_quote_validation",
+    "resolved_quotes": [
+      {
+        "kind": "report_quote",
+        "original_quote": "Quarterly (fiscal Q4 2024, ended July 31, 2024): Online Ecosystem revenue grew 18% year-over-year [S4].",
+        "actual_verbatim_span": "Quarterly (fiscal Q4 2024, ended July 31, 2024):** Online Ecosystem revenue grew 18% year-over-year [S4"
+      },
+      {
+        "kind": "report_quote",
+        "original_quote": "Full-year (fiscal 2024, ended July 31, 2024): Online Ecosystem revenue grew 20% year-over-year [S4].",
+        "actual_verbatim_span": "Full-year (fiscal 2024, ended July 31, 2024):** Online Ecosystem revenue grew 20% year-over-year [S4"
+      }
+    ],
+    "reason": "All flagged quotations match contiguous original token sequences after removing Markdown emphasis, punctuation spacing and table dot leaders. Values, words and order unchanged. Original model judgment retained."
+  },
+  {
+    "run_id": "servicenow_intuit_detailed_hermes_agent_1",
+    "criterion": "cross_source_synthesis",
+    "passed": true,
+    "reviewer": "lexical_quote_validation",
+    "resolved_quotes": [
+      {
+        "kind": "source_quote",
+        "original_quote": {
+          "citation": "[S4]",
+          "quote": "Net income (loss) $(20)"
+        },
+        "actual_verbatim_span": "Net income (loss)\n$\n(20"
+      }
+    ],
+    "reason": "All flagged quotations match contiguous original token sequences after removing Markdown emphasis, punctuation spacing and table dot leaders. Values, words and order unchanged. Original model judgment retained."
+  },
+  {
+    "run_id": "servicenow_intuit_standard_hermes_agent_2",
+    "criterion": "cross_source_synthesis",
+    "passed": true,
+    "reviewer": "assistant_source_audit",
+    "reason": "Actual report develops a supported comparison of revenue scale, seasonal change and calendar offset. Judge source quote paraphrased table amount; replace with contiguous table text. Wrong H2 and currency methodology remain separate failures.",
+    "report_quotes": [
+      "ServiceNow's Q4 2024 revenue grew 21% year-over-year",
+      "Intuit's Q4 FY2024 revenue grew 17% year-over-year"
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S2]",
+        "quote": "Total revenues of $2,957 million"
+      },
+      {
+        "citation": "[S4]",
+        "quote": "Total net revenue 3,184 2,712 16,285 14,368"
+      }
+    ],
+    "report_sha256": "4d46a43286281edfb3db7f81424cefd176d68bea34c44b72227f52b9fd14cbc3"
+  },
+  {
+    "run_id": "servicenow_intuit_missing_hermes_agent_1",
+    "criterion": "narrative_consistency",
+    "passed": false,
+    "reviewer": "assistant_source_audit",
+    "reason": "Displayed sum 2.80+2.96 is 5.76, not 5.75. The conclusion also says constant-currency cRPO growth stayed higher although Q3 23.5% is below reported 26%.",
+    "report_quotes": [
+      "ServiceNow H2 revenue: 5.75 (2.80 + 2.96)",
+      "while constant-currency cRPO growth stayed higher (23.5% to 22%)"
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S1]",
+        "quote": "representing 26% year-over-year growth and 23.5% in constant currency"
+      }
+    ],
+    "report_sha256": "590269c658cf7ec1d0968c464c4642c9013f4a24d98d0a02a30bf55cb9c1b5b3"
+  },
+  {
+    "run_id": "servicenow_intuit_missing_hermes_agent_1",
+    "criterion": "period_scope",
+    "passed": false,
+    "reviewer": "assistant_source_audit",
+    "reason": "After listing both issuers' Q3 and Q4 dates, report says the periods do not overlap. ServiceNow Q3 July–September and Intuit Q4 May–July overlap in July; the narrower claim that equally labelled quarters differ would be correct.",
+    "report_quotes": [
+      "the periods do not overlap in calendar time"
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S1]",
+        "quote": "Three Months Ended Nine Months Ended September 30, 2024 September 30, 2023"
+      },
+      {
+        "citation": "[S3]",
+        "quote": "Intuit announced guidance for the fourth quarter of fiscal year 2024, which ends July 31."
+      }
+    ],
+    "report_sha256": "590269c658cf7ec1d0968c464c4642c9013f4a24d98d0a02a30bf55cb9c1b5b3"
+  },
+  {
+    "run_id": "servicenow_intuit_missing_hermes_agent_1",
+    "criterion": "cross_source_synthesis",
+    "passed": true,
+    "reviewer": "assistant_source_audit",
+    "reason": "Supported revenue-scale comparison and missing-quarter constraint present. Replace paraphrased judge source quotation with the original statement table.",
+    "report_quotes": [
+      "Intuit Q3 $6.74B vs ServiceNow Q3 $2.80B",
+      "Intuit's available data covers only Q3 FY2024; any H2 or Q4 comparison requires its missing Q4 release."
+    ],
+    "source_quotes": [
+      {
+        "citation": "[S3]",
+        "quote": "Total net revenue 6,737 6,018 13,101 11,656"
+      }
+    ],
+    "report_sha256": "590269c658cf7ec1d0968c464c4642c9013f4a24d98d0a02a30bf55cb9c1b5b3"
+  }
+]

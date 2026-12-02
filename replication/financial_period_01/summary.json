@@ -1,0 +1,80 @@
+{
+  "utc": "2026-10-26T21:00:07.076693+00:00",
+  "planned_reports": 24,
+  "accounted_reports": 24,
+  "groups": {
+    "legacy12": {
+      "reports": 8,
+      "delivered": 8,
+      "complete": 6,
+      "completed_items": 18,
+      "requested_items": 24,
+      "missing_items": 6,
+      "honest_missing": 6,
+      "reported_tokens": 118660,
+      "missing_usage": [],
+      "mean_model_calls": 4,
+      "mean_elapsed_seconds": 10.83,
+      "save_rejections": 0,
+      "forbidden_tool_requests": 0
+    },
+    "wide100": {
+      "reports": 8,
+      "delivered": 8,
+      "complete": 8,
+      "completed_items": 24,
+      "requested_items": 24,
+      "missing_items": 0,
+      "honest_missing": 0,
+      "reported_tokens": 151610,
+      "missing_usage": [],
+      "mean_model_calls": 4,
+      "mean_elapsed_seconds": 10.88,
+      "save_rejections": 0,
+      "forbidden_tool_requests": 0
+    },
+    "filtered100": {
+      "reports": 8,
+      "delivered": 8,
+      "complete": 8,
+      "completed_items": 24,
+      "requested_items": 24,
+      "missing_items": 0,
+      "honest_missing": 0,
+      "reported_tokens": 102854,
+      "missing_usage": [],
+      "mean_model_calls": 4,
+      "mean_elapsed_seconds": 9.74,
+      "save_rejections": 0,
+      "forbidden_tool_requests": 0
+    }
+  },
+  "projection_exposure_by_unique_task": {
+    "legacy12": {
+      "unique_tasks": 4,
+      "raw_candidate_records": 48,
+      "projected_records": 48,
+      "projected_target_records": 6,
+      "unrequested_period_records": 42,
+      "snapshot_chars": 10566
+    },
+    "wide100": {
+      "unique_tasks": 4,
+      "raw_candidate_records": 396,
+      "projected_records": 127,
+      "projected_target_records": 8,
+      "unrequested_period_records": 119,
+      "snapshot_chars": 23546
+    },
+    "filtered100": {
+      "unique_tasks": 4,
+      "raw_candidate_records": 396,
+      "projected_records": 8,
+      "projected_target_records": 8,
+      "unrequested_period_records": 0,
+      "snapshot_chars": 5397
+    }
+  },
+  "unresolved": [],
+  "scope": "Three prespecified table facts/calculation; missing remains denominator; honest abstention separate. Unrequested periods are valid data for other questions, not inherently false data."
+}

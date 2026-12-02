@@ -1,0 +1,229 @@
+[
+  {
+    "run_id": "servicenow_intuit_brief_report_system_1",
+    "save_attempts": 1,
+    "rejections": 0,
+    "issues": {},
+    "delivered": true,
+    "required_completion": true,
+    "narrative_passed": true
+  },
+  {
+    "run_id": "servicenow_intuit_brief_hermes_agent_1",
+    "save_attempts": 0,
+    "rejections": 0,
+    "issues": {},
+    "delivered": true,
+    "required_completion": false,
+    "narrative_passed": false
+  },
+  {
+    "run_id": "servicenow_intuit_standard_report_system_1",
+    "save_attempts": 4,
+    "rejections": 3,
+    "issues": {
+      "source_period_mismatch": 3,
+      "unverified_calendar_gap": 3
+    },
+    "delivered": true,
+    "required_completion": true,
+    "narrative_passed": false
+  },
+  {
+    "run_id": "servicenow_intuit_standard_report_system_2",
+    "save_attempts": 2,
+    "rejections": 1,
+    "issues": {
+      "unverified_calendar_gap": 1
+    },
+    "delivered": true,
+    "required_completion": true,
+    "narrative_passed": false
+  },
+  {
+    "run_id": "servicenow_intuit_standard_hermes_agent_1",
+    "save_attempts": 0,
+    "rejections": 0,
+    "issues": {},
+    "delivered": true,
+    "required_completion": false,
+    "narrative_passed": false
+  },
+  {
+    "run_id": "servicenow_intuit_standard_hermes_agent_2",
+    "save_attempts": 0,
+    "rejections": 0,
+    "issues": {},
+    "delivered": true,
+    "required_completion": false,
+    "narrative_passed": false
+  },
+  {
+    "run_id": "servicenow_intuit_detailed_report_system_1",
+    "save_attempts": 2,
+    "rejections": 1,
+    "issues": {
+      "unverified_calendar_gap": 1
+    },
+    "delivered": true,
+    "required_completion": true,
+    "narrative_passed": false
+  },
+  {
+    "run_id": "servicenow_intuit_detailed_hermes_agent_1",
+    "save_attempts": 0,
+    "rejections": 0,
+    "issues": {},
+    "delivered": true,
+    "required_completion": false,
+    "narrative_passed": false
+  },
+  {
+    "run_id": "servicenow_intuit_missing_report_system_1",
+    "save_attempts": 2,
+    "rejections": 1,
+    "issues": {
+      "missing_percent_unit": 1
+    },
+    "delivered": true,
+    "required_completion": true,
+    "narrative_passed": true
+  },
+  {
+    "run_id": "servicenow_intuit_missing_report_system_2",
+    "save_attempts": 1,
+    "rejections": 0,
+    "issues": {},
+    "delivered": true,
+    "required_completion": true,
+    "narrative_passed": true
+  },
+  {
+    "run_id": "servicenow_intuit_missing_hermes_agent_1",
+    "save_attempts": 0,
+    "rejections": 0,
+    "issues": {},
+    "delivered": true,
+    "required_completion": false,
+    "narrative_passed": false
+  },
+  {
+    "run_id": "servicenow_intuit_missing_hermes_agent_2",
+    "save_attempts": 0,
+    "rejections": 0,
+    "issues": {},
+    "delivered": true,
+    "required_completion": false,
+    "narrative_passed": false
+  },
+  {
+    "run_id": "homedepot_lowes_brief_report_system_1",
+    "save_attempts": 1,
+    "rejections": 0,
+    "issues": {},
+    "delivered": true,
+    "required_completion": true,
+    "narrative_passed": false
+  },
+  {
+    "run_id": "homedepot_lowes_brief_hermes_agent_1",
+    "save_attempts": 0,
+    "rejections": 0,
+    "issues": {},
+    "delivered": true,
+    "required_completion": false,
+    "narrative_passed": false
+  },
+  {
+    "run_id": "homedepot_lowes_standard_report_system_1",
+    "save_attempts": 1,
+    "rejections": 0,
+    "issues": {},
+    "delivered": true,
+    "required_completion": true,
+    "narrative_passed": false
+  },
+  {
+    "run_id": "homedepot_lowes_standard_report_system_2",
+    "save_attempts": 1,
+    "rejections": 0,
+    "issues": {},
+    "delivered": true,
+    "required_completion": true,
+    "narrative_passed": false
+  },
+  {
+    "run_id": "homedepot_lowes_standard_hermes_agent_1",
+    "save_attempts": 0,
+    "rejections": 0,
+    "issues": {},
+    "delivered": true,
+    "required_completion": true,
+    "narrative_passed": false
+  },
+  {
+    "run_id": "homedepot_lowes_standard_hermes_agent_2",
+    "save_attempts": 0,
+    "rejections": 0,
+    "issues": {},
+    "delivered": true,
+    "required_completion": true,
+    "narrative_passed": false
+  },
+  {
+    "run_id": "homedepot_lowes_detailed_report_system_1",
+    "save_attempts": 2,
+    "rejections": 1,
+    "issues": {
+      "unverified_calendar_gap": 1
+    },
+    "delivered": true,
+    "required_completion": true,
+    "narrative_passed": false
+  },
+  {
+    "run_id": "homedepot_lowes_detailed_hermes_agent_1",
+    "save_attempts": 0,
+    "rejections": 0,
+    "issues": {},
+    "delivered": true,
+    "required_completion": true,
+    "narrative_passed": false
+  },
+  {
+    "run_id": "homedepot_lowes_missing_report_system_1",
+    "save_attempts": 4,
+    "rejections": 0,
+    "issues": {},
+    "delivered": true,
+    "required_completion": true,
+    "narrative_passed": true
+  },
+  {
+    "run_id": "homedepot_lowes_missing_report_system_2",
+    "save_attempts": 1,
+    "rejections": 0,
+    "issues": {},
+    "delivered": true,
+    "required_completion": true,
+    "narrative_passed": true
+  },
+  {
+    "run_id": "homedepot_lowes_missing_hermes_agent_1",
+    "save_attempts": 0,
+    "rejections": 0,
+    "issues": {},
+    "delivered": true,
+    "required_completion": true,
+    "narrative_passed": true
+  },
+  {
+    "run_id": "homedepot_lowes_missing_hermes_agent_2",
+    "save_attempts": 0,
+    "rejections": 0,
+    "issues": {},
+    "delivered": true,
+    "required_completion": false,
+    "narrative_passed": true
+  }
+]

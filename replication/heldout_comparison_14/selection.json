@@ -1,0 +1,40 @@
+{
+  "selected_before_generation": true,
+  "companies": [
+    "servicenow",
+    "intuit",
+    "homedepot",
+    "lowes"
+  ],
+  "fiscal_year": 2024,
+  "quarters": [
+    3,
+    4
+  ],
+  "pairs": [
+    [
+      "servicenow",
+      "intuit"
+    ],
+    [
+      "homedepot",
+      "lowes"
+    ]
+  ],
+  "profiles": [
+    "brief",
+    "standard",
+    "detailed",
+    "missing"
+  ],
+  "repeated_profiles": [
+    "standard",
+    "missing"
+  ],
+  "arms": [
+    "report_system",
+    "hermes_agent"
+  ],
+  "runs": 24,
+  "scope": "New issuers and periods relative to all20companies/56documents in cumulative development inventory; frozen full-source report generation, not live acquisition."
+}

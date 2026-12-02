@@ -1,0 +1,17 @@
+{
+  "run_id": "homedepot_lowes_missing_hermes_agent_2",
+  "task_id": "homedepot_lowes_missing",
+  "arm": "hermes_agent",
+  "repetition": 2,
+  "started_utc": "2026-10-27T16:40:27.019156+00:00",
+  "status": "succeeded",
+  "model": "Qwen3.8-27B",
+  "exit_code": 0,
+  "delivered": true,
+  "elapsed_seconds": 238.336,
+  "model_calls": 16,
+  "usage": {
+    "total_tokens": 468862
+  },
+  "report_sha256": "b1d0d96b26b6eceedaab02dd3b30deda13f8bc8ba5f0b8059549b69ec7782def"
+}

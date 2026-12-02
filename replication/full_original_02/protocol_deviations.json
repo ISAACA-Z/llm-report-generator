@@ -1,0 +1,20 @@
+{
+  "cases": [
+    {
+      "run": "adobe_q4_prefix_2",
+      "web_fetch_calls": 2,
+      "issue": "Repeated URL despite explicit instruction; fixed replay returned no additional information."
+    },
+    {
+      "run": "salesforce_q4_prefix_1",
+      "web_fetch_calls": 2,
+      "issue": "Repeated URL despite explicit instruction; fixed replay returned no additional information."
+    },
+    {
+      "run": "netflix_q4_prefix_2",
+      "web_fetch_calls": 2,
+      "issue": "Repeated URL despite explicit instruction; fixed replay returned no additional information."
+    }
+  ],
+  "scope": "Separate from four-item factual metric; all attempts retained."
+}

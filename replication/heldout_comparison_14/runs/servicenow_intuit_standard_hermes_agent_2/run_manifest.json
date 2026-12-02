@@ -1,0 +1,17 @@
+{
+  "run_id": "servicenow_intuit_standard_hermes_agent_2",
+  "task_id": "servicenow_intuit_standard",
+  "arm": "hermes_agent",
+  "repetition": 2,
+  "started_utc": "2026-10-27T16:56:03.664491+00:00",
+  "status": "succeeded",
+  "model": "Qwen3.8-27B",
+  "exit_code": 0,
+  "delivered": true,
+  "elapsed_seconds": 66.62,
+  "model_calls": 7,
+  "usage": {
+    "total_tokens": 226192
+  },
+  "report_sha256": "4d46a43286281edfb3db7f81424cefd176d68bea34c44b72227f52b9fd14cbc3"
+}

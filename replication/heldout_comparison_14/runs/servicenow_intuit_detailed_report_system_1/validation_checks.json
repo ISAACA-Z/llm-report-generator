@@ -1,0 +1,137 @@
+[
+  {
+    "candidate": "validation_checks/001_candidate.md",
+    "sha256": "1cbe590c15fe06718005bc9d092c820bf8488cf37ec7625e45d52fd4f47f9ad0",
+    "passed": false,
+    "issues": [
+      {
+        "code": "unverified_calendar_gap",
+        "line": 98,
+        "claim": "offset by roughly two calendar quarters",
+        "required_action": "Use compare_reporting_dates with quoted period-end dates before quantifying this timing gap. Prefer the returned exact dates and day difference, or state the actual dates without estimating a number of months/quarters."
+      }
+    ],
+    "labelled_result_checks": [
+      {
+        "label": "ServiceNow Q3 revenue",
+        "line": 48,
+        "passed": true
+      },
+      {
+        "label": "ServiceNow Q4 revenue",
+        "line": 49,
+        "passed": true
+      },
+      {
+        "label": "Intuit Q3 revenue",
+        "line": 50,
+        "passed": true
+      },
+      {
+        "label": "Intuit Q4 revenue",
+        "line": 51,
+        "passed": true
+      },
+      {
+        "label": "ServiceNow H2 revenue",
+        "line": 59,
+        "passed": true
+      },
+      {
+        "label": "Intuit H2 revenue",
+        "line": 60,
+        "passed": true
+      },
+      {
+        "label": "ServiceNow Q4 revenue change",
+        "line": 68,
+        "passed": true
+      },
+      {
+        "label": "Intuit Q4 revenue change",
+        "line": 69,
+        "passed": true
+      }
+    ],
+    "bound_labels": [
+      "intuit h2 revenue",
+      "intuit q3 revenue",
+      "intuit q4 revenue",
+      "intuit q4 revenue change",
+      "servicenow h2 revenue",
+      "servicenow q3 revenue",
+      "servicenow q4 revenue",
+      "servicenow q4 revenue change"
+    ],
+    "source_policy": {
+      "own_quarter_release": true,
+      "origin": "explicit_user_request",
+      "matched_text": "company's own release for that quarter"
+    },
+    "scope": "Canonical table results (labelled lines when no table exists) and explicit own-quarter-release rule; not unrestricted prose entailment or input-value truth."
+  },
+  {
+    "candidate": "validation_checks/002_candidate.md",
+    "sha256": "1f3f187a6ffe2095ad764056feab8e0a880764a750a15f28f56482f0436bf873",
+    "passed": true,
+    "issues": [],
+    "labelled_result_checks": [
+      {
+        "label": "ServiceNow Q3 revenue",
+        "line": 48,
+        "passed": true
+      },
+      {
+        "label": "ServiceNow Q4 revenue",
+        "line": 49,
+        "passed": true
+      },
+      {
+        "label": "Intuit Q3 revenue",
+        "line": 50,
+        "passed": true
+      },
+      {
+        "label": "Intuit Q4 revenue",
+        "line": 51,
+        "passed": true
+      },
+      {
+        "label": "ServiceNow H2 revenue",
+        "line": 59,
+        "passed": true
+      },
+      {
+        "label": "Intuit H2 revenue",
+        "line": 60,
+        "passed": true
+      },
+      {
+        "label": "ServiceNow Q4 revenue change",
+        "line": 68,
+        "passed": true
+      },
+      {
+        "label": "Intuit Q4 revenue change",
+        "line": 69,
+        "passed": true
+      }
+    ],
+    "bound_labels": [
+      "intuit h2 revenue",
+      "intuit q3 revenue",
+      "intuit q4 revenue",
+      "intuit q4 revenue change",
+      "servicenow h2 revenue",
+      "servicenow q3 revenue",
+      "servicenow q4 revenue",
+      "servicenow q4 revenue change"
+    ],
+    "source_policy": {
+      "own_quarter_release": true,
+      "origin": "explicit_user_request",
+      "matched_text": "company's own release for that quarter"
+    },
+    "scope": "Canonical table results (labelled lines when no table exists) and explicit own-quarter-release rule; not unrestricted prose entailment or input-value truth."
+  }
+]

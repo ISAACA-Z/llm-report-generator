@@ -1,0 +1,53 @@
+{
+  "verified_utc": "2026-10-26T11:40:40.005508+00:00",
+  "planned_runs": 64,
+  "completed_runs": 64,
+  "valid_deliveries": 64,
+  "required_item_decisions": 512,
+  "unresolved_decisions": 0,
+  "companies": 8,
+  "unique_sources_used": 32,
+  "ledger_entries_verified": 192,
+  "available_quarter_facts_correct_and_own_source_cited": 192,
+  "available_quarter_facts": 192,
+  "all_frozen_text_delivered_to_ledger_unchanged": true,
+  "hybrid_matched_information_bytes_verified": true,
+  "generator_truncation_events": 0,
+  "maximum_serialized_prompt_utf8_bytes": 45923,
+  "technical_prompt_limit": 160000,
+  "usage": {
+    "input_tokens": 720818,
+    "output_tokens": 120680,
+    "total_tokens": 841498,
+    "model_calls": 192,
+    "tool_calls": 144
+  },
+  "monetary_cost": "unknown, not assumed zero",
+  "source_unchanged": "c8ccbb50cb6529c3e83e3aa8541fedc5eef81baa024a71e3f650356cdba94176",
+  "manuscript_unchanged": true,
+  "prior_sealed_files_unchanged": {
+    "length_01": 619,
+    "token_measure_01": 34,
+    "public_benchmark_01": 583,
+    "historical_manuscript_data_artifacts": 242
+  },
+  "table_review": "512 table decisions inspected in compact report; all exceptions inspected against raw rows. Identical duplicate table corrected transparently.",
+  "body_review": "8 prospectively selected full hybrid reports read by current assistant; 3 with material financial issues identified; not independent human review.",
+  "supplementary_strict_reasoning": {
+    "note": "Post-generation diagnostic supplements, does not replace prespecified final-value metric.",
+    "hybrid_primary_correct_items": 124,
+    "hybrid_items_with_correct_final_value_and_no_identified_basis_contradiction": 123,
+    "hybrid_growth_final_value_correct": 15,
+    "hybrid_growth_value_and_basis_correct": 14,
+    "details": [
+      {
+        "run_id": "meta_hybrid_1",
+        "id": "GROWTH",
+        "final_value_correct": true,
+        "calculation_basis_correct": false,
+        "primary_score_changed": false,
+        "reason": "Incorrect H1/H2 intermediates despite correct rounded final percentage."
+      }
+    ]
+  }
+}

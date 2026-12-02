@@ -1,0 +1,24 @@
+{
+  "corpus": [],
+  "source_mode": "web_only",
+  "uploaded": [],
+  "web": [
+    {
+      "retrieved_at": "2026-10-27T00:00:00+00:00",
+      "source_kind": "web",
+      "document_id": "fixture",
+      "title": "Fixture quarterly facts",
+      "source_url": "https://example.org/fixture",
+      "retrieval_url": "https://example.org/fixture",
+      "text": "Q3 FY2025 revenue 10 USD billions; Q4 FY2025 revenue 20 USD billions.",
+      "text_sha256": "a0e42ec95510088140f402c3d6a55484020da1595895b6f08ce9fa01c3634bdf",
+      "char_start": 0,
+      "char_end": 69,
+      "chunk_id": "fixture",
+      "evidence_id": "fixture"
+    }
+  ],
+  "retrieval": {
+    "mode": "synthetic_fault_fixture"
+  }
+}

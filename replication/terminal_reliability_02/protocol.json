@@ -1,0 +1,145 @@
+{
+  "utc": "2026-10-27T04:25:58.271794+00:00",
+  "cases": [
+    {
+      "id": "healthy",
+      "expected": "delivered"
+    },
+    {
+      "id": "empty_model_before_evidence",
+      "expected": "not_delivered"
+    },
+    {
+      "id": "empty_model_after_evidence",
+      "expected": "not_delivered"
+    },
+    {
+      "id": "zero_evidence",
+      "expected": "not_delivered"
+    },
+    {
+      "id": "provider_timeout",
+      "expected": "not_delivered"
+    },
+    {
+      "id": "tool_timeout",
+      "expected": "not_delivered"
+    },
+    {
+      "id": "missing_required_section",
+      "expected": "delivered_with_failed_checks"
+    },
+    {
+      "id": "repair_once",
+      "expected": "delivered"
+    },
+    {
+      "id": "truncated_report_call",
+      "expected": "delivered_with_failed_checks"
+    },
+    {
+      "id": "truncated_final_response",
+      "expected": "delivered_with_failed_checks"
+    },
+    {
+      "id": "repeated_invalid_draft",
+      "expected": "not_delivered"
+    }
+  ],
+  "fixture": "Synthetic tool-aware model, native runtime/run_report path; no realLLM or externalnetwork calls",
+  "resource_ceiling": {
+    "model_calls": 8,
+    "tool_calls": 8,
+    "model_retries": 0,
+    "run_seconds": 4
+  },
+  "metrics": [
+    "Delivery classification",
+    "No false success for empty/invalid outputs",
+    "Finite model/tool calls",
+    "Preservedtrajectory and rejectedcandidates",
+    "One scripted repair accepted; persistent invalid report never saved"
+  ],
+  "limitations": "Engineering fault injection, not a natural failure frequency or general model repair rate. No claim of intelligent recovery from arbitrary errors.",
+  "source": {
+    "algorithm": "sha256-relative-path-map-v1",
+    "files": {
+      "configs/amd_uploaded.json": "9a899414a6d06baadb4709f8a307c7347ab46ec73a87d4abc5e417e322f9f1c9",
+      "configs/comparison_hybrid.json": "a385116f50114750acf680ce510520fd8c0d413758be29f3525ecd990ff17d2b",
+      "configs/comparison_uploaded.json": "844f8d5e6e50286eb9dafa36692ed2f4ccb1ee97dffef6d7573e706e59cec5da",
+      "configs/comparison_web.json": "8bbe8d643e1d2c9a4da8d1c8010570484c7f65c74783a8fe8bca6d302fe07f3a",
+      "configs/financial_web.json": "f73151a68f5f2a28e924e2b123daea11f17333df9706797815fd19d5256c19be",
+      "configs/nvidia_uploaded.json": "c782210537f48bb59ce7fbb3a2a7e92da5a1aec20333a39fe1481f88b6dda127",
+      "experiments/__init__.py": "dd14463b012be92d67d974c09732c2ab379cbbb44cd3d7a10730fda90ffee569",
+      "experiments/closure_evaluation.py": "4abcf0b0d66504e0f99217900f4b18bf3696b310e29951922bbbfd79a2cd68e9",
+      "experiments/closure_length_refinement.py": "01a2f4444e1acaf0087be9775efffc6caf3034119eb584f8058e5b4186423a16",
+      "experiments/closure_study.py": "a3e5afe96d4b47dedcd31fc89c33c47613a2b48d29c99c819be3a8f8eb2447d4",
+      "experiments/closure_v2.py": "0933acb5de25cda6d33eb60ff2f3daff988a2a73fa37b9781b8cfc23e243acb7",
+      "experiments/freeze_experiment.py": "17cea08181398ca4bfc95c6349f9c7ccf4e7db5ca741ad318c6c9f939f47216a",
+      "experiments/rq2_infobench/README.md": "c0ead9e24f039e7640d96bd2cc985c7d7484d21460daec63e7fa5b7c3973bcb9",
+      "experiments/rq2_infobench/protocol.json": "e58bbd27e09c02ccb32d492457d8f4e19e7d3e9b7a6195e097d417f8c76a4d58",
+      "experiments/rq2_infobench/upstream.json": "a5b1bff85e428d4a34298b2d760e1871fedf4808764034ef68a5016f299a51aa",
+      "experiments/rq2_infobench/upstream_evaluation.py": "e18f50e526da70a45ca7cf5d8681f0ccc975db694a7cb2afbde5007abed25475",
+      "experiments/rubric.json": "db8cd4e0b43ebb6880cb7a860bdfa41d1898cbd8c351ebc74133f6070f3407f7",
+      "experiments/run_experiments.py": "a85f799740ff80e48ca7f4adb49a64000e58ab2495d01743826a098a7844f3c7",
+      "experiments/run_formal.py": "f93d1ccd7962c2add9ce4f04562e7156a6dddb52536fa0e6dfca6561fd174119",
+      "experiments/tasks.json": "60e61d0f44364de35f158ec034f0fab4f0ee27b6e13f6ea7e39c6f91cafe3707",
+      "experiments/test_closure_study.py": "c72c1eb55dc4fabec6854df6e1fdf7ca801e6588eda89152f10e12de41a92b16",
+      "requirements-runtime.lock.txt": "5d3e78f39bebee58d69a551046d421910aa6d872d95c63ccf2f324f7d1518435",
+      "requirements.txt": "e0368a614b2ad05376974096231f971f2fac8769f0af1c06966b15ecdcda1b0f",
+      "src/calculation_precision.py": "52051e2b8e573c140cd1cb173a66d77e3bc242c23cc9dff5225eed2e02ea1b9e",
+      "src/corpus_check.py": "3cf6cb2eec172d63654529a3685c0f55aaf8a2475cfe96304157282595fdd018",
+      "src/customization.py": "e46d26628d1151a3dd1368f1c55e7f70166c7fa76d2e700fabb42aab34289671",
+      "src/document_chunking.py": "5ff3030278d78a85e70f766460729d66ca6ca14886e6036924d63828a5152bff",
+      "src/embedding_adapter.py": "97a1d3497bed72dd9ad0259cdfa005605a4d321c4652f2cb3605effc9eea1c65",
+      "src/evidence_workspace.py": "2f1211e4159ebcc2474546c601565bfc42b116c99e73183f5ecd30c71e758633",
+      "src/finance_evidence.py": "5aef5ce736e7dac3f97f6fccb96061c9d9605fc7f826ba57f54ea4247ccb2c96",
+      "src/financial_period.py": "ec475c9b86489758827ddf006a8a27b0e10faac9436f77662bf9220d86e2ee7b",
+      "src/llm_adapter.py": "be3e9bc88dc48f4238b1427b2a79ae7e6dd7ea86531804f0b65e6dfe181df013",
+      "src/offline_smoke.py": "7aca74bd601acdcb4fe9f1770aeeffecc4935e7e95dfc1fbacfafbb1973f5e9a",
+      "src/original_fetch.py": "d084e60c64d6001deeac3710e9e752bcf6daeee00c37e842b065b97c9acf5123",
+      "src/phase1_document_retrieval.py": "70277ca95af486a083832f2a1bde6bdb95e2e830bf8bf0af4b8663a54c744bc5",
+      "src/phase1_report_pipeline.py": "328cd70241fbf9e8ba9bdce649551f29d791b55456e75be166ea8e86e8b515b2",
+      "src/phase1_request_policy.py": "4007859e55cffcfa2d8608f3bb3eb4bcdbfe40771042de62cf48560df5979e4e",
+      "src/prepare_audit.py": "8a06fb19ff7bd7de47abc604cfc8876ce13a61d4bf2e70af3bb3e2acda453915",
+      "src/provenance.py": "6e1145ce9f34330f78724f06f8f36f65c035716aac9c885f49b3f00428ccd3a9",
+      "src/quote_binding.py": "862dfbf978bc9438d0f1b175b73d594e207509cfebb2acbe834be1069dc3f59f",
+      "src/report_calculations.py": "08d45710874106f891ba597fbdde82eac0237370255cfdaddc006dbdf1a2d20b",
+      "src/report_checks.py": "f672af24a1629497faf4f2e9f65d305a3b54b7753e0bb0f92a01582d61d42d03",
+      "src/report_outcome.py": "aa657b49aa77d725478b2d9428df8afbdc07d6fe245f59c13bd63bb6751cd87d",
+      "src/report_server.py": "a6e99c45ae879913eb5424156fbcae9bfdad5fbd9a38502b8c243860359f5b36",
+      "src/report_ui/app.js": "b84667a7ddf4bdece718d35b523b8263a688eb67c4bfda055620f084a4158a98",
+      "src/report_ui/index.html": "513a29c931c235a05a7b2d3ea34ff8f04f3169133f4fccb05268b05082c971e4",
+      "src/report_ui/styles.css": "7ce3aa10a4af3811ec11d334e687854d5210530fecd131ace2f472749492187c",
+      "src/report_validation.py": "03c0f706adc38dee87181b4fd90d19b02a6f8868359e39e62c81d28caa468353",
+      "src/revise_phase1.py": "afd20436df2ceb266bb61d456b813b1fb5a2d12c938a2f14d7181f7bef1177c1",
+      "src/run_phase1.py": "066658311d4e1937cd8255d72ba5b76645781f20114c5541d911227642d64689",
+      "src/run_report.py": "72bdd86a9c3fbf1576822edf2d607bd3bae7b23120593363b95e4a103bccea3c",
+      "src/runtime_adapter.py": "50fe1f47daec0f1a10577aa6daf1189c7e38bb59af24a2f3a11fc00c00e816d5",
+      "src/runtime_config.py": "8804c5d7682b257df140831dd3c1d72e481ab858c49b95cabd09d2f0ea980722",
+      "src/token_measure.py": "c21f70d2e43fcd6d99e411527ed4e57ccc1afa249b9caf8c60c98470e17f4aa3",
+      "src/web_acquisition.py": "b0ef558a813db43fce83dff299c4915634bfef7a9fc60092da7cf265d095209f",
+      "src/web_period.py": "641778b037013b299eab35889de8b1b08a776baa66cf56e455ef47230f80d7b8",
+      "tests/fixtures/documents/a.md": "1258b3c4712511dcbf1bdee0a8cb4a98157da5c0ca0f003a37492aab630718d9",
+      "tests/test_chunking.py": "ad4eba50e5d80787c8ff9f804e6a9e82f19b11f03109998100b0a18459dc72f0",
+      "tests/test_evidence_workspace.py": "8f96308aa5c1f831431924650bf19a5fd4d05be5f86c0f89674f3255812d92c6",
+      "tests/test_finance_integration.py": "9dd60f1cb32ebe71c8e5eb3e2f94e100548b0af673453b6bbb92a63189c7cf16",
+      "tests/test_financial_period.py": "dcc18625f94d88fb48e4e41711b9d120eaef14c47075b7f4244afd5b756fae8d",
+      "tests/test_original_fetch.py": "186b23eedc065f2c5e1a0810dbccdbecfb8095d5a16fbc588b56d469fff45b35",
+      "tests/test_pipeline.py": "2cc2062dadc98d7a60233ee6ba5973046bf432777f4af58626135a7353c85e07",
+      "tests/test_precision_repair.py": "12c87dedd248e6b6d354e187f1ae019c62c24ec348983c0d2dc110049dbdd938",
+      "tests/test_provider_profiles.py": "ed95279c0404400dda8cddd275894ae196c7f4a89238c8b2adb5c88789e48c99",
+      "tests/test_quote_binding.py": "318de1efe07151a959b0c7713d5601c03e87f76c183ba4ff4d81dcc48cb8d4bf",
+      "tests/test_report_calculations.py": "d4d0f7bdaa85926a8edc6f5a367c526d6b86154f9c7c50452f5a995f393558ac",
+      "tests/test_report_checks.py": "bc9590dc5ca6d1015a7e719a95f5d534d9c87b09a595939704f8f6e8e08485f6",
+      "tests/test_report_server.py": "f31038276add6e7d4602b03cd03f5690cbba03e410b252e975deadbf33e2486f",
+      "tests/test_report_validation.py": "c3c164ed86af6140f940f4ce024630625ddda92a739cd9a6c3e17ab2ef5d9a44",
+      "tests/test_request_customization.py": "f0dd1384c5ffc77cdfd2874715bfbd91e79dba900282b315e42e98c8ff6af796",
+      "tests/test_runtime_integration.py": "cf2bc05b69956f006d4201d83f0c5f67253eeff367f9ce332cb917c02ca79065",
+      "tests/test_token_measure.py": "88ce8271a793f776f29f9729d5dd3e607e21f63c4bb8c21251b0b3fd23f59d21",
+      "tests/test_web_acquisition.py": "232fc03f8a2f3f0c844143544855e4abbc8b9e2c95229e7f26f94433bfe84c73",
+      "tests/test_web_period.py": "1f11a8e63b716a4b8342ddc4b347063a817c7033f8e49b161f20eb00b2be7168"
+    },
+    "sha256": "74d84dd49c7d10d7810a2e2730931b14e98d6babe0a76618f358631eb56773f5"
+  }
+}

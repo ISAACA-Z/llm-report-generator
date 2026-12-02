@@ -1,0 +1,322 @@
+{
+  "alphabet_q1": {
+    "retrieved_at": "2026-10-26T08:28:56.976673+00:00",
+    "document_id": "alphabet_q1",
+    "title": "alphabet_q1 Earnings Release",
+    "source_url": "https://abc.xyz/files/doc_financials/2024/q1/2024q1-alphabet-earnings-release-pdf.pdf",
+    "text_sha256": "72eee279f911e882d5d7feb9f06774e3826c4650e39253fafa6b90756b7c50e4",
+    "char_start": 0,
+    "char_end": 6698,
+    "input_text_sha256": "ec485f48a5ff3a5ac97eb1b41ab10c2d1f1ef6b628eb95aadedae5338714adfd"
+  },
+  "alphabet_q2": {
+    "retrieved_at": "2026-10-26T08:27:08.312113+00:00",
+    "document_id": "alphabet_q2",
+    "title": "alphabet_q2 financial results",
+    "source_url": "https://abc.xyz/files/doc_financials/2024/q2/2024q2-alphabet-earnings-release.pdf",
+    "text_sha256": "821cb3917a2770c9f0a5a80d825aea6814ff2b97c2cfc661f89861a9bdef7dc5",
+    "char_start": 0,
+    "char_end": 6827,
+    "input_text_sha256": "56c520a32a2e0c77cb632d1df7c7d6e944f05959580febdc5b99c921e4a8ac14"
+  },
+  "alphabet_q3": {
+    "retrieved_at": "2026-10-26T08:27:08.367633+00:00",
+    "document_id": "alphabet_q3",
+    "title": "alphabet_q3 financial results",
+    "source_url": "https://abc.xyz/files/doc_financials/2024/q3/2024q3-alphabet-earnings-release.pdf",
+    "text_sha256": "9b0eddd913785f57a667662ff872b17b7e100d2477c915e3221e9cb7c7203210",
+    "char_start": 0,
+    "char_end": 6804,
+    "input_text_sha256": "071a96f5cbccd962748cb7b08981b010fe84e1df66e8b7c8dc9e1d0237521e88"
+  },
+  "alphabet_q4": {
+    "retrieved_at": "2026-10-26T08:27:09.170536+00:00",
+    "document_id": "alphabet_q4",
+    "title": "alphabet_q4 financial results",
+    "source_url": "https://abc.xyz/files/doc_financials/2024/q4/2024q4-alphabet-earnings-release.pdf",
+    "text_sha256": "a10bca3230c7937fc5314b3c49b13b349119583209276fe563ccee129b3d8621",
+    "char_start": 0,
+    "char_end": 6615,
+    "input_text_sha256": "2fa6cb7178dbe9ac2b0f6378dde42863a8e138f40d53940651330646bb35009a"
+  },
+  "amazon_q1": {
+    "retrieved_at": "2026-10-26T08:28:55.890002+00:00",
+    "document_id": "amazon_q1",
+    "title": "amazon_q1 Earnings Release",
+    "source_url": "https://s2.q4cdn.com/299287126/files/doc_financials/2024/q1/AMZN-Q1-2024-Earnings-Release.pdf",
+    "text_sha256": "170b57849c55a9202bad427ccc7536456f87a0b4ee9a8cd5d92c1b7c23fbce73",
+    "char_start": 0,
+    "char_end": 6646,
+    "input_text_sha256": "df970303c14009f6566d33403196c29e519be9749eb3f137796e57d2475bda4a"
+  },
+  "amazon_q2": {
+    "retrieved_at": "2026-10-26T08:28:55.890166+00:00",
+    "document_id": "amazon_q2",
+    "title": "amazon_q2 Earnings Release",
+    "source_url": "https://s2.q4cdn.com/299287126/files/doc_financials/2024/q2/AMZN-Q2-2024-Earnings-Release.pdf",
+    "text_sha256": "a13fe37c7610ccdf49b8e9d694f19ae7350e34d860d9099af0c8f15b5df9f7aa",
+    "char_start": 0,
+    "char_end": 6592,
+    "input_text_sha256": "af7d8f64c5b2f08b8d55a668c2904fd9463e320774dee8317b3e85c9fddb1208"
+  },
+  "amazon_q3": {
+    "retrieved_at": "2026-10-26T08:28:55.890327+00:00",
+    "document_id": "amazon_q3",
+    "title": "amazon_q3 Earnings Release",
+    "source_url": "https://s2.q4cdn.com/299287126/files/doc_financials/2024/q3/AMZN-Q3-2024-Earnings-Release.pdf",
+    "text_sha256": "2a5f4c915b2e58d6cf85eca35e96d92fa0a93432d1bccb15d264abdd2dd24dc3",
+    "char_start": 0,
+    "char_end": 6553,
+    "input_text_sha256": "8bf3b7250cb349d8fd8f983f0d6c88616e4e06ff94b82064808462fb4f8c98f3"
+  },
+  "amazon_q4": {
+    "retrieved_at": "2026-10-26T08:28:56.885610+00:00",
+    "document_id": "amazon_q4",
+    "title": "amazon_q4 Earnings Release",
+    "source_url": "https://s2.q4cdn.com/299287126/files/doc_financials/2024/q4/AMZN-Q4-2024-Earnings-Release.pdf",
+    "text_sha256": "6cba0715850c1440966c59ff17ea779c1dcd2d5db94de42f795e345cdc05f540",
+    "char_start": 0,
+    "char_end": 6592,
+    "input_text_sha256": "d034649a8add28f426f3bdf3108a9657cb7204d8ad822f597f2fbfb67a0c5b1d"
+  },
+  "amd_q1": {
+    "retrieved_at": "2026-10-26T08:25:59.144112+00:00",
+    "document_id": "amd_q1",
+    "title": "AMD Reports First Quarter 2024 Financial Results :: Advanced Micro Devices, Inc. (AMD)",
+    "source_url": "https://ir.amd.com/news-events/press-releases/detail/1192/amd-reports-first-quarter-2024-financial-results",
+    "text_sha256": "495313ba957420cb8a942b98092873119ad1a542c3e495d0cff4b4b6cae0e4b3",
+    "char_start": 0,
+    "char_end": 6559,
+    "input_text_sha256": "b913d20bb1d40d7512829b0c2b7d6a9eb5fb383b1114f76af10d01f50d2e637f"
+  },
+  "amd_q2": {
+    "retrieved_at": "2026-10-26T08:25:59.286416+00:00",
+    "document_id": "amd_q2",
+    "title": "AMD Reports Second Quarter 2024 Financial Results :: Advanced Micro Devices, Inc. (AMD)",
+    "source_url": "https://ir.amd.com/news-events/press-releases/detail/1209/amd-reports-second-quarter-2024-financial-results",
+    "text_sha256": "ba4f557619670da989e0d37fba6ac05dbcf6e6b3674e8a3546d548ffc5e9b0e0",
+    "char_start": 0,
+    "char_end": 6550,
+    "input_text_sha256": "0e4fad044a7b739a6636d0b368b226be4ceb8852677d7cfed6170521191058a2"
+  },
+  "amd_q3": {
+    "retrieved_at": "2026-10-26T08:25:59.394911+00:00",
+    "document_id": "amd_q3",
+    "title": "AMD Reports Third Quarter 2024 Financial Results :: Advanced Micro Devices, Inc. (AMD)",
+    "source_url": "https://ir.amd.com/news-events/press-releases/detail/1224/amd-reports-third-quarter-2024-financial-results",
+    "text_sha256": "2b6a02cbed2b6189ac03a3973f7882f703779a9867de1a54cc39d70ada7a2885",
+    "char_start": 0,
+    "char_end": 6528,
+    "input_text_sha256": "91c93c901a8ad60642182f9d75c3a8bdf1554b94ccef6bde40707dc8e3b8ba02"
+  },
+  "amd_q4": {
+    "retrieved_at": "2026-10-26T08:26:00.070775+00:00",
+    "document_id": "amd_q4",
+    "title": "AMD Reports Fourth Quarter and Full Year 2024 Financial Results :: Advanced Micro Devices, Inc. (AMD)",
+    "source_url": "https://ir.amd.com/news-events/press-releases/detail/1236/amd-reports-fourth-quarter-and-full-year-2024-financial-results",
+    "text_sha256": "27f227de8a529c91898d862e7c2fe26752e30410a54de2a24cd020ed4350d404",
+    "char_start": 0,
+    "char_end": 6568,
+    "input_text_sha256": "14f221509821817340ff648eb28f175608b61ab013e970a1145bd1d18d7c8423"
+  },
+  "apple_q1": {
+    "retrieved_at": "2026-10-26T08:26:00.245645+00:00",
+    "document_id": "apple_q1",
+    "title": "Apple reports first quarter results - Apple",
+    "source_url": "https://www.apple.com/newsroom/2024/02/apple-reports-first-quarter-results/",
+    "text_sha256": "77b3400b424232c4dfc10c29eb62a7e2596d8cab68a393b469e25398fe6a125e",
+    "char_start": 0,
+    "char_end": 5226,
+    "input_text_sha256": "77b3400b424232c4dfc10c29eb62a7e2596d8cab68a393b469e25398fe6a125e"
+  },
+  "apple_q2": {
+    "retrieved_at": "2026-10-26T08:26:00.247077+00:00",
+    "document_id": "apple_q2",
+    "title": "Apple reports second quarter results - Apple",
+    "source_url": "https://www.apple.com/newsroom/2024/05/apple-reports-second-quarter-results/",
+    "text_sha256": "69241b0d848dcdd482e1a7100e2abd1dc7f8b7fc580d099d0018df91dc8596f4",
+    "char_start": 0,
+    "char_end": 5380,
+    "input_text_sha256": "69241b0d848dcdd482e1a7100e2abd1dc7f8b7fc580d099d0018df91dc8596f4"
+  },
+  "apple_q3": {
+    "retrieved_at": "2026-10-26T08:26:00.672676+00:00",
+    "document_id": "apple_q3",
+    "title": "Apple reports third quarter results - Apple",
+    "source_url": "https://www.apple.com/newsroom/2024/08/apple-reports-third-quarter-results/",
+    "text_sha256": "58da882b5ddf46bd413b5419e896b85865165f5e1e4301f10eb9e743a013c176",
+    "char_start": 0,
+    "char_end": 5184,
+    "input_text_sha256": "58da882b5ddf46bd413b5419e896b85865165f5e1e4301f10eb9e743a013c176"
+  },
+  "apple_q4": {
+    "retrieved_at": "2026-10-26T08:26:00.703338+00:00",
+    "document_id": "apple_q4",
+    "title": "Apple reports fourth quarter results - Apple",
+    "source_url": "https://www.apple.com/newsroom/2024/10/apple-reports-fourth-quarter-results/",
+    "text_sha256": "84c534b0d65e5b95b8c13cc9013bb1ec876b7ca82a071af27b1f8a8e7adb8f82",
+    "char_start": 0,
+    "char_end": 5491,
+    "input_text_sha256": "84c534b0d65e5b95b8c13cc9013bb1ec876b7ca82a071af27b1f8a8e7adb8f82"
+  },
+  "intel_q1": {
+    "retrieved_at": "2026-10-26T08:26:01.006284+00:00",
+    "document_id": "intel_q1",
+    "title": "Intel Reports First-Quarter 2024 Financial Results :: Intel Corporation (INTC)",
+    "source_url": "https://www.intc.com/news-events/press-releases/detail/1692/intel-reports-first-quarter-2024-financial-results",
+    "text_sha256": "c0db4fe09154f2fcc5eef3b608cce9921209d3d6225f89deb88e983a28e27a9c",
+    "char_start": 0,
+    "char_end": 6796,
+    "input_text_sha256": "f654f2c8188e0a710fee7b1c7b121eb248e6c6a21957cb9b3ff18b4e04c10cd4"
+  },
+  "intel_q2": {
+    "retrieved_at": "2026-10-26T08:26:01.156611+00:00",
+    "document_id": "intel_q2",
+    "title": "Intel Reports Second-Quarter 2024 Financial Results; Announces $10 Billion Cost Reduction Plan to Increase Efficiency and Market Competitiveness :: Intel Corporation (INTC)",
+    "source_url": "https://www.intc.com/news-events/press-releases/detail/1704/intel-reports-second-quarter-2024-financial-results",
+    "text_sha256": "57128f193f4582c91a835abeff9fa32f6f36073679d3bd327545404d48298518",
+    "char_start": 0,
+    "char_end": 6835,
+    "input_text_sha256": "8feae8dc0068660f5ff19d022465d00f5987d5daa7e120fa573b7da5931e19e4"
+  },
+  "intel_q3": {
+    "retrieved_at": "2026-10-26T08:26:01.354942+00:00",
+    "document_id": "intel_q3",
+    "title": "Intel Reports Third-Quarter 2024 Financial Results :: Intel Corporation (INTC)",
+    "source_url": "https://www.intc.com/news-events/press-releases/detail/1716/intel-reports-third-quarter-2024-financial-results",
+    "text_sha256": "3de8f1f71e2d5b0e2a60c01781efc6809705b7721a3f72a48f458db5a7886ddd",
+    "char_start": 0,
+    "char_end": 6779,
+    "input_text_sha256": "f3a45e224a0292f39f30a85db59770093959fd1700d63accc4a2cf17e3be780f"
+  },
+  "intel_q4": {
+    "retrieved_at": "2026-10-26T08:26:02.284093+00:00",
+    "document_id": "intel_q4",
+    "title": "Intel Reports Fourth-Quarter and Full-Year 2024 Financial Results :: Intel Corporation (INTC)",
+    "source_url": "https://www.intc.com/news-events/press-releases/detail/1726/intel-reports-fourth-quarter-and-full-year-2024-financial",
+    "text_sha256": "0012dd8b3f65d9fca539cb26379c68ac0b6bda0aa489b504f8974b44c519027d",
+    "char_start": 0,
+    "char_end": 7134,
+    "input_text_sha256": "9dc21b4e3ab55a8ac6658fa1e63c1956f8332f63689f0ded8913d0f7c72cb9f9"
+  },
+  "meta_q1": {
+    "retrieved_at": "2026-10-26T08:27:05.899210+00:00",
+    "document_id": "meta_q1",
+    "title": "meta_q1 financial results",
+    "source_url": "https://s21.q4cdn.com/399680738/files/doc_financials/2024/q1/Meta-03-31-2024-Exhibit-99-1_FINAL.pdf",
+    "text_sha256": "0e88d11733454ec20137f9b3adb84a4675afbb2bce21e944bae4baf96b2372d6",
+    "char_start": 0,
+    "char_end": 6576,
+    "input_text_sha256": "2fd4cdc7101bbe3f58815e92295ab37c0d82613835571d537e83975473cc7ba1"
+  },
+  "meta_q2": {
+    "retrieved_at": "2026-10-26T08:27:05.899301+00:00",
+    "document_id": "meta_q2",
+    "title": "meta_q2 financial results",
+    "source_url": "https://s21.q4cdn.com/399680738/files/doc_financials/2024/q2/Meta-06-30-2024-Exhibit-99-1_Final.pdf",
+    "text_sha256": "a14b7c5a40e3d82f0d1ed139f7360b4778f6205da9ff8d424a1348bc528efba2",
+    "char_start": 0,
+    "char_end": 6588,
+    "input_text_sha256": "521ad1936a1232b8d505ca0389362a39e6804c8758e28961276a95d4cb1a1188"
+  },
+  "meta_q3": {
+    "retrieved_at": "2026-10-26T08:28:56.918264+00:00",
+    "document_id": "meta_q3",
+    "title": "meta_q3 Earnings Release",
+    "source_url": "https://s21.q4cdn.com/399680738/files/doc_financials/2024/q3/Meta-09-30-2024-Exhibit-99-1_FINAL.pdf",
+    "text_sha256": "b774a989e59e127509bced1db2c6cc92755a02cbb4a149872ce1bc196f2d5faa",
+    "char_start": 0,
+    "char_end": 6618,
+    "input_text_sha256": "566dce5213315e7e4786c238a3deda6499709f6a4619790ce02b42655ee07027"
+  },
+  "meta_q4": {
+    "retrieved_at": "2026-10-26T08:27:06.570154+00:00",
+    "document_id": "meta_q4",
+    "title": "meta_q4 financial results",
+    "source_url": "https://s21.q4cdn.com/399680738/files/doc_financials/2024/q4/Meta-12-31-2024-Exhibit-99-1-FINAL.pdf",
+    "text_sha256": "b71f49c8d6ffdd43fe4f8942b52969fb98cd3834c5fe9f61ed4f6b5742d4566f",
+    "char_start": 0,
+    "char_end": 6711,
+    "input_text_sha256": "7c2947382680406f8bd8e343dd7989e5d3ca26914aed58b6de62d8810cac13e6"
+  },
+  "microsoft_q1": {
+    "retrieved_at": "2026-10-26T08:26:03.682746+00:00",
+    "document_id": "microsoft_q1",
+    "title": "FY24 Q1 - Press Releases - Investor Relations - Microsoft",
+    "source_url": "https://www.microsoft.com/en-us/investor/earnings/fy-2024-q1/press-release-webcast",
+    "text_sha256": "586b2289df2b3f1f13015885261ff7c4679a187e84c0426c0383762da9c046cb",
+    "char_start": 0,
+    "char_end": 6855,
+    "input_text_sha256": "43a4eb9ed2dd9009002ddd5ca689ecd6d4eb98370b8de4ad575eaec53c8f00bc"
+  },
+  "microsoft_q2": {
+    "retrieved_at": "2026-10-26T08:26:03.682809+00:00",
+    "document_id": "microsoft_q2",
+    "title": "FY24 Q2 - Press Releases - Investor Relations - Microsoft",
+    "source_url": "https://www.microsoft.com/en-us/investor/earnings/fy-2024-q2/press-release-webcast",
+    "text_sha256": "ce0494bfd35727b038c40ed3306a0c07176e0fd55808b0b8954c8acdb44d720d",
+    "char_start": 0,
+    "char_end": 6714,
+    "input_text_sha256": "7ce0c974c83defaec87caa62079d90d7c49937e1d1d769305b3483f420a5983c"
+  },
+  "microsoft_q3": {
+    "retrieved_at": "2026-10-26T08:26:03.963162+00:00",
+    "document_id": "microsoft_q3",
+    "title": "FY24 Q3 - Press Releases - Investor Relations - Microsoft",
+    "source_url": "https://www.microsoft.com/en-us/investor/earnings/fy-2024-q3/press-release-webcast",
+    "text_sha256": "b6551a4d7691d5a6a8c62ac06327ec87011c4e9713c74bf7de13226695b36ae5",
+    "char_start": 0,
+    "char_end": 6571,
+    "input_text_sha256": "e7a57a6eb488946e53c9203eebc5a56ed58bcf406bfd44a00f94256ebf776870"
+  },
+  "microsoft_q4": {
+    "retrieved_at": "2026-10-26T08:26:04.268303+00:00",
+    "document_id": "microsoft_q4",
+    "title": "FY24 Q4 - Press Releases - Investor Relations - Microsoft",
+    "source_url": "https://www.microsoft.com/en-us/investor/earnings/fy-2024-q4/press-release-webcast",
+    "text_sha256": "9506d543678384007a32ac87f5b587bdff347fc899fe70aaf8ecbe5d82d9c2a9",
+    "char_start": 0,
+    "char_end": 6732,
+    "input_text_sha256": "53bdef403cdbdc6af19e6a9fb1727d767b59507221ab2ae581c41e523bb62d92"
+  },
+  "nvidia_q1": {
+    "retrieved_at": "2026-10-26T08:26:04.374442+00:00",
+    "document_id": "nvidia_q1",
+    "title": "NVIDIA Announces Financial Results for First Quarter Fiscal 2025 | NVIDIA Newsroom",
+    "source_url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2025",
+    "text_sha256": "6c69467339d5880b39bcd569f795707bf02961d8e0c2017ce8bce1875288ef50",
+    "char_start": 0,
+    "char_end": 6507,
+    "input_text_sha256": "2ebc839ccd3edb71b8438b2ea0118728a52bb7156740f45f21654687e2baa660"
+  },
+  "nvidia_q2": {
+    "retrieved_at": "2026-10-26T08:26:04.805617+00:00",
+    "document_id": "nvidia_q2",
+    "title": "NVIDIA Announces Financial Results for Second Quarter Fiscal 2025 | NVIDIA Newsroom",
+    "source_url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2025",
+    "text_sha256": "d4d8e635f465a8a4db905a3d188fa7d08f73c7254923307b29915b4198f7e3f3",
+    "char_start": 0,
+    "char_end": 6658,
+    "input_text_sha256": "f27a79ff0de66d3d2168166f4cc7c86e60c1fd67ccb4deb1a3a884f209793e8d"
+  },
+  "nvidia_q3": {
+    "retrieved_at": "2026-10-26T08:26:04.924594+00:00",
+    "document_id": "nvidia_q3",
+    "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2025 | NVIDIA Newsroom",
+    "source_url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2025",
+    "text_sha256": "140bea4963c36b836754aee95a215380775a5aff0b6ccf29a6ce7a49e61f46a5",
+    "char_start": 0,
+    "char_end": 6608,
+    "input_text_sha256": "3c343680df2e786dccefb48e7318c422775a0ef400f46bb813dabf49c6a344d0"
+  },
+  "nvidia_q4": {
+    "retrieved_at": "2026-10-26T08:26:05.882803+00:00",
+    "document_id": "nvidia_q4",
+    "title": "NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2025 | NVIDIA Newsroom",
+    "source_url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2025",
+    "text_sha256": "fa3785da44ed3fc64cb1dcec7a4932cf700b301e909e86b9e0d29b4c2d65d1e8",
+    "char_start": 0,
+    "char_end": 6582,
+    "input_text_sha256": "e68b61283fbfb590934f4b19ee13df0a0e3ad4175836c28f3a93e34a10923750"
+  }
+}

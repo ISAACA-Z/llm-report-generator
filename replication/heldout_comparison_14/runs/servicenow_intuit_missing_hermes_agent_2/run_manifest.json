@@ -1,0 +1,17 @@
+{
+  "run_id": "servicenow_intuit_missing_hermes_agent_2",
+  "task_id": "servicenow_intuit_missing",
+  "arm": "hermes_agent",
+  "repetition": 2,
+  "started_utc": "2026-10-27T16:44:25.395334+00:00",
+  "status": "succeeded",
+  "model": "Qwen3.8-27B",
+  "exit_code": 0,
+  "delivered": true,
+  "elapsed_seconds": 187.863,
+  "model_calls": 16,
+  "usage": {
+    "total_tokens": 588476
+  },
+  "report_sha256": "2ab63cbbe28fcaedc2c143d8f9cd6a05c61ec89989e0455a30de035223816ddf"
+}

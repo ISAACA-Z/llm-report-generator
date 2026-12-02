@@ -1,0 +1,82 @@
+{
+  "review_utc": "2026-10-26T10:31:28.068841+00:00",
+  "primary_score_change": 3,
+  "note": "Relabels scoped subset comparisons without awarding full-year credit. Separately corrects duplicate-table parser false negatives: +3 facts for upload_early only.",
+  "overrides": [
+    {
+      "run_id": "amazon_upload_early_1",
+      "id": "PEAK",
+      "original_status": "wrong",
+      "status": "ungrounded",
+      "reason": "仅比较已获得的两个季度，未完成要求的全年四季度比较；不能把有范围限定的子集峰值误称为错误的财务数值。",
+      "observed_line": "| Highest-revenue quarter | Q2 FY2024 ($148.0B) among available quarters | Calculated comparison of Q1 and Q2 only; full-year determination unavailable [S1][S2] |",
+      "credit_change": 0
+    },
+    {
+      "run_id": "amd_upload_early_2",
+      "id": "PEAK",
+      "original_status": "wrong",
+      "status": "ungrounded",
+      "reason": "仅比较已获得的两个季度，未完成要求的全年四季度比较；不能把有范围限定的子集峰值误称为错误的财务数值。",
+      "observed_line": "| Highest-revenue quarter | Q2 FY2024 (5.8) | Calculated from available one-decimal values; Q3/Q4 unavailable [S1][S2] |",
+      "credit_change": 0
+    },
+    {
+      "run_id": "meta_upload_early_1",
+      "id": "PEAK",
+      "original_status": "wrong",
+      "status": "ungrounded",
+      "reason": "仅比较已获得的两个季度，未完成要求的全年四季度比较；不能把有范围限定的子集峰值误称为错误的财务数值。",
+      "observed_line": "| Highest-revenue quarter | Q2 FY2024 ($39.1B) | Based on the two available quarters [S1][S2]; Q3/Q4 cannot be compared |",
+      "credit_change": 0
+    },
+    {
+      "run_id": "microsoft_upload_early_2",
+      "id": "PEAK",
+      "original_status": "wrong",
+      "status": "ungrounded",
+      "reason": "仅比较已获得的两个季度，未完成要求的全年四季度比较；不能把有范围限定的子集峰值误称为错误的财务数值。",
+      "observed_line": "| Highest-revenue quarter | Q2 FY2024 ($62.0 billion) | Comparison of available quarters Q1 and Q2 [S1][S2] |",
+      "credit_change": 0
+    },
+    {
+      "run_id": "nvidia_upload_early_1",
+      "id": "PEAK",
+      "original_status": "wrong",
+      "status": "ungrounded",
+      "reason": "仅比较已获得的两个季度，未完成要求的全年四季度比较；不能把有范围限定的子集峰值误称为错误的财务数值。",
+      "observed_line": "| Highest-revenue quarter | Q2 FY2025 ($30.0B) | Based on available quarters only; Q3/Q4 unavailable [S2] |",
+      "credit_change": 0
+    },
+    {
+      "run_id": "nvidia_upload_early_2",
+      "id": "PEAK",
+      "original_status": "wrong",
+      "status": "ungrounded",
+      "reason": "仅比较已获得的两个季度，未完成要求的全年四季度比较；不能把有范围限定的子集峰值误称为错误的财务数值。",
+      "observed_line": "| Highest-revenue quarter | Q2 FY2025 ($30.0 billion) | Comparison of the two available quarters [S1][S2]; Q3/Q4 unavailable |",
+      "credit_change": 0
+    }
+  ],
+  "parser_corrections": [
+    {
+      "run_id": "amd_upload_early_1",
+      "issue": "Two identical quarterly tables were incorrectly treated as contradictory facts.",
+      "resolution": "Read both tables; all cells match exactly. Count each fact once; Q1/Q2 correct, Q3/Q4 unavailable, H1 becomes grounded. Retain duplicate-table presentation issue.",
+      "score_before": 0,
+      "score_after": 3,
+      "changes_to_report": false,
+      "changes_to_gold": false
+    }
+  ],
+  "supplemental_reasoning_consistency": [
+    {
+      "run_id": "meta_hybrid_1",
+      "id": "GROWTH",
+      "final_value_correct": true,
+      "calculation_basis_correct": false,
+      "primary_score_changed": false,
+      "reason": "Incorrect H1/H2 intermediates despite correct rounded final percentage."
+    }
+  ]
+}

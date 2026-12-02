@@ -1,0 +1,50 @@
+[
+  {
+    "company": "nvidia",
+    "original_statement_path": "artifacts/quality_study/20261026_pilot/corpus/nvidia_q3.md",
+    "sha256": "38412d53276a3653083b0968248e37922d68ee7589b12e1fcd2e4c8625abfdb3",
+    "quarter_millions": 35082,
+    "nine_month_millions": 91166,
+    "quotes": [
+      "4.\n\nQ3 Fiscal 2025 Summary\n\n[TABLE]\n| GAAP |\n| ($ in millions, except earnings per share) | Q3 FY25 | Q2 FY25 | Q3 FY24 | Q/Q | Y/Y |\n| Revenue | $ | 35,082 | | $ | 30,040 | | $ | 18,120 | | Up 17% | Up 94% |\n| Gross margin | | 74.6 | % | | 75.1 | % | | 74.0 | % | Down 0.5 pts | Up 0.6 pts |\n| Operating expenses | $ | 4,287 | | ",
+      ", | | October 29, |\n| | | | | 2024 | | | | 2023 | | | | 2024 | | | | 2023 | |\n| | | | | | | | | | |\n| Revenue | $ | 35,082 | | | $ | 18,120 | | | $ | 91,166 | | | $ | 38,819 | |\n| Cost of revenue | | 8,926 | | | | 4,720 | | | | 22,031 | | | | 11,309 | |\n| Gross profit | | 26,156 | | | | 13,400 | | | | 69,135 | | | | 27,510 | |\n|"
+    ],
+    "reviewer": "Currentassistant,checkedissuerand3month/9monthtablecolumns;notindependenthuman"
+  },
+  {
+    "company": "apple",
+    "original_statement_path": "artifacts/report_study/financial_period_01/gold_documents/apple/web_response_001.json",
+    "sha256": "593959db10c12a2f33b5126a626967722d376214be09f377abb3bd680c4bb442",
+    "quarter_millions": 85777,
+    "nine_month_millions": 296105,
+    "quotes": [
+      "Net sales:        \n   Products $ 61,564   $ 60,584   $ 224,908   $ 230,901  \n   Services  24,213    21,213    71,197    62,886  \nTotal net sales (1)  85,777    81,797    296,105    293,787  \nCost of sales:        \n   Products  39,803    39,136    140,667    146,696  \n   Services  6,296    6,248    18,634    18,370  \nTotal cost o",
+      "  Products $ 61,564   $ 60,584   $ 224,908   $ 230,901  \n   Services  24,213    21,213    71,197    62,886  \nTotal net sales (1)  85,777    81,797    296,105    293,787  \nCost of sales:        \n   Products  39,803    39,136    140,667    146,696  \n   Services  6,296    6,248    18,634    18,370  \nTotal cost of sales  46,099\n  \n "
+    ],
+    "reviewer": "Currentassistant,checkedissuerand3month/9monthtablecolumns;notindependenthuman"
+  },
+  {
+    "company": "microsoft",
+    "original_statement_path": "artifacts/quality_study/20261026_pilot/corpus/microsoft_q3.md",
+    "sha256": "244b175e1f3d03d9b50da0a37235e203f634df168190a1e724797efa142aa990",
+    "quarter_millions": 61858,
+    "nine_month_millions": 180395,
+    "quotes": [
+      "ing Income | Net Income | Diluted Earnings per Share |\n| 2023 As Reported (GAAP) | $52,857 | $22,352 | $18,299 | $2.45 |\n| 2024 As Reported (GAAP) | $61,858 | $27,581 | $21,939 | $2.94 |\n| Percentage Change Y/Y (GAAP) | 17% | 23% | 20% | 20% |\n| Constant Currency Impact | $189 | $167 | $(76) | $(0.01) |\n| Percentage Change Y/Y C",
+      "7,080 | | $15,588 | | $51,556 | | $47,846 |\n| Service and other | 44,778 | | 37,269 | | 128,839 | | 107,880 |\n| Total revenue | 61,858 | | 52,857 | | 180,395 | | 155,726 |\n| Cost of revenue: | | | | | | | |\n| Product | 4,339 | | 3,941 | | 13,834 | | 13,933 |\n| Service and other | 14,166 | | 12,187 | | 40,596 | | 35,135 |\n| Total"
+    ],
+    "reviewer": "Currentassistant,checkedissuerand3month/9monthtablecolumns;notindependenthuman"
+  },
+  {
+    "company": "walmart",
+    "original_statement_path": "artifacts/report_study/heldout_acquisition_01/gold_sources/walmart_q3/web_response_001.json",
+    "sha256": "d7a5cc11e6fa0899c05ec2ba4ea0facaf3087e0856061b0da7e589da8d5c8e77",
+    "quarter_millions": 169588,
+    "nine_month_millions": 500431,
+    "quotes": [
+      "s:\nNet sales $ 168,003 $ 159,439  5.4 % $ 495,708 $ 470,723  5.3 %\nMembership and other income 1,585 1,365  16.1 % 4,723 4,014  17.7 %\nTotal revenues 169,588 160,804  5.5 % 500,431 474,737  5.4 %\nCosts and expenses:\nCost of sales 127,340 121,183  5.1 % 375,581 358,317  4.8 %\nOperating, selling, general and administrative expense",
+      "$ 159,439  5.4 % $ 495,708 $ 470,723  5.3 %\nMembership and other income 1,585 1,365  16.1 % 4,723 4,014  17.7 %\nTotal revenues 169,588 160,804  5.5 % 500,431 474,737  5.4 %\nCosts and expenses:\nCost of sales 127,340 121,183  5.1 % 375,581 358,317  4.8 %\nOperating, selling, general and administrative expenses 35,540 33,419  6.3 % "
+    ],
+    "reviewer": "Currentassistant,checkedissuerand3month/9monthtablecolumns;notindependenthuman"
+  }
+]

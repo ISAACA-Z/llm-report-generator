@@ -1,0 +1,355 @@
+{
+  "utc": "2026-10-26T17:56:25.690729+00:00",
+  "reviewer": "Current assistant, not independent human",
+  "preselection": "Four run IDs frozen in protocol before generation",
+  "scope": "Qualitative audit with source excerpts, no LLM judge score and no benchmark accuracy claim",
+  "records": [
+    {
+      "run_id": "amazon_standard_brief_1",
+      "raw_report_sha256": "cb6f08dd034e4322da708039548de3f5e346bd6af5bf37555efbd36003a0b188",
+      "reviewed": "Read full report; checked additional annual/previous-year figures, fiscal dates, growth-rate basis, and selected company-attributed context against supplied source excerpts; recomputed displayed sums/differences.",
+      "finding": "No definite material factual error found in these inspected claims. This is a non-independent selected-report check, not an exhaustive all-claim correctness certificate.",
+      "supported_context": [
+        {
+          "document_id": "amazon_q1",
+          "token": "foreign exchange",
+          "excerpt": "ng the $0.2 billion unfavorable impact from year-over-year changes in foreign exchange rates throughout the\n         quarter, net sales increased 13% compared with first quarter 2023.\n\n               •   No"
+        },
+        {
+          "document_id": "amazon_q2",
+          "token": "foreign exchange",
+          "excerpt": "ng the $1.0 billion unfavorable impact from year-over-year changes in foreign exchange rates throughout the\n         quarter, net sales increased 11% compared with second quarter 2023.\n\n               •   N"
+        },
+        {
+          "document_id": "amazon_q3",
+          "token": "foreign exchange",
+          "excerpt": "ng the $0.2 billion unfavorable impact from year-over-year changes in foreign exchange rates throughout the\n         quarter, net sales increased 11% compared with third quarter 2023.\n\n               •   No"
+        },
+        {
+          "document_id": "amazon_q3",
+          "token": "holiday",
+          "excerpt": "\n        twelve months ended September 30, 2023.\n\n“As we get into the holiday season, we’re excited about what we have in store for customers,” said Andy Jassy, Amazon\nPresident & CEO. “We kicked o"
+        },
+        {
+          "document_id": "amazon_q4",
+          "token": "638.0",
+          "excerpt": "h quarter 2023.\n\nFull Year 2024\n\n     •   Net sales increased 11% to $638.0 billion in 2024, compared with $574.8 billion in 2023. Excluding the $2.3 billion\n        unfavorable impact from year-"
+        },
+        {
+          "document_id": "amazon_q4",
+          "token": "574.8",
+          "excerpt": "•   Net sales increased 11% to $638.0 billion in 2024, compared with $574.8 billion in 2023. Excluding the $2.3 billion\n        unfavorable impact from year-over-year changes in foreign exchange "
+        },
+        {
+          "document_id": "amazon_q4",
+          "token": "foreign exchange",
+          "excerpt": "ng the $0.9 billion unfavorable impact from year-over-year changes in foreign exchange rates throughout the\n         quarter, net sales increased 11% compared with fourth quarter 2023.\n\n               •   N"
+        },
+        {
+          "document_id": "amazon_q4",
+          "token": "holiday",
+          "excerpt": "for the trailing\n        twelve months ended December 31, 2023.\n\n“The holiday shopping season was the most successful yet for Amazon and we appreciate the support of our customers, selling\npartners"
+        }
+      ],
+      "presentation_observation": "Brief version retains both required fact tables and uses bullets; eight mandatory sections still impose nontrivial length."
+    },
+    {
+      "run_id": "amazon_standard_detailed_1",
+      "raw_report_sha256": "2667a9ddad62501443916b730dc31283de2b2d5d35bef78c8c31613a893885a6",
+      "reviewed": "Read full report; checked additional annual/previous-year figures, fiscal dates, growth-rate basis, and selected company-attributed context against supplied source excerpts; recomputed displayed sums/differences.",
+      "finding": "No definite material factual error found in these inspected claims. This is a non-independent selected-report check, not an exhaustive all-claim correctness certificate.",
+      "supported_context": [
+        {
+          "document_id": "amazon_q1",
+          "token": "foreign exchange",
+          "excerpt": "ng the $0.2 billion unfavorable impact from year-over-year changes in foreign exchange rates throughout the\n         quarter, net sales increased 13% compared with first quarter 2023.\n\n               •   No"
+        },
+        {
+          "document_id": "amazon_q2",
+          "token": "foreign exchange",
+          "excerpt": "ng the $1.0 billion unfavorable impact from year-over-year changes in foreign exchange rates throughout the\n         quarter, net sales increased 11% compared with second quarter 2023.\n\n               •   N"
+        },
+        {
+          "document_id": "amazon_q3",
+          "token": "foreign exchange",
+          "excerpt": "ng the $0.2 billion unfavorable impact from year-over-year changes in foreign exchange rates throughout the\n         quarter, net sales increased 11% compared with third quarter 2023.\n\n               •   No"
+        },
+        {
+          "document_id": "amazon_q3",
+          "token": "holiday",
+          "excerpt": "\n        twelve months ended September 30, 2023.\n\n“As we get into the holiday season, we’re excited about what we have in store for customers,” said Andy Jassy, Amazon\nPresident & CEO. “We kicked o"
+        },
+        {
+          "document_id": "amazon_q4",
+          "token": "638.0",
+          "excerpt": "h quarter 2023.\n\nFull Year 2024\n\n     •   Net sales increased 11% to $638.0 billion in 2024, compared with $574.8 billion in 2023. Excluding the $2.3 billion\n        unfavorable impact from year-"
+        },
+        {
+          "document_id": "amazon_q4",
+          "token": "574.8",
+          "excerpt": "•   Net sales increased 11% to $638.0 billion in 2024, compared with $574.8 billion in 2023. Excluding the $2.3 billion\n        unfavorable impact from year-over-year changes in foreign exchange "
+        },
+        {
+          "document_id": "amazon_q4",
+          "token": "foreign exchange",
+          "excerpt": "ng the $0.9 billion unfavorable impact from year-over-year changes in foreign exchange rates throughout the\n         quarter, net sales increased 11% compared with fourth quarter 2023.\n\n               •   N"
+        },
+        {
+          "document_id": "amazon_q4",
+          "token": "holiday",
+          "excerpt": "for the trailing\n        twelve months ended December 31, 2023.\n\n“The holiday shopping season was the most successful yet for Amazon and we appreciate the support of our customers, selling\npartners"
+        }
+      ],
+      "presentation_observation": "Detailed version adds explicit numerical derivation, scope and rounding explanations, but repeats facts and caveats in multiple sections; extra length is not a quality score."
+    },
+    {
+      "run_id": "nvidia_comparison_brief_1",
+      "raw_report_sha256": "57f6032de5a85c815908043d2bda8e6263c597938df78b8bf591212e0936b424",
+      "reviewed": "Read full report; checked additional annual/previous-year figures, fiscal dates, growth-rate basis, and selected company-attributed context against supplied source excerpts; recomputed displayed sums/differences.",
+      "finding": "No definite material factual error found in these inspected claims. This is a non-independent selected-report check, not an exhaustive all-claim correctness certificate.",
+      "supported_context": [
+        {
+          "document_id": "nvidia_q1",
+          "token": "record",
+          "excerpt": "ounces Financial Results for First Quarter Fiscal 2025\n\nMay 22, 2024\n\nRecord quarterly revenue of $26.0 billion, up 18% from Q4 and up 262% from a year ago\n\nRecord quarterly Data Center revenue of"
+        },
+        {
+          "document_id": "nvidia_q1",
+          "token": "18%",
+          "excerpt": "cal 2025\n\nMay 22, 2024\n\nRecord quarterly revenue of $26.0 billion, up 18% from Q4 and up 262% from a year ago\n\nRecord quarterly Data Center revenue of $22.6 billion, up 23% from Q4 and up 427% "
+        },
+        {
+          "document_id": "nvidia_q1",
+          "token": "17%",
+          "excerpt": "filiated investments.\n\nGAAP and non-GAAP tax rates are expected to be 17%, plus or minus 1%, excluding any discrete items.\n\nHighlights\n\nNVIDIA achieved progress since its previous earnings anno"
+        },
+        {
+          "document_id": "nvidia_q1",
+          "token": "Hopper",
+          "excerpt": "d accelerating demand for generative AI training and inference on the Hopper platform. Beyond cloud service providers, generative AI has expanded to consumer internet companies, and enterprise, so"
+        },
+        {
+          "document_id": "nvidia_q1",
+          "token": "Blackwell",
+          "excerpt": "ar vertical markets.\n\n“We are poised for our next wave of growth. The Blackwell platform is in full production and forms the foundation for trillion-parameter-scale generative AI. Spectrum-X opens a "
+        },
+        {
+          "document_id": "nvidia_q2",
+          "token": "record",
+          "excerpt": "es Financial Results for Second Quarter Fiscal 2025\n\nAugust 28, 2024\n\nRecord quarterly revenue of $30.0 billion, up 15% from Q1 and up 122% from a year ago\n\nRecord quarterly Data Center revenue of"
+        },
+        {
+          "document_id": "nvidia_q2",
+          "token": "15%",
+          "excerpt": " 2025\n\nAugust 28, 2024\n\nRecord quarterly revenue of $30.0 billion, up 15% from Q1 and up 122% from a year ago\n\nRecord quarterly Data Center revenue of $26.3 billion, up 16% from Q1 and up 154% "
+        },
+        {
+          "document_id": "nvidia_q2",
+          "token": "17%",
+          "excerpt": "ld equity securities.\n\nGAAP and non-GAAP tax rates are expected to be 17%, plus or minus 1%, excluding any discrete items.\n\nHighlights\n\nNVIDIA achieved progress since its previous earnings anno"
+        },
+        {
+          "document_id": "nvidia_q2",
+          "token": "12%",
+          "excerpt": " ago.\n\nFor the quarter, GAAP earnings per diluted share was $0.67, up 12% from the previous quarter and up 168% from a year ago. Non-GAAP earnings per diluted share was $0.68, up 11% from the p"
+        },
+        {
+          "document_id": "nvidia_q2",
+          "token": "Hopper",
+          "excerpt": "0.68, up 11% from the previous quarter and up 152% from a year ago.\n\n“Hopper demand remains strong, and the anticipation for Blackwell is incredible,” said Jensen Huang, founder and CEO of NVIDIA."
+        },
+        {
+          "document_id": "nvidia_q2",
+          "token": "Blackwell",
+          "excerpt": " a year ago.\n\n“Hopper demand remains strong, and the anticipation for Blackwell is incredible,” said Jensen Huang, founder and CEO of NVIDIA. “NVIDIA achieved record revenues as global data centers a"
+        },
+        {
+          "document_id": "nvidia_q3",
+          "token": "record",
+          "excerpt": "s Financial Results for Third Quarter Fiscal 2025\n\nNovember 20, 2024\n\nRecord quarterly revenue of $35.1 billion, up 17% from Q2 and up 94% from a year ago\n\nRecord quarterly Data Center revenue of "
+        },
+        {
+          "document_id": "nvidia_q3",
+          "token": "18%",
+          "excerpt": "101% |\n| Net income | $ | 20,010 | | $ | 16,952 | | $ | 10,020 | | Up 18% | Up 100% |\n| Diluted earnings per share* | $ | 0.81 | | $ | 0.68 | | $ | 0.40 | | Up 19% | Up 103% |\n[/TABLE]\n\n*All pe"
+        },
+        {
+          "document_id": "nvidia_q3",
+          "token": "15%",
+          "excerpt": "ing revenue was $3.3 billion, up 14% from the previous quarter and up 15% from a year ago.\n\nCelebrated the 25 th anniversary of GeForce® 256 , the world’s first GPU, which marked a breakthrough"
+        },
+        {
+          "document_id": "nvidia_q3",
+          "token": "17%",
+          "excerpt": "025\n\nNovember 20, 2024\n\nRecord quarterly revenue of $35.1 billion, up 17% from Q2 and up 94% from a year ago\n\nRecord quarterly Data Center revenue of $30.8 billion, up 17% from Q2 and up 112% f"
+        },
+        {
+          "document_id": "nvidia_q3",
+          "token": "12%",
+          "excerpt": "uarterly Data Center revenue of $30.8 billion, up 17% from Q2 and up 112% from a year ago\n\nSANTA CLARA, Calif., Nov. 20, 2024 (GLOBE NEWSWIRE) -- NVIDIA (NASDAQ: NVDA) today reported revenue fo"
+        },
+        {
+          "document_id": "nvidia_q3",
+          "token": "Hopper",
+          "excerpt": "computing,” said Jensen Huang, founder and CEO of NVIDIA. “Demand for Hopper and anticipation for Blackwell — in full production — are incredible as foundation model makers scale pretraining, post"
+        },
+        {
+          "document_id": "nvidia_q3",
+          "token": "Blackwell",
+          "excerpt": "g, founder and CEO of NVIDIA. “Demand for Hopper and anticipation for Blackwell — in full production — are incredible as foundation model makers scale pretraining, post-training and inference.\n\n“AI i"
+        },
+        {
+          "document_id": "nvidia_q4",
+          "token": "record",
+          "excerpt": "VIDIA Announces Financial Results for Fourth Quarter and Fiscal 2025\n\nRecord quarterly revenue of $39.3 billion, up 12% from Q3 and up 78% from a year ago\n\nRecord quarterly Data Center revenue of "
+        },
+        {
+          "document_id": "nvidia_q4",
+          "token": "12%",
+          "excerpt": "uarter and Fiscal 2025\n\nRecord quarterly revenue of $39.3 billion, up 12% from Q3 and up 78% from a year ago\n\nRecord quarterly Data Center revenue of $35.6 billion, up 16% from Q3 and up 93% fr"
+        },
+        {
+          "document_id": "nvidia_q4",
+          "token": "130.5",
+          "excerpt": " 16% from Q3 and up 93% from a year ago\n\nRecord full-year revenue of $130.5 billion, up 114%\n\nFebruary 26, 2025\n\nNVIDIA (NASDAQ: NVDA) today reported revenue for the fourth quarter ended January "
+        },
+        {
+          "document_id": "nvidia_q4",
+          "token": "130,497",
+          "excerpt": "llions, except earnings per share) | FY25 | FY24 | Y/Y |\n| Revenue | $130,497 | $60,922 | Up 114% |\n| Gross margin | 75.0% | 72.7% | Up 2.3 pts |\n| Operating expenses | $16,405 | $11,329 | Up 45% |"
+        },
+        {
+          "document_id": "nvidia_q4",
+          "token": "Blackwell",
+          "excerpt": "gs per diluted share was $2.99, up 130% from a year ago.\n\n“Demand for Blackwell is amazing as reasoning AI adds another scaling law — increasing compute for training makes models smarter and increasi"
+        }
+      ],
+      "presentation_observation": "Brief version retains both required fact tables and uses bullets; eight mandatory sections still impose nontrivial length."
+    },
+    {
+      "run_id": "nvidia_comparison_detailed_1",
+      "raw_report_sha256": "41066a981b770eadc3a227050173425498c69464ea7fdf2949bc23732e8e1c8b",
+      "reviewed": "Read full report; checked additional annual/previous-year figures, fiscal dates, growth-rate basis, and selected company-attributed context against supplied source excerpts; recomputed displayed sums/differences.",
+      "finding": "No definite material factual error found in these inspected claims. This is a non-independent selected-report check, not an exhaustive all-claim correctness certificate.",
+      "supported_context": [
+        {
+          "document_id": "nvidia_q1",
+          "token": "record",
+          "excerpt": "ounces Financial Results for First Quarter Fiscal 2025\n\nMay 22, 2024\n\nRecord quarterly revenue of $26.0 billion, up 18% from Q4 and up 262% from a year ago\n\nRecord quarterly Data Center revenue of"
+        },
+        {
+          "document_id": "nvidia_q1",
+          "token": "18%",
+          "excerpt": "cal 2025\n\nMay 22, 2024\n\nRecord quarterly revenue of $26.0 billion, up 18% from Q4 and up 262% from a year ago\n\nRecord quarterly Data Center revenue of $22.6 billion, up 23% from Q4 and up 427% "
+        },
+        {
+          "document_id": "nvidia_q1",
+          "token": "17%",
+          "excerpt": "filiated investments.\n\nGAAP and non-GAAP tax rates are expected to be 17%, plus or minus 1%, excluding any discrete items.\n\nHighlights\n\nNVIDIA achieved progress since its previous earnings anno"
+        },
+        {
+          "document_id": "nvidia_q1",
+          "token": "Hopper",
+          "excerpt": "d accelerating demand for generative AI training and inference on the Hopper platform. Beyond cloud service providers, generative AI has expanded to consumer internet companies, and enterprise, so"
+        },
+        {
+          "document_id": "nvidia_q1",
+          "token": "Blackwell",
+          "excerpt": "ar vertical markets.\n\n“We are poised for our next wave of growth. The Blackwell platform is in full production and forms the foundation for trillion-parameter-scale generative AI. Spectrum-X opens a "
+        },
+        {
+          "document_id": "nvidia_q2",
+          "token": "record",
+          "excerpt": "es Financial Results for Second Quarter Fiscal 2025\n\nAugust 28, 2024\n\nRecord quarterly revenue of $30.0 billion, up 15% from Q1 and up 122% from a year ago\n\nRecord quarterly Data Center revenue of"
+        },
+        {
+          "document_id": "nvidia_q2",
+          "token": "15%",
+          "excerpt": " 2025\n\nAugust 28, 2024\n\nRecord quarterly revenue of $30.0 billion, up 15% from Q1 and up 122% from a year ago\n\nRecord quarterly Data Center revenue of $26.3 billion, up 16% from Q1 and up 154% "
+        },
+        {
+          "document_id": "nvidia_q2",
+          "token": "17%",
+          "excerpt": "ld equity securities.\n\nGAAP and non-GAAP tax rates are expected to be 17%, plus or minus 1%, excluding any discrete items.\n\nHighlights\n\nNVIDIA achieved progress since its previous earnings anno"
+        },
+        {
+          "document_id": "nvidia_q2",
+          "token": "12%",
+          "excerpt": " ago.\n\nFor the quarter, GAAP earnings per diluted share was $0.67, up 12% from the previous quarter and up 168% from a year ago. Non-GAAP earnings per diluted share was $0.68, up 11% from the p"
+        },
+        {
+          "document_id": "nvidia_q2",
+          "token": "Hopper",
+          "excerpt": "0.68, up 11% from the previous quarter and up 152% from a year ago.\n\n“Hopper demand remains strong, and the anticipation for Blackwell is incredible,” said Jensen Huang, founder and CEO of NVIDIA."
+        },
+        {
+          "document_id": "nvidia_q2",
+          "token": "Blackwell",
+          "excerpt": " a year ago.\n\n“Hopper demand remains strong, and the anticipation for Blackwell is incredible,” said Jensen Huang, founder and CEO of NVIDIA. “NVIDIA achieved record revenues as global data centers a"
+        },
+        {
+          "document_id": "nvidia_q3",
+          "token": "record",
+          "excerpt": "s Financial Results for Third Quarter Fiscal 2025\n\nNovember 20, 2024\n\nRecord quarterly revenue of $35.1 billion, up 17% from Q2 and up 94% from a year ago\n\nRecord quarterly Data Center revenue of "
+        },
+        {
+          "document_id": "nvidia_q3",
+          "token": "18%",
+          "excerpt": "101% |\n| Net income | $ | 20,010 | | $ | 16,952 | | $ | 10,020 | | Up 18% | Up 100% |\n| Diluted earnings per share* | $ | 0.81 | | $ | 0.68 | | $ | 0.40 | | Up 19% | Up 103% |\n[/TABLE]\n\n*All pe"
+        },
+        {
+          "document_id": "nvidia_q3",
+          "token": "15%",
+          "excerpt": "ing revenue was $3.3 billion, up 14% from the previous quarter and up 15% from a year ago.\n\nCelebrated the 25 th anniversary of GeForce® 256 , the world’s first GPU, which marked a breakthrough"
+        },
+        {
+          "document_id": "nvidia_q3",
+          "token": "17%",
+          "excerpt": "025\n\nNovember 20, 2024\n\nRecord quarterly revenue of $35.1 billion, up 17% from Q2 and up 94% from a year ago\n\nRecord quarterly Data Center revenue of $30.8 billion, up 17% from Q2 and up 112% f"
+        },
+        {
+          "document_id": "nvidia_q3",
+          "token": "12%",
+          "excerpt": "uarterly Data Center revenue of $30.8 billion, up 17% from Q2 and up 112% from a year ago\n\nSANTA CLARA, Calif., Nov. 20, 2024 (GLOBE NEWSWIRE) -- NVIDIA (NASDAQ: NVDA) today reported revenue fo"
+        },
+        {
+          "document_id": "nvidia_q3",
+          "token": "Hopper",
+          "excerpt": "computing,” said Jensen Huang, founder and CEO of NVIDIA. “Demand for Hopper and anticipation for Blackwell — in full production — are incredible as foundation model makers scale pretraining, post"
+        },
+        {
+          "document_id": "nvidia_q3",
+          "token": "Blackwell",
+          "excerpt": "g, founder and CEO of NVIDIA. “Demand for Hopper and anticipation for Blackwell — in full production — are incredible as foundation model makers scale pretraining, post-training and inference.\n\n“AI i"
+        },
+        {
+          "document_id": "nvidia_q4",
+          "token": "record",
+          "excerpt": "VIDIA Announces Financial Results for Fourth Quarter and Fiscal 2025\n\nRecord quarterly revenue of $39.3 billion, up 12% from Q3 and up 78% from a year ago\n\nRecord quarterly Data Center revenue of "
+        },
+        {
+          "document_id": "nvidia_q4",
+          "token": "12%",
+          "excerpt": "uarter and Fiscal 2025\n\nRecord quarterly revenue of $39.3 billion, up 12% from Q3 and up 78% from a year ago\n\nRecord quarterly Data Center revenue of $35.6 billion, up 16% from Q3 and up 93% fr"
+        },
+        {
+          "document_id": "nvidia_q4",
+          "token": "130.5",
+          "excerpt": " 16% from Q3 and up 93% from a year ago\n\nRecord full-year revenue of $130.5 billion, up 114%\n\nFebruary 26, 2025\n\nNVIDIA (NASDAQ: NVDA) today reported revenue for the fourth quarter ended January "
+        },
+        {
+          "document_id": "nvidia_q4",
+          "token": "130,497",
+          "excerpt": "llions, except earnings per share) | FY25 | FY24 | Y/Y |\n| Revenue | $130,497 | $60,922 | Up 114% |\n| Gross margin | 75.0% | 72.7% | Up 2.3 pts |\n| Operating expenses | $16,405 | $11,329 | Up 45% |"
+        },
+        {
+          "document_id": "nvidia_q4",
+          "token": "Blackwell",
+          "excerpt": "gs per diluted share was $2.99, up 130% from a year ago.\n\n“Demand for Blackwell is amazing as reasoning AI adds another scaling law — increasing compute for training makes models smarter and increasi"
+        }
+      ],
+      "presentation_observation": "Detailed version adds explicit numerical derivation, scope and rounding explanations, but repeats facts and caveats in multiple sections; extra length is not a quality score."
+    }
+  ],
+  "not_assessed": "Full prose quality/ranking, all additional statements across all16reports, unseen issuer/task generalization."
+}

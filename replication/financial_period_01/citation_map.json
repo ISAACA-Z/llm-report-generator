@@ -1,0 +1,338 @@
+{
+  "nvidia_legacy12_1": [
+    {
+      "source_kind": "web",
+      "document_id": "financial:ea54f36d0e0d7ff7752a7bbb2a58f64f1ecb32b3308b23d9fbf0d5c999daefb6",
+      "title": "SEC NVIDIA CORP — Revenues",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+      "text_sha256": "14cce0b3259a663be86edcc7d66bbe17aee1d00ba5634edfd6740bc779a2ea02",
+      "snapshot_sha256": "14cce0b3259a663be86edcc7d66bbe17aee1d00ba5634edfd6740bc779a2ea02",
+      "char_start": 0,
+      "char_end": 2537,
+      "citation": "[S1]",
+      "excerpt_sha256": "14cce0b3259a663be86edcc7d66bbe17aee1d00ba5634edfd6740bc779a2ea02"
+    }
+  ],
+  "nvidia_legacy12_2": [
+    {
+      "source_kind": "web",
+      "document_id": "financial:ea54f36d0e0d7ff7752a7bbb2a58f64f1ecb32b3308b23d9fbf0d5c999daefb6",
+      "title": "SEC NVIDIA CORP — Revenues",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+      "text_sha256": "14cce0b3259a663be86edcc7d66bbe17aee1d00ba5634edfd6740bc779a2ea02",
+      "snapshot_sha256": "14cce0b3259a663be86edcc7d66bbe17aee1d00ba5634edfd6740bc779a2ea02",
+      "char_start": 0,
+      "char_end": 2537,
+      "citation": "[S1]",
+      "excerpt_sha256": "14cce0b3259a663be86edcc7d66bbe17aee1d00ba5634edfd6740bc779a2ea02"
+    }
+  ],
+  "nvidia_wide100_1": [
+    {
+      "source_kind": "web",
+      "document_id": "financial:28baa3c28f7524a7e51e30590fe38c74156c8fcb9a41b8b8e48aa598def84e1a",
+      "title": "SEC NVIDIA CORP — Revenues",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+      "text_sha256": "ebaec4f4e3aff9978bf5330f438d691f46d5d77b0319a4c8e8dda57b967e38b6",
+      "snapshot_sha256": "ebaec4f4e3aff9978bf5330f438d691f46d5d77b0319a4c8e8dda57b967e38b6",
+      "char_start": 0,
+      "char_end": 5977,
+      "citation": "[S1]",
+      "excerpt_sha256": "ebaec4f4e3aff9978bf5330f438d691f46d5d77b0319a4c8e8dda57b967e38b6"
+    }
+  ],
+  "nvidia_wide100_2": [
+    {
+      "source_kind": "web",
+      "document_id": "financial:28baa3c28f7524a7e51e30590fe38c74156c8fcb9a41b8b8e48aa598def84e1a",
+      "title": "SEC NVIDIA CORP — Revenues",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+      "text_sha256": "ebaec4f4e3aff9978bf5330f438d691f46d5d77b0319a4c8e8dda57b967e38b6",
+      "snapshot_sha256": "ebaec4f4e3aff9978bf5330f438d691f46d5d77b0319a4c8e8dda57b967e38b6",
+      "char_start": 0,
+      "char_end": 5977,
+      "citation": "[S1]",
+      "excerpt_sha256": "ebaec4f4e3aff9978bf5330f438d691f46d5d77b0319a4c8e8dda57b967e38b6"
+    }
+  ],
+  "nvidia_filtered100_1": [
+    {
+      "source_kind": "web",
+      "document_id": "financial:28baa3c28f7524a7e51e30590fe38c74156c8fcb9a41b8b8e48aa598def84e1a",
+      "title": "SEC NVIDIA CORP — Revenues",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+      "text_sha256": "8b6230b299dfc708368e9e8126d7361801645632cb9d1b364e76cb87ef3279d8",
+      "snapshot_sha256": "8b6230b299dfc708368e9e8126d7361801645632cb9d1b364e76cb87ef3279d8",
+      "char_start": 0,
+      "char_end": 1249,
+      "citation": "[S1]",
+      "excerpt_sha256": "8b6230b299dfc708368e9e8126d7361801645632cb9d1b364e76cb87ef3279d8"
+    }
+  ],
+  "nvidia_filtered100_2": [
+    {
+      "source_kind": "web",
+      "document_id": "financial:28baa3c28f7524a7e51e30590fe38c74156c8fcb9a41b8b8e48aa598def84e1a",
+      "title": "SEC NVIDIA CORP — Revenues",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+      "text_sha256": "8b6230b299dfc708368e9e8126d7361801645632cb9d1b364e76cb87ef3279d8",
+      "snapshot_sha256": "8b6230b299dfc708368e9e8126d7361801645632cb9d1b364e76cb87ef3279d8",
+      "char_start": 0,
+      "char_end": 1249,
+      "citation": "[S1]",
+      "excerpt_sha256": "8b6230b299dfc708368e9e8126d7361801645632cb9d1b364e76cb87ef3279d8"
+    }
+  ],
+  "apple_legacy12_1": [
+    {
+      "source_kind": "web",
+      "document_id": "financial:c5939a18cfe1154ce1eee19de48a18449ffc655a5925b7a8558236ee59347c8b",
+      "title": "SEC Apple Inc. — RevenueFromContractWithCustomerExcludingAssessedTax",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+      "text_sha256": "1113e96dee43079882b5a0bcf58d64f2684a147d8f842afa7ec04d41c419bc04",
+      "snapshot_sha256": "1113e96dee43079882b5a0bcf58d64f2684a147d8f842afa7ec04d41c419bc04",
+      "char_start": 0,
+      "char_end": 2737,
+      "citation": "[S1]",
+      "excerpt_sha256": "1113e96dee43079882b5a0bcf58d64f2684a147d8f842afa7ec04d41c419bc04"
+    }
+  ],
+  "apple_legacy12_2": [
+    {
+      "source_kind": "web",
+      "document_id": "financial:c5939a18cfe1154ce1eee19de48a18449ffc655a5925b7a8558236ee59347c8b",
+      "title": "SEC Apple Inc. — RevenueFromContractWithCustomerExcludingAssessedTax",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+      "text_sha256": "1113e96dee43079882b5a0bcf58d64f2684a147d8f842afa7ec04d41c419bc04",
+      "snapshot_sha256": "1113e96dee43079882b5a0bcf58d64f2684a147d8f842afa7ec04d41c419bc04",
+      "char_start": 0,
+      "char_end": 2737,
+      "citation": "[S1]",
+      "excerpt_sha256": "1113e96dee43079882b5a0bcf58d64f2684a147d8f842afa7ec04d41c419bc04"
+    }
+  ],
+  "apple_wide100_1": [
+    {
+      "source_kind": "web",
+      "document_id": "financial:a1641d9e92438bf2be18e1b477b034c2fcf73d5cb39fc945341f0e274dc33b84",
+      "title": "SEC Apple Inc. — RevenueFromContractWithCustomerExcludingAssessedTax",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+      "text_sha256": "cf1a174313634ba7159c542075909b96b2686ed3009da5272d7af82c2e199123",
+      "snapshot_sha256": "cf1a174313634ba7159c542075909b96b2686ed3009da5272d7af82c2e199123",
+      "char_start": 0,
+      "char_end": 5882,
+      "citation": "[S1]",
+      "excerpt_sha256": "cf1a174313634ba7159c542075909b96b2686ed3009da5272d7af82c2e199123"
+    }
+  ],
+  "apple_wide100_2": [
+    {
+      "source_kind": "web",
+      "document_id": "financial:a1641d9e92438bf2be18e1b477b034c2fcf73d5cb39fc945341f0e274dc33b84",
+      "title": "SEC Apple Inc. — RevenueFromContractWithCustomerExcludingAssessedTax",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+      "text_sha256": "cf1a174313634ba7159c542075909b96b2686ed3009da5272d7af82c2e199123",
+      "snapshot_sha256": "cf1a174313634ba7159c542075909b96b2686ed3009da5272d7af82c2e199123",
+      "char_start": 0,
+      "char_end": 5882,
+      "citation": "[S1]",
+      "excerpt_sha256": "cf1a174313634ba7159c542075909b96b2686ed3009da5272d7af82c2e199123"
+    }
+  ],
+  "apple_filtered100_1": [
+    {
+      "source_kind": "web",
+      "document_id": "financial:a1641d9e92438bf2be18e1b477b034c2fcf73d5cb39fc945341f0e274dc33b84",
+      "title": "SEC Apple Inc. — RevenueFromContractWithCustomerExcludingAssessedTax",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+      "text_sha256": "b3e44432c39ade3e7c834b0853aadd8d3357a43a81788db7983deb7549e5954d",
+      "snapshot_sha256": "b3e44432c39ade3e7c834b0853aadd8d3357a43a81788db7983deb7549e5954d",
+      "char_start": 0,
+      "char_end": 1442,
+      "citation": "[S1]",
+      "excerpt_sha256": "b3e44432c39ade3e7c834b0853aadd8d3357a43a81788db7983deb7549e5954d"
+    }
+  ],
+  "apple_filtered100_2": [
+    {
+      "source_kind": "web",
+      "document_id": "financial:a1641d9e92438bf2be18e1b477b034c2fcf73d5cb39fc945341f0e274dc33b84",
+      "title": "SEC Apple Inc. — RevenueFromContractWithCustomerExcludingAssessedTax",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+      "text_sha256": "b3e44432c39ade3e7c834b0853aadd8d3357a43a81788db7983deb7549e5954d",
+      "snapshot_sha256": "b3e44432c39ade3e7c834b0853aadd8d3357a43a81788db7983deb7549e5954d",
+      "char_start": 0,
+      "char_end": 1442,
+      "citation": "[S1]",
+      "excerpt_sha256": "b3e44432c39ade3e7c834b0853aadd8d3357a43a81788db7983deb7549e5954d"
+    }
+  ],
+  "microsoft_legacy12_1": [
+    {
+      "source_kind": "web",
+      "document_id": "financial:7b175a68c39ecc209720a96ab5cae0e3a334aeca6895fbdf9b2a3059a58b1d6c",
+      "title": "SEC Microsoft Corporation — RevenueFromContractWithCustomerExcludingAssessedTax",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+      "text_sha256": "1b4a640d063638515f74e6ff67936d3451d936681700a77cbfa53f208c6e05c9",
+      "snapshot_sha256": "1b4a640d063638515f74e6ff67936d3451d936681700a77cbfa53f208c6e05c9",
+      "char_start": 0,
+      "char_end": 2744,
+      "citation": "[S1]",
+      "excerpt_sha256": "1b4a640d063638515f74e6ff67936d3451d936681700a77cbfa53f208c6e05c9"
+    }
+  ],
+  "microsoft_legacy12_2": [
+    {
+      "source_kind": "web",
+      "document_id": "financial:7b175a68c39ecc209720a96ab5cae0e3a334aeca6895fbdf9b2a3059a58b1d6c",
+      "title": "SEC Microsoft Corporation — RevenueFromContractWithCustomerExcludingAssessedTax",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+      "text_sha256": "1b4a640d063638515f74e6ff67936d3451d936681700a77cbfa53f208c6e05c9",
+      "snapshot_sha256": "1b4a640d063638515f74e6ff67936d3451d936681700a77cbfa53f208c6e05c9",
+      "char_start": 0,
+      "char_end": 2744,
+      "citation": "[S1]",
+      "excerpt_sha256": "1b4a640d063638515f74e6ff67936d3451d936681700a77cbfa53f208c6e05c9"
+    }
+  ],
+  "microsoft_wide100_1": [
+    {
+      "source_kind": "web",
+      "document_id": "financial:c12a82b97ccf0990f2f3cf5f0fe8e3b7e7397c3a129b8821205788baf0ed582d",
+      "title": "SEC Microsoft Corporation — RevenueFromContractWithCustomerExcludingAssessedTax",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+      "text_sha256": "67d844317b90498550c51bb304f67e534f29f271a29570fb7bf3d37314d66deb",
+      "snapshot_sha256": "67d844317b90498550c51bb304f67e534f29f271a29570fb7bf3d37314d66deb",
+      "char_start": 0,
+      "char_end": 5849,
+      "citation": "[S1]",
+      "excerpt_sha256": "67d844317b90498550c51bb304f67e534f29f271a29570fb7bf3d37314d66deb"
+    }
+  ],
+  "microsoft_wide100_2": [
+    {
+      "source_kind": "web",
+      "document_id": "financial:c12a82b97ccf0990f2f3cf5f0fe8e3b7e7397c3a129b8821205788baf0ed582d",
+      "title": "SEC Microsoft Corporation — RevenueFromContractWithCustomerExcludingAssessedTax",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+      "text_sha256": "67d844317b90498550c51bb304f67e534f29f271a29570fb7bf3d37314d66deb",
+      "snapshot_sha256": "67d844317b90498550c51bb304f67e534f29f271a29570fb7bf3d37314d66deb",
+      "char_start": 0,
+      "char_end": 5849,
+      "citation": "[S1]",
+      "excerpt_sha256": "67d844317b90498550c51bb304f67e534f29f271a29570fb7bf3d37314d66deb"
+    }
+  ],
+  "microsoft_filtered100_1": [
+    {
+      "source_kind": "web",
+      "document_id": "financial:c12a82b97ccf0990f2f3cf5f0fe8e3b7e7397c3a129b8821205788baf0ed582d",
+      "title": "SEC Microsoft Corporation — RevenueFromContractWithCustomerExcludingAssessedTax",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+      "text_sha256": "9c7241e557f5dfc153ac75d4e04d400146802af4013808ef99d45e2b90112271",
+      "snapshot_sha256": "9c7241e557f5dfc153ac75d4e04d400146802af4013808ef99d45e2b90112271",
+      "char_start": 0,
+      "char_end": 1455,
+      "citation": "[S1]",
+      "excerpt_sha256": "9c7241e557f5dfc153ac75d4e04d400146802af4013808ef99d45e2b90112271"
+    }
+  ],
+  "microsoft_filtered100_2": [
+    {
+      "source_kind": "web",
+      "document_id": "financial:c12a82b97ccf0990f2f3cf5f0fe8e3b7e7397c3a129b8821205788baf0ed582d",
+      "title": "SEC Microsoft Corporation — RevenueFromContractWithCustomerExcludingAssessedTax",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+      "text_sha256": "9c7241e557f5dfc153ac75d4e04d400146802af4013808ef99d45e2b90112271",
+      "snapshot_sha256": "9c7241e557f5dfc153ac75d4e04d400146802af4013808ef99d45e2b90112271",
+      "char_start": 0,
+      "char_end": 1455,
+      "citation": "[S1]",
+      "excerpt_sha256": "9c7241e557f5dfc153ac75d4e04d400146802af4013808ef99d45e2b90112271"
+    }
+  ],
+  "walmart_legacy12_1": [
+    {
+      "source_kind": "web",
+      "document_id": "financial:f0df5143fa456637c78248061eedab65429f4333e75750b94644e454c2bf55e9",
+      "title": "SEC Walmart Inc. — Revenues",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+      "text_sha256": "0772e3855fc96fa57a57f170edde1a83248a99a9699b209433a9cb9887d99717",
+      "snapshot_sha256": "0772e3855fc96fa57a57f170edde1a83248a99a9699b209433a9cb9887d99717",
+      "char_start": 0,
+      "char_end": 2548,
+      "citation": "[S1]",
+      "excerpt_sha256": "0772e3855fc96fa57a57f170edde1a83248a99a9699b209433a9cb9887d99717"
+    }
+  ],
+  "walmart_legacy12_2": [
+    {
+      "source_kind": "web",
+      "document_id": "financial:f0df5143fa456637c78248061eedab65429f4333e75750b94644e454c2bf55e9",
+      "title": "SEC Walmart Inc. — Revenues",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+      "text_sha256": "0772e3855fc96fa57a57f170edde1a83248a99a9699b209433a9cb9887d99717",
+      "snapshot_sha256": "0772e3855fc96fa57a57f170edde1a83248a99a9699b209433a9cb9887d99717",
+      "char_start": 0,
+      "char_end": 2548,
+      "citation": "[S1]",
+      "excerpt_sha256": "0772e3855fc96fa57a57f170edde1a83248a99a9699b209433a9cb9887d99717"
+    }
+  ],
+  "walmart_wide100_1": [
+    {
+      "source_kind": "web",
+      "document_id": "financial:6db7bb0ea9d5751f94633e967bed6b773c760894ad744a4b23c812aa8982bbd1",
+      "title": "SEC Walmart Inc. — Revenues",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+      "text_sha256": "befe5ed1a9436472e8b3e57c93ccd92587e616dbf056166c1b97792f29a751c5",
+      "snapshot_sha256": "befe5ed1a9436472e8b3e57c93ccd92587e616dbf056166c1b97792f29a751c5",
+      "char_start": 0,
+      "char_end": 5838,
+      "citation": "[S1]",
+      "excerpt_sha256": "befe5ed1a9436472e8b3e57c93ccd92587e616dbf056166c1b97792f29a751c5"
+    }
+  ],
+  "walmart_wide100_2": [
+    {
+      "source_kind": "web",
+      "document_id": "financial:6db7bb0ea9d5751f94633e967bed6b773c760894ad744a4b23c812aa8982bbd1",
+      "title": "SEC Walmart Inc. — Revenues",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+      "text_sha256": "befe5ed1a9436472e8b3e57c93ccd92587e616dbf056166c1b97792f29a751c5",
+      "snapshot_sha256": "befe5ed1a9436472e8b3e57c93ccd92587e616dbf056166c1b97792f29a751c5",
+      "char_start": 0,
+      "char_end": 5838,
+      "citation": "[S1]",
+      "excerpt_sha256": "befe5ed1a9436472e8b3e57c93ccd92587e616dbf056166c1b97792f29a751c5"
+    }
+  ],
+  "walmart_filtered100_1": [
+    {
+      "source_kind": "web",
+      "document_id": "financial:6db7bb0ea9d5751f94633e967bed6b773c760894ad744a4b23c812aa8982bbd1",
+      "title": "SEC Walmart Inc. — Revenues",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+      "text_sha256": "85c75c2271f854c67a94f699d485fd6e31b80e63c96a0d6aeb9d574d26e9e32c",
+      "snapshot_sha256": "85c75c2271f854c67a94f699d485fd6e31b80e63c96a0d6aeb9d574d26e9e32c",
+      "char_start": 0,
+      "char_end": 1251,
+      "citation": "[S1]",
+      "excerpt_sha256": "85c75c2271f854c67a94f699d485fd6e31b80e63c96a0d6aeb9d574d26e9e32c"
+    }
+  ],
+  "walmart_filtered100_2": [
+    {
+      "source_kind": "web",
+      "document_id": "financial:6db7bb0ea9d5751f94633e967bed6b773c760894ad744a4b23c812aa8982bbd1",
+      "title": "SEC Walmart Inc. — Revenues",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+      "text_sha256": "85c75c2271f854c67a94f699d485fd6e31b80e63c96a0d6aeb9d574d26e9e32c",
+      "snapshot_sha256": "85c75c2271f854c67a94f699d485fd6e31b80e63c96a0d6aeb9d574d26e9e32c",
+      "char_start": 0,
+      "char_end": 1251,
+      "citation": "[S1]",
+      "excerpt_sha256": "85c75c2271f854c67a94f699d485fd6e31b80e63c96a0d6aeb9d574d26e9e32c"
+    }
+  ]
+}

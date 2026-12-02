@@ -1,0 +1,66 @@
+{
+  "utc": "2026-10-27T03:41:33.331857+00:00",
+  "planned_attempts": 32,
+  "tasks": 8,
+  "issuer_pairs": 4,
+  "companies": 8,
+  "unique_documents": 16,
+  "repetitions": 2,
+  "design": "Same known development corpus and largely reused quantitative tasks after repairs; not unseen independent evaluation, not a comparison to other products. Both variants share native runtime, evidence retrieval/provenance, preset, source guard and final artifact persistence.",
+  "arms": {
+    "prompt_only": "Same requested task and basic style/structure/word-budget prompt; no calculation-planning augmentation, calculator, deterministic length tool or structured result rejection.",
+    "tool_checked": "Calculation dependency planning+Decimal calculator+explicit input precision handling+deterministic length tool when requested+structured result and length save rejection."
+  },
+  "fairness": "Identical Qwen3.8-27B temperature0.2, inputs, evidence text, output cap and total resource ceilings. Both retrieve sources through same frozen tools; source IDs assigned by observed retrieval order. Baseline retains common provenance and persistence guards, so call it simplified report workflow, not bare single-call LLM. Additional model steps and token costs counted.",
+  "information_conditions": [
+    "complete:2uploaded+2web",
+    "missing:2uploaded+1web"
+  ],
+  "word_limits": "First2companypairs:650bodywords in both availability conditions; other2pairs:no numeric limit. No implicit limits from brief style.",
+  "primary": [
+    "Nonempty delivery separately from valid delivery",
+    "Nine-item strict functional task completion plus explicit structure/length/source constraints",
+    "Fact/calculation and missing-item judgments separate from instruction compliance"
+  ],
+  "secondary": [
+    "Actual provider tokens and model/tool calls",
+    "Save first-pass and repair outcomes for tool_checked; final saved candidate for prompt_only",
+    "Prespecified narrative diagnostic review, no overallquality superiority based on numeric checks"
+  ],
+  "narrative_review": [
+    "adobe_salesforce_complete_prompt_only_1",
+    "adobe_salesforce_complete_tool_checked_1",
+    "broadcom_qualcomm_missing_BQ4_prompt_only_1",
+    "broadcom_qualcomm_missing_BQ4_tool_checked_1",
+    "costco_target_complete_prompt_only_1",
+    "costco_target_complete_tool_checked_1",
+    "ibm_netflix_missing_BQ4_prompt_only_1",
+    "ibm_netflix_missing_BQ4_tool_checked_1"
+  ],
+  "narrative_dimensions": [
+    "factual claims and supported calculations",
+    "missing-evidence disclosure",
+    "fiscal comparability and scope",
+    "causal or investment overreach",
+    "consistency between narrative and tables"
+  ],
+  "inference": "Report per-task paired outcomes across2repeats and by companypair. No treating32runs or individual facts as32independentcompany samples; no significance claim.",
+  "stop_rule": "Exactly32attempts once. No tuning, selective regeneration or removing failures after freeze. Parser ambiguity reviewed and documented without changing criterion.",
+  "budgets": {
+    "workers": 2,
+    "model_calls_per_run": 12,
+    "total_model_call_ceiling": 384,
+    "tool_calls_per_run": 12,
+    "output_tokens_per_call": 12000,
+    "prompt_utf8_bytes_per_call": 300000,
+    "timeout_seconds": 720,
+    "cost": "unknown; actual usage retained"
+  },
+  "exclusions": [
+    "No autonomous web-search success claim",
+    "No RAG-ranking comparison",
+    "No independent human or blinded judge",
+    "No overall report quality superiority versus external systems",
+    "Full-original workspace evaluated separately"
+  ]
+}

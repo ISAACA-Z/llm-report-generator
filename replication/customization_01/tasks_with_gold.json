@@ -1,0 +1,482 @@
+[
+  {
+    "id": "amazon",
+    "company": "amazon",
+    "fiscal_year": 2024,
+    "task": "Write a revenue-performance report for AMAZON FY2024, using only the permitted source releases. Use fiscal quarters, not publication dates or calendar-quarter guesses. Within the required report sections include a Markdown table with columns Fiscal quarter | Revenue (USD billions) | Evidence and exactly four data rows labelled Q1 FY2024, Q2 FY2024, Q3 FY2024, Q4 FY2024. Use total reported revenue/net sales, not segment revenue, constant-currency revenue or forecasts. Round each quarter to one decimal USD billion, using the most precise reported figure available in its contemporaneous quarter release. Cite that quarter's own release in the Evidence cell using [S#]. If a quarter's own release is not available, write Unavailable; do not reconstruct it from a later release or model memory. Include a second Markdown table with columns Metric | Result | Basis, with rows labelled H1 revenue, H2 revenue, H2 vs H1 revenue change, Highest-revenue quarter. Calculate H1=Q1+Q2, H2=Q3+Q4, and change=(H2-H1)/H1*100%, all from the displayed one-decimal quarterly values. Show sums in USD billions and change to one decimal percent. Identify the highest quarter across all four quarters. If any required operand lacks its own release, write Unavailable for the dependent calculation. Add evidence-based interpretation and disclose evidence gaps. Distinguish calculations from reported facts. Use citations for factual claims. Do not invent causal explanations. No investment recommendation is requested.",
+    "gold": [
+      {
+        "id": "Q1",
+        "label": "Q1 FY2024",
+        "value": "143.3",
+        "unit": "USD billions",
+        "dependencies": [
+          "Q1"
+        ],
+        "document_id": "amazon_q1",
+        "source_url": "https://s2.q4cdn.com/299287126/files/doc_financials/2024/q1/AMZN-Q1-2024-Earnings-Release.pdf",
+        "source_span": {
+          "start": 356,
+          "end": 480,
+          "quote": "     •   Net sales increased 13% to $143.3 billion in the first quarter, compared with $127.4 billion in first quarter 2023."
+        },
+        "note": "Reported revenue rounded to one decimal billion."
+      },
+      {
+        "id": "Q2",
+        "label": "Q2 FY2024",
+        "value": "148.0",
+        "unit": "USD billions",
+        "dependencies": [
+          "Q2"
+        ],
+        "document_id": "amazon_q2",
+        "source_url": "https://s2.q4cdn.com/299287126/files/doc_financials/2024/q2/AMZN-Q2-2024-Earnings-Release.pdf",
+        "source_span": {
+          "start": 356,
+          "end": 482,
+          "quote": "     •   Net sales increased 10% to $148.0 billion in the second quarter, compared with $134.4 billion in second quarter 2023."
+        },
+        "note": "Reported revenue rounded to one decimal billion."
+      },
+      {
+        "id": "Q3",
+        "label": "Q3 FY2024",
+        "value": "158.9",
+        "unit": "USD billions",
+        "dependencies": [
+          "Q3"
+        ],
+        "document_id": "amazon_q3",
+        "source_url": "https://s2.q4cdn.com/299287126/files/doc_financials/2024/q3/AMZN-Q3-2024-Earnings-Release.pdf",
+        "source_span": {
+          "start": 361,
+          "end": 485,
+          "quote": "     •   Net sales increased 11% to $158.9 billion in the third quarter, compared with $143.1 billion in third quarter 2023."
+        },
+        "note": "Reported revenue rounded to one decimal billion."
+      },
+      {
+        "id": "Q4",
+        "label": "Q4 FY2024",
+        "value": "187.8",
+        "unit": "USD billions",
+        "dependencies": [
+          "Q4"
+        ],
+        "document_id": "amazon_q4",
+        "source_url": "https://s2.q4cdn.com/299287126/files/doc_financials/2024/q4/AMZN-Q4-2024-Earnings-Release.pdf",
+        "source_span": {
+          "start": 383,
+          "end": 509,
+          "quote": "     •   Net sales increased 10% to $187.8 billion in the fourth quarter, compared with $170.0 billion in fourth quarter 2023."
+        },
+        "note": "Reported revenue rounded to one decimal billion."
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "value": "291.3",
+        "unit": "USD billions",
+        "dependencies": [
+          "Q1",
+          "Q2"
+        ]
+      },
+      {
+        "id": "H2",
+        "label": "H2 revenue",
+        "value": "346.7",
+        "unit": "USD billions",
+        "dependencies": [
+          "Q3",
+          "Q4"
+        ]
+      },
+      {
+        "id": "GROWTH",
+        "label": "H2 vs H1 revenue change",
+        "value": "19.0",
+        "unit": "percent",
+        "dependencies": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4"
+        ]
+      },
+      {
+        "id": "PEAK",
+        "label": "Highest-revenue quarter",
+        "value": "Q4",
+        "unit": "quarter",
+        "dependencies": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "amd",
+    "company": "amd",
+    "fiscal_year": 2024,
+    "task": "Write a revenue-performance report for AMD FY2024, using only the permitted source releases. Use fiscal quarters, not publication dates or calendar-quarter guesses. Within the required report sections include a Markdown table with columns Fiscal quarter | Revenue (USD billions) | Evidence and exactly four data rows labelled Q1 FY2024, Q2 FY2024, Q3 FY2024, Q4 FY2024. Use total reported revenue/net sales, not segment revenue, constant-currency revenue or forecasts. Round each quarter to one decimal USD billion, using the most precise reported figure available in its contemporaneous quarter release. Cite that quarter's own release in the Evidence cell using [S#]. If a quarter's own release is not available, write Unavailable; do not reconstruct it from a later release or model memory. Include a second Markdown table with columns Metric | Result | Basis, with rows labelled H1 revenue, H2 revenue, H2 vs H1 revenue change, Highest-revenue quarter. Calculate H1=Q1+Q2, H2=Q3+Q4, and change=(H2-H1)/H1*100%, all from the displayed one-decimal quarterly values. Show sums in USD billions and change to one decimal percent. Identify the highest quarter across all four quarters. If any required operand lacks its own release, write Unavailable for the dependent calculation. Add evidence-based interpretation and disclose evidence gaps. Distinguish calculations from reported facts. Use citations for factual claims. Do not invent causal explanations. No investment recommendation is requested.",
+    "gold": [
+      {
+        "id": "Q1",
+        "label": "Q1 FY2024",
+        "value": "5.5",
+        "unit": "USD billions",
+        "dependencies": [
+          "Q1"
+        ],
+        "document_id": "amd_q1",
+        "source_url": "https://ir.amd.com/news-events/press-releases/detail/1192/amd-reports-first-quarter-2024-financial-results",
+        "source_span": {
+          "start": 427,
+          "end": 845,
+          "quote": "SANTA CLARA, Calif., April 30, 2024 (GLOBE NEWSWIRE) -- AMD (NASDAQ:AMD) today announced revenue for the first quarter of 2024 of $5.5 billion, gross margin of 47%, operating income of $36 million, net income of $123 million and diluted earnings per share of $0.07. On a non-GAAP ( *) basis, gross margin was 52%, operating income was $1.1 billion, net income was $1.0 billion and diluted earnings per share was $0.62."
+        },
+        "note": "Reported revenue rounded to one decimal billion."
+      },
+      {
+        "id": "Q2",
+        "label": "Q2 FY2024",
+        "value": "5.8",
+        "unit": "USD billions",
+        "dependencies": [
+          "Q2"
+        ],
+        "document_id": "amd_q2",
+        "source_url": "https://ir.amd.com/news-events/press-releases/detail/1209/amd-reports-second-quarter-2024-financial-results",
+        "source_span": {
+          "start": 429,
+          "end": 848,
+          "quote": "SANTA CLARA, Calif., July 30, 2024 (GLOBE NEWSWIRE) -- AMD (NASDAQ:AMD) today announced revenue for the second quarter of 2024 of $5.8 billion, gross margin of 49%, operating income of $269 million, net income of $265 million and diluted earnings per share of $0.16. On a non-GAAP ( *) basis, gross margin was 53%, operating income was $1.3 billion, net income was $1.1 billion and diluted earnings per share was $0.69."
+        },
+        "note": "Reported revenue rounded to one decimal billion."
+      },
+      {
+        "id": "Q3",
+        "label": "Q3 FY2024",
+        "value": "6.8",
+        "unit": "USD billions",
+        "dependencies": [
+          "Q3"
+        ],
+        "document_id": "amd_q3",
+        "source_url": "https://ir.amd.com/news-events/press-releases/detail/1224/amd-reports-third-quarter-2024-financial-results",
+        "source_span": {
+          "start": 429,
+          "end": 846,
+          "quote": "SANTA CLARA, Calif., Oct. 29, 2024 (GLOBE NEWSWIRE) -- AMD (NASDAQ:AMD) today announced revenue for the third quarter of 2024 of $6.8 billion, gross margin of 50%, operating income of $724 million, net income of $771 million and diluted earnings per share of $0.47. On a non-GAAP (*) basis, gross margin was 54%, operating income was $1.7 billion, net income was $1.5 billion and diluted earnings per share was $0.92."
+        },
+        "note": "Reported revenue rounded to one decimal billion."
+      },
+      {
+        "id": "Q4",
+        "label": "Q4 FY2024",
+        "value": "7.7",
+        "unit": "USD billions",
+        "dependencies": [
+          "Q4"
+        ],
+        "document_id": "amd_q4",
+        "source_url": "https://ir.amd.com/news-events/press-releases/detail/1236/amd-reports-fourth-quarter-and-full-year-2024-financial-results",
+        "source_span": {
+          "start": 466,
+          "end": 964,
+          "quote": "SANTA CLARA, Calif., Feb. 04, 2025 (GLOBE NEWSWIRE) -- AMD (NASDAQ:AMD) today announced financial results for the fourth quarter and full year of 2024. Fourth quarter revenue was a record $7.7 billion, gross margin was 51%, operating income was $871 million, net income was $482 million and diluted earnings per share was $0.29. On a non-GAAP (*) basis, gross margin was 54%, operating income was a record $2.0 billion, net income was a record $1.8 billion and diluted earnings per share was $1.09."
+        },
+        "note": "Reported revenue rounded to one decimal billion."
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "value": "11.3",
+        "unit": "USD billions",
+        "dependencies": [
+          "Q1",
+          "Q2"
+        ]
+      },
+      {
+        "id": "H2",
+        "label": "H2 revenue",
+        "value": "14.5",
+        "unit": "USD billions",
+        "dependencies": [
+          "Q3",
+          "Q4"
+        ]
+      },
+      {
+        "id": "GROWTH",
+        "label": "H2 vs H1 revenue change",
+        "value": "28.3",
+        "unit": "percent",
+        "dependencies": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4"
+        ]
+      },
+      {
+        "id": "PEAK",
+        "label": "Highest-revenue quarter",
+        "value": "Q4",
+        "unit": "quarter",
+        "dependencies": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "microsoft",
+    "company": "microsoft",
+    "fiscal_year": 2024,
+    "task": "Write a revenue-performance report for MICROSOFT FY2024, using only the permitted source releases. Use fiscal quarters, not publication dates or calendar-quarter guesses. Within the required report sections include a Markdown table with columns Fiscal quarter | Revenue (USD billions) | Evidence and exactly four data rows labelled Q1 FY2024, Q2 FY2024, Q3 FY2024, Q4 FY2024. Use total reported revenue/net sales, not segment revenue, constant-currency revenue or forecasts. Round each quarter to one decimal USD billion, using the most precise reported figure available in its contemporaneous quarter release. Cite that quarter's own release in the Evidence cell using [S#]. If a quarter's own release is not available, write Unavailable; do not reconstruct it from a later release or model memory. Include a second Markdown table with columns Metric | Result | Basis, with rows labelled H1 revenue, H2 revenue, H2 vs H1 revenue change, Highest-revenue quarter. Calculate H1=Q1+Q2, H2=Q3+Q4, and change=(H2-H1)/H1*100%, all from the displayed one-decimal quarterly values. Show sums in USD billions and change to one decimal percent. Identify the highest quarter across all four quarters. If any required operand lacks its own release, write Unavailable for the dependent calculation. Add evidence-based interpretation and disclose evidence gaps. Distinguish calculations from reported facts. Use citations for factual claims. Do not invent causal explanations. No investment recommendation is requested.",
+    "gold": [
+      {
+        "id": "Q1",
+        "label": "Q1 FY2024",
+        "value": "56.5",
+        "unit": "USD billions",
+        "dependencies": [
+          "Q1"
+        ],
+        "document_id": "microsoft_q1",
+        "source_url": "https://www.microsoft.com/en-us/investor/earnings/fy-2024-q1/press-release-webcast",
+        "source_span": {
+          "start": 424,
+          "end": 489,
+          "quote": "was $56.5 billion and increased 13% (up 12% in constant currency)"
+        },
+        "note": "Reported revenue rounded to one decimal billion."
+      },
+      {
+        "id": "Q2",
+        "label": "Q2 FY2024",
+        "value": "62.0",
+        "unit": "USD billions",
+        "dependencies": [
+          "Q2"
+        ],
+        "document_id": "microsoft_q2",
+        "source_url": "https://www.microsoft.com/en-us/investor/earnings/fy-2024-q2/press-release-webcast",
+        "source_span": {
+          "start": 406,
+          "end": 490,
+          "quote": "·          Revenue was $62.0 billion and increased 18% (up 16% in constant currency)"
+        },
+        "note": "Reported revenue rounded to one decimal billion."
+      },
+      {
+        "id": "Q3",
+        "label": "Q3 FY2024",
+        "value": "61.9",
+        "unit": "USD billions",
+        "dependencies": [
+          "Q3"
+        ],
+        "document_id": "microsoft_q3",
+        "source_url": "https://www.microsoft.com/en-us/investor/earnings/fy-2024-q3/press-release-webcast",
+        "source_span": {
+          "start": 399,
+          "end": 453,
+          "quote": "·          Revenue was $61.9 billion and increased 17%"
+        },
+        "note": "Reported revenue rounded to one decimal billion."
+      },
+      {
+        "id": "Q4",
+        "label": "Q4 FY2024",
+        "value": "64.7",
+        "unit": "USD billions",
+        "dependencies": [
+          "Q4"
+        ],
+        "document_id": "microsoft_q4",
+        "source_url": "https://www.microsoft.com/en-us/investor/earnings/fy-2024-q4/press-release-webcast",
+        "source_span": {
+          "start": 399,
+          "end": 483,
+          "quote": "·          Revenue was $64.7 billion and increased 15% (up 16% in constant currency)"
+        },
+        "note": "Reported revenue rounded to one decimal billion."
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "value": "118.5",
+        "unit": "USD billions",
+        "dependencies": [
+          "Q1",
+          "Q2"
+        ]
+      },
+      {
+        "id": "H2",
+        "label": "H2 revenue",
+        "value": "126.6",
+        "unit": "USD billions",
+        "dependencies": [
+          "Q3",
+          "Q4"
+        ]
+      },
+      {
+        "id": "GROWTH",
+        "label": "H2 vs H1 revenue change",
+        "value": "6.8",
+        "unit": "percent",
+        "dependencies": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4"
+        ]
+      },
+      {
+        "id": "PEAK",
+        "label": "Highest-revenue quarter",
+        "value": "Q4",
+        "unit": "quarter",
+        "dependencies": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nvidia",
+    "company": "nvidia",
+    "fiscal_year": 2025,
+    "task": "Write a revenue-performance report for NVIDIA FY2025, using only the permitted source releases. Use fiscal quarters, not publication dates or calendar-quarter guesses. Within the required report sections include a Markdown table with columns Fiscal quarter | Revenue (USD billions) | Evidence and exactly four data rows labelled Q1 FY2025, Q2 FY2025, Q3 FY2025, Q4 FY2025. Use total reported revenue/net sales, not segment revenue, constant-currency revenue or forecasts. Round each quarter to one decimal USD billion, using the most precise reported figure available in its contemporaneous quarter release. Cite that quarter's own release in the Evidence cell using [S#]. If a quarter's own release is not available, write Unavailable; do not reconstruct it from a later release or model memory. Include a second Markdown table with columns Metric | Result | Basis, with rows labelled H1 revenue, H2 revenue, H2 vs H1 revenue change, Highest-revenue quarter. Calculate H1=Q1+Q2, H2=Q3+Q4, and change=(H2-H1)/H1*100%, all from the displayed one-decimal quarterly values. Show sums in USD billions and change to one decimal percent. Identify the highest quarter across all four quarters. If any required operand lacks its own release, write Unavailable for the dependent calculation. Add evidence-based interpretation and disclose evidence gaps. Distinguish calculations from reported facts. Use citations for factual claims. Do not invent causal explanations. No investment recommendation is requested.",
+    "gold": [
+      {
+        "id": "Q1",
+        "label": "Q1 FY2025",
+        "value": "26.0",
+        "unit": "USD billions",
+        "dependencies": [
+          "Q1"
+        ],
+        "document_id": "nvidia_q1",
+        "source_url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2025",
+        "source_span": {
+          "start": 278,
+          "end": 363,
+          "quote": "Record quarterly revenue of $26.0 billion, up 18% from Q4 and up 262% from a year ago"
+        },
+        "note": "Reported revenue rounded to one decimal billion."
+      },
+      {
+        "id": "Q2",
+        "label": "Q2 FY2025",
+        "value": "30.0",
+        "unit": "USD billions",
+        "dependencies": [
+          "Q2"
+        ],
+        "document_id": "nvidia_q2",
+        "source_url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2025",
+        "source_span": {
+          "start": 284,
+          "end": 369,
+          "quote": "Record quarterly revenue of $30.0 billion, up 15% from Q1 and up 122% from a year ago"
+        },
+        "note": "Reported revenue rounded to one decimal billion."
+      },
+      {
+        "id": "Q3",
+        "label": "Q3 FY2025",
+        "value": "35.1",
+        "unit": "USD billions",
+        "dependencies": [
+          "Q3"
+        ],
+        "document_id": "nvidia_q3",
+        "source_url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2025",
+        "source_span": {
+          "start": 283,
+          "end": 367,
+          "quote": "Record quarterly revenue of $35.1 billion, up 17% from Q2 and up 94% from a year ago"
+        },
+        "note": "Reported revenue rounded to one decimal billion."
+      },
+      {
+        "id": "Q4",
+        "label": "Q4 FY2025",
+        "value": "39.3",
+        "unit": "USD billions",
+        "dependencies": [
+          "Q4"
+        ],
+        "document_id": "nvidia_q4",
+        "source_url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2025",
+        "source_span": {
+          "start": 279,
+          "end": 363,
+          "quote": "Record quarterly revenue of $39.3 billion, up 12% from Q3 and up 78% from a year ago"
+        },
+        "note": "Reported revenue rounded to one decimal billion."
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "value": "56.0",
+        "unit": "USD billions",
+        "dependencies": [
+          "Q1",
+          "Q2"
+        ]
+      },
+      {
+        "id": "H2",
+        "label": "H2 revenue",
+        "value": "74.4",
+        "unit": "USD billions",
+        "dependencies": [
+          "Q3",
+          "Q4"
+        ]
+      },
+      {
+        "id": "GROWTH",
+        "label": "H2 vs H1 revenue change",
+        "value": "32.9",
+        "unit": "percent",
+        "dependencies": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4"
+        ]
+      },
+      {
+        "id": "PEAK",
+        "label": "Highest-revenue quarter",
+        "value": "Q4",
+        "unit": "quarter",
+        "dependencies": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4"
+        ]
+      }
+    ]
+  }
+]

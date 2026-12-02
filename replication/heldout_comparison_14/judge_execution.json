@@ -1,0 +1,9 @@
+{
+  "started_utc": "2026-10-27T16:40:48.624964+00:00",
+  "model": "bailian/deepseek-v4-flash-0731",
+  "workers": 2,
+  "blinding": "Arm, generator prompts, gate outcomes and paired reports excluded; exact frozen single-report rubric.",
+  "reused_assessments": 0,
+  "planned_assessments": 24,
+  "orchestrator_sha256": "4fa8467a36107a129f5058ce7c18b1aa3dbfa5850af4d1ef34325b24c15c7834"
+}

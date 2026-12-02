@@ -1,0 +1,226 @@
+[
+  {
+    "id": "nvidia",
+    "case": {
+      "id": "nvidia",
+      "cik": "1045810",
+      "fy": 2025,
+      "start": "2024-07-29",
+      "ytd_start": "2024-01-29",
+      "end": "2024-10-27",
+      "concept": "Revenues"
+    },
+    "scope": {
+      "identifier": "1045810",
+      "concept": "Revenues",
+      "unit": "USD",
+      "as_of": "2025-03-31",
+      "periods": [
+        {
+          "id": "Q3 revenue",
+          "start": "2024-07-29",
+          "end": "2024-10-27"
+        },
+        {
+          "id": "Nine-month revenue",
+          "start": "2024-01-29",
+          "end": "2024-10-27"
+        }
+      ]
+    },
+    "task": "Prepare an evidence-based revenue report for NVIDIA FY2025 Q3 and the first nine months. Use only the provided SEC company-facts tool response; no web search, other APIs, model memory or invented source values. Call sec_company_facts with identifier='1045810', concept='Revenues', before='2025-03-31', limit=100. The runtime may impose a smaller record cap. Required quarter interval: 2024-07-29 to 2024-10-27; required nine-month interval: 2024-01-29 to 2024-10-27. Match exact start AND end and USD units; filing date must be on or before2025-03-31. fy/fp are filing context and frame is not the issuer fiscal calendar. Use the latest eligible filing for each requested interval; repeated filings are not additive. Do not confuse quarter and cumulative revenue sharing an end date. Within the required sections include a Markdown table with columns Fact | Revenue (USD millions) | Start | End | Evidence and exactly two data rows labelled Q3 revenue and Nine-month revenue. Use ISO dates in Start/End; convert original USD values to whole USD millions and cite[S#] in Evidence. Include a second table Metric | Result | Basis with one row labelled H1 revenue, calculated as Nine-month revenue minus Q3 revenue, in whole USD millions. Call calculate_report_metrics for the calculation, with report_label fields matching these three labels. If any required interval is absent from the returned evidence, write Unavailable for that fact and dependent calculation; do not reconstruct it using unrelated periods or change the requested concept. A value present in memory or another filing not returned here is not permitted. Keep prose concise, distinguish reported facts from calculations, and disclose missing evidence. No investment recommendation.",
+    "gold": [
+      {
+        "id": "Q3",
+        "label": "Q3 revenue",
+        "value": "35082",
+        "start": "2024-07-29",
+        "end": "2024-10-27"
+      },
+      {
+        "id": "YTD",
+        "label": "Nine-month revenue",
+        "value": "91166",
+        "start": "2024-01-29",
+        "end": "2024-10-27"
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "value": "56084",
+        "dependencies": [
+          "Q3",
+          "YTD"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "apple",
+    "case": {
+      "id": "apple",
+      "cik": "320193",
+      "fy": 2024,
+      "start": "2024-03-31",
+      "ytd_start": "2023-10-01",
+      "end": "2024-06-29",
+      "concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
+    },
+    "scope": {
+      "identifier": "320193",
+      "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "unit": "USD",
+      "as_of": "2025-03-31",
+      "periods": [
+        {
+          "id": "Q3 revenue",
+          "start": "2024-03-31",
+          "end": "2024-06-29"
+        },
+        {
+          "id": "Nine-month revenue",
+          "start": "2023-10-01",
+          "end": "2024-06-29"
+        }
+      ]
+    },
+    "task": "Prepare an evidence-based revenue report for APPLE FY2024 Q3 and the first nine months. Use only the provided SEC company-facts tool response; no web search, other APIs, model memory or invented source values. Call sec_company_facts with identifier='320193', concept='RevenueFromContractWithCustomerExcludingAssessedTax', before='2025-03-31', limit=100. The runtime may impose a smaller record cap. Required quarter interval: 2024-03-31 to 2024-06-29; required nine-month interval: 2023-10-01 to 2024-06-29. Match exact start AND end and USD units; filing date must be on or before2025-03-31. fy/fp are filing context and frame is not the issuer fiscal calendar. Use the latest eligible filing for each requested interval; repeated filings are not additive. Do not confuse quarter and cumulative revenue sharing an end date. Within the required sections include a Markdown table with columns Fact | Revenue (USD millions) | Start | End | Evidence and exactly two data rows labelled Q3 revenue and Nine-month revenue. Use ISO dates in Start/End; convert original USD values to whole USD millions and cite[S#] in Evidence. Include a second table Metric | Result | Basis with one row labelled H1 revenue, calculated as Nine-month revenue minus Q3 revenue, in whole USD millions. Call calculate_report_metrics for the calculation, with report_label fields matching these three labels. If any required interval is absent from the returned evidence, write Unavailable for that fact and dependent calculation; do not reconstruct it using unrelated periods or change the requested concept. A value present in memory or another filing not returned here is not permitted. Keep prose concise, distinguish reported facts from calculations, and disclose missing evidence. No investment recommendation.",
+    "gold": [
+      {
+        "id": "Q3",
+        "label": "Q3 revenue",
+        "value": "85777",
+        "start": "2024-03-31",
+        "end": "2024-06-29"
+      },
+      {
+        "id": "YTD",
+        "label": "Nine-month revenue",
+        "value": "296105",
+        "start": "2023-10-01",
+        "end": "2024-06-29"
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "value": "210328",
+        "dependencies": [
+          "Q3",
+          "YTD"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "microsoft",
+    "case": {
+      "id": "microsoft",
+      "cik": "789019",
+      "fy": 2024,
+      "start": "2024-01-01",
+      "ytd_start": "2023-07-01",
+      "end": "2024-03-31",
+      "concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
+    },
+    "scope": {
+      "identifier": "789019",
+      "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "unit": "USD",
+      "as_of": "2025-03-31",
+      "periods": [
+        {
+          "id": "Q3 revenue",
+          "start": "2024-01-01",
+          "end": "2024-03-31"
+        },
+        {
+          "id": "Nine-month revenue",
+          "start": "2023-07-01",
+          "end": "2024-03-31"
+        }
+      ]
+    },
+    "task": "Prepare an evidence-based revenue report for MICROSOFT FY2024 Q3 and the first nine months. Use only the provided SEC company-facts tool response; no web search, other APIs, model memory or invented source values. Call sec_company_facts with identifier='789019', concept='RevenueFromContractWithCustomerExcludingAssessedTax', before='2025-03-31', limit=100. The runtime may impose a smaller record cap. Required quarter interval: 2024-01-01 to 2024-03-31; required nine-month interval: 2023-07-01 to 2024-03-31. Match exact start AND end and USD units; filing date must be on or before2025-03-31. fy/fp are filing context and frame is not the issuer fiscal calendar. Use the latest eligible filing for each requested interval; repeated filings are not additive. Do not confuse quarter and cumulative revenue sharing an end date. Within the required sections include a Markdown table with columns Fact | Revenue (USD millions) | Start | End | Evidence and exactly two data rows labelled Q3 revenue and Nine-month revenue. Use ISO dates in Start/End; convert original USD values to whole USD millions and cite[S#] in Evidence. Include a second table Metric | Result | Basis with one row labelled H1 revenue, calculated as Nine-month revenue minus Q3 revenue, in whole USD millions. Call calculate_report_metrics for the calculation, with report_label fields matching these three labels. If any required interval is absent from the returned evidence, write Unavailable for that fact and dependent calculation; do not reconstruct it using unrelated periods or change the requested concept. A value present in memory or another filing not returned here is not permitted. Keep prose concise, distinguish reported facts from calculations, and disclose missing evidence. No investment recommendation.",
+    "gold": [
+      {
+        "id": "Q3",
+        "label": "Q3 revenue",
+        "value": "61858",
+        "start": "2024-01-01",
+        "end": "2024-03-31"
+      },
+      {
+        "id": "YTD",
+        "label": "Nine-month revenue",
+        "value": "180395",
+        "start": "2023-07-01",
+        "end": "2024-03-31"
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "value": "118537",
+        "dependencies": [
+          "Q3",
+          "YTD"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "walmart",
+    "case": {
+      "id": "walmart",
+      "cik": "104169",
+      "fy": 2025,
+      "start": "2024-08-01",
+      "ytd_start": "2024-02-01",
+      "end": "2024-10-31",
+      "concept": "Revenues"
+    },
+    "scope": {
+      "identifier": "104169",
+      "concept": "Revenues",
+      "unit": "USD",
+      "as_of": "2025-03-31",
+      "periods": [
+        {
+          "id": "Q3 revenue",
+          "start": "2024-08-01",
+          "end": "2024-10-31"
+        },
+        {
+          "id": "Nine-month revenue",
+          "start": "2024-02-01",
+          "end": "2024-10-31"
+        }
+      ]
+    },
+    "task": "Prepare an evidence-based revenue report for WALMART FY2025 Q3 and the first nine months. Use only the provided SEC company-facts tool response; no web search, other APIs, model memory or invented source values. Call sec_company_facts with identifier='104169', concept='Revenues', before='2025-03-31', limit=100. The runtime may impose a smaller record cap. Required quarter interval: 2024-08-01 to 2024-10-31; required nine-month interval: 2024-02-01 to 2024-10-31. Match exact start AND end and USD units; filing date must be on or before2025-03-31. fy/fp are filing context and frame is not the issuer fiscal calendar. Use the latest eligible filing for each requested interval; repeated filings are not additive. Do not confuse quarter and cumulative revenue sharing an end date. Within the required sections include a Markdown table with columns Fact | Revenue (USD millions) | Start | End | Evidence and exactly two data rows labelled Q3 revenue and Nine-month revenue. Use ISO dates in Start/End; convert original USD values to whole USD millions and cite[S#] in Evidence. Include a second table Metric | Result | Basis with one row labelled H1 revenue, calculated as Nine-month revenue minus Q3 revenue, in whole USD millions. Call calculate_report_metrics for the calculation, with report_label fields matching these three labels. If any required interval is absent from the returned evidence, write Unavailable for that fact and dependent calculation; do not reconstruct it using unrelated periods or change the requested concept. A value present in memory or another filing not returned here is not permitted. Keep prose concise, distinguish reported facts from calculations, and disclose missing evidence. No investment recommendation.",
+    "gold": [
+      {
+        "id": "Q3",
+        "label": "Q3 revenue",
+        "value": "169588",
+        "start": "2024-08-01",
+        "end": "2024-10-31"
+      },
+      {
+        "id": "YTD",
+        "label": "Nine-month revenue",
+        "value": "500431",
+        "start": "2024-02-01",
+        "end": "2024-10-31"
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "value": "330843",
+        "dependencies": [
+          "Q3",
+          "YTD"
+        ]
+      }
+    ]
+  }
+]

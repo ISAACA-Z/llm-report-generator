@@ -1,0 +1,22 @@
+{
+  "purpose": "injected_terminal_fault_zero_evidence",
+  "request": {
+    "task": "Summarise the supplied evidence.",
+    "source_mode": "web_only"
+  },
+  "frozen_evidence_file": "empty_packet.json",
+  "frozen_evidence_sha256": "822773f4cf64398c1d1de106f79a2b0e1497f66fdd636db7dfe01ac1e597baa3",
+  "experiment_options": {
+    "calculation_control": "off",
+    "report_validation": "enforce"
+  },
+  "budget": {
+    "cost_limit": 0,
+    "model_calls": 8,
+    "tool_calls": 8,
+    "model_retries": 0,
+    "model_timeout_seconds": 2,
+    "tool_timeout_seconds": 2,
+    "run_timeout_seconds": 4
+  }
+}

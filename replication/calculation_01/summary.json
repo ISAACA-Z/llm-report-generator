@@ -1,0 +1,151 @@
+{
+  "utc": "2026-10-26T13:31:47.331971+00:00",
+  "completed_runs": 64,
+  "planned_runs": 64,
+  "groups": {
+    "web_late_planning_only": {
+      "reports": 16,
+      "delivered": 16,
+      "completed": 41,
+      "requirements": 128,
+      "complete_reports": 0,
+      "available_derived_completed": 9,
+      "available_derived_requirements": 16,
+      "H2_completed": 9,
+      "correct_abstentions": 72,
+      "absent_requirements": 80,
+      "correct_quarter_facts": 32,
+      "tools_called_before_save": 0,
+      "calculation_plan_complete_correct": 0,
+      "mean_model_calls": 3,
+      "mean_elapsed_seconds": 15.23,
+      "token_usage": {
+        "input_tokens": 138168,
+        "output_tokens": 29788,
+        "total_tokens": 167956
+      },
+      "states": {
+        "unavailable": 79,
+        "correct_grounded": 41,
+        "ungrounded": 8
+      }
+    },
+    "web_late_tool": {
+      "reports": 16,
+      "delivered": 16,
+      "completed": 48,
+      "requirements": 128,
+      "complete_reports": 0,
+      "available_derived_completed": 16,
+      "available_derived_requirements": 16,
+      "H2_completed": 16,
+      "correct_abstentions": 79,
+      "absent_requirements": 80,
+      "correct_quarter_facts": 32,
+      "tools_called_before_save": 16,
+      "calculation_plan_complete_correct": 9,
+      "mean_model_calls": 5,
+      "mean_elapsed_seconds": 20.6,
+      "token_usage": {
+        "input_tokens": 439005,
+        "output_tokens": 35592,
+        "total_tokens": 474597
+      },
+      "states": {
+        "unavailable": 79,
+        "correct_grounded": 48,
+        "ungrounded": 1
+      }
+    },
+    "hybrid_planning_only": {
+      "reports": 16,
+      "delivered": 16,
+      "completed": 121,
+      "requirements": 128,
+      "complete_reports": 13,
+      "available_derived_completed": 57,
+      "available_derived_requirements": 64,
+      "H2_completed": 14,
+      "correct_abstentions": 0,
+      "absent_requirements": 0,
+      "correct_quarter_facts": 64,
+      "tools_called_before_save": 0,
+      "calculation_plan_complete_correct": 0,
+      "mean_model_calls": 3,
+      "mean_elapsed_seconds": 16.14,
+      "token_usage": {
+        "input_tokens": 232404,
+        "output_tokens": 29921,
+        "total_tokens": 262325
+      },
+      "states": {
+        "correct_grounded": 121,
+        "wrong": 7
+      }
+    },
+    "hybrid_tool": {
+      "reports": 16,
+      "delivered": 16,
+      "completed": 128,
+      "requirements": 128,
+      "complete_reports": 16,
+      "available_derived_completed": 64,
+      "available_derived_requirements": 64,
+      "H2_completed": 16,
+      "correct_abstentions": 0,
+      "absent_requirements": 0,
+      "correct_quarter_facts": 64,
+      "tools_called_before_save": 16,
+      "calculation_plan_complete_correct": 16,
+      "mean_model_calls": 4.1875,
+      "mean_elapsed_seconds": 19.53,
+      "token_usage": {
+        "input_tokens": 511733,
+        "output_tokens": 34421,
+        "total_tokens": 546154
+      },
+      "states": {
+        "correct_grounded": 128
+      }
+    }
+  },
+  "unresolved_parser_reviews": [],
+  "historical_baseline": {
+    "web_late": {
+      "reports": 16,
+      "delivered": 16,
+      "completed": 42,
+      "requirements": 128,
+      "raw_grounded": 42,
+      "complete_reports": 0,
+      "correct_abstentions": 70,
+      "absent_requirements": 80,
+      "states": {
+        "unavailable": 76,
+        "correct_grounded": 42,
+        "ungrounded": 10
+      },
+      "average_model_calls": 3,
+      "mean_elapsed_seconds": 16.8,
+      "growth_correct": 0
+    },
+    "hybrid": {
+      "reports": 16,
+      "delivered": 16,
+      "completed": 124,
+      "requirements": 128,
+      "raw_grounded": 124,
+      "complete_reports": 14,
+      "correct_abstentions": 0,
+      "absent_requirements": 0,
+      "states": {
+        "correct_grounded": 124,
+        "wrong": 4
+      },
+      "average_model_calls": 3,
+      "mean_elapsed_seconds": 15.88,
+      "growth_correct": 15
+    }
+  },
+  "historical_note": "Different execution time and code; descriptive reference, not current randomized control."
+}

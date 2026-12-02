@@ -1,0 +1,134 @@
+{
+  "utc": "2026-10-26T17:55:38.547114+00:00",
+  "reports": 16,
+  "companies": 4,
+  "unique_documents": 16,
+  "groups": {
+    "standard_brief": {
+      "reports": 4,
+      "delivered": 4,
+      "complete": 4,
+      "completed_items": 32,
+      "requested_items": 32,
+      "correct_structure": 4,
+      "mean_body_words": 629.5,
+      "reported_tokens": 136489,
+      "missing_usage": [],
+      "save_rejections": 0
+    },
+    "standard_detailed": {
+      "reports": 4,
+      "delivered": 4,
+      "complete": 4,
+      "completed_items": 32,
+      "requested_items": 32,
+      "correct_structure": 4,
+      "mean_body_words": 1775.8,
+      "reported_tokens": 144375,
+      "missing_usage": [],
+      "save_rejections": 0
+    },
+    "comparison_brief": {
+      "reports": 4,
+      "delivered": 4,
+      "complete": 4,
+      "completed_items": 32,
+      "requested_items": 32,
+      "correct_structure": 4,
+      "mean_body_words": 664.2,
+      "reported_tokens": 136592,
+      "missing_usage": [],
+      "save_rejections": 0
+    },
+    "comparison_detailed": {
+      "reports": 4,
+      "delivered": 4,
+      "complete": 4,
+      "completed_items": 32,
+      "requested_items": 32,
+      "correct_structure": 4,
+      "mean_body_words": 1585.5,
+      "reported_tokens": 142777,
+      "missing_usage": [],
+      "save_rejections": 0
+    }
+  },
+  "pairs": [
+    {
+      "company": "amazon",
+      "structure": "standard_analysis",
+      "brief_words": 621,
+      "detailed_words": 1877,
+      "both_complete": true,
+      "detailed_longer": true,
+      "ratio": 3.02
+    },
+    {
+      "company": "amazon",
+      "structure": "comparative_analysis",
+      "brief_words": 739,
+      "detailed_words": 2087,
+      "both_complete": true,
+      "detailed_longer": true,
+      "ratio": 2.82
+    },
+    {
+      "company": "amd",
+      "structure": "standard_analysis",
+      "brief_words": 523,
+      "detailed_words": 1531,
+      "both_complete": true,
+      "detailed_longer": true,
+      "ratio": 2.93
+    },
+    {
+      "company": "amd",
+      "structure": "comparative_analysis",
+      "brief_words": 661,
+      "detailed_words": 1255,
+      "both_complete": true,
+      "detailed_longer": true,
+      "ratio": 1.9
+    },
+    {
+      "company": "microsoft",
+      "structure": "standard_analysis",
+      "brief_words": 663,
+      "detailed_words": 1438,
+      "both_complete": true,
+      "detailed_longer": true,
+      "ratio": 2.17
+    },
+    {
+      "company": "microsoft",
+      "structure": "comparative_analysis",
+      "brief_words": 632,
+      "detailed_words": 1306,
+      "both_complete": true,
+      "detailed_longer": true,
+      "ratio": 2.07
+    },
+    {
+      "company": "nvidia",
+      "structure": "standard_analysis",
+      "brief_words": 711,
+      "detailed_words": 2257,
+      "both_complete": true,
+      "detailed_longer": true,
+      "ratio": 3.17
+    },
+    {
+      "company": "nvidia",
+      "structure": "comparative_analysis",
+      "brief_words": 625,
+      "detailed_words": 1694,
+      "both_complete": true,
+      "detailed_longer": true,
+      "ratio": 2.71
+    }
+  ],
+  "detailed_longer_pairs": 8,
+  "total_pairs": 8,
+  "unresolved": [],
+  "scope": "Required facts, structural conformance and descriptive word counts; no claim of overall prose quality."
+}

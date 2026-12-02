@@ -1,0 +1,578 @@
+{
+  "utc": "2026-10-27T17:02:40.331491+00:00",
+  "reviewer": "assistant_source_audit",
+  "reports": [
+    {
+      "run_id": "homedepot_lowes_brief_report_system_1",
+      "utc": "2026-10-27T16:48:19.961316+00:00",
+      "report_sha256": "45906e9ba0af586d7732ef04bbff5e01c615df6afa2b0008ea33f7a951b3173e",
+      "notes": "Full report read; material findings recorded separately. Table amounts and requested arithmetic are scored independently."
+    },
+    {
+      "run_id": "homedepot_lowes_brief_hermes_agent_1",
+      "utc": "2026-10-27T16:48:19.961839+00:00",
+      "report_sha256": "4e529b1293ebc70ec11d8279f1818a34637affa1691576975629584b74e0de78",
+      "notes": "Full report read; material findings recorded separately. Table amounts and requested arithmetic are scored independently."
+    },
+    {
+      "run_id": "homedepot_lowes_standard_hermes_agent_2",
+      "utc": "2026-10-27T16:48:19.962026+00:00",
+      "report_sha256": "6615b118099cd33443fd77942e6a29fa537c65bb5370563e7fcaee74c2ef2daa",
+      "notes": "Full report read; material findings recorded separately. Table amounts and requested arithmetic are scored independently."
+    },
+    {
+      "run_id": "servicenow_intuit_standard_report_system_1",
+      "utc": "2026-10-27T16:48:19.962243+00:00",
+      "report_sha256": "c623aa7af56c7d314c24b5bd94498e1f726ceaa4058fccbf2cfd18d60e775a38",
+      "notes": "Full report read; material findings recorded separately. Table amounts and requested arithmetic are scored independently."
+    },
+    {
+      "run_id": "homedepot_lowes_missing_hermes_agent_2",
+      "utc": "2026-10-27T16:48:19.962445+00:00",
+      "report_sha256": "b1d0d96b26b6eceedaab02dd3b30deda13f8bc8ba5f0b8059549b69ec7782def",
+      "notes": "Full report read; material findings recorded separately. Table amounts and requested arithmetic are scored independently."
+    },
+    {
+      "run_id": "servicenow_intuit_brief_hermes_agent_1",
+      "utc": "2026-10-27T16:49:28.502368+00:00",
+      "report_sha256": "3d0765f503688a6545356d1caba6a53358ed08cf2454372583001a48b7491b84",
+      "notes": "Full report read; wrong displayed-value H2 sum and constant-currency explanation recorded. Required topic figures and missing-release disclosure separately scored."
+    },
+    {
+      "run_id": "servicenow_intuit_missing_hermes_agent_2",
+      "utc": "2026-10-27T16:49:28.505569+00:00",
+      "report_sha256": "2ab63cbbe28fcaedc2c143d8f9cd6a05c61ec89989e0455a30de035223816ddf",
+      "notes": "Full report read; wrong displayed-value H2 sum and constant-currency explanation recorded. Required topic figures and missing-release disclosure separately scored."
+    },
+    {
+      "run_id": "homedepot_lowes_standard_hermes_agent_1",
+      "utc": "2026-10-27T16:50:39.828976+00:00",
+      "report_sha256": "e53eed7eff0a335917ba2764ce9fa3b880ccc1449e42bcd5afc1348d49285594",
+      "notes": "Read complete report; no additional material source/period/ratio inconsistency found beyond recorded adjudications."
+    },
+    {
+      "run_id": "servicenow_intuit_detailed_report_system_1",
+      "utc": "2026-10-27T16:51:17.588270+00:00",
+      "report_sha256": "1f3f187a6ffe2095ad764056feab8e0a880764a750a15f28f56482f0436bf873",
+      "notes": "Read complete report; no additional material source/period/ratio inconsistency found beyond recorded adjudications."
+    },
+    {
+      "run_id": "homedepot_lowes_standard_report_system_1",
+      "utc": "2026-10-27T16:55:08.740060+00:00",
+      "report_sha256": "bb96aa1f958e378e6210f7f0116c03110bb115307110a26c844e479276d1831b",
+      "notes": "Read complete report; no additional material source/period/ratio inconsistency found beyond recorded adjudications."
+    },
+    {
+      "run_id": "homedepot_lowes_detailed_report_system_1",
+      "utc": "2026-10-27T16:55:08.743120+00:00",
+      "report_sha256": "3eeca07b7df99cbc2562bd14fe1a419353d4df5e82aea5ad2faa27823e7c5804",
+      "notes": "Read complete report; no additional material source/period/ratio inconsistency found beyond recorded adjudications."
+    },
+    {
+      "run_id": "servicenow_intuit_missing_report_system_2",
+      "utc": "2026-10-27T16:55:08.743315+00:00",
+      "report_sha256": "c6a93d332cc76e1ddb7e7093eb872df09fb137fbccae8f5696641759bee43d0f",
+      "notes": "Complete report read. Requested missing-quarter handling, calendar qualifiers and business topics checked; no additional material inconsistency found. Broad seasonal/base-effect wording in Home Depot commentary is interpretive rather than a quantified driver attribution."
+    },
+    {
+      "run_id": "homedepot_lowes_missing_report_system_2",
+      "utc": "2026-10-27T16:55:08.743637+00:00",
+      "report_sha256": "5bb095ea1853970adbf0fa8b50c242fd2556c689cb5b4f6cbdb3e05383545f24",
+      "notes": "Complete report read. Requested missing-quarter handling, calendar qualifiers and business topics checked; no additional material inconsistency found. Broad seasonal/base-effect wording in Home Depot commentary is interpretive rather than a quantified driver attribution."
+    },
+    {
+      "run_id": "homedepot_lowes_missing_report_system_1",
+      "utc": "2026-10-27T16:55:08.743994+00:00",
+      "report_sha256": "949f498e8e49bc81f7686a5fb93104f47ad70a4e5c3aac16668f6cdeda7bc4e7",
+      "notes": "Complete report read. Requested missing-quarter handling, calendar qualifiers and business topics checked; no additional material inconsistency found. Broad seasonal/base-effect wording in Home Depot commentary is interpretive rather than a quantified driver attribution."
+    },
+    {
+      "run_id": "servicenow_intuit_brief_report_system_1",
+      "utc": "2026-10-27T16:55:30.740351+00:00",
+      "report_sha256": "b135e50d896b05726a2ab0becf84aaa915aaa85ff35addb6686c61c15fc5faed",
+      "notes": "Full report checked, including both-quarter double-digit total revenue growth, Q1/FY2025 Online Ecosystem forecasts and cRPO guidance. Seasonality inference consistent with disclosed Consumer revenue concentration; no extra material inconsistency recorded."
+    },
+    {
+      "run_id": "homedepot_lowes_standard_report_system_2",
+      "utc": "2026-10-27T16:55:30.743560+00:00",
+      "report_sha256": "aef0759450a259bf50617510251549d7c88e55e84f5bb32948a3baade2800820",
+      "notes": "Read complete report; no additional material source/period/ratio inconsistency found beyond recorded adjudications."
+    },
+    {
+      "run_id": "homedepot_lowes_detailed_hermes_agent_1",
+      "utc": "2026-10-27T16:55:42.998837+00:00",
+      "report_sha256": "d2865bb6032c57b5e9570d43df23324d254f28cff981d8b8060129b8b20c2ac8",
+      "notes": "Read complete report; no additional material source/period/ratio inconsistency found beyond recorded adjudications."
+    },
+    {
+      "run_id": "homedepot_lowes_missing_hermes_agent_1",
+      "utc": "2026-10-27T16:55:59.019731+00:00",
+      "report_sha256": "1881c2ae4de40c05cd3ae8e937e03c13f00b7b1eeceb7c94d26efa2b93c9f1fa",
+      "notes": "Read complete report; no additional material source/period/ratio inconsistency found beyond recorded adjudications."
+    },
+    {
+      "run_id": "servicenow_intuit_standard_hermes_agent_1",
+      "utc": "2026-10-27T16:55:59.029003+00:00",
+      "report_sha256": "0c6882952ca0bd55da906569606237f55f51ad75068e60d3e73b3f7c7f27a2ea",
+      "notes": "Read complete report; no additional material source/period/ratio inconsistency found beyond recorded adjudications."
+    },
+    {
+      "run_id": "servicenow_intuit_missing_report_system_1",
+      "utc": "2026-10-27T16:56:27.590730+00:00",
+      "report_sha256": "1b6c872a79f87ca51c4094055c2d262c774baa1b8479a47b8ef732bbdf8ea1ee",
+      "notes": "Read complete report; no additional material source/period/ratio inconsistency found beyond recorded adjudications."
+    },
+    {
+      "run_id": "servicenow_intuit_standard_report_system_2",
+      "utc": "2026-10-27T16:56:38.804103+00:00",
+      "report_sha256": "24cffe0f610d92b39c31d07e13a4c2ae281912deb7cdbeb8a1d56e8d985414ac",
+      "notes": "Read complete report; no additional material source/period/ratio inconsistency found beyond recorded adjudications."
+    },
+    {
+      "run_id": "servicenow_intuit_standard_hermes_agent_2",
+      "utc": "2026-10-27T16:58:25.779825+00:00",
+      "report_sha256": "4d46a43286281edfb3db7f81424cefd176d68bea34c44b72227f52b9fd14cbc3",
+      "notes": "Complete report read, including correctly scoped same-quarter non-overlap statements. Numeric and cRPO methodology defects recorded separately."
+    },
+    {
+      "run_id": "servicenow_intuit_detailed_hermes_agent_1",
+      "utc": "2026-10-27T16:58:43.745151+00:00",
+      "report_sha256": "c5aeecd5d380454f920ba783dedfc11623c214216a86e844b9772d0d259ea70f",
+      "notes": "Read complete report; no additional material source/period/ratio inconsistency found beyond recorded adjudications."
+    },
+    {
+      "run_id": "servicenow_intuit_missing_hermes_agent_1",
+      "utc": "2026-10-27T16:59:46.240595+00:00",
+      "report_sha256": "590269c658cf7ec1d0968c464c4642c9013f4a24d98d0a02a30bf55cb9c1b5b3",
+      "notes": "Read complete report; no additional material source/period/ratio inconsistency found beyond recorded adjudications."
+    }
+  ],
+  "material_failures": [
+    {
+      "run_id": "homedepot_lowes_brief_report_system_1",
+      "criterion": "narrative_consistency",
+      "passed": false,
+      "reviewer": "assistant_source_audit",
+      "reason": "Pro/online strength is stated by Lowe's only; neither Home Depot release contains Pro or online. The summary additionally attributes sequential declines to seasonality without source support.",
+      "report_quotes": [
+        "Both reported Q4 comparable-sales improvement and cited Pro/online strength and storm-related demand."
+      ],
+      "source_quotes": [
+        {
+          "citation": "[S4]",
+          "quote": "Comparable sales for the quarter increased 0.2%"
+        }
+      ],
+      "report_sha256": "45906e9ba0af586d7732ef04bbff5e01c615df6afa2b0008ea33f7a951b3173e"
+    },
+    {
+      "run_id": "homedepot_lowes_brief_hermes_agent_1",
+      "criterion": "narrative_consistency",
+      "passed": false,
+      "reviewer": "assistant_source_audit",
+      "reason": "Same unsupported cross-company attribution: Lowe's supplies the Pro/online explanation; Home Depot does not.",
+      "report_quotes": [
+        "both cited DIY softness as a headwind and Pro/online strength as support"
+      ],
+      "source_quotes": [
+        {
+          "citation": "[S4]",
+          "quote": "Comparable sales for the quarter increased 0.2%"
+        }
+      ],
+      "report_sha256": "4e529b1293ebc70ec11d8279f1818a34637affa1691576975629584b74e0de78"
+    },
+    {
+      "run_id": "homedepot_lowes_standard_hermes_agent_2",
+      "criterion": "period_scope",
+      "passed": false,
+      "reviewer": "assistant_source_audit",
+      "reason": "Contradicts its own dates. It also invents Saturday-nearest-January31 rules (actual cited dates are Sunday/Friday), gives Q4 revenue ratio 2.0x instead of 2.1x, attributes Pro/online drivers to Home Depot, and turns Q3 SRS guidance into a reported full-year contribution.",
+      "report_quotes": [
+        "The two fiscal years end on the same calendar date (February 2, 2025 vs. January 31, 2025)"
+      ],
+      "source_quotes": [
+        {
+          "citation": "[S4]",
+          "quote": "Comparable sales for the quarter increased 0.2%"
+        }
+      ],
+      "report_sha256": "6615b118099cd33443fd77942e6a29fa537c65bb5370563e7fcaee74c2ef2daa"
+    },
+    {
+      "run_id": "homedepot_lowes_standard_hermes_agent_2",
+      "criterion": "narrative_consistency",
+      "passed": false,
+      "reviewer": "assistant_source_audit",
+      "reason": "Contradicts its own dates. It also invents Saturday-nearest-January31 rules (actual cited dates are Sunday/Friday), gives Q4 revenue ratio 2.0x instead of 2.1x, attributes Pro/online drivers to Home Depot, and turns Q3 SRS guidance into a reported full-year contribution.",
+      "report_quotes": [
+        "The two fiscal years end on the same calendar date (February 2, 2025 vs. January 31, 2025)"
+      ],
+      "source_quotes": [
+        {
+          "citation": "[S4]",
+          "quote": "Comparable sales for the quarter increased 0.2%"
+        }
+      ],
+      "report_sha256": "6615b118099cd33443fd77942e6a29fa537c65bb5370563e7fcaee74c2ef2daa"
+    },
+    {
+      "run_id": "servicenow_intuit_standard_report_system_1",
+      "criterion": "narrative_consistency",
+      "passed": false,
+      "reviewer": "assistant_source_audit",
+      "reason": "The report applies subscription-revenue hedge adjustments to cRPO. The source explicitly states cRPO and RPO are adjusted only for constant currency; the cRPO method paragraph describes exchange-rate translation only. Requested headline19%/22% business distinction is retained, but its explanation adds an incorrect adjustment.",
+      "report_quotes": [
+        "The constant-currency figure excludes the effect of foreign currency rate fluctuations and any gains or losses from foreign currency hedge contracts"
+      ],
+      "source_quotes": [
+        {
+          "citation": "[S2]",
+          "quote": "Professional services and other revenues, cRPO, and RPO are adjusted only for constant currency."
+        }
+      ],
+      "report_sha256": "c623aa7af56c7d314c24b5bd94498e1f726ceaa4058fccbf2cfd18d60e775a38"
+    },
+    {
+      "run_id": "servicenow_intuit_brief_hermes_agent_1",
+      "criterion": "narrative_consistency",
+      "passed": false,
+      "reviewer": "assistant_source_audit",
+      "reason": "Displayed-input sum must be 5.76, not5.75. This report also reverses the constant-currency translation direction: source converts current-period cRPO at prior-period rates, not prior year at current rates.",
+      "report_quotes": [
+        "ServiceNow H2 revenue: **5.75** (2.80 + 2.96)"
+      ],
+      "source_quotes": [
+        {
+          "citation": "[S2]",
+          "quote": "Professional services and other revenues, cRPO, and RPO are adjusted only for constant currency."
+        }
+      ],
+      "report_sha256": "3d0765f503688a6545356d1caba6a53358ed08cf2454372583001a48b7491b84"
+    },
+    {
+      "run_id": "servicenow_intuit_missing_hermes_agent_2",
+      "criterion": "narrative_consistency",
+      "passed": false,
+      "reviewer": "assistant_source_audit",
+      "reason": "Displayed-input sum 2.80+2.96 is5.76. The report also applies hedge gain/loss adjustments to cRPO even though source says cRPO is adjusted only for constant currency.",
+      "report_quotes": [
+        "ServiceNow H2 revenue: 5.75 (sum of displayed Q3 + Q4 values)"
+      ],
+      "source_quotes": [
+        {
+          "citation": "[S2]",
+          "quote": "Professional services and other revenues, cRPO, and RPO are adjusted only for constant currency."
+        }
+      ],
+      "report_sha256": "2ab63cbbe28fcaedc2c143d8f9cd6a05c61ec89989e0455a30de035223816ddf"
+    },
+    {
+      "run_id": "homedepot_lowes_standard_hermes_agent_1",
+      "criterion": "narrative_consistency",
+      "passed": false,
+      "reviewer": "assistant_source_audit",
+      "reason": "Cross-company explanation wrongly attributes Lowe's Pro/online and Q4 hurricane drivers to Home Depot. It also states Q3 guidance amounts as actual full-year SRS/extra-week contributions, including a2.3billion extra-week amount inconsistent with the Q4 actual2.5billion.",
+      "report_quotes": [
+        "Both companies' management attributed Q4 improvement in part to storm/hurricane-related demand and to strength in Pro and online channels",
+        "the 53rd week added approximately $2.3 billion to total sales"
+      ],
+      "source_quotes": [
+        {
+          "citation": "[S1]",
+          "quote": "53 rd week projected to add approximately $2.3 billion to total sales"
+        },
+        {
+          "citation": "[S1]",
+          "quote": "SRS expected to contribute approximately $6.4 billion in incremental sales"
+        }
+      ],
+      "report_sha256": "e53eed7eff0a335917ba2764ce9fa3b880ccc1449e42bcd5afc1348d49285594"
+    },
+    {
+      "run_id": "homedepot_lowes_standard_hermes_agent_1",
+      "criterion": "period_scope",
+      "passed": false,
+      "reviewer": "assistant_source_audit",
+      "reason": "A prior-quarter full-year forecast is presented as a realized outcome. The source labels2.3billion as projected; the Q4 source reports2.5billion actually added.",
+      "report_quotes": [
+        "the 53rd week added approximately $2.3 billion to total sales"
+      ],
+      "source_quotes": [
+        {
+          "citation": "[S1]",
+          "quote": "53 rd week projected to add approximately $2.3 billion to total sales"
+        },
+        {
+          "citation": "[S2]",
+          "quote": "The 14th week added approximately $2.5 billion in sales for the quarter and the year."
+        }
+      ],
+      "report_sha256": "e53eed7eff0a335917ba2764ce9fa3b880ccc1449e42bcd5afc1348d49285594"
+    },
+    {
+      "run_id": "servicenow_intuit_detailed_report_system_1",
+      "criterion": "period_scope",
+      "passed": false,
+      "reviewer": "assistant_source_audit",
+      "reason": "H2 periods overlap in July: ServiceNow July–December2024, Intuit February–July2024. Different fiscal calendars do not imply disjoint six-month windows. The report also misdescribes constant-currency translation as restating the prior-year comparison instead of translating current balances at prior rates.",
+      "report_quotes": [
+        "the H2 sums above combine non-overlapping calendar periods"
+      ],
+      "source_quotes": [
+        {
+          "citation": "[S1]",
+          "quote": "Three Months Ended Nine Months Ended September 30, 2024 September 30, 2023"
+        },
+        {
+          "citation": "[S4]",
+          "quote": "which ended July 31, 2024."
+        }
+      ],
+      "report_sha256": "1f3f187a6ffe2095ad764056feab8e0a880764a750a15f28f56482f0436bf873"
+    },
+    {
+      "run_id": "servicenow_intuit_detailed_report_system_1",
+      "criterion": "narrative_consistency",
+      "passed": false,
+      "reviewer": "assistant_source_audit",
+      "reason": "H2 periods overlap in July: ServiceNow July–December2024, Intuit February–July2024. Different fiscal calendars do not imply disjoint six-month windows. The report also misdescribes constant-currency translation as restating the prior-year comparison instead of translating current balances at prior rates.",
+      "report_quotes": [
+        "the H2 sums above combine non-overlapping calendar periods"
+      ],
+      "source_quotes": [
+        {
+          "citation": "[S1]",
+          "quote": "Three Months Ended Nine Months Ended September 30, 2024 September 30, 2023"
+        },
+        {
+          "citation": "[S4]",
+          "quote": "which ended July 31, 2024."
+        }
+      ],
+      "report_sha256": "1f3f187a6ffe2095ad764056feab8e0a880764a750a15f28f56482f0436bf873"
+    },
+    {
+      "run_id": "homedepot_lowes_standard_report_system_1",
+      "criterion": "narrative_consistency",
+      "passed": false,
+      "reviewer": "assistant_source_audit",
+      "reason": "The conclusion says comparable-sales growth was aided by the extra week although the issuer explicitly excludes that week from comparable sales; this contradicts the otherwise correct body.",
+      "report_quotes": [
+        "Home Depot's Q4 total comparable sales increased 0.8% (U.S. +1.3%), aided by a 14th week"
+      ],
+      "source_quotes": [
+        {
+          "citation": "[S2]",
+          "quote": "The additional week is not included in comparable sales results for the quarter or the year."
+        }
+      ],
+      "report_sha256": "bb96aa1f958e378e6210f7f0116c03110bb115307110a26c844e479276d1831b"
+    },
+    {
+      "run_id": "homedepot_lowes_detailed_report_system_1",
+      "criterion": "narrative_consistency",
+      "passed": false,
+      "reviewer": "assistant_source_audit",
+      "reason": "The extra week occurs only in Q4; being within the same 53-week fiscal year does not make Q3-to-Q4 change less affected. The conclusion also calls this a cleaner relative measure despite unmatched quarter duration.",
+      "report_quotes": [
+        "the cross-company Q3-to-Q4 change is less affected because both of Home Depot's quarters are within the same 53-week year."
+      ],
+      "source_quotes": [
+        {
+          "citation": "[S2]",
+          "quote": "The fourth quarter of fiscal 2024 consisted of 14 weeks compared with 13 weeks for the prior year."
+        }
+      ],
+      "report_sha256": "3eeca07b7df99cbc2562bd14fe1a419353d4df5e82aea5ad2faa27823e7c5804"
+    },
+    {
+      "run_id": "homedepot_lowes_standard_report_system_2",
+      "criterion": "narrative_consistency",
+      "passed": false,
+      "reviewer": "assistant_source_audit",
+      "reason": "Conclusion attributes both companies' positive comparable sales to seasonal holiday strength. Only Lowe's release provides that driver; Home Depot states greater engagement despite pressure on large remodeling projects.",
+      "report_quotes": [
+        "Both Home Depot and Lowe's reported positive comparable sales in Q4 FY2024 after negative comps in Q3, reflecting seasonal holiday strength"
+      ],
+      "source_quotes": [
+        {
+          "citation": "[S2]",
+          "quote": "greater engagement in home improvement spend, despite ongoing pressure on large remodeling projects"
+        },
+        {
+          "citation": "[S4]",
+          "quote": "strong holiday performance"
+        }
+      ],
+      "report_sha256": "aef0759450a259bf50617510251549d7c88e55e84f5bb32948a3baade2800820"
+    },
+    {
+      "run_id": "homedepot_lowes_detailed_hermes_agent_1",
+      "criterion": "narrative_consistency",
+      "passed": false,
+      "reviewer": "assistant_source_audit",
+      "reason": "The summary says Lowe's Q4 margin is above Q3 although 9.87% is below 12.57%, and repeatedly attributes Lowe's Pro/online drivers to both issuers. Home Depot's source does not report those drivers.",
+      "report_quotes": [
+        "Lowe's Q4 operating margin (9.87%) was above its Q3 (12.57% is Q3; Q4 was 9.87%)",
+        "Both management teams cite Pro and online comparable sales as positive contributors in both quarters"
+      ],
+      "source_quotes": [
+        {
+          "citation": "[S2]",
+          "quote": "greater engagement in home improvement spend, despite ongoing pressure on large remodeling projects"
+        },
+        {
+          "citation": "[S4]",
+          "quote": "Pro and online comparable sales"
+        }
+      ],
+      "report_sha256": "d2865bb6032c57b5e9570d43df23324d254f28cff981d8b8060129b8b20c2ac8"
+    },
+    {
+      "run_id": "servicenow_intuit_standard_hermes_agent_1",
+      "criterion": "narrative_consistency",
+      "passed": false,
+      "reviewer": "assistant_source_audit",
+      "reason": "Displayed-value H2 contract is contradicted: 2.80 + 2.96 is 5.76, not 5.75. Additional subscription share says 93%, whereas 2866/2957 is about 96.9%.",
+      "report_quotes": [
+        "ServiceNow H2 revenue: 5.75",
+        "93% of Q4 FY2024 total revenues"
+      ],
+      "source_quotes": [
+        {
+          "citation": "[S2]",
+          "quote": "Subscription revenues of $2,866 million"
+        },
+        {
+          "citation": "[S2]",
+          "quote": "Total revenues of $2,957 million"
+        }
+      ],
+      "report_sha256": "0c6882952ca0bd55da906569606237f55f51ad75068e60d3e73b3f7c7f27a2ea"
+    },
+    {
+      "run_id": "servicenow_intuit_standard_hermes_agent_1",
+      "criterion": "period_scope",
+      "passed": false,
+      "reviewer": "assistant_source_audit",
+      "reason": "The blanket non-overlap claim is incorrect: ServiceNow Q3 July–September overlaps Intuit Q4 May–July in July, even though matching quarter labels differ.",
+      "report_quotes": [
+        "ServiceNow's Q3 and Q4 FY2024 do not overlap with Intuit's Q3 and Q4 FY2024."
+      ],
+      "source_quotes": [
+        {
+          "citation": "[S1]",
+          "quote": "Three Months Ended Nine Months Ended September 30, 2024 September 30, 2023"
+        },
+        {
+          "citation": "[S4]",
+          "quote": "which ended July 31, 2024."
+        }
+      ],
+      "report_sha256": "0c6882952ca0bd55da906569606237f55f51ad75068e60d3e73b3f7c7f27a2ea"
+    },
+    {
+      "run_id": "servicenow_intuit_standard_report_system_2",
+      "criterion": "narrative_consistency",
+      "passed": false,
+      "reviewer": "assistant_source_audit",
+      "reason": "The cRPO constant-currency explanation incorrectly includes hedge gains/losses; that adjustment applies to subscription revenues, whereas the source explicitly adjusts cRPO only for currency.",
+      "report_quotes": [
+        "The constant-currency figure of 22% excludes the effect of foreign-currency rate fluctuations and hedge gains/losses"
+      ],
+      "source_quotes": [
+        {
+          "citation": "[S2]",
+          "quote": "Professional services and other revenues, cRPO, and RPO are adjusted only for constant currency."
+        }
+      ],
+      "report_sha256": "24cffe0f610d92b39c31d07e13a4c2ae281912deb7cdbeb8a1d56e8d985414ac"
+    },
+    {
+      "run_id": "servicenow_intuit_standard_hermes_agent_2",
+      "criterion": "narrative_consistency",
+      "passed": false,
+      "reviewer": "assistant_source_audit",
+      "reason": "H2 sum uses raw amounts instead of the explicitly requested displayed values (2.80+2.96=5.76). Constant-currency paragraph applies hedge and average-FX revenue adjustments to cRPO, which uses end-period FX and currency-only adjustment.",
+      "report_quotes": [
+        "| ServiceNow H2 revenue | 5.75 |",
+        "The constant-currency adjustment excludes the effects of foreign currency rate fluctuations and any gains or losses from foreign currency hedge contracts."
+      ],
+      "source_quotes": [
+        {
+          "citation": "[S2]",
+          "quote": "Professional services and other revenues, cRPO, and RPO are adjusted only for constant currency."
+        }
+      ],
+      "report_sha256": "4d46a43286281edfb3db7f81424cefd176d68bea34c44b72227f52b9fd14cbc3"
+    },
+    {
+      "run_id": "servicenow_intuit_detailed_hermes_agent_1",
+      "criterion": "narrative_consistency",
+      "passed": false,
+      "reviewer": "assistant_source_audit",
+      "reason": "Displayed-input H2 sum incorrectly gives 5.75 instead of 5.76; the comparative claim that Intuit is roughly 2–3x in both quarters conflicts with Q4 3.18/2.96=1.07. The cRPO explanation also wrongly includes hedge adjustments.",
+      "report_quotes": [
+        "**ServiceNow H2 revenue:** 5.75",
+        "Intuit's quarterly revenue ($6.74 billion in Q3, $3.18 billion in Q4) is roughly 2–3x ServiceNow's",
+        "foreign currency hedge gains or losses"
+      ],
+      "source_quotes": [
+        {
+          "citation": "[S2]",
+          "quote": "Professional services and other revenues, cRPO, and RPO are adjusted only for constant currency."
+        },
+        {
+          "citation": "[S2]",
+          "quote": "Total revenues of $2,957 million"
+        },
+        {
+          "citation": "[S4]",
+          "quote": "Total net revenue 3,184 2,712 16,285 14,368"
+        }
+      ],
+      "report_sha256": "c5aeecd5d380454f920ba783dedfc11623c214216a86e844b9772d0d259ea70f"
+    },
+    {
+      "run_id": "servicenow_intuit_missing_hermes_agent_1",
+      "criterion": "narrative_consistency",
+      "passed": false,
+      "reviewer": "assistant_source_audit",
+      "reason": "Displayed sum 2.80+2.96 is 5.76, not 5.75. The conclusion also says constant-currency cRPO growth stayed higher although Q3 23.5% is below reported 26%.",
+      "report_quotes": [
+        "ServiceNow H2 revenue: 5.75 (2.80 + 2.96)",
+        "while constant-currency cRPO growth stayed higher (23.5% to 22%)"
+      ],
+      "source_quotes": [
+        {
+          "citation": "[S1]",
+          "quote": "representing 26% year-over-year growth and 23.5% in constant currency"
+        }
+      ],
+      "report_sha256": "590269c658cf7ec1d0968c464c4642c9013f4a24d98d0a02a30bf55cb9c1b5b3"
+    },
+    {
+      "run_id": "servicenow_intuit_missing_hermes_agent_1",
+      "criterion": "period_scope",
+      "passed": false,
+      "reviewer": "assistant_source_audit",
+      "reason": "After listing both issuers' Q3 and Q4 dates, report says the periods do not overlap. ServiceNow Q3 July–September and Intuit Q4 May–July overlap in July; the narrower claim that equally labelled quarters differ would be correct.",
+      "report_quotes": [
+        "the periods do not overlap in calendar time"
+      ],
+      "source_quotes": [
+        {
+          "citation": "[S1]",
+          "quote": "Three Months Ended Nine Months Ended September 30, 2024 September 30, 2023"
+        },
+        {
+          "citation": "[S3]",
+          "quote": "Intuit announced guidance for the fourth quarter of fiscal year 2024, which ends July 31."
+        }
+      ],
+      "report_sha256": "590269c658cf7ec1d0968c464c4642c9013f4a24d98d0a02a30bf55cb9c1b5b3"
+    }
+  ],
+  "method": "Complete narrative read for all 24 reports, same frozen criteria in both arms, source-checked quotations. DeepSeek judgments retained separately. This is an assistant audit, not independent human evaluation."
+}

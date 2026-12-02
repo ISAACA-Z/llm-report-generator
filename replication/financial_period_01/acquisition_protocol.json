@@ -1,0 +1,49 @@
+{
+  "utc": "2026-10-26T20:48:59.148295+00:00",
+  "companies": [
+    {
+      "id": "nvidia",
+      "cik": "1045810",
+      "fy": 2025,
+      "start": "2024-07-29",
+      "ytd_start": "2024-01-29",
+      "end": "2024-10-27",
+      "concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
+    },
+    {
+      "id": "apple",
+      "cik": "320193",
+      "fy": 2024,
+      "start": "2024-03-31",
+      "ytd_start": "2023-10-01",
+      "end": "2024-06-29",
+      "concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
+    },
+    {
+      "id": "microsoft",
+      "cik": "789019",
+      "fy": 2024,
+      "start": "2024-01-01",
+      "ytd_start": "2023-07-01",
+      "end": "2024-03-31",
+      "concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
+    },
+    {
+      "id": "walmart",
+      "cik": "104169",
+      "fy": 2025,
+      "start": "2024-08-01",
+      "ytd_start": "2024-02-01",
+      "end": "2024-10-31",
+      "concept": "Revenues"
+    }
+  ],
+  "as_of": "2025-03-31",
+  "plan": "Eachcompanysameconceptbeforecutoff,rawnativeworkerlimits12and100;8calls,noautomaticretry. Retainerrors;subsequentreportcomparisonusesidentical100recordcandidatepoolinbotharms,not8freshnetworkcallsperreport.",
+  "selection": "Fourdifferentfiscalcalendars. Exactdatewindowsdeclaredbeforeacquisition;notinferredfromfiled/fy/fp/frame.",
+  "references": [
+    "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+    "https://www.sec.gov/files/fsds.pdf"
+  ],
+  "limitations": "SEC structured revenue case only. Does not cover Tushare or AlphaVantage; no model calls in acquisition."
+}

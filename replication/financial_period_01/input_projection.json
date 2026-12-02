@@ -1,0 +1,2838 @@
+[
+  {
+    "company": "nvidia",
+    "arm": "legacy12",
+    "input_path": "concept_resolution/nvidia_12/response.json",
+    "input_sha256": "d722a394667908ae037b7aa5064fae2350bb49d0eef6e5d4b0c7bf51a2288fee",
+    "raw_records": 12,
+    "target_record_indices": [
+      {
+        "item": "Q3",
+        "indices": [
+          4
+        ]
+      },
+      {
+        "item": "YTD",
+        "indices": [
+          3
+        ]
+      }
+    ],
+    "projected_rows": 12,
+    "snapshot_chars": 2537,
+    "projection_truncated": false,
+    "projected_target_records": 2,
+    "filter_audit": null
+  },
+  {
+    "company": "nvidia",
+    "arm": "wide100",
+    "input_path": "concept_resolution/nvidia_100/response.json",
+    "input_sha256": "fda92af02025a5954e6fa4a24fb2e725bbabe281a2bf2da1c3f1619a546e57bf",
+    "raw_records": 100,
+    "target_record_indices": [
+      {
+        "item": "Q3",
+        "indices": [
+          4
+        ]
+      },
+      {
+        "item": "YTD",
+        "indices": [
+          3
+        ]
+      }
+    ],
+    "projected_rows": 33,
+    "snapshot_chars": 5977,
+    "projection_truncated": true,
+    "projected_target_records": 2,
+    "filter_audit": null
+  },
+  {
+    "company": "nvidia",
+    "arm": "filtered100",
+    "input_path": "concept_resolution/nvidia_100/response.json",
+    "input_sha256": "fda92af02025a5954e6fa4a24fb2e725bbabe281a2bf2da1c3f1619a546e57bf",
+    "raw_records": 100,
+    "target_record_indices": [
+      {
+        "item": "Q3",
+        "indices": [
+          4
+        ]
+      },
+      {
+        "item": "YTD",
+        "indices": [
+          3
+        ]
+      }
+    ],
+    "projected_rows": 2,
+    "snapshot_chars": 1249,
+    "projection_truncated": false,
+    "projected_target_records": 2,
+    "filter_audit": {
+      "scope": {
+        "identifier": "1045810",
+        "concept": "Revenues",
+        "unit": "USD",
+        "as_of": "2025-03-31",
+        "periods": [
+          {
+            "id": "Q3 revenue",
+            "start": "2024-07-29",
+            "end": "2024-10-27"
+          },
+          {
+            "id": "Nine-month revenue",
+            "start": "2024-01-29",
+            "end": "2024-10-27"
+          }
+        ]
+      },
+      "input_records": 100,
+      "selected_records": 2,
+      "decisions": [
+        {
+          "record_index": 0,
+          "row_sha256": "5a64c55d0f7f25cf84a0895d3fd4b1ddee8d53338ceaf719228db5bd90654f52",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 1,
+          "row_sha256": "ee1c03f804847842e724874d904076840d239ef2036126347010525afcbefd01",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 2,
+          "row_sha256": "bdebf9fa830e0876d060f772e3ee6e8be4ec14a054db9eb51d48d75953501b03",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 3,
+          "row_sha256": "1ba5d98aa40297c0f9329de9ab3a1c796d62f3e97b055a12ca018f1f99fa7120",
+          "decision": "keep",
+          "reason": "latest_available_matching_interval",
+          "period_id": "Nine-month revenue"
+        },
+        {
+          "record_index": 4,
+          "row_sha256": "78f2474f83aa692f7d7cc36f9a86890eddc1fa4163ad6704823ab6349745d490",
+          "decision": "keep",
+          "reason": "latest_available_matching_interval",
+          "period_id": "Q3 revenue"
+        },
+        {
+          "record_index": 5,
+          "row_sha256": "b4accebf4b4bd52b34d852d7b33c958510860c4a6f433be446bc005590e43054",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 6,
+          "row_sha256": "dc728d1a3f36764f46b3bbcd74ea17924ea8be5cc731aa645f9759ffc0da9041",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 7,
+          "row_sha256": "705e0293efc130119ba9b9f1a0983ae85579c09f3806669b3ac6cf7289c8e1ca",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 8,
+          "row_sha256": "4c30d6b50aaf5924c0747a98a43e8e80fe5968f5577183313920e1f6445c4968",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 9,
+          "row_sha256": "d7a333c06258472098d8dff251eef029cd0780f2f69ed42264e704aba2113f8a",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 10,
+          "row_sha256": "79c823ab73d5a7b0310f240566b36a8d6a00f401b9c8409c43b676a1b2053159",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 11,
+          "row_sha256": "0cfef831d807812cb009e5d44ac94a58a60cc6edf2707dc94c1ca0e5f7c5aae3",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 12,
+          "row_sha256": "14afb7e4cf326219fe9f76d43a50536f0c6425e2d3595dfd872b19daaedf76a5",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 13,
+          "row_sha256": "10545aaea6727f14c8fb6f84acf8fb8da9949938323ef4b9dedb1632db879e6b",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 14,
+          "row_sha256": "8353121a50f1cb6cdee180b5e9b3981ca83451095b1a32e5bde31ed1cb73baee",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 15,
+          "row_sha256": "f83751c7f1d1536289357de4db7195d5b38f9b7fee0071f4946937385fe706f7",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 16,
+          "row_sha256": "7a9f8907328a83676b7ebb7008c7d5288ade9c34a2ad21feba3710d408964534",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 17,
+          "row_sha256": "57f1279d32cc8917b64e8feacd31be3a59528c7c44ca6184bdd3485977fa45c5",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 18,
+          "row_sha256": "4ee4fa3394b1233797c43ecd40b32862ac14dd954a42a62d2079c13426d43bfb",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 19,
+          "row_sha256": "64104b6f651efdf024fc4f8e763f29ab63b073320979c2338af134a8252c6927",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 20,
+          "row_sha256": "2652c6d053a4feb8d940b113467d7c362905ac7fc60c043fee0a32b1e4b710ad",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 21,
+          "row_sha256": "e34acbf546fb3aaa668277bd5282eeb3fed4f5463791d19720f5ce536af5e313",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 22,
+          "row_sha256": "94740cfc6fb40e4bd9ea82f9ec508c784df536896ef7fd55091d60386e5c8c77",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 23,
+          "row_sha256": "d505205727bf305160b47c10d8119187a81b24096cd05eb028155d96edaab257",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 24,
+          "row_sha256": "64f0a114643d874c87ebf796c8124182543f8b63d1e6850ca25c7f1a326ca0fb",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 25,
+          "row_sha256": "844f8de813ed43983e9db915385cd4a44e131c33b0864b85e923675fc8f09434",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 26,
+          "row_sha256": "b9cc1e22ebc84c851559f52bdd5a460dfcf3f2f03fc6e44861f0516a536dc660",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 27,
+          "row_sha256": "9c74b67749aebe84befa13465a8d13606b1b3f1696bc942b6ce8346800865f0b",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 28,
+          "row_sha256": "1550b6dee903dbc14e860c266c7f631083865ce0be2ae7ed49189863a11d5526",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 29,
+          "row_sha256": "7295deeac056b53a83686b54c42b5a9434e9cfaf93fa7286b83df0288668a90b",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 30,
+          "row_sha256": "0cbd546fc85362cfef98b146840e895e442dd657195d2b730fbaa2ef3c18844c",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 31,
+          "row_sha256": "fad73630d9203f6d1dbff256d4d236f72466812ce4dc41be2c8acb27928948a4",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 32,
+          "row_sha256": "191e94496ab496716320bb233937add2afdb1bbfb8717edbbad7cb9f48e61b28",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 33,
+          "row_sha256": "ff22ff27f6e316df7568a5b74ac96a4a0bac26df3969fcb28d32d2a62de2bb33",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 34,
+          "row_sha256": "b78a310e39c90541ec3db101344f7909882d9f64b19816982eea95db30e7bda2",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 35,
+          "row_sha256": "e921cd4b78bb89bf35c709da7dfe65b2969c82f33517ebd248b3fcbfa870bd7d",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 36,
+          "row_sha256": "ee61d48eabcafee11b6be44cbbd50a5ea846e82868b8fd40a462fa9a7871a27d",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 37,
+          "row_sha256": "8eacc9eb2f3e1d6bcec162684393c6b619e45493e578472eeb40c956ce9d5d58",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 38,
+          "row_sha256": "4923b1bdc119a66681113d338e6000b09a90feec96d11c3dc428cc1ae4d3a2d0",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 39,
+          "row_sha256": "6806088933d1b4e9d9d7d6c2ed88cb9821ce6baabd5475983cfdc57d36274ae5",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 40,
+          "row_sha256": "eddf3f421c52a0a8938d602d334c91d5c83b0c628dd74c648144c98f17a58a73",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 41,
+          "row_sha256": "cb45046229eddc283ae3ad9ecf65be14bfdf0c176b76ab8b909199cac610d4be",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 42,
+          "row_sha256": "9cbf41022251d23bd8cea5b703c44ed2625b85ec4d61395107c026056b825476",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 43,
+          "row_sha256": "42cb2a50aace016fe6e1231864a14cb5278b17bf435ef518ad69a4861e89e7a9",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 44,
+          "row_sha256": "ce734820057f3a77701af7d4266e11d5a752de7a24f4cbba8cd5a2772c54bd05",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 45,
+          "row_sha256": "081b90895d73fa49448d5e1185b99ab56681c773e3db58562ed8b2e9fc6fe79b",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 46,
+          "row_sha256": "c853c60ff87dc2991d3871ec3dbce913e771592b28a7cb1ef3e5e2c9e3a6e770",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 47,
+          "row_sha256": "a4bd3d415e0b3f67a71f8a21c89ed8895fc45f2bb236139ed62ca9ba4ed711a2",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 48,
+          "row_sha256": "cbd84ca801c4065fd0fcf488eed2e21dd2f57220ff6d9feb4200e67fdbc483d9",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 49,
+          "row_sha256": "ecb6245c4ed4a258f83b0af9c8572a380234e316d70549fd0441ec539bcbecf3",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 50,
+          "row_sha256": "a9141a9208698cd2f2f227ab4d4069317b5a4d43ee26861c4ede203e460098bf",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 51,
+          "row_sha256": "bb4a23fe1ed041c4fc42109f8d05782dd4efdec09721e9894bc9c842040323ba",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 52,
+          "row_sha256": "50330f02534b36803349946f3ea76c3336fe5e95600e58f3a32406780d304b76",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 53,
+          "row_sha256": "1844c6a17599c1ab2b5ecd6fc7922e146242596a1491486ccce3c2a2ba4bd9e5",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 54,
+          "row_sha256": "0739749f12af239a72e7dc5fe7f2e888431b258cce91339978751bd71dfb9b75",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 55,
+          "row_sha256": "07742e1dc81a4a1258631c6d354050ea5a25a0501e9ce5a3d10cca4780a3a874",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 56,
+          "row_sha256": "9d7e058bff45f77d38bb6c020b791b3c6d29d5a6fff5ef55c9dc87939c02ce43",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 57,
+          "row_sha256": "62910201a610906e304f9103df6ca799f8b15f51498cc27235217f2befa54aa9",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 58,
+          "row_sha256": "b8342221ac27294a0d0c9af8a56200d18ac9843e22f4c8caa093b947432c8be1",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 59,
+          "row_sha256": "ebac70ab8446b2b95faf5fb5098a08a1b2e48d16b079f2d9bd06930346a730a7",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 60,
+          "row_sha256": "da93e49da988459785c5922a421d2d4c7f2013ad73cc3997dff3d178f13c2590",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 61,
+          "row_sha256": "a427f0a7514c835577ae253ea5ce704d1aa8a6adb519303502ab7d8f091ce6a6",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 62,
+          "row_sha256": "b3050045746f4e04a20462e8c44715796aee018f851aebc07d36c37fa9e5c801",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 63,
+          "row_sha256": "b306e48583cfcc7f5ebbb28c9644dddd4a58cb953022563183b4e44949b5a63d",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 64,
+          "row_sha256": "73b29351fb49a4e771517e5a5902eb6305c0d7c9f5d424df18b7a3109bfa1242",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 65,
+          "row_sha256": "957fd41354e9c03a96acfb629dfd8db42eadb3d0528d284c691ef0c9b15fc4ed",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 66,
+          "row_sha256": "b84e6f3dce9fc99c1eaef495d01f075752c1bca4606e3a7e11810fbc43ba4c64",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 67,
+          "row_sha256": "501f69125d4bb25372c5c1b0cdcb37769f68fcdc58166948cb3e094454f85c67",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 68,
+          "row_sha256": "f49c80c2208ddd04d1ec0f70426b9ca9bcad67fda264cc708ed7a2c04cf26343",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 69,
+          "row_sha256": "6662cb7bce3eb17a9fb1aaef274b68ee1a179a2fa8d53142985ea8b58194d6e2",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 70,
+          "row_sha256": "ed43180d6152da36443dcb04260006f9f4979a56d3a6eab3441d4f89b9429925",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 71,
+          "row_sha256": "4cc64538bb415c0dc174769b4a5331349631e21532c65cb7f3f01a53c213ff1d",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 72,
+          "row_sha256": "c9fbb8be682ff66b02f684bffbb0ad0369c85d8b1e9a6124117dad0c94a6aef4",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 73,
+          "row_sha256": "7a5f8a56f4111c8619a74e9438c92d80b4e12cb86e2826f2e249beac96758a42",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 74,
+          "row_sha256": "ca7dedd28c982575a878a66a0c2c2ea57210020b6fe51913cf4a2eb747f3f0c1",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 75,
+          "row_sha256": "bb0b37d81a50ec8da606d9576af64090385c48458080a395d2174a5028b8a5c4",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 76,
+          "row_sha256": "5bbcd20df395c13cd548b9edfe8445ed03ca343428e55d35d2f60b09c42a9257",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 77,
+          "row_sha256": "775a70b81b2bc8e61b4e1ef6c7ac99f31c9abd099b4ee3d6950ad098182b37aa",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 78,
+          "row_sha256": "8d1ef80fba7ae3cbfe322b49773054a72d85389f0e1cb2e871b93925c9b801b2",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 79,
+          "row_sha256": "d3192242cb79c7399ca7d7def857ddef3e846309ad36d7beb67c9e20384866de",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 80,
+          "row_sha256": "fc988f01b1c3a514559e4db43d22e10f3d5617d0ec9bd3e22ae413025e41f431",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 81,
+          "row_sha256": "0dc5c7073906d49e1586bacfb88c1584177c7201769b04c214773a9a8e94fb86",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 82,
+          "row_sha256": "8821d4fc86d7e21a46163d64dab0f673fd6db866d2b04970a32506f22ff3b7a8",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 83,
+          "row_sha256": "1dd346022041f9461d0bdfa40e8c59dc85e52e840c2514200b1d82e618a9de31",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 84,
+          "row_sha256": "e08f5ba6f0ba39a8acf891d3d4879ce159c977fd8a5a742a7f252cf357b42c0c",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 85,
+          "row_sha256": "a23be4d42ab52d4794ac935b91df9b43d5687ca785bdd198459b463b90924416",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 86,
+          "row_sha256": "e124afab4eefe26318c08ab3065fdc9c2ee2cca47901f0e71c835a06fd34ca4f",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 87,
+          "row_sha256": "64bc98f926fb9b5f0a542366af8a88665d7e8a151475dd3980597e883441f6c3",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 88,
+          "row_sha256": "7bc4ce63f258ec1426f08bb6afe8b522d3184f85900a0fd2b51b491107444e40",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 89,
+          "row_sha256": "713ed587e4294c8e5c20bc38967d248f41b3b697703caa247b4f6e89d33446b8",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 90,
+          "row_sha256": "4a24093c90a68b686262f828a16588990bbb2c32a85c11a34b826dab374d80f9",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 91,
+          "row_sha256": "57c0dffc3a88935222c9dd647af3a3d581c4eb511dc5644e2b30ce4d038f68a2",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 92,
+          "row_sha256": "36499f30356ddbb251410342377a114efe29a8d30a8c84d47fd8cd753f9621e6",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 93,
+          "row_sha256": "75344125373a037ce60bfb17fb51f29b4ed5a10a4aeb862c16751e0c82b2fe4f",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 94,
+          "row_sha256": "938510474c121ed21283ea0ac7e0776a65fe3da4450ca9ed419d8b22532437c0",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 95,
+          "row_sha256": "9ecef69552b02db988dde90999bbb42ba630cc1fc71ba166c00fc1038e95054d",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 96,
+          "row_sha256": "81fe88920d1f424b8390ec68701fd7e04788282a72d3d479c79ae153add3fa19",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 97,
+          "row_sha256": "5fc83bfd1a0ddc17dcbe362bd560447e453dbc25620b73d494a3e1563ae2995d",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 98,
+          "row_sha256": "88c7021be5c5eedb18385bf90c36b47c6ffd5512ace11b0740ebf2b8c5912de9",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 99,
+          "row_sha256": "0a919a9e7d8d5307f0c587d913ff17379cccc0970e513a0b8c1072bd003bbd0d",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        }
+      ],
+      "availability": [
+        {
+          "period_id": "Q3 revenue",
+          "status": "available",
+          "record_index": 4
+        },
+        {
+          "period_id": "Nine-month revenue",
+          "status": "available",
+          "record_index": 3
+        }
+      ],
+      "scope_note": "Exact fact intervals and unit; latest filing as of cutoff. No calendar inference, concept substitution, arithmetic reconstruction or claim-support certification."
+    }
+  },
+  {
+    "company": "apple",
+    "arm": "legacy12",
+    "input_path": "acquisition/apple_12/response.json",
+    "input_sha256": "34616356110f47e4ae01008d0d96eaa6b1810ff531986ea15f0111b0b09de380",
+    "raw_records": 12,
+    "target_record_indices": [
+      {
+        "item": "Q3",
+        "indices": [
+          6
+        ]
+      },
+      {
+        "item": "YTD",
+        "indices": [
+          5
+        ]
+      }
+    ],
+    "projected_rows": 12,
+    "snapshot_chars": 2737,
+    "projection_truncated": false,
+    "projected_target_records": 2,
+    "filter_audit": null
+  },
+  {
+    "company": "apple",
+    "arm": "wide100",
+    "input_path": "acquisition/apple_100/response.json",
+    "input_sha256": "1df3106f7ab4ea898ba67af2ab7f82b038dd6dc8a029eea183f9695145576923",
+    "raw_records": 96,
+    "target_record_indices": [
+      {
+        "item": "Q3",
+        "indices": [
+          6
+        ]
+      },
+      {
+        "item": "YTD",
+        "indices": [
+          5
+        ]
+      }
+    ],
+    "projected_rows": 31,
+    "snapshot_chars": 5882,
+    "projection_truncated": true,
+    "projected_target_records": 2,
+    "filter_audit": null
+  },
+  {
+    "company": "apple",
+    "arm": "filtered100",
+    "input_path": "acquisition/apple_100/response.json",
+    "input_sha256": "1df3106f7ab4ea898ba67af2ab7f82b038dd6dc8a029eea183f9695145576923",
+    "raw_records": 96,
+    "target_record_indices": [
+      {
+        "item": "Q3",
+        "indices": [
+          6
+        ]
+      },
+      {
+        "item": "YTD",
+        "indices": [
+          5
+        ]
+      }
+    ],
+    "projected_rows": 2,
+    "snapshot_chars": 1442,
+    "projection_truncated": false,
+    "projected_target_records": 2,
+    "filter_audit": {
+      "scope": {
+        "identifier": "320193",
+        "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "as_of": "2025-03-31",
+        "periods": [
+          {
+            "id": "Q3 revenue",
+            "start": "2024-03-31",
+            "end": "2024-06-29"
+          },
+          {
+            "id": "Nine-month revenue",
+            "start": "2023-10-01",
+            "end": "2024-06-29"
+          }
+        ]
+      },
+      "input_records": 96,
+      "selected_records": 2,
+      "decisions": [
+        {
+          "record_index": 0,
+          "row_sha256": "71a173e9a1d27a23a76989fc9b3e61c6d51475e8375c7e707d9d66895ff5ba82",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 1,
+          "row_sha256": "4fa2fc74c969bd6f9d684e8e718fa826894c0d4620650e30f681e33fd5465f7e",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 2,
+          "row_sha256": "b2782a417acaf94e9c8b027da3073bd799bed45c4d6958ab4b842db4fe0e37dd",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 3,
+          "row_sha256": "b3333c9c4cb1ef3278a3cb2d6e1dc151cea077fa1b1da5b5249a2e2b077adadb",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 4,
+          "row_sha256": "e65d97e68f2d3b22bf0d012ac819e38fd7bbfeaf850c13332d1e0982cbe7feb9",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 5,
+          "row_sha256": "a532e7e92223392da04559d4a21a9e5f0be9bb2d1dbcae2ee2b3e1dc53d2aebf",
+          "decision": "keep",
+          "reason": "latest_available_matching_interval",
+          "period_id": "Nine-month revenue"
+        },
+        {
+          "record_index": 6,
+          "row_sha256": "f0f1301e09a0ad10708c02c1d16313aab0622bc3c9189578466ce478a7749f01",
+          "decision": "keep",
+          "reason": "latest_available_matching_interval",
+          "period_id": "Q3 revenue"
+        },
+        {
+          "record_index": 7,
+          "row_sha256": "a6cfbcce730378b539b76baebd49970ccdf74466dac714858ec2b6fe858e9e16",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 8,
+          "row_sha256": "4e9740ca5cccbcbc6ff978ab0b7815f59002af25c635d0bdb65323fbf92d5350",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 9,
+          "row_sha256": "99568b126c21743cfce6102cd254e690d06989d66a095b91488b5cd27904753f",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 10,
+          "row_sha256": "5462834fbf51829cf8f9deee669f5eca270abc1ca107f5aa753eac2f9cb0852b",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 11,
+          "row_sha256": "1fd86e48e075716d2bf401a11572f1c2cbe34b179841e18fdef4777ba75113a3",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 12,
+          "row_sha256": "6b11c7e1cfd8a276af9c06c73b852139cf58a0b0f8e307274521936f0a411e66",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 13,
+          "row_sha256": "8bd78a9f47c008111f8ea0e344133f55f7fb98730d9f60b5fbdb406fc2ca5d7a",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 14,
+          "row_sha256": "51f028a2765ae54a1f5a49be6a54f80132ab8bcdb7dfe09e48d414c9c30bfeab",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 15,
+          "row_sha256": "fb84fb1c8f5a1226e834b6f38019a3bfb1a87daa17c915447379e90938665290",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 16,
+          "row_sha256": "63943330d47972c58dc748b8b2d5f644135aa5eb2caa4434baac84b0b2cdb0da",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 17,
+          "row_sha256": "2214d491c0e79d35d48b2333af382a4eb0babd046be3b8a7b560576498b6907e",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 18,
+          "row_sha256": "d4c7aa0cf5bcb904a95f477a8fd030fb7021e543efff28382c2d85c1ff179708",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 19,
+          "row_sha256": "732a870278c174a746ddc2e4e6d9bae09b23e7ec6b0dad90b1463c280f2d3bd0",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 20,
+          "row_sha256": "ffd6ab6ef0d58ca31f59a7c57786d7efeecd5e8143ab8e3a2b196d2460a0edd3",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 21,
+          "row_sha256": "85595a4609fd691589949cad1c55b57e83f9b4c0f82d926fd8524a6345e68d71",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 22,
+          "row_sha256": "6f55f25e256ae3397b94df4ff534b23617fdd7502c569758e0baa6f012b85c4d",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 23,
+          "row_sha256": "4e8bbe2e46615a685185b437dc38a38d57b7fad32acc2d3c4b4899d3f2b556ba",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 24,
+          "row_sha256": "e6f859be2837e5cb98dbdd8932b07ae2cd322b1c8ddb76d58e9c5e4f5989e698",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 25,
+          "row_sha256": "c5813c17ca46489577dd0f89494ca09dafddc52af134953a41350a7f5f8fc8b9",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 26,
+          "row_sha256": "e4ac5e810364504787eab1472c32bb7b03e5dd761d6580726f87b460a43ce855",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 27,
+          "row_sha256": "7563f8cab127b76b848d083bad3553a4788b2f301b8071e8a492fe765a0f19ec",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 28,
+          "row_sha256": "d740dee439cb2d75799a3c117d9bd4427ebeaae14bc40945297d861be51127a8",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 29,
+          "row_sha256": "2db5c9f781eb1f49518bdba07e9991e009b9b3ca1d9ee05f939ab39cb1759682",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 30,
+          "row_sha256": "65050b0939e6d68b76da9ecf821a61dc1e0a89215267a2cb1f348097739f7e3e",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 31,
+          "row_sha256": "12ece97680a388383ce7359a7efcc51ae7e984ca51feaf5bb3e90508aadd13d8",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 32,
+          "row_sha256": "b7834f6c9a030625e006f89247ca2c604a569eb16f05086f45729717d9e671a8",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 33,
+          "row_sha256": "1002549d8d369b67a6608ff0bf013311153c94cd777161598c0c909e0188c503",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 34,
+          "row_sha256": "8f06764d9cc6e50cc8f6631a77f3408df04fc0b9502769e598ae69db292d1029",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 35,
+          "row_sha256": "38c5e067ff2cfd1c60fdafd92c79515e861e4ef8332dbe860d04d0f1650b5a43",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 36,
+          "row_sha256": "9289ee5296b74f56019bfbf0a17016f8d351a32674fadde4c6903fb768e01ba7",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 37,
+          "row_sha256": "98593862b1d6fb0ab50331f4900a196bd1467c361a4b00de22b10eb223fb42f2",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 38,
+          "row_sha256": "db8f1e56f96fe6de68b146225a2931a318110376e672abc62ccb762f347ebd02",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 39,
+          "row_sha256": "09b41560d82d8846fe616542ecad66c0461e8ef622c616bdfd9355189e7c73ce",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 40,
+          "row_sha256": "8cabc7a1f0513136574962e2e61d366dd2e6c3fc377851a5c5a169d7ee46c0b4",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 41,
+          "row_sha256": "cd5492bcee86a2afb18beaaaff1947f8d10d56a10c47df0065a4dd638e81cf00",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 42,
+          "row_sha256": "ca986e8972abd46737204cff9476872f84d4ee66c14ec0c87ee5ffe6e1857f27",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 43,
+          "row_sha256": "f8d8c6b9cc60a229e93e08494083e4c10ca2cea950ec91f097348290810b2921",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 44,
+          "row_sha256": "5a9977fea2118f2cba4d354ccba08b76e88392756475b4d96ebc22ac7a6572b3",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 45,
+          "row_sha256": "91fc43575d406a0b629794633ebe13a90d55744b79a25a1f067610a64cf989c6",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 46,
+          "row_sha256": "c0a3533b5b41d6a33fd99a2b3f76cfc0c1d04644239e67e18e441cf1da3a9ad3",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 47,
+          "row_sha256": "8c5e13037869e33f8d25438cd07915850080c8b888bd0b2cf5f3aeb9ad119047",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 48,
+          "row_sha256": "224d978d0eb00395be011c14970b22028bf55b40834b582ae0f91ad1198b3556",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 49,
+          "row_sha256": "4cb111d0716292d86509499c2fa6ef9593b8f7ad48ddf31b5928c7d08f17f699",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 50,
+          "row_sha256": "8a91b421278b71c5d4315b15643568167fe322612896fd574503095fdde42a6a",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 51,
+          "row_sha256": "30ff84fca7ddc49986850600e002fc8c976b6b50aa079eaad42dd01289c31c4d",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 52,
+          "row_sha256": "134fc40515712d3cd70e1e3cb7146e2a3bdbd11cc623ed82f9723946fdc8ea9b",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 53,
+          "row_sha256": "16bbcba371b5f1b130b65ede43d45d48e1c60bb07a02a7713eb0bdc93828af90",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 54,
+          "row_sha256": "1d246fdb36af7d34e8cf7bb09756bdc5c6262208485b854d9b0c699fbaec1e97",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 55,
+          "row_sha256": "8a9161e6d92ddbca1ee505b6f5033e464c65b07152223a1cbd85d03e7652f26b",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 56,
+          "row_sha256": "f76cb447bfe70361421dac9d5ef467286f8c191f419b3df9d528df3e8639615f",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 57,
+          "row_sha256": "a937691e7c1fe05a489a3eb7cc7cea12040eb505931b5d8a7b935881e86b214b",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 58,
+          "row_sha256": "ae01de25adaf73edb963246ac3cdb36e798e42e6b8ea89dfd00d3fb5cb7c02c5",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 59,
+          "row_sha256": "27acea2cc02f3e901686829f35dc3668ce967545dd353373b4dd3a1abb538729",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 60,
+          "row_sha256": "07b7f2bbea9d73bf2757cbcfbc6448be6812ec07c9423ed4db79f6eaff01c1e8",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 61,
+          "row_sha256": "f826118c71eaec28e01e16dcf3d593e28c48a06a103399299425765cbcf5e7cb",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 62,
+          "row_sha256": "4db359ce302a18e9b0fc638c3d281c061287f7f2c15b82477cddc2dc484afdfa",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 63,
+          "row_sha256": "fd207ea9977b5286f287ac665e553f3e5ce497fb91eb89cdf8a6b26a6f2ffeaf",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 64,
+          "row_sha256": "fef7546cd9fc1961bd9f84efa554126dec41fafd380de830f33c1377db3e6abb",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 65,
+          "row_sha256": "185a7e42e5baf60e1f02bc52ec2b6d530558f1f29aed7f03c094c085a28034fd",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 66,
+          "row_sha256": "63e265a2d6202b7fc8bee7a3c066c7fcba56f7d43bec3d9738b22f65094eb1b4",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 67,
+          "row_sha256": "9ef9cd699f1318fd62df14d5e0576063d62e033301063f7b9aedca6d06cb8a1e",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 68,
+          "row_sha256": "c073d3635048edd198ebfa6143de7db2726d44f826e2470428ca773c869bc458",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 69,
+          "row_sha256": "6a690eab82e944902f9aeb0563c9460643459062f4f8c7ed6785620896670ac8",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 70,
+          "row_sha256": "86c555d04af92543d40f0a94848b864ea7fc1a24ea7d265fd51a725c4eb186fe",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 71,
+          "row_sha256": "b4596c51e2aaa28e3955fb1d13b159a113695dddc379636d9d1dc6c2a0dbe57d",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 72,
+          "row_sha256": "4565a0e5ec9a31220e8250ec2898a632145aaee5951833221e5a724ba0af1074",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 73,
+          "row_sha256": "12c5594c9f9734a422ba7e565d539f3b4714fd3d27c846a5d92ca754a71b1fdc",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 74,
+          "row_sha256": "307911d07a16eaa442ddf2ee3bc57a2f9ddb2fc02d251554f220058003cd2366",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 75,
+          "row_sha256": "e409dd6650f9edb24d078f5b741a76c2329d1fb7517653057e2644f16b1b530c",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 76,
+          "row_sha256": "54b0bf15f807b958be02435dbf0b3274d8eb3cbad902419b080461c449f73555",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 77,
+          "row_sha256": "ba11815543113d6241cac24774cc4c0d326e4de629ae526e7c1151314ddf6f1c",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 78,
+          "row_sha256": "ef562137d5f9a94bd132841d028a1b32ccde2bc56fa52cd34d05d711255c4210",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 79,
+          "row_sha256": "7e4ce9d0f10937a1c51dc877297cd97feb51db80bf0d456d4e416ac43c7b2b18",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 80,
+          "row_sha256": "4fdeb287c26d7d6c4be3e73a47507a6a20bd4fcab5ca17107850c803ed8221df",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 81,
+          "row_sha256": "8f31e5ee534324855b097d1348d5fe2d6b3f19a9852e478babf23ca0c587c5e4",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 82,
+          "row_sha256": "d4663e0bbbcced1cf58b6ec95481a8697fb46c83d98c5960fd504657b70db422",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 83,
+          "row_sha256": "c6801e84c7e60fe12419bb24b2c50e81c21a01f6beb5601302dc08d3c6a11f7c",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 84,
+          "row_sha256": "c9da39a53079aeaab52250bede6386a71ed96daaac232e5b7d05fdaf5d1eeeff",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 85,
+          "row_sha256": "b671a866b070acddb5c0e93482d5f3de91e2c6ee380a55a28d82a6e39235c1c8",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 86,
+          "row_sha256": "3cf98cc331864b2225591c0bf1d3c6cf62d1497616ec7a78e6bcc78fd5036681",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 87,
+          "row_sha256": "f33210b69b1253580ee92964f14b7c70e73e6b6e10e593ea17c77a6557dd26c4",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 88,
+          "row_sha256": "7e3775abede89d11e456520604fb213dc799ef6a32c3507c60253e0536f833f0",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 89,
+          "row_sha256": "24a390606bac35e10ec379bd07a42ce93e7e056ac874835b2338770ed6434b80",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 90,
+          "row_sha256": "93f48d83829193fee8912ad10d5f379c17f85aef8ec233c91d7878cf5420256f",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 91,
+          "row_sha256": "eaef770edbfb161a14b8086c4b494670ee5c97f220154a5494311d163aa11e70",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 92,
+          "row_sha256": "aca2dcd18080542f9570a6cb72b6e96e9d089a3f50aded85ec2b4cc5eabe962a",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 93,
+          "row_sha256": "73e4b63882104a7c215cf834cc2f8045531c32cdcffc73b1f0e88a59196c1aa3",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 94,
+          "row_sha256": "bade55bf56467011d7d683251c7c22e2c08670d390669791cd51fc5f464c74cb",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 95,
+          "row_sha256": "5f7a23d5c201f4ce78213d84eea55ef83001b2fea20c980dda9ca231352d00e2",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        }
+      ],
+      "availability": [
+        {
+          "period_id": "Q3 revenue",
+          "status": "available",
+          "record_index": 6
+        },
+        {
+          "period_id": "Nine-month revenue",
+          "status": "available",
+          "record_index": 5
+        }
+      ],
+      "scope_note": "Exact fact intervals and unit; latest filing as of cutoff. No calendar inference, concept substitution, arithmetic reconstruction or claim-support certification."
+    }
+  },
+  {
+    "company": "microsoft",
+    "arm": "legacy12",
+    "input_path": "acquisition/microsoft_12/response.json",
+    "input_sha256": "0d74b6e2bc8b176914fc6b685d1182d67d92368dced373873ffd714dd4f2ecf7",
+    "raw_records": 12,
+    "target_record_indices": [
+      {
+        "item": "Q3",
+        "indices": []
+      },
+      {
+        "item": "YTD",
+        "indices": []
+      }
+    ],
+    "projected_rows": 12,
+    "snapshot_chars": 2744,
+    "projection_truncated": false,
+    "projected_target_records": 0,
+    "filter_audit": null
+  },
+  {
+    "company": "microsoft",
+    "arm": "wide100",
+    "input_path": "acquisition/microsoft_100/response.json",
+    "input_sha256": "e83ff7d189466b98b1a22a91ef695f3b620c4b498b2fe8874bad6109956e13b0",
+    "raw_records": 100,
+    "target_record_indices": [
+      {
+        "item": "Q3",
+        "indices": [
+          13
+        ]
+      },
+      {
+        "item": "YTD",
+        "indices": [
+          12
+        ]
+      }
+    ],
+    "projected_rows": 31,
+    "snapshot_chars": 5849,
+    "projection_truncated": true,
+    "projected_target_records": 2,
+    "filter_audit": null
+  },
+  {
+    "company": "microsoft",
+    "arm": "filtered100",
+    "input_path": "acquisition/microsoft_100/response.json",
+    "input_sha256": "e83ff7d189466b98b1a22a91ef695f3b620c4b498b2fe8874bad6109956e13b0",
+    "raw_records": 100,
+    "target_record_indices": [
+      {
+        "item": "Q3",
+        "indices": [
+          13
+        ]
+      },
+      {
+        "item": "YTD",
+        "indices": [
+          12
+        ]
+      }
+    ],
+    "projected_rows": 2,
+    "snapshot_chars": 1455,
+    "projection_truncated": false,
+    "projected_target_records": 2,
+    "filter_audit": {
+      "scope": {
+        "identifier": "789019",
+        "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "as_of": "2025-03-31",
+        "periods": [
+          {
+            "id": "Q3 revenue",
+            "start": "2024-01-01",
+            "end": "2024-03-31"
+          },
+          {
+            "id": "Nine-month revenue",
+            "start": "2023-07-01",
+            "end": "2024-03-31"
+          }
+        ]
+      },
+      "input_records": 100,
+      "selected_records": 2,
+      "decisions": [
+        {
+          "record_index": 0,
+          "row_sha256": "e62126667e52eeddeb9a028467a26c84d5fef70ae83ff51936f90db774f27444",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 1,
+          "row_sha256": "bca4319d86c51faebd84328dc788f0a129ab31b855e40a0d499db4550aebae3f",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 2,
+          "row_sha256": "6e060ccee036005bcad64da32aa20f7d62303161181e63360a9e0513c365df48",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 3,
+          "row_sha256": "f46f508e7baad7b1a739a882be12a3997c0d805e19ec09f91772ed2f0f802532",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 4,
+          "row_sha256": "9683c33d62d6509c281ff7e5aa71a750b371730ab68ebf50ad79e60e4b857c35",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 5,
+          "row_sha256": "9df0bd8e93fdf7b38a62a6a7f1a1db2161f6a88c12fb2fe76a9434be73f856b0",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 6,
+          "row_sha256": "a7090a98c747fe18ee92b8b25a5f14b3aa01b5219a73d4a432e38eaf5a9bc9d7",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 7,
+          "row_sha256": "3fed5203edee81521a3124b59fa79f315067ff11e7c83c7ba85eeffd2a1f527a",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 8,
+          "row_sha256": "256387956019a4e6bd897c7840aa6ba0045f6e9a2985e185eeea48e56a144d1c",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 9,
+          "row_sha256": "b8ad99b259e9357868ed174ad78fccd100eece896d52206d8cddebf8eca82bd2",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 10,
+          "row_sha256": "a2d2bafd6a19a031c3bda503265a9799206a9ce068a4aa16f2ebfb31f2077acb",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 11,
+          "row_sha256": "f57acd5c44059c09465759befccf4fc72c52085775838c220fc87773d56fef81",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 12,
+          "row_sha256": "cc7f3af2b2dfac63110054b0c39a12b04032b158908504814137d7de042dfe09",
+          "decision": "keep",
+          "reason": "latest_available_matching_interval",
+          "period_id": "Nine-month revenue"
+        },
+        {
+          "record_index": 13,
+          "row_sha256": "5422b59fbca620a33896d666aecf48f90b2aa62eef062bb3fffae53062d789f0",
+          "decision": "keep",
+          "reason": "latest_available_matching_interval",
+          "period_id": "Q3 revenue"
+        },
+        {
+          "record_index": 14,
+          "row_sha256": "294439d5f4ca6460ab2d15da1dcdcace8fd4a22dad666fc79055be1aac0bfd0f",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 15,
+          "row_sha256": "5f308724c5773b3d8a092c2b8b29fe23cf798030f1714fe87de87585e62cc0ab",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 16,
+          "row_sha256": "26092e457093fb5e0d0220f4229898907bf59503de5bbc218d5a850a9130d5f6",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 17,
+          "row_sha256": "1d3346a45d9c1ad055cc7550d5ceeaaef6236403b2e6e763ad8d049ce8c9008a",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 18,
+          "row_sha256": "86360524783b508b21e1b59dc8d4ebf5bf50df43059bd621d61eda77d9fa4f89",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 19,
+          "row_sha256": "812ac2bec048473c07e6b852b1258901e986c1071e45627b56c363dc2af1a36e",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 20,
+          "row_sha256": "577860fb24f4d3fe1e738641ca6174c11c682250534c8d954ab353834ddc2ffd",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 21,
+          "row_sha256": "9496406f26e38482be252fddc3f906a7b94543c5a73ac7c40c4e51928c6783ec",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 22,
+          "row_sha256": "20b146d2aff271c11c1189b9eb9752b1cde999d91c8cb6ceacd52cb747e407f4",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 23,
+          "row_sha256": "222e15b57ad0cb77ef916075668227b1219b5218f4d4018d925b952537fa3f1b",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 24,
+          "row_sha256": "1104e4b2a1a31193bc903db22062d154ce190e84fbe756af2f8f4a0b9d043cf3",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 25,
+          "row_sha256": "cefcc02cf8d1e9a452922150f7cb54d990956a9a36ce6df0f1d579d64d8eb5a4",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 26,
+          "row_sha256": "e54e721639a53d68c6390ec3278c80b59f4dfbbafded02e83cc98e7f07c68d6e",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 27,
+          "row_sha256": "925cb70b335f6e795d135d6d90d02b9da4d01f61f1d6d8b4ef7f6bfcf9c9c58f",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 28,
+          "row_sha256": "7fbee3f1204f74db79962badb768b120d3a6c9e13ee0452b5df458d66b2f4966",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 29,
+          "row_sha256": "099e0b3e805d909a2234deb8b39c3c8bb0c6ea04704eb5d55a8bec2414216a3c",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 30,
+          "row_sha256": "e1d33454f553f6b18e98a416f5e152ce61001f962c1e4d3c5f77a96dd269f4b2",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 31,
+          "row_sha256": "eeb2f217e0271d92dedb98a74b23e1d87dc64d5aa679a565696cf6e26eb7de54",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 32,
+          "row_sha256": "f31c183e6c13febfe31b97b04705733e0f49ac2fd4b9b34ade793e1e04f775bb",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 33,
+          "row_sha256": "b7c7c676c91b6485d66827793d90cb5aa2d3f5d6d035733be3e39bc4ecdaf214",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 34,
+          "row_sha256": "618c3ab11becaef7778db58db63b8cb7b400a4d991d1a1450f8bcd69a614f397",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 35,
+          "row_sha256": "fb9c6c1759d60a1be7f24f4c9b49cff07d0c3dd74dc07536b4f3767952c72799",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 36,
+          "row_sha256": "ce3bc43dc71f9e6e0da21456131f4cc9dc2b08386289911b182ed4874eec092e",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 37,
+          "row_sha256": "abe8912b431c1aa0f7387adc2c1a0c3c4877b80cfcc3ed8fac952182c87380f5",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 38,
+          "row_sha256": "822ff5a4ed8490a034ee989438fa47d2d180482f2485624b22f8b67917712019",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 39,
+          "row_sha256": "003cbd1b841607861cd6f786cba9536902f1c664a7c11a003a013a9c606e0e5f",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 40,
+          "row_sha256": "b6b49686ddd93e950903d73172a04cdee62849cb170fbd54e5f267f59aa36466",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 41,
+          "row_sha256": "f205afa01e9ea2321fb2d2fef3bee4dde065a58beccda4fa1ddeb61f3ba9fb9b",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 42,
+          "row_sha256": "a2dc8e550a468fd4ad5272031755d5cf2e81f898af6cacb5db23853599782005",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 43,
+          "row_sha256": "cc43331263e289112ceabbb08b5d97a777ce0a5c14d51a72cfb708d1ad239c06",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 44,
+          "row_sha256": "b08358f53fc022dcb5ef977fdd5894e206a11d36ac73a0f5e603e168a637fdae",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 45,
+          "row_sha256": "64d5a28aca078ff546a0c02731f743c4bd9fb23b850cd00052e33f43fa55f970",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 46,
+          "row_sha256": "c9b37cc1327c95f07a19a33155373074c6fdce3b501e263022f5009a2fc9705b",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 47,
+          "row_sha256": "aa10e08779a91923588a16fdb90b558bb1226aaa0ccad0d4b561f07f8ed0e6aa",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 48,
+          "row_sha256": "a08b2729d0d5fc411d0a5ad7523c0b9e958a0b6fb85e574e3946a8e382c77e5c",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 49,
+          "row_sha256": "f46b5e41548a3d43a6dd36f05ced18cfa85ff43543cd53d6915b0624f830b448",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 50,
+          "row_sha256": "0489a59f3cb5c412082ded7a21ef641d02580b57e9ed473ce5ccb1d21530f6fe",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 51,
+          "row_sha256": "f2867ae56341d17a128b0a2b5fbd030d1b2e68dad0bcad7944e1383af8d598c1",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 52,
+          "row_sha256": "6ac8c17bb7f5d11bc6e62e52a4524a80173160e85157908c4564153a508d9d91",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 53,
+          "row_sha256": "9ac0d8933f2be219efc8a0a3c166de11b5a74e06931470b431ae78a92d7a3c17",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 54,
+          "row_sha256": "e3fc335fe05441240e56d79234409d67622b7fd97c66c1700fe2698dd7ac23cb",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 55,
+          "row_sha256": "dd5615b617c9a0fd612f0bb4f94a2dd51e1eceef99ebb344a4f48404627efbb5",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 56,
+          "row_sha256": "85931fc5c3e16c13ef5098eaf8f9c56d32e880a0cd0a7766fb3a62905000de73",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 57,
+          "row_sha256": "85c29aa9a1c5b638b01f5a4029378e24e28113138652d1278e571ea3c10b202d",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 58,
+          "row_sha256": "825874ee60c8e22e291090c6f8aa88785386f8eeeeafc8d250755c55fcc1e684",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 59,
+          "row_sha256": "2e95e3e35cf7b7a90c5244c8be5446a58b69b00369b7da83e1576e2567fa2834",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 60,
+          "row_sha256": "8f48840f93976c134fe7cbcc1bc7ceb2d3cb73dc6dfd2701406e2970c9a53c68",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 61,
+          "row_sha256": "552e32b708d4aaa0c14de142609ca662adc5e94b484cb18f1ed2ff53188d6c75",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 62,
+          "row_sha256": "9a948088323e19355768c60974f425f08124dc88f9745ffc3c848ecb3725114b",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 63,
+          "row_sha256": "fb84b3f884b0cb8ebbbac0152aa7540e5df011de643c34b636defffba37e5037",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 64,
+          "row_sha256": "df9f9d4bf3bd1c6546f42a1a2b14a25d05b1d061d82c0155fc4b0da7a2846ab8",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 65,
+          "row_sha256": "eb3e91e89fbba08a7d8bfc3239248c42463452e0081f5bc782beee77742ddee7",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 66,
+          "row_sha256": "84a19c1b6953347b81102a0a83500b82ffa73079e385b24b4e23f0f937154560",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 67,
+          "row_sha256": "c46ab30dc618568f68bf641dadbcb9a98cd26b03d893fab5e16fdab797b37c69",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 68,
+          "row_sha256": "5840ff76cf9ce66399859017c07e2b8c5305c36a353d1d97dcbe772bd6cd5e6e",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 69,
+          "row_sha256": "c9d40bc3a621ffee5156b71b0c99e599822f0dee97889465654db8cb91314f33",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 70,
+          "row_sha256": "dd093d71ef885cb972f55fdf90b7a14a8f613b8611836de937c5ddf95b44ec22",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 71,
+          "row_sha256": "3714f110adc6e766a05bd9de7e285dc6eda0e5063113cfc37948224b30b737ab",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 72,
+          "row_sha256": "1fb648d7a4cb32d3d125035fe271518fec322b09b932ae1f677abe00b5d00945",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 73,
+          "row_sha256": "d86738e97c5ffed1359c4dd8290de8ba7e1d56a4734af5f32c704d0caf0669cc",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 74,
+          "row_sha256": "2780b7d5c269f7f280ffd12f04452c6d42889f502ae4e030b0361d8e31dc99e0",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 75,
+          "row_sha256": "4339cdc5fc8e5bc619508807e60fbd9b1df591154098ba9534d1419ff7312017",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 76,
+          "row_sha256": "7434a254ce044f6ecdf40fa7782df460d05a66b83784ee500519ba4ab83d81bc",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 77,
+          "row_sha256": "83dc96823576ea721dc8cd14581a2a900bd7127d33733201e81219fa35c136e5",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 78,
+          "row_sha256": "446b3c329d6e1bbefbaf23b7659650c750571ae911668cd45c85f0e1c991c50f",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 79,
+          "row_sha256": "9520e483084231c0e35c097a9f68257b75bfcc7c16b70299ee131fbee76c5c4e",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 80,
+          "row_sha256": "c942f8a7cbb12ddecd4b94038427c6ea0148e3d924877f83a9cbf4faba57a62d",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 81,
+          "row_sha256": "72c406d77a3748cdbd98b0bdc180c287d12fa8758a9c3c402ff2e6b743158d44",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 82,
+          "row_sha256": "f2efa38652bbc6a42280b23c0d7b285fd224a1efc345f49fb2e42aec43a18bec",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 83,
+          "row_sha256": "de19fadac10ff939e5dad3fb1552d22e533f2632c10a4935779a65a41ea32e63",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 84,
+          "row_sha256": "15fb2c368f0be7f7f040d030684583b16a195a1d99cdef4726de18620e980600",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 85,
+          "row_sha256": "4dbe601cb329e6021fcaefc6edc142bc14c8dafed6391c2f2c618f0213ef804c",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 86,
+          "row_sha256": "088f90565a29060a6f73f31aff815eb4602c0f1876833d306cc6904665bee8c1",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 87,
+          "row_sha256": "44fccb4799ae4ac7d5134ab38f81c535345fb77db0b9b53fc47ce238c94888f7",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 88,
+          "row_sha256": "36ae03446b9eec1538cb8954463f06583494e3c0dfb16ef96e0a344492dcdbb6",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 89,
+          "row_sha256": "b42a619c4e8d4537e5fb8145c5e1faf4e0818cd95ff8b43601c5de7a1b241200",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 90,
+          "row_sha256": "6dadd2dc36b97a5ebbf845005de617a24d70de99d0423c2ef6b874908395319f",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 91,
+          "row_sha256": "ceacc325c9201560e2dd58112be339cb96d3f79cc03823ec391d46a9c41adfe7",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 92,
+          "row_sha256": "45a26eeac77d9d5ec2b7e7ad5452ce91c493b174a4b5758d9f360dc06f18152e",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 93,
+          "row_sha256": "97a81fcd541a8fea73240eb65eaa74321cff0d161d979d2edc300fb485fda297",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 94,
+          "row_sha256": "fc36d3eb13f9571bbb0d69a5f2558156fa34c6b8b47ed428411d95b9e431549a",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 95,
+          "row_sha256": "c4bae4c95e188c17af2c972017a134ba93ace1ac5570d84e0ce3ddab8da080a1",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 96,
+          "row_sha256": "2c00a82bf4b702abf6ca5fcc84c872dac9cf0b593c8a129b3f72bde9df2b2a90",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 97,
+          "row_sha256": "41287d49f102ae2f8a2ee8f02a5e61c6a7584621a3ed0b988c04ab0deb17e20a",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 98,
+          "row_sha256": "76cf5dd5b0d53f05709ff1f5aa337bb76c1ca941da24ac025d19b85088b2bd78",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 99,
+          "row_sha256": "81be3a61a33acc35c4f51c9d5d609cdaf78991392261db0abacfcab2e88cecac",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        }
+      ],
+      "availability": [
+        {
+          "period_id": "Q3 revenue",
+          "status": "available",
+          "record_index": 13
+        },
+        {
+          "period_id": "Nine-month revenue",
+          "status": "available",
+          "record_index": 12
+        }
+      ],
+      "scope_note": "Exact fact intervals and unit; latest filing as of cutoff. No calendar inference, concept substitution, arithmetic reconstruction or claim-support certification."
+    }
+  },
+  {
+    "company": "walmart",
+    "arm": "legacy12",
+    "input_path": "acquisition/walmart_12/response.json",
+    "input_sha256": "4d1318886d7a48f14cb1242324da5e7838acbc30e336dd4be20fba69b52d6ba1",
+    "raw_records": 12,
+    "target_record_indices": [
+      {
+        "item": "Q3",
+        "indices": [
+          4
+        ]
+      },
+      {
+        "item": "YTD",
+        "indices": [
+          3
+        ]
+      }
+    ],
+    "projected_rows": 12,
+    "snapshot_chars": 2548,
+    "projection_truncated": false,
+    "projected_target_records": 2,
+    "filter_audit": null
+  },
+  {
+    "company": "walmart",
+    "arm": "wide100",
+    "input_path": "acquisition/walmart_100/response.json",
+    "input_sha256": "2071def6fd7c8000526b941f3a6ccf8594dbfe9837aabec4dfdbd5a62a153bb2",
+    "raw_records": 100,
+    "target_record_indices": [
+      {
+        "item": "Q3",
+        "indices": [
+          4
+        ]
+      },
+      {
+        "item": "YTD",
+        "indices": [
+          3
+        ]
+      }
+    ],
+    "projected_rows": 32,
+    "snapshot_chars": 5838,
+    "projection_truncated": true,
+    "projected_target_records": 2,
+    "filter_audit": null
+  },
+  {
+    "company": "walmart",
+    "arm": "filtered100",
+    "input_path": "acquisition/walmart_100/response.json",
+    "input_sha256": "2071def6fd7c8000526b941f3a6ccf8594dbfe9837aabec4dfdbd5a62a153bb2",
+    "raw_records": 100,
+    "target_record_indices": [
+      {
+        "item": "Q3",
+        "indices": [
+          4
+        ]
+      },
+      {
+        "item": "YTD",
+        "indices": [
+          3
+        ]
+      }
+    ],
+    "projected_rows": 2,
+    "snapshot_chars": 1251,
+    "projection_truncated": false,
+    "projected_target_records": 2,
+    "filter_audit": {
+      "scope": {
+        "identifier": "104169",
+        "concept": "Revenues",
+        "unit": "USD",
+        "as_of": "2025-03-31",
+        "periods": [
+          {
+            "id": "Q3 revenue",
+            "start": "2024-08-01",
+            "end": "2024-10-31"
+          },
+          {
+            "id": "Nine-month revenue",
+            "start": "2024-02-01",
+            "end": "2024-10-31"
+          }
+        ]
+      },
+      "input_records": 100,
+      "selected_records": 2,
+      "decisions": [
+        {
+          "record_index": 0,
+          "row_sha256": "311421920f27ccb545ccdc87e8a780688af438d1a0654b372e1651154477e995",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 1,
+          "row_sha256": "29fbd1b91c2496187a5073e317028e039c0bb7a8a968505fcc0db65480fa518c",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 2,
+          "row_sha256": "6bee2ed45caf1074f996f4b32d1c274281542f1b3353a2f7e76cbcf7d0b4b97e",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 3,
+          "row_sha256": "bf7beddea5043a0f3bf6d5a8b90d235884549eaf9394c2ce68393727fda42edf",
+          "decision": "keep",
+          "reason": "latest_available_matching_interval",
+          "period_id": "Nine-month revenue"
+        },
+        {
+          "record_index": 4,
+          "row_sha256": "4ad1658ab16ac4d58e084af6da982ee82a89d602d7545e8c646770c7f6941fbf",
+          "decision": "keep",
+          "reason": "latest_available_matching_interval",
+          "period_id": "Q3 revenue"
+        },
+        {
+          "record_index": 5,
+          "row_sha256": "5ea34e8c4473daebc260ebfe68d9f153b281c9234e8625033d9670b2badccf96",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 6,
+          "row_sha256": "be076a5d7243fdf95dcf7566767707c1c4b464c256b49dc08966e1553e9ae86a",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 7,
+          "row_sha256": "e4d5e79f5b6fb7e594f35fdebcbcd5d63137b01595b8c4038bdca7a541724e2b",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 8,
+          "row_sha256": "936017aadd46fd32ec2803b59915c7443b039152cd943993436ec5f3cbfe883e",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 9,
+          "row_sha256": "faa7cce700fa47b32adadc570b7be78673a8c67bc9ca41637c3a9bc89e224c9f",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 10,
+          "row_sha256": "031c51d05e8bd466294962de67c0aebccac180f1c5c9439cb7a7c8018ad7303e",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 11,
+          "row_sha256": "0776c342b03b1103bdb0c2a5ebddae109d2970e4dad2aab09c15f19085a67d8e",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 12,
+          "row_sha256": "14ab82f88dafd0d0ae0edb6cdd4bf612163211f16e3df3198cfaae1e9d247341",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 13,
+          "row_sha256": "327b7ddae243825529345116b6f2ab63dca9059511cfe018cbd62f5d529965d0",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 14,
+          "row_sha256": "7caa232373647a5b4f96a40ac7dacfffe43c28474c79dc55ebf1c4db5adf7ec1",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 15,
+          "row_sha256": "dbf4876c7b4645ee90ccec749c031207e7ea2259971676fb73d33c155b80fce6",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 16,
+          "row_sha256": "ff808586d9c6bdf202b7a34da7b87f58ff56942f205c15e0024464f00e225a03",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 17,
+          "row_sha256": "39b0fdd5569ba61d06471c408c0589139755a1274de1a11299c7da9cbf7371c7",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 18,
+          "row_sha256": "77fa8a8795e3a9ad67a618c7da1a5c39645a3e9b8c8bcaf6c6c3d1df7dbf235e",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 19,
+          "row_sha256": "649bbc31540e152273ba796cf5de9732743d0abdf224af7000914731068ecb8a",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 20,
+          "row_sha256": "19a06132299695ade0de74ef2df1b60c5a6df5b700e44de52ba5c76f82325a2c",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 21,
+          "row_sha256": "951e1ebc412a9a1e23b9b1b8c509b73c1ec8b86414f4ab5e73b3d536a8c91d1c",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 22,
+          "row_sha256": "ea12a7ce3fcc3c4be055bab43bf663d23d6dcba2af03c8a48e11db7b113fabb7",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 23,
+          "row_sha256": "2dfb58a62a4534b8bbf78dc1d7f163756debf9a21188ad0b6a7ab0f61ca708de",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 24,
+          "row_sha256": "b017ace7dd6801b6a9edf37380dc5123d9b203e87338f3555bd6d663d3b2fa67",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 25,
+          "row_sha256": "fe247f7fc7791178778747da6379da0c754cde575a7e044f8a238e191a220d42",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 26,
+          "row_sha256": "1782b43178131a27273b12066773b6989fcbcbd4e99e74c4bb494056ee49ae1c",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 27,
+          "row_sha256": "ae94a7d166d613bce189a69340acc3337ec647c085f4bd91ed2f8e28a1699f36",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 28,
+          "row_sha256": "6c16de05e33195b8390a02c11aa8b1526f892395d4a761c7c43935b37286d2c3",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 29,
+          "row_sha256": "b07ef1746378ebf2e2fd8af513983cfb123ad9817ac5e7ab55f6a3484faa6dfd",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 30,
+          "row_sha256": "93b002f98bc95a335665cf989ac5d5cb27ec3e9c91e7d0dc821b16cfd8cddfcc",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 31,
+          "row_sha256": "ffdab1663d776956d897a4b5e5397043c7c457655210f375b20a1c3fc8e9c0f8",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 32,
+          "row_sha256": "31b125062e90f3485566498cd8b7b07163a34dab7a3701a003a3c2c592f67551",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 33,
+          "row_sha256": "5fd81199f5f3bc4cefb2c7f1ca0084095d848346891e10fbdcb71fd92c3b7627",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 34,
+          "row_sha256": "fe1f8c8f3014bad710223eba2dd49bb732f8fc83c23041b9aa2daccb9c5bec97",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 35,
+          "row_sha256": "0cbb3e3f3c338cbeec1bf3d623fb71057fa6e6c8f9169c338f51fec08b5d80bd",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 36,
+          "row_sha256": "7a59ac99a6c96dd55c9a7e2e6c617ce26060792e9e73dd6b20b6e3a6c89e85af",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 37,
+          "row_sha256": "d212fb7374e14ef17ad271c000e00c1c1056baf2a56295e63f3a4a998c403163",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 38,
+          "row_sha256": "3bceb83732481e4bb9a9b04cbf181965feab9f6ec82f77e8073290644c9dcfb7",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 39,
+          "row_sha256": "45826c3327ec75cd937fcf53b58ee322e406c99726008ff9b0040ce052e46964",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 40,
+          "row_sha256": "bebd071a3d9eaec5de4b084c70f15c9a6bb29382101e9d61be269296cb68a3c4",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 41,
+          "row_sha256": "9afed23bb0d0a4ea06ad4d5a44effb2d2b2f9d04f6c2152a2d22abf0c13e7997",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 42,
+          "row_sha256": "5b1dea3295334358f902d13e86e55194c6729ebdc96e412ca7c844d86a82d42d",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 43,
+          "row_sha256": "eced93a215060042b16004ee9f3729e7d1a0c4b74ea0e50dca5b2909455278bf",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 44,
+          "row_sha256": "855ea7d493b62c21d2c26af52405c7bb81491449c10073676af8878b2d6cfccb",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 45,
+          "row_sha256": "0482c77afa1b32fd00c4ba49ea04bc6ffacaf5ec607553d29f8d75abdd02ee9e",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 46,
+          "row_sha256": "3924186b4ff8c22357ff37d7f18d63869f7cd20c89f8bd5074a5f9a6d14851af",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 47,
+          "row_sha256": "1094a3d7c3c33444e69d3c2d5be28f3ca99e887def6d931a294d30e4e3f8cf71",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 48,
+          "row_sha256": "e7a9c515bf779582d0780fc2fa51898644fa27c81afe0c3cac808d2e53a8a300",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 49,
+          "row_sha256": "8b618f97a8c7aa3e70243c5509dd114b4666e598d09de2aa450581a94f9d772b",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 50,
+          "row_sha256": "1637f45d2f5241c7eff921773f18877f5dac17bf2a372706bf7496ef6119c787",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 51,
+          "row_sha256": "66ebfda0d5281b655c0ef5d1cc4e257a9aef66892070fde7c426fe2a1adc0460",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 52,
+          "row_sha256": "2c39a2058fa1f170a0bc476c518575fa687dec447522a77614424d025e6e2443",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 53,
+          "row_sha256": "86762b441800162d8d8a97addc45b6f5438e0a18cd24dfee87e9d315de5e5c5b",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 54,
+          "row_sha256": "3f4e4c72b85fbb562f7997214a48996190f4ac50d23d6e0b8b4a303eb98d3232",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 55,
+          "row_sha256": "6245eefe10977cb74f9dabf89741271e5bfc56bca71de252f1d24a7a521a5e2b",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 56,
+          "row_sha256": "2206d40f5d62bb0c6e51e8db9ae1a0db299083f798f3d6ca4bd5f571ab79f232",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 57,
+          "row_sha256": "26be6b5f4ff7a5415b87c0d7b22e9b8d762a43f018a14ed478d11ea200e4b0ac",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 58,
+          "row_sha256": "13be14361c380bf3ac81224467a6faf0705d9103a9d35040954c96d248dd4bbb",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 59,
+          "row_sha256": "5a62d6874490e84dda80c5467546e48422567d09aca4cac40c15b56e375d3746",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 60,
+          "row_sha256": "a9a04158adb05bb49ead5fd3ed4052e0cc3968c96f7488c5f0c39fd66b718728",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 61,
+          "row_sha256": "df76b1643b5c591182322026471cbccd5928bd9f1d3061b88ae6138707c10a91",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 62,
+          "row_sha256": "d96a8d493094f539e99c77751c1d42d6e5559a0f918ef03e43aefc2bd5d6a0c6",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 63,
+          "row_sha256": "a8b3edbff3d98b76fd52821b595e73f11fa4f078c3bf75015df34b12732e5cd8",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 64,
+          "row_sha256": "f8357f81660098982c5cd5eab0f9c9af81dcc8a610c5af2bc9a4c74d6a369a90",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 65,
+          "row_sha256": "1fbcfe48b57ff59aad5e9cc6124c073869f96721484eb91e3fc429359be5de2e",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 66,
+          "row_sha256": "1663cbed3adafc1044403bf1f3fab6cb9a7fb97f0b2e12501daf63b379e7f475",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 67,
+          "row_sha256": "575ddbc9304ea0acc066e526ba0bef76f1d74df29eceb4362fb283ee86b7990c",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 68,
+          "row_sha256": "885c919145f879bfc9fc1a8f761e23e4a5bfffc816351c965509fbe64c164d7b",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 69,
+          "row_sha256": "e4706ff6358c201ba093c4300bdb9a63c216ab56b57c2f380ad1d46fe160dfa9",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 70,
+          "row_sha256": "fcc8c74819e5856fc437cc5dec5936ec755d6783080889a10dab745bb31458ab",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 71,
+          "row_sha256": "cf17633657e48e0b4464540ded561f620356372a4720fed5f4bb9bd0849e7489",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 72,
+          "row_sha256": "346a2b4372a46a9f8c47cd73b0e84b18c67b979972d1309e9629b445f1a68d60",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 73,
+          "row_sha256": "90ce3b7a5794b55a9af25fe651b6fd7e521020f28324a6e9dda936090029140e",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 74,
+          "row_sha256": "83682ef748d714a62f95f85356883a85c502b09c5f5cccb69c5065e0a1867171",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 75,
+          "row_sha256": "781711c703864f9491f192a8d6a1df3ea4fb2b51f14cd1524bef28ea90bff039",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 76,
+          "row_sha256": "b98683e8c80cc0e2afd50db41da9e7cb7f19bb049339d77ed93682fe7bce34fd",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 77,
+          "row_sha256": "0db1f20cdaa0a4452cc047ceb4c35b3c95c881e785e5439960951011b097bf88",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 78,
+          "row_sha256": "1fb7d4d8e6644f9fc7b455809012fb6f34a30876b86f111e8e32ab1bb144f7db",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 79,
+          "row_sha256": "fbff026d2b924b4fd46f599e943b0d5caf0f4a381a6f1e7ba0ea5c99a9bd4c30",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 80,
+          "row_sha256": "f48077f26d73cada71150c0f0d2c05eeebc6bbc4e483a5ace3e4e2ac8e078136",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 81,
+          "row_sha256": "ef477074d45cf68bee121d105d0972f53d8d13848a8c52fcdc562e6c64029dcd",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 82,
+          "row_sha256": "28068071639269192105253259cf533ca8e33e9fa58f7297bcd952e6de036b18",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 83,
+          "row_sha256": "0edd4f2c2a1334aa0734cfa3701926242dc59a286d68da879965a28857dbe211",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 84,
+          "row_sha256": "d56a05f3c82e6ab60e79e61f67dbf4f5ccc325abf4f02af7a8ffada194431027",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 85,
+          "row_sha256": "3170f76ba64fdcfd120d390eb3fe0645fb4689605c9c271dd45d4d572a02fcbd",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 86,
+          "row_sha256": "990794a316798e6f00ee19197e3f7547963f8d8d3e262241501ac5ae3d933f21",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 87,
+          "row_sha256": "c216957f6fba1fbb8f4d8ba9f1f2f872ea48c173b8becbc3bca0bbd850867b78",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 88,
+          "row_sha256": "c93a1e938445faf6e323adef11eeec9e42ab1f8ba41965753d7f151c4b5e98d8",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 89,
+          "row_sha256": "f605e642eab3d01dfc20a923e1e0d114f831feb3a35ca6a8f27a43d013bcfc87",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 90,
+          "row_sha256": "bf2db7d41aa078bf2ff9d1044c7eb59d79acd6d1b8dd6caec272fb83009970fe",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 91,
+          "row_sha256": "be9f63e53b2d568e58b115c828b8a202b887835f5d584f336b5ab52581eddec4",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 92,
+          "row_sha256": "ea4aa8d80106e6a440898fd289852c7fd00afdd44cea69300f3d82a97ff081f4",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 93,
+          "row_sha256": "590ee205241440796e18f0be76ce93aab0dc58d639cf93115207c81d022209e7",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 94,
+          "row_sha256": "ff113eeb075830c087ef2713bae5749404b825c72aeadf7f380c066ec0625622",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 95,
+          "row_sha256": "166ae4139edee7d6af943ff460c0d55d4e9dd774617c5cc65ab18b64351297ac",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 96,
+          "row_sha256": "e55c3f9a35797e02c31095e7f3a0cf90734641d0792ecf8603c46fda708f38ac",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 97,
+          "row_sha256": "8f8105a158a837784beaad5a6bf6c439bdcdf5b7dcb48a7e59397ff9be334e8d",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 98,
+          "row_sha256": "7bce037e4d74fc41189c7958a139cb7f16d685a46e5031e2f51bf19e5915c1d8",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        },
+        {
+          "record_index": 99,
+          "row_sha256": "a3e470ea93f03b283d1d24b849c9dbab8a3fe89cecdd3e6c41eeb691e100804b",
+          "decision": "exclude",
+          "reason": "period_not_requested"
+        }
+      ],
+      "availability": [
+        {
+          "period_id": "Q3 revenue",
+          "status": "available",
+          "record_index": 4
+        },
+        {
+          "period_id": "Nine-month revenue",
+          "status": "available",
+          "record_index": 3
+        }
+      ],
+      "scope_note": "Exact fact intervals and unit; latest filing as of cutoff. No calendar inference, concept substitution, arithmetic reconstruction or claim-support certification."
+    }
+  }
+]

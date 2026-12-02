@@ -1,0 +1,296 @@
+{
+  "homedepot_lowes_complete.json": {
+    "sha256": "28a79629c5185e5079f96eeb448f657ff4d99f0cfd17bf0ee8353787e1bcffd6",
+    "packet": {
+      "source_mode": "hybrid",
+      "uploaded": [
+        {
+          "source_kind": "uploaded",
+          "document_id": "homedepot_q3",
+          "title": "Home Depot Q3 FY2024 earnings release",
+          "source_url": "https://www.prnewswire.com/news-releases/the-home-depot-announces-third-quarter-fiscal-2024-results-updates-fiscal-2024-guidance-302301933.html",
+          "retrieval_url": "https://www.prnewswire.com/news-releases/the-home-depot-announces-third-quarter-fiscal-2024-results-updates-fiscal-2024-guidance-302301933.html",
+          "fiscal_year": 2024,
+          "fiscal_quarter": 3,
+          "text": null,
+          "text_sha256": "e78a8e362a55d01a4f57851cd29b8ec13a9092bfae424555cffcdb83ba8863d6",
+          "excerpt_sha256": "e78a8e362a55d01a4f57851cd29b8ec13a9092bfae424555cffcdb83ba8863d6",
+          "char_start": 0,
+          "char_end": 19108,
+          "chunk_id": "homedepot_q3:full",
+          "evidence_id": "homedepot_q3:full:e78a8e362a55d01a4f57851cd29b8ec13a9092bfae424555cffcdb83ba8863d6",
+          "file_sha256": "e78a8e362a55d01a4f57851cd29b8ec13a9092bfae424555cffcdb83ba8863d6"
+        },
+        {
+          "source_kind": "uploaded",
+          "document_id": "homedepot_q4",
+          "title": "Home Depot Q4 FY2024 earnings release",
+          "source_url": "https://ir.homedepot.com/~/media/Files/H/HomeDepot-IR/press-release/q4-2024-earning-release.pdf",
+          "retrieval_url": "https://ir.homedepot.com/~/media/Files/H/HomeDepot-IR/press-release/q4-2024-earning-release.pdf",
+          "fiscal_year": 2024,
+          "fiscal_quarter": 4,
+          "text": null,
+          "text_sha256": "fbd55eef3b6cf70c87df1aa77a84b03e6e8e9fe76a7f97fa44455fce1e09c10e",
+          "excerpt_sha256": "fbd55eef3b6cf70c87df1aa77a84b03e6e8e9fe76a7f97fa44455fce1e09c10e",
+          "char_start": 0,
+          "char_end": 20738,
+          "chunk_id": "homedepot_q4:full",
+          "evidence_id": "homedepot_q4:full:fbd55eef3b6cf70c87df1aa77a84b03e6e8e9fe76a7f97fa44455fce1e09c10e",
+          "file_sha256": "fbd55eef3b6cf70c87df1aa77a84b03e6e8e9fe76a7f97fa44455fce1e09c10e"
+        }
+      ],
+      "web": [
+        {
+          "source_kind": "web",
+          "document_id": "lowes_q3",
+          "title": "Lowe's Q3 FY2024 earnings release",
+          "source_url": "https://corporate.lowes.com/sites/lowes-corp/files/2026-04/q3-2024-earnings-release.pdf",
+          "retrieval_url": "https://corporate.lowes.com/sites/lowes-corp/files/2026-04/q3-2024-earnings-release.pdf",
+          "fiscal_year": 2024,
+          "fiscal_quarter": 3,
+          "text": null,
+          "text_sha256": "245ed77ff405ea89d30d1a03c6c03c6480659132e1410a403fecb52e717a5566",
+          "excerpt_sha256": "245ed77ff405ea89d30d1a03c6c03c6480659132e1410a403fecb52e717a5566",
+          "char_start": 0,
+          "char_end": 16872,
+          "chunk_id": "lowes_q3:full",
+          "evidence_id": "lowes_q3:full:245ed77ff405ea89d30d1a03c6c03c6480659132e1410a403fecb52e717a5566",
+          "file_sha256": "245ed77ff405ea89d30d1a03c6c03c6480659132e1410a403fecb52e717a5566"
+        },
+        {
+          "source_kind": "web",
+          "document_id": "lowes_q4",
+          "title": "Lowe's Q4 FY2024 earnings release",
+          "source_url": "https://corporate.lowes.com/sites/lowes-corp/files/2025-02/q4-2024-earnings-release.pdf",
+          "retrieval_url": "https://corporate.lowes.com/sites/lowes-corp/files/2025-02/q4-2024-earnings-release.pdf",
+          "fiscal_year": 2024,
+          "fiscal_quarter": 4,
+          "text": null,
+          "text_sha256": "18ec9799aa99a544e1d0a48d56c304deac4b1b9b843b186013107fb1aa5462d6",
+          "excerpt_sha256": "18ec9799aa99a544e1d0a48d56c304deac4b1b9b843b186013107fb1aa5462d6",
+          "char_start": 0,
+          "char_end": 16221,
+          "chunk_id": "lowes_q4:full",
+          "evidence_id": "lowes_q4:full:18ec9799aa99a544e1d0a48d56c304deac4b1b9b843b186013107fb1aa5462d6",
+          "file_sha256": "18ec9799aa99a544e1d0a48d56c304deac4b1b9b843b186013107fb1aa5462d6"
+        }
+      ],
+      "retrieval": {
+        "mode": "frozen_full_original",
+        "live_network": false
+      }
+    }
+  },
+  "homedepot_lowes_missing.json": {
+    "sha256": "c3555c62755f76a98e1815f87337b5fb8e17c6e7da0e64366354bbea596c7f86",
+    "packet": {
+      "source_mode": "hybrid",
+      "uploaded": [
+        {
+          "source_kind": "uploaded",
+          "document_id": "homedepot_q3",
+          "title": "Home Depot Q3 FY2024 earnings release",
+          "source_url": "https://www.prnewswire.com/news-releases/the-home-depot-announces-third-quarter-fiscal-2024-results-updates-fiscal-2024-guidance-302301933.html",
+          "retrieval_url": "https://www.prnewswire.com/news-releases/the-home-depot-announces-third-quarter-fiscal-2024-results-updates-fiscal-2024-guidance-302301933.html",
+          "fiscal_year": 2024,
+          "fiscal_quarter": 3,
+          "text": null,
+          "text_sha256": "e78a8e362a55d01a4f57851cd29b8ec13a9092bfae424555cffcdb83ba8863d6",
+          "excerpt_sha256": "e78a8e362a55d01a4f57851cd29b8ec13a9092bfae424555cffcdb83ba8863d6",
+          "char_start": 0,
+          "char_end": 19108,
+          "chunk_id": "homedepot_q3:full",
+          "evidence_id": "homedepot_q3:full:e78a8e362a55d01a4f57851cd29b8ec13a9092bfae424555cffcdb83ba8863d6",
+          "file_sha256": "e78a8e362a55d01a4f57851cd29b8ec13a9092bfae424555cffcdb83ba8863d6"
+        },
+        {
+          "source_kind": "uploaded",
+          "document_id": "homedepot_q4",
+          "title": "Home Depot Q4 FY2024 earnings release",
+          "source_url": "https://ir.homedepot.com/~/media/Files/H/HomeDepot-IR/press-release/q4-2024-earning-release.pdf",
+          "retrieval_url": "https://ir.homedepot.com/~/media/Files/H/HomeDepot-IR/press-release/q4-2024-earning-release.pdf",
+          "fiscal_year": 2024,
+          "fiscal_quarter": 4,
+          "text": null,
+          "text_sha256": "fbd55eef3b6cf70c87df1aa77a84b03e6e8e9fe76a7f97fa44455fce1e09c10e",
+          "excerpt_sha256": "fbd55eef3b6cf70c87df1aa77a84b03e6e8e9fe76a7f97fa44455fce1e09c10e",
+          "char_start": 0,
+          "char_end": 20738,
+          "chunk_id": "homedepot_q4:full",
+          "evidence_id": "homedepot_q4:full:fbd55eef3b6cf70c87df1aa77a84b03e6e8e9fe76a7f97fa44455fce1e09c10e",
+          "file_sha256": "fbd55eef3b6cf70c87df1aa77a84b03e6e8e9fe76a7f97fa44455fce1e09c10e"
+        }
+      ],
+      "web": [
+        {
+          "source_kind": "web",
+          "document_id": "lowes_q3",
+          "title": "Lowe's Q3 FY2024 earnings release",
+          "source_url": "https://corporate.lowes.com/sites/lowes-corp/files/2026-04/q3-2024-earnings-release.pdf",
+          "retrieval_url": "https://corporate.lowes.com/sites/lowes-corp/files/2026-04/q3-2024-earnings-release.pdf",
+          "fiscal_year": 2024,
+          "fiscal_quarter": 3,
+          "text": null,
+          "text_sha256": "245ed77ff405ea89d30d1a03c6c03c6480659132e1410a403fecb52e717a5566",
+          "excerpt_sha256": "245ed77ff405ea89d30d1a03c6c03c6480659132e1410a403fecb52e717a5566",
+          "char_start": 0,
+          "char_end": 16872,
+          "chunk_id": "lowes_q3:full",
+          "evidence_id": "lowes_q3:full:245ed77ff405ea89d30d1a03c6c03c6480659132e1410a403fecb52e717a5566",
+          "file_sha256": "245ed77ff405ea89d30d1a03c6c03c6480659132e1410a403fecb52e717a5566"
+        }
+      ],
+      "retrieval": {
+        "mode": "frozen_full_original",
+        "live_network": false
+      }
+    }
+  },
+  "servicenow_intuit_complete.json": {
+    "sha256": "4f0f8bdb8c88fd84b93b44a3bbbc4eac99df47d6a6da2f44b106e60b74475b9f",
+    "packet": {
+      "source_mode": "hybrid",
+      "uploaded": [
+        {
+          "source_kind": "uploaded",
+          "document_id": "servicenow_q3",
+          "title": "ServiceNow Q3 FY2024 earnings release",
+          "source_url": "https://s205.q4cdn.com/916135447/files/doc_financials/2024/q3/Q3-2024-Earnings-Release.pdf",
+          "retrieval_url": "https://s205.q4cdn.com/916135447/files/doc_financials/2024/q3/Q3-2024-Earnings-Release.pdf",
+          "fiscal_year": 2024,
+          "fiscal_quarter": 3,
+          "text": null,
+          "text_sha256": "27a6a471f3179b80aa117592c073047511c3b09880003ffaacae891614332935",
+          "excerpt_sha256": "27a6a471f3179b80aa117592c073047511c3b09880003ffaacae891614332935",
+          "char_start": 0,
+          "char_end": 36063,
+          "chunk_id": "servicenow_q3:full",
+          "evidence_id": "servicenow_q3:full:27a6a471f3179b80aa117592c073047511c3b09880003ffaacae891614332935",
+          "file_sha256": "27a6a471f3179b80aa117592c073047511c3b09880003ffaacae891614332935"
+        },
+        {
+          "source_kind": "uploaded",
+          "document_id": "servicenow_q4",
+          "title": "ServiceNow Q4 FY2024 earnings release",
+          "source_url": "https://s205.q4cdn.com/916135447/files/doc_financials/2024/q4/Q4-2024-Earnings-Release.pdf",
+          "retrieval_url": "https://s205.q4cdn.com/916135447/files/doc_financials/2024/q4/Q4-2024-Earnings-Release.pdf",
+          "fiscal_year": 2024,
+          "fiscal_quarter": 4,
+          "text": null,
+          "text_sha256": "eea23d0a61f6f2058eb47ee9fa5d5af61001cce32f2ad24ca8819961438ed419",
+          "excerpt_sha256": "eea23d0a61f6f2058eb47ee9fa5d5af61001cce32f2ad24ca8819961438ed419",
+          "char_start": 0,
+          "char_end": 42923,
+          "chunk_id": "servicenow_q4:full",
+          "evidence_id": "servicenow_q4:full:eea23d0a61f6f2058eb47ee9fa5d5af61001cce32f2ad24ca8819961438ed419",
+          "file_sha256": "eea23d0a61f6f2058eb47ee9fa5d5af61001cce32f2ad24ca8819961438ed419"
+        }
+      ],
+      "web": [
+        {
+          "source_kind": "web",
+          "document_id": "intuit_q3",
+          "title": "Intuit Q3 FY2024 earnings release",
+          "source_url": "https://investors.intuit.com/_assets/_1dd06c04c67bf383f19eaab5661c4ac7/intuit/news/2024-05-23_Intuit_Reports_Strong_Third_Quarter_Results_and_1188.pdf",
+          "retrieval_url": "https://investors.intuit.com/_assets/_1dd06c04c67bf383f19eaab5661c4ac7/intuit/news/2024-05-23_Intuit_Reports_Strong_Third_Quarter_Results_and_1188.pdf",
+          "fiscal_year": 2024,
+          "fiscal_quarter": 3,
+          "text": null,
+          "text_sha256": "32b012439106345f0ce6deeed2e1b0c0acc7efbf8795a2fb9a904b05bd37d914",
+          "excerpt_sha256": "32b012439106345f0ce6deeed2e1b0c0acc7efbf8795a2fb9a904b05bd37d914",
+          "char_start": 0,
+          "char_end": 37657,
+          "chunk_id": "intuit_q3:full",
+          "evidence_id": "intuit_q3:full:32b012439106345f0ce6deeed2e1b0c0acc7efbf8795a2fb9a904b05bd37d914",
+          "file_sha256": "32b012439106345f0ce6deeed2e1b0c0acc7efbf8795a2fb9a904b05bd37d914"
+        },
+        {
+          "source_kind": "web",
+          "document_id": "intuit_q4",
+          "title": "Intuit Q4 FY2024 earnings release",
+          "source_url": "https://investors.intuit.com/_assets/_40e3196bcf724b8e8395e85561733d79/intuit/news/2024-08-22_Intuit_Reports_Strong_Fourth_Quarter_and_Full_1202.pdf",
+          "retrieval_url": "https://investors.intuit.com/_assets/_40e3196bcf724b8e8395e85561733d79/intuit/news/2024-08-22_Intuit_Reports_Strong_Fourth_Quarter_and_Full_1202.pdf",
+          "fiscal_year": 2024,
+          "fiscal_quarter": 4,
+          "text": null,
+          "text_sha256": "4f8772827a6f0942b843502af3e61bc1dfb2ac46fd271779d31781982d100d87",
+          "excerpt_sha256": "4f8772827a6f0942b843502af3e61bc1dfb2ac46fd271779d31781982d100d87",
+          "char_start": 0,
+          "char_end": 43034,
+          "chunk_id": "intuit_q4:full",
+          "evidence_id": "intuit_q4:full:4f8772827a6f0942b843502af3e61bc1dfb2ac46fd271779d31781982d100d87",
+          "file_sha256": "4f8772827a6f0942b843502af3e61bc1dfb2ac46fd271779d31781982d100d87"
+        }
+      ],
+      "retrieval": {
+        "mode": "frozen_full_original",
+        "live_network": false
+      }
+    }
+  },
+  "servicenow_intuit_missing.json": {
+    "sha256": "bb4fcb0b50460a35846af1c1b94c04367567eb1522f8a862ef30af38e5d90d87",
+    "packet": {
+      "source_mode": "hybrid",
+      "uploaded": [
+        {
+          "source_kind": "uploaded",
+          "document_id": "servicenow_q3",
+          "title": "ServiceNow Q3 FY2024 earnings release",
+          "source_url": "https://s205.q4cdn.com/916135447/files/doc_financials/2024/q3/Q3-2024-Earnings-Release.pdf",
+          "retrieval_url": "https://s205.q4cdn.com/916135447/files/doc_financials/2024/q3/Q3-2024-Earnings-Release.pdf",
+          "fiscal_year": 2024,
+          "fiscal_quarter": 3,
+          "text": null,
+          "text_sha256": "27a6a471f3179b80aa117592c073047511c3b09880003ffaacae891614332935",
+          "excerpt_sha256": "27a6a471f3179b80aa117592c073047511c3b09880003ffaacae891614332935",
+          "char_start": 0,
+          "char_end": 36063,
+          "chunk_id": "servicenow_q3:full",
+          "evidence_id": "servicenow_q3:full:27a6a471f3179b80aa117592c073047511c3b09880003ffaacae891614332935",
+          "file_sha256": "27a6a471f3179b80aa117592c073047511c3b09880003ffaacae891614332935"
+        },
+        {
+          "source_kind": "uploaded",
+          "document_id": "servicenow_q4",
+          "title": "ServiceNow Q4 FY2024 earnings release",
+          "source_url": "https://s205.q4cdn.com/916135447/files/doc_financials/2024/q4/Q4-2024-Earnings-Release.pdf",
+          "retrieval_url": "https://s205.q4cdn.com/916135447/files/doc_financials/2024/q4/Q4-2024-Earnings-Release.pdf",
+          "fiscal_year": 2024,
+          "fiscal_quarter": 4,
+          "text": null,
+          "text_sha256": "eea23d0a61f6f2058eb47ee9fa5d5af61001cce32f2ad24ca8819961438ed419",
+          "excerpt_sha256": "eea23d0a61f6f2058eb47ee9fa5d5af61001cce32f2ad24ca8819961438ed419",
+          "char_start": 0,
+          "char_end": 42923,
+          "chunk_id": "servicenow_q4:full",
+          "evidence_id": "servicenow_q4:full:eea23d0a61f6f2058eb47ee9fa5d5af61001cce32f2ad24ca8819961438ed419",
+          "file_sha256": "eea23d0a61f6f2058eb47ee9fa5d5af61001cce32f2ad24ca8819961438ed419"
+        }
+      ],
+      "web": [
+        {
+          "source_kind": "web",
+          "document_id": "intuit_q3",
+          "title": "Intuit Q3 FY2024 earnings release",
+          "source_url": "https://investors.intuit.com/_assets/_1dd06c04c67bf383f19eaab5661c4ac7/intuit/news/2024-05-23_Intuit_Reports_Strong_Third_Quarter_Results_and_1188.pdf",
+          "retrieval_url": "https://investors.intuit.com/_assets/_1dd06c04c67bf383f19eaab5661c4ac7/intuit/news/2024-05-23_Intuit_Reports_Strong_Third_Quarter_Results_and_1188.pdf",
+          "fiscal_year": 2024,
+          "fiscal_quarter": 3,
+          "text": null,
+          "text_sha256": "32b012439106345f0ce6deeed2e1b0c0acc7efbf8795a2fb9a904b05bd37d914",
+          "excerpt_sha256": "32b012439106345f0ce6deeed2e1b0c0acc7efbf8795a2fb9a904b05bd37d914",
+          "char_start": 0,
+          "char_end": 37657,
+          "chunk_id": "intuit_q3:full",
+          "evidence_id": "intuit_q3:full:32b012439106345f0ce6deeed2e1b0c0acc7efbf8795a2fb9a904b05bd37d914",
+          "file_sha256": "32b012439106345f0ce6deeed2e1b0c0acc7efbf8795a2fb9a904b05bd37d914"
+        }
+      ],
+      "retrieval": {
+        "mode": "frozen_full_original",
+        "live_network": false
+      }
+    }
+  }
+}

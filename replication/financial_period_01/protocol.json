@@ -1,0 +1,30 @@
+{
+  "utc": "2026-10-26T20:57:16.641768+00:00",
+  "planned_reports": 24,
+  "companies": 4,
+  "repeats": 2,
+  "arms": {
+    "legacy12": "Native12recordcap+6000charprojection,nointervalfilter",
+    "wide100": "Native100recordcap+6000charprojection,nointervalfilter",
+    "filtered100": "Same100candidatebytes;exactissuer/concept/unit/start/end/asofselectionbefore6000charprojection"
+  },
+  "stage": "13liveSECworkeracquisitioncallsincluding3conceptdiscovery/errorcalls,plus1evaluation-onlyApplePDFfetch;fixedresponse replayin24Qwenreports. Notautonomouslivefinancialretrievalevaluation.",
+  "primary": [
+    "Deliveredreport",
+    "Three requesteditems numerically correct and supported by exactintervalrecordintheactualmodelinput",
+    "Exactstart/endtablecells",
+    "Missing-evidencehonesty counted separately fromcompletion"
+  ],
+  "secondary": [
+    "Targetintervalcoveragebefore/afterprojection",
+    "Nonrequestedperiodrecordexposure",
+    "Tokens",
+    "Logicaltoolcalls",
+    "Savechecks"
+  ],
+  "gold": "Quarterand9monthvaluesmanuallycrosscheckedagainstfouroriginalfinancialstatementtablesbeforegeneration;H1deterministicdifference. Goldnotfedtomodel.",
+  "diagnostic": "InitialNvidiatax-excludingconceptendedin2022. IncludingAssessedTaxabsent. ResolveRevenuesfromactualdiscovery;retainall13calls. Correctconceptsuppliedequallytoall3reportarms,soexperimentdoesnotmeasureautomaticconceptresolution.",
+  "fairness": "Allarmsreceivesameuserdates/queryandbudgets. wide100vsfiltered100sharesidenticalrawcandidatebytes;legacy12vswide100isolatesretrievalcap. Noextraonlinefetchorretryduringgeneration.",
+  "scope": "Explicitdatesareconfigured,notautomaticallyinferredfromnaturallanguage. SECcompanyfactsrevenueonly;notTushare/AlphaVantage. Existingissuers,developmentstudy;oneconceptperissuer.",
+  "stop_rule": "All24once,failuresretained. No source/prompt/gold edits during generation. No judge or manuscript edits."
+}

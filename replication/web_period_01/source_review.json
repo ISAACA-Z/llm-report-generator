@@ -1,0 +1,855 @@
+{
+  "utc": "2026-10-26T16:56:38.541328+00:00",
+  "reviewer": "Current assistant; non-independent development review; all51opened URLs adjudicated; no unknown scores.",
+  "documents": [
+    {
+      "document_id": "W001",
+      "company": "alphabet",
+      "source_url": "https://abc.xyz/investor/",
+      "raw_sha256": "2c679bdc1dd0e7c8a68604c677e183305f03b5f6c2155e4b5ae5ebaa86fe86d9",
+      "role": "index_page",
+      "period": null,
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "Alphabet Investor Relations - Investors \n\n Skip to main content \n\n Home \n\n Investors \n\n Results & Financials \n\n Earnings \n\n SEC Filings \n\n Updates \n\n News \n\n Events \n\n Governance \n\n Board & Governance \n\n Annual Meeting \n\n Founders’ Letters \n\n Other \n\n FAQs \n\n Additional Information \n\n Email Alerts \n\n Skip to main content \n\n Home \n\n Investors \n\n Res",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W002",
+      "company": "alphabet",
+      "source_url": "https://abc.xyz/investor/events/event-details/2025/2024-Q4-Earnings-Call/",
+      "raw_sha256": "871ed6c9af6feb6dc08cd16f3faf0b7111e645b986fde53fdaa2e15cf2f63c14",
+      "role": "event_page",
+      "period": null,
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "Alphabet Investor Relations - 2024 Q4 Earnings Call \n\n Skip to main content \n\n Home \n\n Investors \n\n Results & Financials \n\n Earnings \n\n SEC Filings \n\n Updates \n\n News \n\n Events \n\n Governance \n\n Board & Governance \n\n Annual Meeting \n\n Founders’ Letters \n\n Other \n\n FAQs \n\n Additional Information \n\n Email Alerts \n\n Skip to main content \n\n Home \n\n Inve",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W003",
+      "company": "amazon",
+      "source_url": "https://ir.aboutamazon.com/news-release/news-release-details/2025/Amazon-com-Announces-Third-Quarter-Results/",
+      "raw_sha256": "d58b18e607e7cb48bcf73fd3b2d2ffc2fb5eadc725cdebd93d230631bc98a56f",
+      "role": "quarter_release",
+      "period": [
+        2025,
+        3
+      ],
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "Amazon.com, Inc. - Amazon.com Announces Third Quarter Results \n\n Skip to main content \n\n Skip to main content \n\n Innovation \n\n Job creation & investment \n\n Our Communities \n\n Supporting small business \n\n Working at Amazon \n\n Day One: The Amazon Blog \n\n EN \n\n EN \n Visit a different Amazon site \n\n European Union English \n\n France Français \n\n Germany ",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W004",
+      "company": "amazon",
+      "source_url": "https://ir.aboutamazon.com/news-release/news-release-details/2025/Amazon-com-Announces-Fourth-Quarter-Results/",
+      "raw_sha256": "3009f2988796ae39d09eae2e24ba6a219ca55e3c8309e0b533ee9774ee1393aa",
+      "role": "quarter_release",
+      "period": [
+        2024,
+        4
+      ],
+      "expected_period_filter_keep": true,
+      "target_revenue_evidence": true,
+      "heading": "Amazon.com, Inc. - Amazon.com Announces Fourth Quarter Results \n\n Skip to main content \n\n Skip to main content \n\n Innovation \n\n Job creation & investment \n\n Our Communities \n\n Supporting small business \n\n Working at Amazon \n\n Day One: The Amazon Blog \n\n EN \n\n EN \n Visit a different Amazon site \n\n European Union English \n\n France Français \n\n Germany",
+      "revenue_excerpts": [
+        "\n Fourth Quarter 2024 \n\n Net sales increased 10% to $187.8 billion in the fourth quarter, compared with $170.0 billion in fourth quarter 2023. Excluding the $0.9 billion unfavorable impact from year-over-year changes in foreign exchange rates throughout the quarter, net sale",
+        " throughout the quarter, net sales increased 11% compared with fourth quarter 2023. \n North America segment sales increased 10% year-over-year to $115.6 billion. \n\n International segment sales increased 8% year-over-year to $43.4 billion, or increased 9% excluding changes in",
+        "23. \n\n Full Year 2024 \n\n Net sales increased 11% to $638.0 billion in 2024, compared with $574.8 billion in 2023. Excluding the $2.3 billion unfavorable impact from year-over-year changes in foreign exchange rates throughout the year, net sales increased 11% compared with 20",
+        "tes throughout the year, net sales increased 11% compared with 2023. \n North America segment sales increased 10% year-over-year to $387.5 billion. \n\n International segment sales increased 9% year-over-year to $142.9 billion, or increased 10% excluding changes in foreign exch"
+      ],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W005",
+      "company": "amazon",
+      "source_url": "https://ir.aboutamazon.com/quarterly-results/default.aspx",
+      "raw_sha256": "3b1427d37305e9d01f97c52433d72d797c860a8de14a32d4931fe7359347faeb",
+      "role": "index_page",
+      "period": null,
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "Amazon.com, Inc. - Quarterly results \n\n Skip to main content \n\n Skip to main content \n\n Innovation \n\n Job creation & investment \n\n Our Communities \n\n Supporting small business \n\n Working at Amazon \n\n Day One: The Amazon Blog \n\n EN \n\n EN \n Visit a different Amazon site \n\n European Union English \n\n France Français \n\n Germany (Deutschland) Deutsch \n\n ",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W006",
+      "company": "amazon",
+      "source_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Fourth-Quarter-Results/",
+      "raw_sha256": "ee1c2fdf16299c47fecc6ad64921cf86d1d948fc787283b50936e29267b0a72d",
+      "role": "quarter_release",
+      "period": [
+        2025,
+        4
+      ],
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "Amazon.com, Inc. - Amazon.com Announces Fourth Quarter Results \n\n Skip to main content \n\n Skip to main content \n\n Innovation \n\n Job creation & investment \n\n Our Communities \n\n Supporting small business \n\n Working at Amazon \n\n Day One: The Amazon Blog \n\n EN \n\n EN \n Visit a different Amazon site \n\n European Union English \n\n France Français \n\n Germany",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W007",
+      "company": "amazon",
+      "source_url": "https://ir.aboutamazon.com/overview/default.aspx",
+      "raw_sha256": "4039a383d47f373aeaf935ed08f4d7489c63037b54514fc368b4c407211b3121",
+      "role": "index_page",
+      "period": null,
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "Amazon.com, Inc. - Overview \n\n Skip to main content \n\n Skip to main content \n\n Innovation \n\n Job creation & investment \n\n Our Communities \n\n Supporting small business \n\n Working at Amazon \n\n Day One: The Amazon Blog \n\n EN \n\n EN \n Visit a different Amazon site \n\n European Union English \n\n France Français \n\n Germany (Deutschland) Deutsch \n\n India Eng",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W008",
+      "company": "amd",
+      "source_url": "https://ir.amd.com/financial-information/financial-results",
+      "raw_sha256": "bb6316807db3bcc3bdccf8d7d89efeda1942d113b697a0a27f81ac2d566b835f",
+      "role": "index_page",
+      "period": null,
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "Financial Results :: Advanced Micro Devices, Inc. (AMD) \n\n Skip to main content \n Skip to section navigation \n Skip to footer \n\n Investor Relations \n\n IR Overview \n\n News & Events \n\n Press Releases \n\n IR Calendar \n\n Financial Analyst Day \n\n Annual Meeting of Stockholders \n\n Stock Data \n\n Stock Data \n\n Price History \n\n Stock Split History \n\n Analyst",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W009",
+      "company": "amd",
+      "source_url": "https://ir.amd.com/news-events/press-releases/detail/1224/amd-reports-third-quarter-2024-financial-results",
+      "raw_sha256": "d0e5ed8bd728f165f557fee3eb70c02998b6c065ab24ec8d7802b8e4418acdb5",
+      "role": "quarter_release",
+      "period": [
+        2024,
+        3
+      ],
+      "expected_period_filter_keep": true,
+      "target_revenue_evidence": true,
+      "heading": "AMD Reports Third Quarter 2024 Financial Results :: Advanced Micro Devices, Inc. (AMD) \n\n Skip to main content \n Skip to section navigation \n Skip to footer \n\n Investor Relations \n\n IR Overview \n\n News & Events \n\n Press Releases \n\n IR Calendar \n\n Financial Analyst Day \n\n Annual Meeting of Stockholders \n\n Stock Data \n\n Stock Data \n\n Price History \n\n",
+      "revenue_excerpts": [
+        "DAQ:AMD) today announced revenue for the third quarter of 2024 of $6.8 billion, gross margin of 50%, operating income of $724 million, net income of $771 million and diluted earnings per share of $0.47. On a non-GAAP (*) basis, gross margin was 54%, operating income was $1.7",
+        "cial results with record revenue led by higher sales of EPYC and Instinct data center products and robust demand for our Ryzen PC processors,” said AMD Chair and CEO Dr. Lisa Su. “Looking forward, we see significant growth opportunities across our data center, client and emb",
+        "to deliver record annual revenue for 2024 based on significant growth in our Data Center and Client segments.” \n\n GAAP Quarterly Financial Results \n\n Non-GAAP(*) Quarterly Financial Results \n\n Q3 2024 \n Q3 2023 \n Y/Y \n Q2 2024 \n Q/Q \n\n Revenue ($M) \n $6,819 \n $5,800 \n  Up 18",
+        "\n Y/Y \n Q2 2024 \n Q/Q \n\n Revenue ($M) \n $6,819 \n $5,800 \n  Up 18% \n $5,835 \n  Up 17% \n\n Gross profit ($M) \n $3,657 \n $2,963 \n  Up 23% \n $3,101 \n  Up 18% \n\n Gross margin \n 54% \n 51% \n  Up 3 ppts \n 53% \n  Up 1 ppt \n\n Operating expenses ($M) \n $1,956 \n $1,697 \n  Up 15% \n $1,847"
+      ],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W010",
+      "company": "amd",
+      "source_url": "https://ir.amd.com/news-events/press-releases/detail/1276/amd-reports-fourth-quarter-and-full-year-2025-financial-results",
+      "raw_sha256": "4f34cefc5a5af31de48f53785520d525e37913773471d48f8a4fec7f27b5b574",
+      "role": "quarter_release",
+      "period": [
+        2025,
+        4
+      ],
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "AMD Reports Fourth Quarter and Full Year 2025 Financial Results :: Advanced Micro Devices, Inc. (AMD) \n\n Skip to main content \n Skip to section navigation \n Skip to footer \n\n Investor Relations \n\n IR Overview \n\n News & Events \n\n Press Releases \n\n IR Calendar \n\n Financial Analyst Day \n\n Annual Meeting of Stockholders \n\n Stock Data \n\n Stock Data \n\n P",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W011",
+      "company": "amd",
+      "source_url": "https://ir.amd.com/news-events/press-releases/detail/1236/amd-reports-fourth-quarter-and-full-year-2024-financial-results",
+      "raw_sha256": "006d55e2e9fea4d01e09effb3b8606b3ad9769db1e263dbebcb0e984bcd37ac4",
+      "role": "quarter_release",
+      "period": [
+        2024,
+        4
+      ],
+      "expected_period_filter_keep": true,
+      "target_revenue_evidence": true,
+      "heading": "AMD Reports Fourth Quarter and Full Year 2024 Financial Results :: Advanced Micro Devices, Inc. (AMD) \n\n Skip to main content \n Skip to section navigation \n Skip to footer \n\n Investor Relations \n\n IR Overview \n\n News & Events \n\n Press Releases \n\n IR Calendar \n\n Financial Analyst Day \n\n Annual Meeting of Stockholders \n\n Stock Data \n\n Stock Data \n\n P",
+      "revenue_excerpts": [
+        " of 2024. Fourth quarter revenue was a record $7.7 billion, gross margin was 51%, operating income was $871 million, net income was $482 million and diluted earnings per share was $0.29. On a non-GAAP (*) basis, gross margin was 54%, operating income was a record $2.0 billio",
+        "024, AMD reported record revenue of $25.8 billion, gross margin of 49%, operating income of $1.9 billion, net income of $1.6 billion, and diluted earnings per share of $1.00. On a non-GAAP (*) basis, gross margin was a record 53%, operating income was $6.1 billion, net incom",
+        " delivered record annual revenue and strong earnings growth,” said AMD Chair and CEO Dr. Lisa Su. “Data Center segment annual revenue nearly doubled as EPYC processor adoption accelerated and we delivered more than $5 billion of AMD Instinct accelerator revenue. Looking into",
+        "ta Center segment annual revenue nearly doubled as EPYC processor adoption accelerated and we delivered more than $5 billion of AMD Instinct accelerator revenue. Looking into 2025, we see clear opportunities for continued growth based on the strength of our product portfolio"
+      ],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W012",
+      "company": "apple",
+      "source_url": "https://www.apple.com/newsroom/2026/07/apple-reports-third-quarter-results/",
+      "raw_sha256": "e2cee6eb5f0a167850e158338a0023a3c45f957ede1a8644248c5c6953643d31",
+      "role": "quarter_release",
+      "period": [
+        2026,
+        3
+      ],
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "Apple reports third quarter results - Apple \n\n Apple \n\n Store \n\n Mac \n\n iPad \n\n iPhone \n\n Watch \n\n Vision \n\n AirPods \n\n TV & Home \n\n Entertainment \n\n Accessories \n\n Support \n\n 0 + \n\n Newsroom \n\n Open Newsroom navigation \n\n Close Newsroom navigation \n\n Apple Services \n\n Apple Stories \n\n Search Newsroom \n Close \n\n opens in new window \n\n PRESS RELEASE",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W013",
+      "company": "apple",
+      "source_url": "https://investor.apple.com/investor-relations/default.aspx",
+      "raw_sha256": "dc7dfecfddced1277d6b7863ffd3e610ad32ed3ead9c657261b63926cd125ddb",
+      "role": "index_page",
+      "period": null,
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "Investor Relations - Apple \n\n Skip to main content \n\n Skip to main content \n\n Exit \n\n Apple \n\n Store \n\n Mac \n\n iPad \n\n iPhone \n\n Watch \n\n AirPods \n\n TV & \n Home \n\n Entertainment \n\n Accessories \n\n Support \n\n 0 + \n\n Investor Relations \n\n Stock Price \n\n SEC Filings \n\n Leadership and Governance \n\n Our Values \n\n FAQ \n\n Contact \n\n Investor Relations \n\n I",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W014",
+      "company": "apple",
+      "source_url": "https://www.apple.com/newsroom/2024/10/apple-reports-fourth-quarter-results/",
+      "raw_sha256": "c1e5785fc8152d40526972429395995a37c8fcc647644ed3b808befb343e6b5a",
+      "role": "quarter_release",
+      "period": [
+        2024,
+        4
+      ],
+      "expected_period_filter_keep": true,
+      "target_revenue_evidence": true,
+      "heading": "Apple reports fourth quarter results - Apple \n\n Apple \n\n Store \n\n Mac \n\n iPad \n\n iPhone \n\n Watch \n\n Vision \n\n AirPods \n\n TV & Home \n\n Entertainment \n\n Accessories \n\n Support \n\n 0 + \n\n Newsroom \n\n Open Newsroom navigation \n\n Close Newsroom navigation \n\n Apple Services \n\n Apple Stories \n\n Search Newsroom \n Close \n\n opens in new window \n\n PRESS RELEAS",
+      "revenue_excerpts": [
+        "record September quarter revenue \n\n Services revenue reaches new all-time high\n\n CUPERTINO, CALIFORNIA Apple today announced financial results for its fiscal 2024 fourth quarter ended September 28, 2024. The Company posted quarterly revenue of $94.9 billion, up 6 percent yea",
+        "rter revenue \n\n Services revenue reaches new all-time high\n\n CUPERTINO, CALIFORNIA Apple today announced financial results for its fiscal 2024 fourth quarter ended September 28, 2024. The Company posted quarterly revenue of $94.9 billion, up 6 percent year over year, and qua",
+        "Company posted quarterly revenue of $94.9 billion, up 6 percent year over year, and quarterly diluted earnings per share of $0.97. Diluted earnings per share was $1.64, 1 up 12 percent year over year when excluding the one-time charge recognized during the fourth quarter of ",
+        " a new September quarter revenue record of $94.9 billion, up 6 percent from a year ago,” said Tim Cook, Apple’s CEO. “During the quarter, we were excited to announce our best products yet, with the all-new iPhone 16 lineup, Apple Watch Series 10, AirPods 4, and remarkable fe"
+      ],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W015",
+      "company": "apple",
+      "source_url": "https://www.apple.com/newsroom/2025/10/apple-reports-fourth-quarter-results/",
+      "raw_sha256": "aab6e90ca91b3c417e677a03fbc43d076538fa4d3a09b8889e6965e60a93bb1b",
+      "role": "quarter_release",
+      "period": [
+        2025,
+        4
+      ],
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "Apple reports fourth quarter results - Apple \n\n Apple \n\n Store \n\n Mac \n\n iPad \n\n iPhone \n\n Watch \n\n Vision \n\n AirPods \n\n TV & Home \n\n Entertainment \n\n Accessories \n\n Support \n\n 0 + \n\n Newsroom \n\n Open Newsroom navigation \n\n Close Newsroom navigation \n\n Apple Services \n\n Apple Stories \n\n Search Newsroom \n Close \n\n opens in new window \n\n PRESS RELEAS",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W016",
+      "company": "apple",
+      "source_url": "https://www.apple.com/newsroom/2026/01/apple-reports-first-quarter-results/",
+      "raw_sha256": "a03c451929575c395c50d93787488c6adda8856774dc12da2c4e4e1ab51c0f25",
+      "role": "quarter_release",
+      "period": [
+        2026,
+        1
+      ],
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "Apple reports first quarter results - Apple \n\n Apple \n\n Store \n\n Mac \n\n iPad \n\n iPhone \n\n Watch \n\n Vision \n\n AirPods \n\n TV & Home \n\n Entertainment \n\n Accessories \n\n Support \n\n 0 + \n\n Newsroom \n\n Open Newsroom navigation \n\n Close Newsroom navigation \n\n Apple Services \n\n Apple Stories \n\n Search Newsroom \n Close \n\n opens in new window \n\n PRESS RELEASE",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W017",
+      "company": "intel",
+      "source_url": "https://www.intc.com/financial-info/financial-results",
+      "raw_sha256": "20860e00ae1ac65afe36347bf104209af958bf00c64446840dc5a441e57bdefd",
+      "role": "index_page",
+      "period": null,
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "Financial Results :: Intel Corporation (INTC) \n\n Intel.com \n\n Investors \n\n Overview \n\n About Intel \n\n Contacts \n\n Company Overview \n\n Management Team \n\n News & Events \n\n Overview \n\n Press Releases \n\n IR Calendar \n\n Annual Stockholders’ Meeting \n\n Investor Meeting \n\n Email Alerts \n\n Presentations \n\n Financial Info \n\n Overview \n\n Financial Results \n\n",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W018",
+      "company": "intel",
+      "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-to-report-third-quarter-2025-financial-results.html",
+      "raw_sha256": "653e99ee791dc796972530853997bc197debee69e0fcf5147d47bf5ae631196d",
+      "role": "preannouncement",
+      "period": null,
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "Intel to Report Third-Quarter 2025 Financial Results \n\n Skip To Main Content\n\n Toggle Navigation \n\n Products\n\n Products Home\n\n Processors\n\n Intel® Core™ Ultra Processors\n\n Intel® Core™ Processors\n\n Intel® Xeon® Processors\n\n Intel® Xeon® CPU Max Series\n\n Intel® Arc™ G-Series Processors\n\n Intel Atom® Processors\n\n Select Systems & Devices\n\n AI PCs Pow",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W019",
+      "company": "intel",
+      "source_url": "https://www.intc.com/news-events/press-releases/detail/1726/intel-reports-fourth-quarter-and-full-year-2024-financial?utm_source=ts2.tech",
+      "raw_sha256": "f5962c35c91dc4996e9298306e1691cbcf88ae2ad352367065c2a0bb82fbf6df",
+      "role": "quarter_release",
+      "period": [
+        2024,
+        4
+      ],
+      "expected_period_filter_keep": true,
+      "target_revenue_evidence": true,
+      "heading": "Intel Reports Fourth-Quarter and Full-Year 2024 Financial Results :: Intel Corporation (INTC) \n\n Intel.com \n\n Investors \n\n Overview \n\n About Intel \n\n Contacts \n\n Company Overview \n\n Management Team \n\n News & Events \n\n Overview \n\n Press Releases \n\n IR Calendar \n\n Annual Stockholders’ Meeting \n\n Investor Meeting \n\n Email Alerts \n\n Presentations \n\n Fi",
+      "revenue_excerpts": [
+        " Summary\n\nFourth-quarter revenue was $14.3 billion, down 7% year-over-year (YoY). Full-year revenue was $53.1 billion, down 2% YoY.\n\nFourth-quarter earnings per share (EPS) attributable to Intel was $(0.03); non-GAAP EPS attributable to Intel was $0.13. Full-year EPS attribu",
+        "er-year (YoY). Full-year revenue was $53.1 billion, down 2% YoY.\n\nFourth-quarter earnings per share (EPS) attributable to Intel was $(0.03); non-GAAP EPS attributable to Intel was $0.13. Full-year EPS attributable to Intel was $(4.38); non-GAAP EPS attributable to Intel was ",
+        "sting first-quarter 2025 revenue of $11.7 billion to $12.7 billion; expecting first-quarter EPS attributable to Intel of $(0.27) and non-GAAP EPS attributable to Intel of $0.00.\n\n SANTA CLARA, Calif.--(BUSINESS WIRE)--\nIntel Corporation today reported fourth-quarter and full",
+        " forward as we delivered revenue, gross margin and EPS above our guidance,” said Michelle Johnston Holthaus, interim co-CEO of Intel and CEO of Intel Products. “Our renewed focus on strengthening and simplifying our product portfolio, combined with continued progress on our "
+      ],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W020",
+      "company": "intel",
+      "source_url": "https://download.intel.com/newsroom/2025/c8e6h3a2/intel-q4-2024y-earnings.pdf",
+      "raw_sha256": "f53792ad9ee78e05c97d9ca5b13cd3665c0e950e54251bd91344f0f3b25767a4",
+      "role": "quarter_release",
+      "period": [
+        2024,
+        4
+      ],
+      "expected_period_filter_keep": true,
+      "target_revenue_evidence": true,
+      "heading": "--- Page 1 ---\nIntel Corporation\n2200 Mission College Blvd.\nSanta Clara, CA 95054-1549\n                                                         \nNews Release\n  Intel Reports Fourth-Quarter and Full-Year 2024 Financial Results\nNews Summary\n▪ Fourth-quarter revenue was $14.3 billion, down 7% year-over-year (YoY). Full-year revenue was $53.1 billion, ",
+      "revenue_excerpts": [
+        "Summary\n▪ Fourth-quarter revenue was $14.3 billion, down 7% year-over-year (YoY). Full-year revenue was $53.1 billion, \ndown 2% YoY. \n▪ Fourth-quarter earnings per share (EPS) attributable to Intel was $(0.03); non-GAAP EPS attributable to Intel \nwas $0.13. Full-year EPS att",
+        "er-year (YoY). Full-year revenue was $53.1 billion, \ndown 2% YoY. \n▪ Fourth-quarter earnings per share (EPS) attributable to Intel was $(0.03); non-GAAP EPS attributable to Intel \nwas $0.13. Full-year EPS attributable to Intel was $(4.38); non-GAAP EPS attributable to Intel ",
+        "sting first-quarter 2025 revenue of $11.7 billion to $12.7 billion; expecting first-quarter EPS attributable to \nIntel of $(0.27) and non-GAAP EPS attributable to Intel of $0.00.\nSANTA CLARA, Calif., Jan. 30, 2025 – Intel Corporation today reported fourth-quarter and full-ye",
+        " forward as we delivered revenue, gross margin and EPS above our \nguidance,” said Michelle Johnston Holthaus, interim co-CEO of Intel and CEO of Intel Products. “Our renewed focus \non strengthening and simplifying our product portfolio, combined with continued progress on ou"
+      ],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W021",
+      "company": "intel",
+      "source_url": "https://www.intc.com/news-events/press-releases/detail/1759/intel-reports-fourth-quarter-and-full-year-2025-financial",
+      "raw_sha256": "a8f818ae060bb1109c35abc89ae50f1beba809d11125196ca40130c1b5187a69",
+      "role": "quarter_release",
+      "period": [
+        2025,
+        4
+      ],
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "Intel Reports Fourth-Quarter and Full-Year 2025 Financial Results :: Intel Corporation (INTC) \n\n Intel.com \n\n Investors \n\n Overview \n\n About Intel \n\n Contacts \n\n Company Overview \n\n Management Team \n\n News & Events \n\n Overview \n\n Press Releases \n\n IR Calendar \n\n Annual Stockholders’ Meeting \n\n Investor Meeting \n\n Email Alerts \n\n Presentations \n\n Fi",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W022",
+      "company": "intel",
+      "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-reports-fourth-quarter-and-full-year-2025-financial-results.html",
+      "raw_sha256": "706f9bc47e2f5f8e7cdff8184c6b5c13fa392b0394e7184fdcc2699243fe2424",
+      "role": "quarter_release",
+      "period": [
+        2025,
+        4
+      ],
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "Intel Reports Fourth-Quarter and Full-Year 2025 Financial Results \n\n Skip To Main Content\n\n Toggle Navigation \n\n Products\n\n Products Home\n\n Processors\n\n Intel® Core™ Ultra Processors\n\n Intel® Core™ Processors\n\n Intel® Xeon® Processors\n\n Intel® Xeon® CPU Max Series\n\n Intel® Arc™ G-Series Processors\n\n Intel Atom® Processors\n\n Select Systems & Devices",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W023",
+      "company": "meta",
+      "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx",
+      "raw_sha256": "4bf548ce615052f1ab6e27469c140c147fa4d9f02dfe2de2d0a101ef794238a6",
+      "role": "quarter_release",
+      "period": [
+        2026,
+        3
+      ],
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "Meta - Meta Reports Third Quarter 2026 Results \n\n Skip to main content \n\n Meta Investor Relations \n\n Home \n\n Company Info \n\n Financials \n\n Quarterly Earnings \n\n Annual Reports \n\n SEC Filings \n\n Annual Meeting \n\n Press Releases \n\n Investor Events \n\n Upcoming Events \n\n Past Events \n\n Stock Info \n\n Stock Data \n\n Stock Chart \n\n Historical Price Look Up",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W024",
+      "company": "meta",
+      "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx",
+      "raw_sha256": "3e4141004c1198eea7f8f97b19fd93bf0ff5625ecf97cbb9adba357ac84fd5f1",
+      "role": "quarter_release",
+      "period": [
+        2025,
+        4
+      ],
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "Meta - Meta Reports Fourth Quarter and Full Year 2025 Results \n\n Skip to main content \n\n Meta Investor Relations \n\n Home \n\n Company Info \n\n Financials \n\n Quarterly Earnings \n\n Annual Reports \n\n SEC Filings \n\n Annual Meeting \n\n Press Releases \n\n Investor Events \n\n Upcoming Events \n\n Past Events \n\n Stock Info \n\n Stock Data \n\n Stock Chart \n\n Historica",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W025",
+      "company": "microsoft",
+      "source_url": "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q3/press-release-webcast",
+      "raw_sha256": "5591625967cd5284b815d79defdcfbf071bd0056f79261e5c82524aa57dfb7fa",
+      "role": "quarter_release",
+      "period": [
+        2026,
+        3
+      ],
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "FY26 Q3 - Press Releases - Investor Relations - Microsoft \n\n This is the Trace Id: 6abc1d935c87c72ef5b4b91833fa4c4c\n\n Skip to main content \n\n Investor Relations \n\n Home \n Board & ESG \n Annual Reports \n SEC Filings \n Events \n Investor Information \n Contacts \n\n Press Release & Webcast \n\n Income Statements \n Comprehensive Income \n Balance Sheets \n Cas",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W026",
+      "company": "microsoft",
+      "source_url": "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q4/press-release-webcast",
+      "raw_sha256": "557f85f2bffbc8fb70b3475dd1d02223946e578329ad4ec1e30ddcf182ed26a3",
+      "role": "quarter_release",
+      "period": [
+        2026,
+        4
+      ],
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "FY26 Q4 - Press Releases - Investor Relations - Microsoft \n\n This is the Trace Id: 068cb566564964b23425b9f92949781a\n\n Skip to main content \n\n Investor Relations \n\n Home \n Board & ESG \n Annual Reports \n SEC Filings \n Events \n Investor Information \n Contacts \n\n Press Release & Webcast \n Metrics \n\n Microsoft 365 \n Azure \n Copilot \n Windows \n Surface \n",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W027",
+      "company": "microsoft",
+      "source_url": "https://www.microsoft.com/en-us/investor/earnings/fy-2025-q4/press-release-webcast",
+      "raw_sha256": "e251816a0eb1eaae63e23d7c4f7178390a4732b4c40016e1707348646e9c661a",
+      "role": "quarter_release",
+      "period": [
+        2025,
+        4
+      ],
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "FY25 Q4 - Press Releases - Investor Relations - Microsoft \n\n This is the Trace Id: ae1ba81f589c21658215461655001b1a\n\n Skip to main content \n\n Investor Relations \n\n Home \n Board & ESG \n Annual Reports \n SEC Filings \n Events \n Investor Information \n Contacts \n\n Press Release & Webcast \n\n Income Statements \n Comprehensive Income \n Balance Sheets \n Cas",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W028",
+      "company": "nvidia",
+      "source_url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2026",
+      "raw_sha256": "ddeed88ea3915a18dd01947c67cee2f76466c339fd42f2e4acfeb62ed1b78ca0",
+      "role": "quarter_release",
+      "period": [
+        2026,
+        3
+      ],
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2026 | NVIDIA Newsroom \n\n PLATFORMS \n\n Autonomous Machines \n\n Cloud & Data Center \n\n Deep Learning & Ai \n\n Design & Pro Visualization \n\n Healthcare \n\n High Performance Computing \n\n Self-Driving Cars \n\n Gaming & Entertainment \n\n other links \n\n Developers \n\n Industries \n\n Shop \n\n Drivers \n\n ",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W029",
+      "company": "nvidia",
+      "source_url": "https://investor.nvidia.com/financial-info/financial-reports/default.aspx",
+      "raw_sha256": "688638117ac10717a42e57fcdec6761463ad3a42d6b65690183881ed9c7ce8ca",
+      "role": "index_page",
+      "period": null,
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "NVIDIA Corporation - Financial Reports \n\n Skip to main content \n\n Skip to main content \n\n News \n\n Events & Presentations \n\n Events & Presentations \n\n Presentations \n\n Stock Info \n\n Stock Quote & Chart \n\n Historical Price Lookup \n\n Investment Calculator \n\n Fundamentals \n\n Analyst Coverage \n\n Financial Info \n\n Financial Reports \n\n SEC Filings \n\n Quar",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W030",
+      "company": "nvidia",
+      "source_url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2025",
+      "raw_sha256": "618885735069b8778750ca8eb8da79599d9693d2b521e699ffd93f25e81a1398",
+      "role": "quarter_release",
+      "period": [
+        2025,
+        4
+      ],
+      "expected_period_filter_keep": true,
+      "target_revenue_evidence": true,
+      "heading": "NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2025 | NVIDIA Newsroom \n\n PLATFORMS \n\n Autonomous Machines \n\n Cloud & Data Center \n\n Deep Learning & Ai \n\n Design & Pro Visualization \n\n Healthcare \n\n High Performance Computing \n\n Self-Driving Cars \n\n Gaming & Entertainment \n\n other links \n\n Developers \n\n Industries \n\n Shop \n\n Driver",
+      "revenue_excerpts": [
+        "2025 \n\n Record quarterly revenue of $39.3 billion, up 12% from Q3 and up 78% from a year ago \n\n Record quarterly Data Center revenue of $35.6 billion, up 16% from Q3 and up 93% from a year ago \n\n Record full-year revenue of $130.5 billion, up 114% \n\n February 26, 2025\n\n NVID",
+        "rd quarterly Data Center revenue of $35.6 billion, up 16% from Q3 and up 93% from a year ago \n\n Record full-year revenue of $130.5 billion, up 114% \n\n February 26, 2025\n\n NVIDIA (NASDAQ: NVDA) today reported revenue for the fourth quarter ended January 26, 2025, of $39.3 bil",
+        " ago \n\n Record full-year revenue of $130.5 billion, up 114% \n\n February 26, 2025\n\n NVIDIA (NASDAQ: NVDA) today reported revenue for the fourth quarter ended January 26, 2025, of $39.3 billion, up 12% from the previous quarter and up 78% from a year ago. \n\n For the quarter, G",
+        "AQ: NVDA) today reported revenue for the fourth quarter ended January 26, 2025, of $39.3 billion, up 12% from the previous quarter and up 78% from a year ago. \n\n For the quarter, GAAP earnings per diluted share was $0.89, up 14% from the previous quarter and up 82% from a ye"
+      ],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W031",
+      "company": "nvidia",
+      "source_url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2026",
+      "raw_sha256": "e67ce61528c45fee4a44c4e10fa8f316d10e9bf7b32b2e4d749221a103bbe81e",
+      "role": "quarter_release",
+      "period": [
+        2026,
+        4
+      ],
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2026 | NVIDIA Newsroom \n\n PLATFORMS \n\n Autonomous Machines \n\n Cloud & Data Center \n\n Deep Learning & Ai \n\n Design & Pro Visualization \n\n Healthcare \n\n High Performance Computing \n\n Self-Driving Cars \n\n Gaming & Entertainment \n\n other links \n\n Developers \n\n Industries \n\n Shop \n\n Driver",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W032",
+      "company": "nvidia",
+      "source_url": "https://nvidianews.nvidia.com/_gallery/download_pdf/699f6ab43d6332ccaa689907/",
+      "raw_sha256": "904c36616b9c21e67a9b3ea24bb8c2dd586e777fb1a8130719ff101508ba82c3",
+      "role": "quarter_release",
+      "period": [
+        2026,
+        4
+      ],
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "--- Page 1 ---\nNVIDIA Announces Financial Results for Fourth Quarter\nand Fiscal 2026\nRecord quarterly revenue of $68.1 billion, up 20% from Q3 and up 73% from a year ago\nRecord quarterly Data Center revenue of $62.3 billion, up 22% from Q3 and up 75% from a\nyear ago\nRecord full-year revenue of $215.9 billion, up 65%\nNVIDIA (NASDAQ: NVDA) today repo",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W033",
+      "company": "alphabet",
+      "source_url": "https://abc.xyz/investor/events/event-details/2024/2024-q3-earnings-call/",
+      "raw_sha256": "d8c1fbbb5304c1cee4d69f4e58b680b9fa199543cc545fa3e16c5262b486c64e",
+      "role": "event_page",
+      "period": null,
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "Alphabet Investor Relations - 2024 Q3 Earnings Call \n\n Skip to main content \n\n Home \n\n Investors \n\n Results & Financials \n\n Earnings \n\n SEC Filings \n\n Updates \n\n News \n\n Events \n\n Governance \n\n Board & Governance \n\n Annual Meeting \n\n Founders’ Letters \n\n Other \n\n FAQs \n\n Additional Information \n\n Email Alerts \n\n Skip to main content \n\n Home \n\n Inve",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W034",
+      "company": "alphabet",
+      "source_url": "https://abc.xyz/investor/news/default.aspx",
+      "raw_sha256": "35136883f90e94096f04fe3be9c0f554c2f74da6284f7287a83d34ec8e952328",
+      "role": "index_page",
+      "period": null,
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "Alphabet Investor Relations - Investors - News \n\n Skip to main content \n\n Home \n\n Investors \n\n Results & Financials \n\n Earnings \n\n SEC Filings \n\n Updates \n\n News \n\n Events \n\n Governance \n\n Board & Governance \n\n Annual Meeting \n\n Founders’ Letters \n\n Other \n\n FAQs \n\n Additional Information \n\n Email Alerts \n\n Skip to main content \n\n Home \n\n Investors",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W035",
+      "company": "alphabet",
+      "source_url": "https://abc.xyz/investor/news/news-details/2025/Alphabet-Announces-Fourth-Quarter-2024-and-Fiscal-Year-Results-02-04-2025/default.aspx",
+      "raw_sha256": "f3b3817a88dd2f2e147be6cf0baade48ade911f634b97005fca976fb18d6fce5",
+      "role": "release_landing_without_body",
+      "period": [
+        2024,
+        4
+      ],
+      "expected_period_filter_keep": true,
+      "target_revenue_evidence": false,
+      "heading": "Alphabet Investor Relations - Alphabet Announces Fourth Quarter 2024 and Fiscal Year Results \n\n Skip to main content \n\n Home \n\n Investors \n\n Results & Financials \n\n Earnings \n\n SEC Filings \n\n Updates \n\n News \n\n Events \n\n Governance \n\n Board & Governance \n\n Annual Meeting \n\n Founders’ Letters \n\n Other \n\n FAQs \n\n Additional Information \n\n Email Alert",
+      "revenue_excerpts": [],
+      "note": "Correct period heading but only a PDF link label, no revenue text in entire993-character fetched response."
+    },
+    {
+      "document_id": "W036",
+      "company": "amd",
+      "source_url": "https://ir.amd.com/news-events/press-releases/detail/1265/amd-reports-third-quarter-2025-financial-results",
+      "raw_sha256": "eef0d7908bc9f51f2e5035a0d112a6ce20880bd33174415a260f7df5f1a4eab8",
+      "role": "quarter_release",
+      "period": [
+        2025,
+        3
+      ],
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "AMD Reports Third Quarter 2025 Financial Results :: Advanced Micro Devices, Inc. (AMD) \n\n Skip to main content \n Skip to section navigation \n Skip to footer \n\n Investor Relations \n\n IR Overview \n\n News & Events \n\n Press Releases \n\n IR Calendar \n\n Financial Analyst Day \n\n Annual Meeting of Stockholders \n\n Stock Data \n\n Stock Data \n\n Price History \n\n",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W037",
+      "company": "apple",
+      "source_url": "https://www.apple.com/newsroom/2024/08/apple-reports-third-quarter-results/",
+      "raw_sha256": "36af978a4d63601bcde2f89d787d74ea97c4810be8ad88869a403cce11d936a5",
+      "role": "quarter_release",
+      "period": [
+        2024,
+        3
+      ],
+      "expected_period_filter_keep": true,
+      "target_revenue_evidence": true,
+      "heading": "Apple reports third quarter results - Apple \n\n Apple \n\n Store \n\n Mac \n\n iPad \n\n iPhone \n\n Watch \n\n Vision \n\n AirPods \n\n TV & Home \n\n Entertainment \n\n Accessories \n\n Support \n\n 0 + \n\n Newsroom \n\n Open Newsroom navigation \n\n Close Newsroom navigation \n\n Apple Services \n\n Apple Stories \n\n Search Newsroom \n Close \n\n opens in new window \n\n PRESS RELEASE",
+      "revenue_excerpts": [
+        "June quarter records for Revenue and EPS\n\nServices revenue reaches new all-time high\n\n CUPERTINO, CALIFORNIA Apple today announced financial results for its fiscal 2024 third quarter ended June 29, 2024. The Company posted quarterly revenue of $85.8 billion, up 5 percent yea",
+        "evenue and EPS\n\nServices revenue reaches new all-time high\n\n CUPERTINO, CALIFORNIA Apple today announced financial results for its fiscal 2024 third quarter ended June 29, 2024. The Company posted quarterly revenue of $85.8 billion, up 5 percent year over year, and quarterly",
+        "Company posted quarterly revenue of $85.8 billion, up 5 percent year over year, and quarterly earnings per diluted share of $1.40, up 11 percent year over year.\n\n “Today Apple is reporting a new June quarter revenue record of $85.8 billion, up 5 percent from a year ago,” sai",
+        "rting a new June quarter revenue record of $85.8 billion, up 5 percent from a year ago,” said Tim Cook, Apple’s CEO. “During the quarter, we were excited to announce incredible updates to our software platforms at our Worldwide Developers Conference, including Apple Intellig"
+      ],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W038",
+      "company": "apple",
+      "source_url": "https://www.apple.com/newsroom/pdfs/fy2024-q3/FY24_Q3_Consolidated_Financial_Statements.pdf",
+      "raw_sha256": "47ff4790bbb50f4f65a9a6e8c1a3d54b003470827263d47db8c558c567264f77",
+      "role": "supporting_statement",
+      "period": null,
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "--- Page 1 ---\n \n \n \nApple Inc. \nCONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS (Unaudited) \n(In millions, except number of shares, which are reflected in thousands, and per-share amounts) \n Three Months Ended  Nine Months Ended \n June 29, 2024  July 1, 2023  June 29, 2024  July 1, 2023 \nNet sales:        \n   Products $ 61,564   $ 60,584   $ 224,9",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W039",
+      "company": "intel",
+      "source_url": "https://www.intc.com/news-events/press-releases/detail/1716/intel-reports-third-quarter-2024-financial-results",
+      "raw_sha256": "c1973eaa803326b5655efd06ae0758586349a6e48aa26df81dfeae6251310177",
+      "role": "quarter_release",
+      "period": [
+        2024,
+        3
+      ],
+      "expected_period_filter_keep": true,
+      "target_revenue_evidence": true,
+      "heading": "Intel Reports Third-Quarter 2024 Financial Results :: Intel Corporation (INTC) \n\n Intel.com \n\n Investors \n\n Overview \n\n About Intel \n\n Contacts \n\n Company Overview \n\n Management Team \n\n News & Events \n\n Overview \n\n Press Releases \n\n IR Calendar \n\n Annual Stockholders’ Meeting \n\n Investor Meeting \n\n Email Alerts \n\n Presentations \n\n Financial Info \n\n",
+      "revenue_excerpts": [
+        "S SUMMARY\n\nThird-quarter revenue of $13.3 billion.\n\nThird-quarter GAAP earnings (loss) per share (EPS) attributable to Intel was $(3.88); non-GAAP EPS attributable to Intel was $(0.46).\n\n$(3.89) impact to GAAP EPS attributable to Intel from $15.9 billion of impairment charge",
+        "ting fourth-quarter 2024 revenue of $13.3 billion to $14.3 billion; expecting fourth-quarter GAAP EPS attributable to Intel of $(0.24); non-GAAP EPS attributable to Intel of $0.12.\n\n SANTA CLARA, Calif.--(BUSINESS WIRE)--\nIntel Corporation today reported third-quarter 2024 f",
+        "efficiency. We delivered revenue above the midpoint of our guidance, and are acting with urgency to position the business for sustainable value creation moving forward,” said Pat Gelsinger, Intel CEO. “The momentum we are building across our product portfolio to maximize the",
+        "Q3 2023 \n\n vs. Q3 2023 \n\nRevenue ($B)\n\n$13.3\n\n$14.2\n\ndown 6%\n\nGross Margin\n\n15.0%\n\n42.5%\n\ndown 27.5 ppts\n\n18.0%\n\n45.8%\n\ndown 27.8 ppts\n\nR&D and MG&A ($B)\n\n$5.4\n\n$5.2\n\nup 4%\n\n$4.8\n\n$4.6\n\nup 4%\n\nOperating Margin\n\n(68.2)%\n\n(0.1)%\n\ndown 68.1 ppts\n\n(17.8)%\n\n13.6%\n\ndown 31.4 ppts\n"
+      ],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W040",
+      "company": "intel",
+      "source_url": "https://www.intc.com/news-events/press-releases/detail/1753/intel-reports-third-quarter-2025-financial-results",
+      "raw_sha256": "849ed7b289817d9503740fd94a2d74cb27e0275fb262b3cff450ee870e3ea245",
+      "role": "quarter_release",
+      "period": [
+        2025,
+        3
+      ],
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "Intel Reports Third-Quarter 2025 Financial Results :: Intel Corporation (INTC) \n\n Intel.com \n\n Investors \n\n Overview \n\n About Intel \n\n Contacts \n\n Company Overview \n\n Management Team \n\n News & Events \n\n Overview \n\n Press Releases \n\n IR Calendar \n\n Annual Stockholders’ Meeting \n\n Investor Meeting \n\n Email Alerts \n\n Presentations \n\n Financial Info \n\n",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W041",
+      "company": "meta",
+      "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2024/Meta-Reports-Third-Quarter-2024-Results/default.aspx",
+      "raw_sha256": "792445c27035d03e3901effd38ad62965964fa8fcfedfec882cbf7f7536061ef",
+      "role": "quarter_release",
+      "period": [
+        2024,
+        3
+      ],
+      "expected_period_filter_keep": true,
+      "target_revenue_evidence": true,
+      "heading": "Meta - Meta Reports Third Quarter 2024 Results \n\n Skip to main content \n\n Meta Investor Relations \n\n Home \n\n Company Info \n\n Financials \n\n Quarterly Earnings \n\n Annual Reports \n\n SEC Filings \n\n Annual Meeting \n\n Press Releases \n\n Investor Events \n\n Upcoming Events \n\n Past Events \n\n Stock Info \n\n Stock Data \n\n Stock Chart \n\n Historical Price Look Up",
+      "revenue_excerpts": [
+        "      \n\n 2024 \n\n 2023 \n\n Revenue \n\n $                  40,589 \n\n $                  34,146 \n\n 19 % \n\n Costs and expenses \n\n 23,239 \n\n 20,398 \n\n 14 % \n\n Income from operations \n\n $                  17,350 \n\n $                  13,748 \n\n 26 % \n\n Operating margin \n\n 43 % \n\n 40 ",
+        "y 11% year-over-year. \n\n Revenue – Total revenue was $40.59 billion, an increase of 19% year-over-year. Revenue on a constant currency basis would have increased 20% year-over-year. \n\n Costs and expenses – Total costs and expenses were $23.24 billion, an increase of 14% year",
+        "year. \n\n Revenue – Total revenue was $40.59 billion, an increase of 19% year-over-year. Revenue on a constant currency basis would have increased 20% year-over-year. \n\n Costs and expenses – Total costs and expenses were $23.24 billion, an increase of 14% year-over-year. \n\n C",
+        "e of 19% year-over-year. Revenue on a constant currency basis would have increased 20% year-over-year. \n\n Costs and expenses – Total costs and expenses were $23.24 billion, an increase of 14% year-over-year. \n\n Capital expenditures – Capital expenditures, including principal"
+      ],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W042",
+      "company": "meta",
+      "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2025/Meta-Reports-Third-Quarter-2025-Results/default.aspx",
+      "raw_sha256": "f6dca4fb7ea0dbfdaf8b7c153982bc79f82641964989758dc1c49f7a8f94ddee",
+      "role": "quarter_release",
+      "period": [
+        2025,
+        3
+      ],
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "Meta - Meta Reports Third Quarter 2025 Results \n\n Skip to main content \n\n Meta Investor Relations \n\n Home \n\n Company Info \n\n Financials \n\n Quarterly Earnings \n\n Annual Reports \n\n SEC Filings \n\n Annual Meeting \n\n Press Releases \n\n Investor Events \n\n Upcoming Events \n\n Past Events \n\n Stock Info \n\n Stock Data \n\n Stock Chart \n\n Historical Price Look Up",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W043",
+      "company": "meta",
+      "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2025/Meta-Reports-Fourth-Quarter-and-Full-Year-2024-Results/",
+      "raw_sha256": "2690ca70c8dd6b41ca614d185a194d72df407336ab7dc0d6e20bf4cba224dc52",
+      "role": "quarter_release",
+      "period": [
+        2024,
+        4
+      ],
+      "expected_period_filter_keep": true,
+      "target_revenue_evidence": true,
+      "heading": "Meta - Meta Reports Fourth Quarter and Full Year 2024 Results \n\n Skip to main content \n\n Meta Investor Relations \n\n Home \n\n Company Info \n\n Financials \n\n Quarterly Earnings \n\n Annual Reports \n\n SEC Filings \n\n Annual Meeting \n\n Press Releases \n\n Investor Events \n\n Upcoming Events \n\n Past Events \n\n Stock Info \n\n Stock Data \n\n Stock Chart \n\n Historica",
+      "revenue_excerpts": [
+        " 2023 \n\n 2024 \n\n 2023 \n\n Revenue \n\n $     48,385 \n\n $     40,111 \n\n 21 % \n\n $   164,501 \n\n $   134,902 \n\n 22 % \n\n Costs and expenses \n\n 25,020 \n\n 23,727 \n\n 5 % \n\n 95,121 \n\n 88,151 \n\n 8 % \n\n Income from operations \n\n $     23,365 \n\n $     16,384 \n\n 43 % \n\n $     69,380 \n\n $  ",
+        "r 2024, respectively. \n\n Revenue – Revenue was $48.39 billion and $164.50 billion, representing increases of 21% and 22% year-over-year for the fourth quarter and full year 2024, respectively. Revenue on a constant currency basis would have increased 21% and 23% year-over-ye",
+        "spectively. \n\n Revenue – Revenue was $48.39 billion and $164.50 billion, representing increases of 21% and 22% year-over-year for the fourth quarter and full year 2024, respectively. Revenue on a constant currency basis would have increased 21% and 23% year-over-year for the",
+        "year 2024, respectively. Revenue on a constant currency basis would have increased 21% and 23% year-over-year for the fourth quarter and full year 2024, respectively. \n\n Costs and expenses – Total costs and expenses were $25.02 billion and $95.12 billion, representing increa"
+      ],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W044",
+      "company": "microsoft",
+      "source_url": "https://www.microsoft.com/en-us/investor/earnings/fy-2024-q3/press-release-webcast",
+      "raw_sha256": "6650c5f8a22d57b9917f8f58833c61b8e7df49b995c663d7fad03ce77521ced2",
+      "role": "quarter_release",
+      "period": [
+        2024,
+        3
+      ],
+      "expected_period_filter_keep": true,
+      "target_revenue_evidence": true,
+      "heading": "FY24 Q3 - Press Releases - Investor Relations - Microsoft \n\n This is the Trace Id: f277a718cf77334490c9e6e9688614f5\n\n Skip to main content \n\n Investor Relations \n\n Home \n Board & ESG \n Annual Reports \n SEC Filings \n Events \n Investor Information \n Contacts \n\n Press Release & Webcast \n\n Income Statements \n Comprehensive Income \n Balance Sheets \n Cas",
+      "revenue_excerpts": [
+        "s \n Cash Flows \n Segment Revenue & Operating Income \n Performance \n Metrics \n\n Productivity and Business Processes \n Intelligent Cloud \n More Personal Computing \n\n Income Statements \n Comprehensive Income \n Balance Sheets \n Cash Flows \n Segment Revenue & Operating Income \n\n ",
+        "s \n Cash Flows \n Segment Revenue & Operating Income \n\n Microsoft 365 \n Azure \n Copilot \n Windows \n Surface \n XBOX \n Deals \n Small Business \n Support \n\n Windows Apps \n Outlook \n OneDrive \n Microsoft Teams \n OneNote \n Microsoft Edge \n Moving from Skype to Teams \n\n Computers \n ",
+        "scal year: \n\n ·          Revenue was $61.9 billion and increased 17% \n\n ·          Operating income was $27.6 billion and increased 23% \n\n ·          Net income was $21.9 billion and increased 20% \n\n ·          Diluted earnings per  share was $2.94 and  increased 20 % \n\n “Mi",
+        " quarter Microsoft Cloud revenue was $35.1 billion, up 23% year-over-year, driven by strong execution by our sales teams and partners,” said Amy Hood, executive vice president and chief financial officer of Microsoft. \n\n Business Highlights \n\n Revenue in Productivity and Bus"
+      ],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W045",
+      "company": "microsoft",
+      "source_url": "https://www.microsoft.com/en-us/investor/earnings/fy-2024-q3/metrics",
+      "raw_sha256": "883597da38b0f80ac59f9197ddf83157c2e525e49fa9d9d87a7f24d3d8bb443a",
+      "role": "supporting_statement",
+      "period": null,
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "FY24 Q3 - Metrics - Investor Relations - Microsoft \n\n This is the Trace Id: e3f5af92c687d782d2ba8aaa14619d9f\n\n Skip to main content \n\n Investor Relations \n\n Home \n Board & ESG \n Annual Reports \n SEC Filings \n Events \n Investor Information \n Contacts \n\n Press Release & Webcast \n\n Income Statements \n Comprehensive Income \n Balance Sheets \n Cash Flows",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W046",
+      "company": "microsoft",
+      "source_url": "https://www.microsoft.com/en-us/investor/earnings/fy-2024-q4/press-release-webcast",
+      "raw_sha256": "54b3a2953c3971798c55811d3ec5013bcda25bce6aa2fc8969d3132837669042",
+      "role": "quarter_release",
+      "period": [
+        2024,
+        4
+      ],
+      "expected_period_filter_keep": true,
+      "target_revenue_evidence": true,
+      "heading": "FY24 Q4 - Press Releases - Investor Relations - Microsoft \n\n This is the Trace Id: 27cdc353a3164748aefe04f37ffd796b\n\n Skip to main content \n\n Investor Relations \n\n Home \n Board & ESG \n Annual Reports \n SEC Filings \n Events \n Investor Information \n Contacts \n\n Press Release & Webcast \n\n Income Statements \n Comprehensive Income \n Balance Sheets \n Cas",
+      "revenue_excerpts": [
+        "s \n Cash Flows \n Segment Revenue & Operating Income \n Performance \n Metrics \n\n Productivity and Business Processes \n Intelligent Cloud \n More Personal Computing \n\n Income Statements \n Comprehensive Income \n Balance Sheets \n Cash Flows \n Segment Revenue & Operating Income \n\n ",
+        "s \n Cash Flows \n Segment Revenue & Operating Income \n\n Microsoft 365 \n Azure \n Copilot \n Windows \n Surface \n XBOX \n Deals \n Small Business \n Support \n\n Windows Apps \n Outlook \n OneDrive \n Microsoft Teams \n OneNote \n Microsoft Edge \n Moving from Skype to Teams \n\n Computers \n ",
+        "scal year: \n\n ·          Revenue was $64.7 billion and increased 15% (up 16% in constant currency) \n\n ·          Operating income was $27.9 billion and increased 15% (up 16% in constant currency) \n\n ·          Net income was  $22.0 billion and increased 10% (up 11%   in cons",
+        "icrosoft Cloud quarterly revenue of $36.8 billion, up 21% (up 22% in constant currency) year-over-year,” said Amy Hood, executive vice president and chief financial officer of Microsoft. \n\n Business Highlights \n\n Revenue in Productivity and Business Processes was $20.3 billi"
+      ],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W047",
+      "company": "microsoft",
+      "source_url": "https://www.microsoft.com/en-us/investor/earnings/fy-2024-q4/balance-sheets",
+      "raw_sha256": "433fccb2ff5013ffba81b077b39002c6e8488eed6034bc1e70251768c2e8f4ff",
+      "role": "supporting_statement",
+      "period": null,
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "FY24 Q4 - Balance Sheets - Investor Relations - Microsoft \n\n This is the Trace Id: 3003f51aacb93e9d012b781ca1b6c4f0\n\n Skip to main content \n\n Investor Relations \n\n Home \n Board & ESG \n Annual Reports \n SEC Filings \n Events \n Investor Information \n Contacts \n\n Press Release & Webcast \n\n Income Statements \n Comprehensive Income \n Balance Sheets \n Cas",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W048",
+      "company": "nvidia",
+      "source_url": "https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2026/default.aspx",
+      "raw_sha256": "f97fb560acf597a119004fd47079bbcfe816904e7f46e73c7d4ab711801e0234",
+      "role": "quarter_release",
+      "period": [
+        2026,
+        3
+      ],
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "NVIDIA Corporation - NVIDIA Announces Financial Results for Third Quarter Fiscal 2026 \n\n Skip to main content \n\n Skip to main content \n\n News \n\n Events & Presentations \n\n Events & Presentations \n\n Presentations \n\n Stock Info \n\n Stock Quote & Chart \n\n Historical Price Lookup \n\n Investment Calculator \n\n Fundamentals \n\n Analyst Coverage \n\n Financial I",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W049",
+      "company": "nvidia",
+      "source_url": "https://investor.nvidia.com/news/press-release-details/2024/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2025/default.aspx",
+      "raw_sha256": "c7852c809550f928060bc298accbbe10ccd0d31c9aa84038ca3447632ab12b39",
+      "role": "quarter_release",
+      "period": [
+        2025,
+        3
+      ],
+      "expected_period_filter_keep": true,
+      "target_revenue_evidence": true,
+      "heading": "NVIDIA Corporation - NVIDIA Announces Financial Results for Third Quarter Fiscal 2025 \n\n Skip to main content \n\n Skip to main content \n\n News \n\n Events & Presentations \n\n Events & Presentations \n\n Presentations \n\n Stock Info \n\n Stock Quote & Chart \n\n Historical Price Lookup \n\n Investment Calculator \n\n Fundamentals \n\n Analyst Coverage \n\n Financial I",
+      "revenue_excerpts": [
+        "dow) \n\n Record quarterly revenue of $35.1 billion, up 17% from Q2 and up 94% from a year ago \n\n Record quarterly Data Center revenue of $30.8 billion, up 17% from Q2 and up 112% from a year ago \n\n SANTA CLARA, Calif., Nov. 20, 2024 (GLOBE NEWSWIRE) -- NVIDIA (NASDAQ: NVDA) t",
+        "rd quarterly Data Center revenue of $30.8 billion, up 17% from Q2 and up 112% from a year ago \n\n SANTA CLARA, Calif., Nov. 20, 2024 (GLOBE NEWSWIRE) -- NVIDIA (NASDAQ: NVDA) today reported revenue for the third quarter ended October 27, 2024, of $35.1 billion, up 17% from th",
+        "AQ: NVDA) today reported revenue for the third quarter ended October 27, 2024, of $35.1 billion, up 17% from the previous quarter and up 94% from a year ago. \n\n For the quarter, GAAP earnings per diluted share was $0.78, up 16% from the previous quarter and up 111% from a ye",
+        " FY25 Q3 FY24 Q/Q Y/Y \n\n Revenue $ 35,082   $ 30,040   $ 18,120   Up 17% Up 94% \n\n Gross margin   74.6 %   75.1 %   74.0 % Down 0.5 pts Up 0.6 pts \n\n Operating expenses $ 4,287   $ 3,932   $ 2,983   Up 9% Up 44% \n\n Operating income $ 21,869   $ 18,642   $ 10,417   Up 17% Up "
+      ],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W050",
+      "company": "nvidia",
+      "source_url": "https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Announces-Financial-Results-for-Fourth-Quarter-and-Fiscal-2025/",
+      "raw_sha256": "9406abb1aaac2c9e17b3212c05d095bf09e41a26f55ea431dc2b71a11e470f46",
+      "role": "quarter_release",
+      "period": [
+        2025,
+        4
+      ],
+      "expected_period_filter_keep": true,
+      "target_revenue_evidence": true,
+      "heading": "NVIDIA Corporation - NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2025 \n\n Skip to main content \n\n Skip to main content \n\n News \n\n Events & Presentations \n\n Events & Presentations \n\n Presentations \n\n Stock Info \n\n Stock Quote & Chart \n\n Historical Price Lookup \n\n Investment Calculator \n\n Fundamentals \n\n Analyst Coverage \n\n Financ",
+      "revenue_excerpts": [
+        "dow) \n\n Record quarterly revenue of $39.3 billion, up 12% from Q3 and up 78% from a year ago \n\n Record quarterly Data Center revenue of $35.6 billion, up 16% from Q3 and up 93% from a year ago \n\n Record full-year revenue of $130.5 billion, up 114% \n\n SANTA CLARA, Calif., Feb",
+        "rd quarterly Data Center revenue of $35.6 billion, up 16% from Q3 and up 93% from a year ago \n\n Record full-year revenue of $130.5 billion, up 114% \n\n SANTA CLARA, Calif., Feb. 26, 2025 (GLOBE NEWSWIRE) -- NVIDIA (NASDAQ: NVDA) today reported revenue for the fourth quarter e",
+        " ago \n\n Record full-year revenue of $130.5 billion, up 114% \n\n SANTA CLARA, Calif., Feb. 26, 2025 (GLOBE NEWSWIRE) -- NVIDIA (NASDAQ: NVDA) today reported revenue for the fourth quarter ended January 26, 2025, of $39.3 billion, up 12% from the previous quarter and up 78% fro",
+        "AQ: NVDA) today reported revenue for the fourth quarter ended January 26, 2025, of $39.3 billion, up 12% from the previous quarter and up 78% from a year ago. \n\n For the quarter, GAAP earnings per diluted share was $0.89, up 14% from the previous quarter and up 82% from a ye"
+      ],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    },
+    {
+      "document_id": "W051",
+      "company": "nvidia",
+      "source_url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Fourth-Quarter-and-Fiscal-2026/",
+      "raw_sha256": "f63cf2876197e7c170e45ae8ff20290cb4eefd4653d616d8d5651e92f85fa470",
+      "role": "quarter_release",
+      "period": [
+        2026,
+        4
+      ],
+      "expected_period_filter_keep": false,
+      "target_revenue_evidence": false,
+      "heading": "NVIDIA Corporation - NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2026 \n\n Skip to main content \n\n Skip to main content \n\n News \n\n Events & Presentations \n\n Events & Presentations \n\n Presentations \n\n Stock Info \n\n Stock Quote & Chart \n\n Historical Price Lookup \n\n Investment Calculator \n\n Fundamentals \n\n Analyst Coverage \n\n Financ",
+      "revenue_excerpts": [],
+      "note": "Reporting period checked against opened heading or primary announcement, not publication URL year."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "company": "servicenow",
+    "quarter": 3,
+    "fiscal_year": 2024,
+    "source_kind": "uploaded",
+    "source_url": "https://s205.q4cdn.com/916135447/files/doc_financials/2024/q3/Q3-2024-Earnings-Release.pdf",
+    "characters": 36063,
+    "pages": 15,
+    "source_sha256": "27a6a471f3179b80aa117592c073047511c3b09880003ffaacae891614332935"
+  },
+  {
+    "company": "servicenow",
+    "quarter": 4,
+    "fiscal_year": 2024,
+    "source_kind": "uploaded",
+    "source_url": "https://s205.q4cdn.com/916135447/files/doc_financials/2024/q4/Q4-2024-Earnings-Release.pdf",
+    "characters": 42923,
+    "pages": 18,
+    "source_sha256": "eea23d0a61f6f2058eb47ee9fa5d5af61001cce32f2ad24ca8819961438ed419"
+  },
+  {
+    "company": "intuit",
+    "quarter": 3,
+    "fiscal_year": 2024,
+    "source_kind": "web",
+    "source_url": "https://investors.intuit.com/_assets/_1dd06c04c67bf383f19eaab5661c4ac7/intuit/news/2024-05-23_Intuit_Reports_Strong_Third_Quarter_Results_and_1188.pdf",
+    "characters": 37657,
+    "pages": 16,
+    "source_sha256": "32b012439106345f0ce6deeed2e1b0c0acc7efbf8795a2fb9a904b05bd37d914"
+  },
+  {
+    "company": "intuit",
+    "quarter": 4,
+    "fiscal_year": 2024,
+    "source_kind": "web",
+    "source_url": "https://investors.intuit.com/_assets/_40e3196bcf724b8e8395e85561733d79/intuit/news/2024-08-22_Intuit_Reports_Strong_Fourth_Quarter_and_Full_1202.pdf",
+    "characters": 43034,
+    "pages": 19,
+    "source_sha256": "4f8772827a6f0942b843502af3e61bc1dfb2ac46fd271779d31781982d100d87"
+  },
+  {
+    "company": "homedepot",
+    "quarter": 3,
+    "fiscal_year": 2024,
+    "source_kind": "uploaded",
+    "source_url": "https://www.prnewswire.com/news-releases/the-home-depot-announces-third-quarter-fiscal-2024-results-updates-fiscal-2024-guidance-302301933.html",
+    "characters": 19108,
+    "pages": null,
+    "source_sha256": "e78a8e362a55d01a4f57851cd29b8ec13a9092bfae424555cffcdb83ba8863d6"
+  },
+  {
+    "company": "homedepot",
+    "quarter": 4,
+    "fiscal_year": 2024,
+    "source_kind": "uploaded",
+    "source_url": "https://ir.homedepot.com/~/media/Files/H/HomeDepot-IR/press-release/q4-2024-earning-release.pdf",
+    "characters": 20738,
+    "pages": 9,
+    "source_sha256": "fbd55eef3b6cf70c87df1aa77a84b03e6e8e9fe76a7f97fa44455fce1e09c10e"
+  },
+  {
+    "company": "lowes",
+    "quarter": 3,
+    "fiscal_year": 2024,
+    "source_kind": "web",
+    "source_url": "https://corporate.lowes.com/sites/lowes-corp/files/2026-04/q3-2024-earnings-release.pdf",
+    "characters": 16872,
+    "pages": 7,
+    "source_sha256": "245ed77ff405ea89d30d1a03c6c03c6480659132e1410a403fecb52e717a5566"
+  },
+  {
+    "company": "lowes",
+    "quarter": 4,
+    "fiscal_year": 2024,
+    "source_kind": "web",
+    "source_url": "https://corporate.lowes.com/sites/lowes-corp/files/2025-02/q4-2024-earnings-release.pdf",
+    "characters": 16221,
+    "pages": 7,
+    "source_sha256": "18ec9799aa99a544e1d0a48d56c304deac4b1b9b843b186013107fb1aa5462d6"
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "utc": "2026-10-26T17:50:03.983541+00:00",
+  "companies": [
+    "amazon",
+    "amd",
+    "microsoft",
+    "nvidia"
+  ],
+  "planned_reports": 16,
+  "unique_documents": 16,
+  "required_items_per_report": 8,
+  "design": "Four previously studied issuers, same four original-release excerpts per issuer. Fully crossed2structure x2style/depth; every company in every condition,1repeat. No numeric word limit.",
+  "primary": [
+    "Valid delivery",
+    "Eight requested facts/calculations with own-source citations retained",
+    "Eight required headings for chosen structure present"
+  ],
+  "secondary": [
+    "Exact word count by deterministic counter",
+    "Detailed longer than brief within eachcompany/structure, descriptive only",
+    "Actual tokens, save rejections"
+  ],
+  "style_conditions": "concise_briefing+brief versus detailed_explanatory+detailed, bundled preference effect; not isolation of fields",
+  "structure_conditions": "standard_analysis versus comparative_analysis of the same H1/H2 facts; not multi-company comparison",
+  "source": "Frozen all-uploaded evidence, no live search. Development experiment; existing factual gold and original evidence hashes preserved.",
+  "manual_review_preselection": [
+    "amazon_standard_brief_1",
+    "amazon_standard_detailed_1",
+    "nvidia_comparison_brief_1",
+    "nvidia_comparison_detailed_1"
+  ],
+  "stop_rule": "Run all16once, preserve failures. No prompt/source changes after freeze. No numeric length ceilings derived from style. No manuscript edits.",
+  "limitations": "Structure adherence and retained facts do not establish prose quality. No judge ranking. Fourdevelopmentcompanies, one repeat percell; no population significance claim."
+}

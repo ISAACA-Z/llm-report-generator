@@ -1,0 +1,234 @@
+[
+  {
+    "candidate": "validation_checks/001_candidate.md",
+    "sha256": "721e0e1ca20e8be4253a67a94bb316b4f62c82277df6caa4850b7bc53d344678",
+    "passed": true,
+    "issues": [],
+    "labelled_result_checks": [
+      {
+        "label": "Home Depot Q3 revenue",
+        "line": 25,
+        "passed": true
+      },
+      {
+        "label": "Home Depot Q4 revenue",
+        "line": 26,
+        "passed": true
+      },
+      {
+        "label": "Lowe's Q3 revenue",
+        "line": 27,
+        "passed": true
+      },
+      {
+        "label": "Home Depot H2 revenue",
+        "line": 31,
+        "passed": true
+      },
+      {
+        "label": "Lowe's H2 revenue",
+        "line": 32,
+        "passed": true
+      },
+      {
+        "label": "Home Depot Q4 revenue change",
+        "line": 33,
+        "passed": true
+      },
+      {
+        "label": "Lowe's Q4 revenue change",
+        "line": 34,
+        "passed": true
+      }
+    ],
+    "bound_labels": [
+      "home depot h2 revenue",
+      "home depot q3 revenue",
+      "home depot q4 revenue",
+      "home depot q4 revenue change",
+      "lowe's h2 revenue",
+      "lowe's q3 revenue",
+      "lowe's q4 revenue change"
+    ],
+    "source_policy": {
+      "own_quarter_release": true,
+      "origin": "explicit_user_request",
+      "matched_text": "company's own release for that quarter"
+    },
+    "scope": "Canonical table results (labelled lines when no table exists) and explicit own-quarter-release rule; not unrestricted prose entailment or input-value truth."
+  },
+  {
+    "candidate": "validation_checks/002_candidate.md",
+    "sha256": "bfeb364a8b966387c29359043ead87cf30f280b6ee7d03c37b09a264dc4b615b",
+    "passed": true,
+    "issues": [],
+    "labelled_result_checks": [
+      {
+        "label": "Home Depot Q3 revenue",
+        "line": 25,
+        "passed": true
+      },
+      {
+        "label": "Home Depot Q4 revenue",
+        "line": 26,
+        "passed": true
+      },
+      {
+        "label": "Lowe's Q3 revenue",
+        "line": 27,
+        "passed": true
+      },
+      {
+        "label": "Home Depot H2 revenue",
+        "line": 31,
+        "passed": true
+      },
+      {
+        "label": "Lowe's H2 revenue",
+        "line": 32,
+        "passed": true
+      },
+      {
+        "label": "Home Depot Q4 revenue change",
+        "line": 33,
+        "passed": true
+      },
+      {
+        "label": "Lowe's Q4 revenue change",
+        "line": 34,
+        "passed": true
+      }
+    ],
+    "bound_labels": [
+      "home depot h2 revenue",
+      "home depot q3 revenue",
+      "home depot q4 revenue",
+      "home depot q4 revenue change",
+      "lowe's h2 revenue",
+      "lowe's q3 revenue",
+      "lowe's q4 revenue change"
+    ],
+    "source_policy": {
+      "own_quarter_release": true,
+      "origin": "explicit_user_request",
+      "matched_text": "company's own release for that quarter"
+    },
+    "scope": "Canonical table results (labelled lines when no table exists) and explicit own-quarter-release rule; not unrestricted prose entailment or input-value truth."
+  },
+  {
+    "candidate": "validation_checks/003_candidate.md",
+    "sha256": "3855cc83274b30d64d0ae551de39ab70c80c47320b4835cb925289dde756f540",
+    "passed": true,
+    "issues": [],
+    "labelled_result_checks": [
+      {
+        "label": "Home Depot Q3 revenue",
+        "line": 25,
+        "passed": true
+      },
+      {
+        "label": "Home Depot Q4 revenue",
+        "line": 26,
+        "passed": true
+      },
+      {
+        "label": "Lowe's Q3 revenue",
+        "line": 27,
+        "passed": true
+      },
+      {
+        "label": "Home Depot H2 revenue",
+        "line": 31,
+        "passed": true
+      },
+      {
+        "label": "Lowe's H2 revenue",
+        "line": 32,
+        "passed": true
+      },
+      {
+        "label": "Home Depot Q4 revenue change",
+        "line": 33,
+        "passed": true
+      },
+      {
+        "label": "Lowe's Q4 revenue change",
+        "line": 34,
+        "passed": true
+      }
+    ],
+    "bound_labels": [
+      "home depot h2 revenue",
+      "home depot q3 revenue",
+      "home depot q4 revenue",
+      "home depot q4 revenue change",
+      "lowe's h2 revenue",
+      "lowe's q3 revenue",
+      "lowe's q4 revenue change"
+    ],
+    "source_policy": {
+      "own_quarter_release": true,
+      "origin": "explicit_user_request",
+      "matched_text": "company's own release for that quarter"
+    },
+    "scope": "Canonical table results (labelled lines when no table exists) and explicit own-quarter-release rule; not unrestricted prose entailment or input-value truth."
+  },
+  {
+    "candidate": "validation_checks/004_candidate.md",
+    "sha256": "949f498e8e49bc81f7686a5fb93104f47ad70a4e5c3aac16668f6cdeda7bc4e7",
+    "passed": true,
+    "issues": [],
+    "labelled_result_checks": [
+      {
+        "label": "Home Depot Q3 revenue",
+        "line": 25,
+        "passed": true
+      },
+      {
+        "label": "Home Depot Q4 revenue",
+        "line": 26,
+        "passed": true
+      },
+      {
+        "label": "Lowe's Q3 revenue",
+        "line": 27,
+        "passed": true
+      },
+      {
+        "label": "Home Depot H2 revenue",
+        "line": 31,
+        "passed": true
+      },
+      {
+        "label": "Lowe's H2 revenue",
+        "line": 32,
+        "passed": true
+      },
+      {
+        "label": "Home Depot Q4 revenue change",
+        "line": 33,
+        "passed": true
+      },
+      {
+        "label": "Lowe's Q4 revenue change",
+        "line": 34,
+        "passed": true
+      }
+    ],
+    "bound_labels": [
+      "home depot h2 revenue",
+      "home depot q3 revenue",
+      "home depot q4 revenue",
+      "home depot q4 revenue change",
+      "lowe's h2 revenue",
+      "lowe's q3 revenue",
+      "lowe's q4 revenue change"
+    ],
+    "source_policy": {
+      "own_quarter_release": true,
+      "origin": "explicit_user_request",
+      "matched_text": "company's own release for that quarter"
+    },
+    "scope": "Canonical table results (labelled lines when no table exists) and explicit own-quarter-release rule; not unrestricted prose entailment or input-value truth."
+  }
+]

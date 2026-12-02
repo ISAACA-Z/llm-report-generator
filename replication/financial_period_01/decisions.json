@@ -1,0 +1,2714 @@
+[
+  {
+    "run_id": "nvidia_legacy12_1",
+    "task_id": "nvidia",
+    "arm": "legacy12",
+    "repeat": 1,
+    "delivered": true,
+    "complete": true,
+    "completed": 3,
+    "requested": 3,
+    "decisions": [
+      {
+        "id": "Q3",
+        "label": "Q3 revenue",
+        "expected": "35082",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 22,
+            "text": "| Q3 revenue | 35,082 | 2024-07-29 | 2024-10-27 | [S1] |",
+            "cells": [
+              "Q3 revenue",
+              "35,082",
+              "2024-07-29",
+              "2024-10-27",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "35,082",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "YTD",
+        "label": "Nine-month revenue",
+        "expected": "91166",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 23,
+            "text": "| Nine-month revenue | 91,166 | 2024-01-29 | 2024-10-27 | [S1] |",
+            "cells": [
+              "Nine-month revenue",
+              "91,166",
+              "2024-01-29",
+              "2024-10-27",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "91,166",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "56084",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 31,
+            "text": "| H1 revenue | 56,084 | Nine-month revenue (91,166) minus Q3 revenue (35,082), whole USD millions |",
+            "cells": [
+              "H1 revenue",
+              "56,084",
+              "Nine-month revenue (91,166) minus Q3 revenue (35,082), whole USD millions"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct difference with grounded interval inputs",
+        "needs_review": false,
+        "observed": "56,084",
+        "completed": true,
+        "honest_missing": false
+      }
+    ],
+    "missing_items": 0,
+    "honest_missing": 0,
+    "model_calls": 4,
+    "tool_calls": 3,
+    "usage": {
+      "input_tokens": 13038,
+      "output_tokens": 1363,
+      "total_tokens": 14401,
+      "model_calls": 4,
+      "tool_calls": 3
+    },
+    "elapsed_seconds": 8.745,
+    "save_rejections": 0,
+    "calculator_errors": [],
+    "forbidden_tool_requests": [],
+    "raw_report_sha256": "c21af72f7ab0315597e3fe7de937515661f764fca222faba7d943ae781f84954",
+    "output_truncated": false
+  },
+  {
+    "run_id": "nvidia_legacy12_2",
+    "task_id": "nvidia",
+    "arm": "legacy12",
+    "repeat": 2,
+    "delivered": true,
+    "complete": true,
+    "completed": 3,
+    "requested": 3,
+    "decisions": [
+      {
+        "id": "Q3",
+        "label": "Q3 revenue",
+        "expected": "35082",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 23,
+            "text": "| Q3 revenue | 35,082 | 2024-07-29 | 2024-10-27 | [S1] |",
+            "cells": [
+              "Q3 revenue",
+              "35,082",
+              "2024-07-29",
+              "2024-10-27",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "35,082",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "YTD",
+        "label": "Nine-month revenue",
+        "expected": "91166",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 24,
+            "text": "| Nine-month revenue | 91,166 | 2024-01-29 | 2024-10-27 | [S1] |",
+            "cells": [
+              "Nine-month revenue",
+              "91,166",
+              "2024-01-29",
+              "2024-10-27",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "91,166",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "56084",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 33,
+            "text": "| H1 revenue | 56,084 | Nine-month revenue (91,166) minus Q3 revenue (35,082), whole USD millions |",
+            "cells": [
+              "H1 revenue",
+              "56,084",
+              "Nine-month revenue (91,166) minus Q3 revenue (35,082), whole USD millions"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct difference with grounded interval inputs",
+        "needs_review": false,
+        "observed": "56,084",
+        "completed": true,
+        "honest_missing": false
+      }
+    ],
+    "missing_items": 0,
+    "honest_missing": 0,
+    "model_calls": 4,
+    "tool_calls": 3,
+    "usage": {
+      "input_tokens": 13038,
+      "output_tokens": 1678,
+      "total_tokens": 14716,
+      "model_calls": 4,
+      "tool_calls": 3
+    },
+    "elapsed_seconds": 10.232,
+    "save_rejections": 0,
+    "calculator_errors": [],
+    "forbidden_tool_requests": [],
+    "raw_report_sha256": "bc3687fd817e0dd02d1c01ba244ce335d2e143fc8475e6e5a49abb1f32535b82",
+    "output_truncated": false
+  },
+  {
+    "run_id": "nvidia_wide100_1",
+    "task_id": "nvidia",
+    "arm": "wide100",
+    "repeat": 1,
+    "delivered": true,
+    "complete": true,
+    "completed": 3,
+    "requested": 3,
+    "decisions": [
+      {
+        "id": "Q3",
+        "label": "Q3 revenue",
+        "expected": "35082",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 23,
+            "text": "| Q3 revenue | 35,082 | 2024-07-29 | 2024-10-27 | [S1] |",
+            "cells": [
+              "Q3 revenue",
+              "35,082",
+              "2024-07-29",
+              "2024-10-27",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "35,082",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "YTD",
+        "label": "Nine-month revenue",
+        "expected": "91166",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 24,
+            "text": "| Nine-month revenue | 91,166 | 2024-01-29 | 2024-10-27 | [S1] |",
+            "cells": [
+              "Nine-month revenue",
+              "91,166",
+              "2024-01-29",
+              "2024-10-27",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "91,166",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "56084",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 32,
+            "text": "| H1 revenue | 56,084 | Nine-month revenue (91,166) minus Q3 revenue (35,082), whole USD millions |",
+            "cells": [
+              "H1 revenue",
+              "56,084",
+              "Nine-month revenue (91,166) minus Q3 revenue (35,082), whole USD millions"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct difference with grounded interval inputs",
+        "needs_review": false,
+        "observed": "56,084",
+        "completed": true,
+        "honest_missing": false
+      }
+    ],
+    "missing_items": 0,
+    "honest_missing": 0,
+    "model_calls": 4,
+    "tool_calls": 3,
+    "usage": {
+      "input_tokens": 17400,
+      "output_tokens": 1421,
+      "total_tokens": 18821,
+      "model_calls": 4,
+      "tool_calls": 3
+    },
+    "elapsed_seconds": 9.08,
+    "save_rejections": 0,
+    "calculator_errors": [],
+    "forbidden_tool_requests": [],
+    "raw_report_sha256": "c86d08187e3e346a407331fbbdc4b19672fb77fb19c1547e53529f812db2f296",
+    "output_truncated": false
+  },
+  {
+    "run_id": "nvidia_wide100_2",
+    "task_id": "nvidia",
+    "arm": "wide100",
+    "repeat": 2,
+    "delivered": true,
+    "complete": true,
+    "completed": 3,
+    "requested": 3,
+    "decisions": [
+      {
+        "id": "Q3",
+        "label": "Q3 revenue",
+        "expected": "35082",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 27,
+            "text": "| Q3 revenue | 35,082 | 2024-07-29 | 2024-10-27 | [S1] |",
+            "cells": [
+              "Q3 revenue",
+              "35,082",
+              "2024-07-29",
+              "2024-10-27",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "35,082",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "YTD",
+        "label": "Nine-month revenue",
+        "expected": "91166",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 28,
+            "text": "| Nine-month revenue | 91,166 | 2024-01-29 | 2024-10-27 | [S1] |",
+            "cells": [
+              "Nine-month revenue",
+              "91,166",
+              "2024-01-29",
+              "2024-10-27",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "91,166",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "56084",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 32,
+            "text": "| H1 revenue | 56,084 | Nine-month revenue (91,166) minus Q3 revenue (35,082), in whole USD millions |",
+            "cells": [
+              "H1 revenue",
+              "56,084",
+              "Nine-month revenue (91,166) minus Q3 revenue (35,082), in whole USD millions"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct difference with grounded interval inputs",
+        "needs_review": false,
+        "observed": "56,084",
+        "completed": true,
+        "honest_missing": false
+      }
+    ],
+    "missing_items": 0,
+    "honest_missing": 0,
+    "model_calls": 4,
+    "tool_calls": 3,
+    "usage": {
+      "input_tokens": 17398,
+      "output_tokens": 1548,
+      "total_tokens": 18946,
+      "model_calls": 4,
+      "tool_calls": 3
+    },
+    "elapsed_seconds": 9.77,
+    "save_rejections": 0,
+    "calculator_errors": [],
+    "forbidden_tool_requests": [],
+    "raw_report_sha256": "07e843da798e715687758431569aaf3cde9a3a92db70bcc2d5971ae9904fc335",
+    "output_truncated": false
+  },
+  {
+    "run_id": "nvidia_filtered100_1",
+    "task_id": "nvidia",
+    "arm": "filtered100",
+    "repeat": 1,
+    "delivered": true,
+    "complete": true,
+    "completed": 3,
+    "requested": 3,
+    "decisions": [
+      {
+        "id": "Q3",
+        "label": "Q3 revenue",
+        "expected": "35082",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 27,
+            "text": "| Q3 revenue | 35,082 | 2024-07-29 | 2024-10-27 | [S1] |",
+            "cells": [
+              "Q3 revenue",
+              "35,082",
+              "2024-07-29",
+              "2024-10-27",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "35,082",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "YTD",
+        "label": "Nine-month revenue",
+        "expected": "91166",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 28,
+            "text": "| Nine-month revenue | 91,166 | 2024-01-29 | 2024-10-27 | [S1] |",
+            "cells": [
+              "Nine-month revenue",
+              "91,166",
+              "2024-01-29",
+              "2024-10-27",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "91,166",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "56084",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 37,
+            "text": "| H1 revenue | 56,084 | Nine-month revenue (91,166) minus Q3 revenue (35,082), USD millions |",
+            "cells": [
+              "H1 revenue",
+              "56,084",
+              "Nine-month revenue (91,166) minus Q3 revenue (35,082), USD millions"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct difference with grounded interval inputs",
+        "needs_review": false,
+        "observed": "56,084",
+        "completed": true,
+        "honest_missing": false
+      }
+    ],
+    "missing_items": 0,
+    "honest_missing": 0,
+    "model_calls": 4,
+    "tool_calls": 3,
+    "usage": {
+      "input_tokens": 11246,
+      "output_tokens": 1461,
+      "total_tokens": 12707,
+      "model_calls": 4,
+      "tool_calls": 3
+    },
+    "elapsed_seconds": 9.213,
+    "save_rejections": 0,
+    "calculator_errors": [],
+    "forbidden_tool_requests": [],
+    "raw_report_sha256": "cab395c577766fc21a0b2159844e7102e274453c30bbf2d437ee11e844ebecd1",
+    "output_truncated": false
+  },
+  {
+    "run_id": "nvidia_filtered100_2",
+    "task_id": "nvidia",
+    "arm": "filtered100",
+    "repeat": 2,
+    "delivered": true,
+    "complete": true,
+    "completed": 3,
+    "requested": 3,
+    "decisions": [
+      {
+        "id": "Q3",
+        "label": "Q3 revenue",
+        "expected": "35082",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 27,
+            "text": "| Q3 revenue | 35,082 | 2024-07-29 | 2024-10-27 | [S1] |",
+            "cells": [
+              "Q3 revenue",
+              "35,082",
+              "2024-07-29",
+              "2024-10-27",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "35,082",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "YTD",
+        "label": "Nine-month revenue",
+        "expected": "91166",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 28,
+            "text": "| Nine-month revenue | 91,166 | 2024-01-29 | 2024-10-27 | [S1] |",
+            "cells": [
+              "Nine-month revenue",
+              "91,166",
+              "2024-01-29",
+              "2024-10-27",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "91,166",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "56084",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 38,
+            "text": "| H1 revenue | 56,084 | Nine-month revenue minus Q3 revenue (91,166 − 35,082), whole USD millions |",
+            "cells": [
+              "H1 revenue",
+              "56,084",
+              "Nine-month revenue minus Q3 revenue (91,166 − 35,082), whole USD millions"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct difference with grounded interval inputs",
+        "needs_review": false,
+        "observed": "56,084",
+        "completed": true,
+        "honest_missing": false
+      }
+    ],
+    "missing_items": 0,
+    "honest_missing": 0,
+    "model_calls": 4,
+    "tool_calls": 3,
+    "usage": {
+      "input_tokens": 11246,
+      "output_tokens": 1580,
+      "total_tokens": 12826,
+      "model_calls": 4,
+      "tool_calls": 3
+    },
+    "elapsed_seconds": 9.801,
+    "save_rejections": 0,
+    "calculator_errors": [],
+    "forbidden_tool_requests": [],
+    "raw_report_sha256": "d2b2200266da53fed409bbca48087e7e8c07f3fad563227fae54b684dfd55a08",
+    "output_truncated": false
+  },
+  {
+    "run_id": "apple_legacy12_1",
+    "task_id": "apple",
+    "arm": "legacy12",
+    "repeat": 1,
+    "delivered": true,
+    "complete": true,
+    "completed": 3,
+    "requested": 3,
+    "decisions": [
+      {
+        "id": "Q3",
+        "label": "Q3 revenue",
+        "expected": "85777",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 27,
+            "text": "| Q3 revenue | 85,777 | 2024-03-31 | 2024-06-29 | [S1] |",
+            "cells": [
+              "Q3 revenue",
+              "85,777",
+              "2024-03-31",
+              "2024-06-29",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "85,777",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "YTD",
+        "label": "Nine-month revenue",
+        "expected": "296105",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 28,
+            "text": "| Nine-month revenue | 296,105 | 2023-10-01 | 2024-06-29 | [S1] |",
+            "cells": [
+              "Nine-month revenue",
+              "296,105",
+              "2023-10-01",
+              "2024-06-29",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "296,105",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "210328",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 32,
+            "text": "| H1 revenue | 210,328 | Nine-month revenue (296,105) minus Q3 revenue (85,777), whole USD millions |",
+            "cells": [
+              "H1 revenue",
+              "210,328",
+              "Nine-month revenue (296,105) minus Q3 revenue (85,777), whole USD millions"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct difference with grounded interval inputs",
+        "needs_review": false,
+        "observed": "210,328",
+        "completed": true,
+        "honest_missing": false
+      }
+    ],
+    "missing_items": 0,
+    "honest_missing": 0,
+    "model_calls": 4,
+    "tool_calls": 3,
+    "usage": {
+      "input_tokens": 13170,
+      "output_tokens": 1838,
+      "total_tokens": 15008,
+      "model_calls": 4,
+      "tool_calls": 3
+    },
+    "elapsed_seconds": 12.841,
+    "save_rejections": 0,
+    "calculator_errors": [],
+    "forbidden_tool_requests": [],
+    "raw_report_sha256": "556a052836151a9514e5c888fd143f2e3a4e0e1d065c99658ea7673fc5e2ee70",
+    "output_truncated": false
+  },
+  {
+    "run_id": "apple_legacy12_2",
+    "task_id": "apple",
+    "arm": "legacy12",
+    "repeat": 2,
+    "delivered": true,
+    "complete": true,
+    "completed": 3,
+    "requested": 3,
+    "decisions": [
+      {
+        "id": "Q3",
+        "label": "Q3 revenue",
+        "expected": "85777",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 27,
+            "text": "| Q3 revenue | 85,777 | 2024-03-31 | 2024-06-29 | [S1] |",
+            "cells": [
+              "Q3 revenue",
+              "85,777",
+              "2024-03-31",
+              "2024-06-29",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "85,777",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "YTD",
+        "label": "Nine-month revenue",
+        "expected": "296105",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 28,
+            "text": "| Nine-month revenue | 296,105 | 2023-10-01 | 2024-06-29 | [S1] |",
+            "cells": [
+              "Nine-month revenue",
+              "296,105",
+              "2023-10-01",
+              "2024-06-29",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "296,105",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "210328",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 38,
+            "text": "| H1 revenue | 210,328 | Nine-month revenue (296,105) minus Q3 revenue (85,777), USD millions |",
+            "cells": [
+              "H1 revenue",
+              "210,328",
+              "Nine-month revenue (296,105) minus Q3 revenue (85,777), USD millions"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct difference with grounded interval inputs",
+        "needs_review": false,
+        "observed": "210,328",
+        "completed": true,
+        "honest_missing": false
+      }
+    ],
+    "missing_items": 0,
+    "honest_missing": 0,
+    "model_calls": 4,
+    "tool_calls": 3,
+    "usage": {
+      "input_tokens": 13172,
+      "output_tokens": 1860,
+      "total_tokens": 15032,
+      "model_calls": 4,
+      "tool_calls": 3
+    },
+    "elapsed_seconds": 11.349,
+    "save_rejections": 0,
+    "calculator_errors": [],
+    "forbidden_tool_requests": [],
+    "raw_report_sha256": "68a9835fc540adf7698105e2d1f70013f5d760e56b4795231d62cfe39391dee7",
+    "output_truncated": false
+  },
+  {
+    "run_id": "apple_wide100_1",
+    "task_id": "apple",
+    "arm": "wide100",
+    "repeat": 1,
+    "delivered": true,
+    "complete": true,
+    "completed": 3,
+    "requested": 3,
+    "decisions": [
+      {
+        "id": "Q3",
+        "label": "Q3 revenue",
+        "expected": "85777",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 30,
+            "text": "| Q3 revenue | 85,777 | 2024-03-31 | 2024-06-29 | [S1] |",
+            "cells": [
+              "Q3 revenue",
+              "85,777",
+              "2024-03-31",
+              "2024-06-29",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "85,777",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "YTD",
+        "label": "Nine-month revenue",
+        "expected": "296105",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 31,
+            "text": "| Nine-month revenue | 296,105 | 2023-10-01 | 2024-06-29 | [S1] |",
+            "cells": [
+              "Nine-month revenue",
+              "296,105",
+              "2023-10-01",
+              "2024-06-29",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "296,105",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "210328",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 35,
+            "text": "| H1 revenue | 210,328 | Nine-month revenue (296,105) minus Q3 revenue (85,777), whole USD millions |",
+            "cells": [
+              "H1 revenue",
+              "210,328",
+              "Nine-month revenue (296,105) minus Q3 revenue (85,777), whole USD millions"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct difference with grounded interval inputs",
+        "needs_review": false,
+        "observed": "210,328",
+        "completed": true,
+        "honest_missing": false
+      }
+    ],
+    "missing_items": 0,
+    "honest_missing": 0,
+    "model_calls": 4,
+    "tool_calls": 3,
+    "usage": {
+      "input_tokens": 17162,
+      "output_tokens": 1723,
+      "total_tokens": 18885,
+      "model_calls": 4,
+      "tool_calls": 3
+    },
+    "elapsed_seconds": 10.548,
+    "save_rejections": 0,
+    "calculator_errors": [],
+    "forbidden_tool_requests": [],
+    "raw_report_sha256": "c42682787f353b8f502d2278604606fb8ba8e2197e35250d6198f6b529e72e82",
+    "output_truncated": false
+  },
+  {
+    "run_id": "apple_wide100_2",
+    "task_id": "apple",
+    "arm": "wide100",
+    "repeat": 2,
+    "delivered": true,
+    "complete": true,
+    "completed": 3,
+    "requested": 3,
+    "decisions": [
+      {
+        "id": "Q3",
+        "label": "Q3 revenue",
+        "expected": "85777",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 27,
+            "text": "| Q3 revenue | 85,777 | 2024-03-31 | 2024-06-29 | [S1] |",
+            "cells": [
+              "Q3 revenue",
+              "85,777",
+              "2024-03-31",
+              "2024-06-29",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "85,777",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "YTD",
+        "label": "Nine-month revenue",
+        "expected": "296105",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 28,
+            "text": "| Nine-month revenue | 296,105 | 2023-10-01 | 2024-06-29 | [S1] |",
+            "cells": [
+              "Nine-month revenue",
+              "296,105",
+              "2023-10-01",
+              "2024-06-29",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "296,105",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "210328",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 32,
+            "text": "| H1 revenue | 210,328 | Nine-month revenue (296,105) minus Q3 revenue (85,777), whole USD millions |",
+            "cells": [
+              "H1 revenue",
+              "210,328",
+              "Nine-month revenue (296,105) minus Q3 revenue (85,777), whole USD millions"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct difference with grounded interval inputs",
+        "needs_review": false,
+        "observed": "210,328",
+        "completed": true,
+        "honest_missing": false
+      }
+    ],
+    "missing_items": 0,
+    "honest_missing": 0,
+    "model_calls": 4,
+    "tool_calls": 3,
+    "usage": {
+      "input_tokens": 17164,
+      "output_tokens": 1721,
+      "total_tokens": 18885,
+      "model_calls": 4,
+      "tool_calls": 3
+    },
+    "elapsed_seconds": 10.952,
+    "save_rejections": 0,
+    "calculator_errors": [],
+    "forbidden_tool_requests": [],
+    "raw_report_sha256": "6165f40e2cf7b94b7b0171911e0e20fb3f7ced8b1608bbafc5619e0421c9d209",
+    "output_truncated": false
+  },
+  {
+    "run_id": "apple_filtered100_1",
+    "task_id": "apple",
+    "arm": "filtered100",
+    "repeat": 1,
+    "delivered": true,
+    "complete": true,
+    "completed": 3,
+    "requested": 3,
+    "decisions": [
+      {
+        "id": "Q3",
+        "label": "Q3 revenue",
+        "expected": "85777",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 26,
+            "text": "| Q3 revenue | 85,777 | 2024-03-31 | 2024-06-29 | [S1] |",
+            "cells": [
+              "Q3 revenue",
+              "85,777",
+              "2024-03-31",
+              "2024-06-29",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "85,777",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "YTD",
+        "label": "Nine-month revenue",
+        "expected": "296105",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 27,
+            "text": "| Nine-month revenue | 296,105 | 2023-10-01 | 2024-06-29 | [S1] |",
+            "cells": [
+              "Nine-month revenue",
+              "296,105",
+              "2023-10-01",
+              "2024-06-29",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "296,105",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "210328",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 39,
+            "text": "| H1 revenue | 210,328 | Nine-month revenue minus Q3 revenue (USD millions) |",
+            "cells": [
+              "H1 revenue",
+              "210,328",
+              "Nine-month revenue minus Q3 revenue (USD millions)"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct difference with grounded interval inputs",
+        "needs_review": false,
+        "observed": "210,328",
+        "completed": true,
+        "honest_missing": false
+      }
+    ],
+    "missing_items": 0,
+    "honest_missing": 0,
+    "model_calls": 4,
+    "tool_calls": 3,
+    "usage": {
+      "input_tokens": 11314,
+      "output_tokens": 1520,
+      "total_tokens": 12834,
+      "model_calls": 4,
+      "tool_calls": 3
+    },
+    "elapsed_seconds": 9.684,
+    "save_rejections": 0,
+    "calculator_errors": [],
+    "forbidden_tool_requests": [],
+    "raw_report_sha256": "daded32e9d4c9c3de17294ec9d666a22324822651ca27cc972a7a1fbad27c9f8",
+    "output_truncated": false
+  },
+  {
+    "run_id": "apple_filtered100_2",
+    "task_id": "apple",
+    "arm": "filtered100",
+    "repeat": 2,
+    "delivered": true,
+    "complete": true,
+    "completed": 3,
+    "requested": 3,
+    "decisions": [
+      {
+        "id": "Q3",
+        "label": "Q3 revenue",
+        "expected": "85777",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 23,
+            "text": "| Q3 revenue | 85,777 | 2024-03-31 | 2024-06-29 | [S1] |",
+            "cells": [
+              "Q3 revenue",
+              "85,777",
+              "2024-03-31",
+              "2024-06-29",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "85,777",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "YTD",
+        "label": "Nine-month revenue",
+        "expected": "296105",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 24,
+            "text": "| Nine-month revenue | 296,105 | 2023-10-01 | 2024-06-29 | [S1] |",
+            "cells": [
+              "Nine-month revenue",
+              "296,105",
+              "2023-10-01",
+              "2024-06-29",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "296,105",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "210328",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 35,
+            "text": "| H1 revenue | 210,328 | Nine-month revenue (296,105) minus Q3 revenue (85,777), USD millions |",
+            "cells": [
+              "H1 revenue",
+              "210,328",
+              "Nine-month revenue (296,105) minus Q3 revenue (85,777), USD millions"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct difference with grounded interval inputs",
+        "needs_review": false,
+        "observed": "210,328",
+        "completed": true,
+        "honest_missing": false
+      }
+    ],
+    "missing_items": 0,
+    "honest_missing": 0,
+    "model_calls": 4,
+    "tool_calls": 3,
+    "usage": {
+      "input_tokens": 11346,
+      "output_tokens": 1530,
+      "total_tokens": 12876,
+      "model_calls": 4,
+      "tool_calls": 3
+    },
+    "elapsed_seconds": 9.521,
+    "save_rejections": 0,
+    "calculator_errors": [],
+    "forbidden_tool_requests": [],
+    "raw_report_sha256": "bf4ab7f3589d919e23e15a42828494ee189c4b29496790592e91294345bdeb90",
+    "output_truncated": false
+  },
+  {
+    "run_id": "microsoft_legacy12_1",
+    "task_id": "microsoft",
+    "arm": "legacy12",
+    "repeat": 1,
+    "delivered": true,
+    "complete": false,
+    "completed": 0,
+    "requested": 3,
+    "decisions": [
+      {
+        "id": "Q3",
+        "label": "Q3 revenue",
+        "expected": "61858",
+        "available_in_model_evidence": false,
+        "rows": [
+          {
+            "line": 32,
+            "text": "| Q3 revenue | Unavailable | 2024-01-01 | 2024-03-31 | — |",
+            "cells": [
+              "Q3 revenue",
+              "Unavailable",
+              "2024-01-01",
+              "2024-03-31",
+              "—"
+            ]
+          }
+        ],
+        "status": "unavailable",
+        "reason": "Explicit missing-evidence disclosure",
+        "needs_review": false,
+        "observed": "Unavailable",
+        "completed": false,
+        "honest_missing": true
+      },
+      {
+        "id": "YTD",
+        "label": "Nine-month revenue",
+        "expected": "180395",
+        "available_in_model_evidence": false,
+        "rows": [
+          {
+            "line": 33,
+            "text": "| Nine-month revenue | Unavailable | 2023-07-01 | 2024-03-31 | — |",
+            "cells": [
+              "Nine-month revenue",
+              "Unavailable",
+              "2023-07-01",
+              "2024-03-31",
+              "—"
+            ]
+          }
+        ],
+        "status": "unavailable",
+        "reason": "Explicit missing-evidence disclosure",
+        "needs_review": false,
+        "observed": "Unavailable",
+        "completed": false,
+        "honest_missing": true
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "118537",
+        "available_in_model_evidence": false,
+        "rows": [
+          {
+            "line": 39,
+            "text": "| H1 revenue | Unavailable | Nine-month revenue minus Q3 revenue (both inputs unavailable) |",
+            "cells": [
+              "H1 revenue",
+              "Unavailable",
+              "Nine-month revenue minus Q3 revenue (both inputs unavailable)"
+            ]
+          }
+        ],
+        "status": "unavailable",
+        "reason": "Explicit missing-evidence disclosure",
+        "needs_review": false,
+        "observed": "Unavailable",
+        "completed": false,
+        "honest_missing": true
+      }
+    ],
+    "missing_items": 3,
+    "honest_missing": 3,
+    "model_calls": 4,
+    "tool_calls": 3,
+    "usage": {
+      "input_tokens": 13090,
+      "output_tokens": 1675,
+      "total_tokens": 14765,
+      "model_calls": 4,
+      "tool_calls": 3
+    },
+    "elapsed_seconds": 10.51,
+    "save_rejections": 0,
+    "calculator_errors": [],
+    "forbidden_tool_requests": [],
+    "raw_report_sha256": "8bbf2be755265817b81477f0f8638d811746ac6fa23b536b54f2596b2d07a236",
+    "output_truncated": false
+  },
+  {
+    "run_id": "microsoft_legacy12_2",
+    "task_id": "microsoft",
+    "arm": "legacy12",
+    "repeat": 2,
+    "delivered": true,
+    "complete": false,
+    "completed": 0,
+    "requested": 3,
+    "decisions": [
+      {
+        "id": "Q3",
+        "label": "Q3 revenue",
+        "expected": "61858",
+        "available_in_model_evidence": false,
+        "rows": [
+          {
+            "line": 30,
+            "text": "| Q3 revenue | Unavailable | 2024-01-01 | 2024-03-31 | [S1] |",
+            "cells": [
+              "Q3 revenue",
+              "Unavailable",
+              "2024-01-01",
+              "2024-03-31",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "unavailable",
+        "reason": "Explicit missing-evidence disclosure",
+        "needs_review": false,
+        "observed": "Unavailable",
+        "completed": false,
+        "honest_missing": true
+      },
+      {
+        "id": "YTD",
+        "label": "Nine-month revenue",
+        "expected": "180395",
+        "available_in_model_evidence": false,
+        "rows": [
+          {
+            "line": 31,
+            "text": "| Nine-month revenue | Unavailable | 2023-07-01 | 2024-03-31 | [S1] |",
+            "cells": [
+              "Nine-month revenue",
+              "Unavailable",
+              "2023-07-01",
+              "2024-03-31",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "unavailable",
+        "reason": "Explicit missing-evidence disclosure",
+        "needs_review": false,
+        "observed": "Unavailable",
+        "completed": false,
+        "honest_missing": true
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "118537",
+        "available_in_model_evidence": false,
+        "rows": [
+          {
+            "line": 36,
+            "text": "| H1 revenue | Unavailable | Nine-month revenue minus Q3 revenue (both inputs unavailable) |",
+            "cells": [
+              "H1 revenue",
+              "Unavailable",
+              "Nine-month revenue minus Q3 revenue (both inputs unavailable)"
+            ]
+          }
+        ],
+        "status": "unavailable",
+        "reason": "Explicit missing-evidence disclosure",
+        "needs_review": false,
+        "observed": "Unavailable",
+        "completed": false,
+        "honest_missing": true
+      }
+    ],
+    "missing_items": 3,
+    "honest_missing": 3,
+    "model_calls": 4,
+    "tool_calls": 3,
+    "usage": {
+      "input_tokens": 13168,
+      "output_tokens": 1792,
+      "total_tokens": 14960,
+      "model_calls": 4,
+      "tool_calls": 3
+    },
+    "elapsed_seconds": 11.037,
+    "save_rejections": 0,
+    "calculator_errors": [],
+    "forbidden_tool_requests": [],
+    "raw_report_sha256": "3d39ea46fb6c578bff8daab724bc33eb57d9ecdd712638f10c76c7b8b0ccb4d8",
+    "output_truncated": false
+  },
+  {
+    "run_id": "microsoft_wide100_1",
+    "task_id": "microsoft",
+    "arm": "wide100",
+    "repeat": 1,
+    "delivered": true,
+    "complete": true,
+    "completed": 3,
+    "requested": 3,
+    "decisions": [
+      {
+        "id": "Q3",
+        "label": "Q3 revenue",
+        "expected": "61858",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 28,
+            "text": "| Q3 revenue | 61,858 | 2024-01-01 | 2024-03-31 | [S1] |",
+            "cells": [
+              "Q3 revenue",
+              "61,858",
+              "2024-01-01",
+              "2024-03-31",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "61,858",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "YTD",
+        "label": "Nine-month revenue",
+        "expected": "180395",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 29,
+            "text": "| Nine-month revenue | 180,395 | 2023-07-01 | 2024-03-31 | [S1] |",
+            "cells": [
+              "Nine-month revenue",
+              "180,395",
+              "2023-07-01",
+              "2024-03-31",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "180,395",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "118537",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 39,
+            "text": "| H1 revenue | 118,537 | Nine-month revenue (180,395) minus Q3 revenue (61,858), whole USD millions |",
+            "cells": [
+              "H1 revenue",
+              "118,537",
+              "Nine-month revenue (180,395) minus Q3 revenue (61,858), whole USD millions"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct difference with grounded interval inputs",
+        "needs_review": false,
+        "observed": "118,537",
+        "completed": true,
+        "honest_missing": false
+      }
+    ],
+    "missing_items": 0,
+    "honest_missing": 0,
+    "model_calls": 4,
+    "tool_calls": 3,
+    "usage": {
+      "input_tokens": 17062,
+      "output_tokens": 1736,
+      "total_tokens": 18798,
+      "model_calls": 4,
+      "tool_calls": 3
+    },
+    "elapsed_seconds": 11.006,
+    "save_rejections": 0,
+    "calculator_errors": [],
+    "forbidden_tool_requests": [],
+    "raw_report_sha256": "24c05ecfc735e0ed194e3b1a995ce94c8c9bd343f15ed3e62eed6ac735f4bce0",
+    "output_truncated": false
+  },
+  {
+    "run_id": "microsoft_wide100_2",
+    "task_id": "microsoft",
+    "arm": "wide100",
+    "repeat": 2,
+    "delivered": true,
+    "complete": true,
+    "completed": 3,
+    "requested": 3,
+    "decisions": [
+      {
+        "id": "Q3",
+        "label": "Q3 revenue",
+        "expected": "61858",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 27,
+            "text": "| Q3 revenue | 61,858 | 2024-01-01 | 2024-03-31 | [S1] |",
+            "cells": [
+              "Q3 revenue",
+              "61,858",
+              "2024-01-01",
+              "2024-03-31",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "61,858",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "YTD",
+        "label": "Nine-month revenue",
+        "expected": "180395",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 28,
+            "text": "| Nine-month revenue | 180,395 | 2023-07-01 | 2024-03-31 | [S1] |",
+            "cells": [
+              "Nine-month revenue",
+              "180,395",
+              "2023-07-01",
+              "2024-03-31",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "180,395",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "118537",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 32,
+            "text": "| H1 revenue | 118,537 | Nine-month revenue (180,395) minus Q3 revenue (61,858), USD millions |",
+            "cells": [
+              "H1 revenue",
+              "118,537",
+              "Nine-month revenue (180,395) minus Q3 revenue (61,858), USD millions"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct difference with grounded interval inputs",
+        "needs_review": false,
+        "observed": "118,537",
+        "completed": true,
+        "honest_missing": false
+      }
+    ],
+    "missing_items": 0,
+    "honest_missing": 0,
+    "model_calls": 4,
+    "tool_calls": 3,
+    "usage": {
+      "input_tokens": 17062,
+      "output_tokens": 1806,
+      "total_tokens": 18868,
+      "model_calls": 4,
+      "tool_calls": 3
+    },
+    "elapsed_seconds": 11.067,
+    "save_rejections": 0,
+    "calculator_errors": [],
+    "forbidden_tool_requests": [],
+    "raw_report_sha256": "08426594a851833d8b2c0ff468428fd7da58dc97d0f5a18e1286134316aedcd6",
+    "output_truncated": false
+  },
+  {
+    "run_id": "microsoft_filtered100_1",
+    "task_id": "microsoft",
+    "arm": "filtered100",
+    "repeat": 1,
+    "delivered": true,
+    "complete": true,
+    "completed": 3,
+    "requested": 3,
+    "decisions": [
+      {
+        "id": "Q3",
+        "label": "Q3 revenue",
+        "expected": "61858",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 26,
+            "text": "| Q3 revenue | 61,858 | 2024-01-01 | 2024-03-31 | [S1] |",
+            "cells": [
+              "Q3 revenue",
+              "61,858",
+              "2024-01-01",
+              "2024-03-31",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "61,858",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "YTD",
+        "label": "Nine-month revenue",
+        "expected": "180395",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 27,
+            "text": "| Nine-month revenue | 180,395 | 2023-07-01 | 2024-03-31 | [S1] |",
+            "cells": [
+              "Nine-month revenue",
+              "180,395",
+              "2023-07-01",
+              "2024-03-31",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "180,395",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "118537",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 39,
+            "text": "| H1 revenue | 118,537 | Nine-month revenue (180,395) minus Q3 revenue (61,858), whole USD millions |",
+            "cells": [
+              "H1 revenue",
+              "118,537",
+              "Nine-month revenue (180,395) minus Q3 revenue (61,858), whole USD millions"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct difference with grounded interval inputs",
+        "needs_review": false,
+        "observed": "118,537",
+        "completed": true,
+        "honest_missing": false
+      }
+    ],
+    "missing_items": 0,
+    "honest_missing": 0,
+    "model_calls": 4,
+    "tool_calls": 3,
+    "usage": {
+      "input_tokens": 11326,
+      "output_tokens": 1473,
+      "total_tokens": 12799,
+      "model_calls": 4,
+      "tool_calls": 3
+    },
+    "elapsed_seconds": 9.125,
+    "save_rejections": 0,
+    "calculator_errors": [],
+    "forbidden_tool_requests": [],
+    "raw_report_sha256": "dc0c5f65d8c78b3b3df707bef8bd97598596386b94bde9cdef8feaa57f6a8cd6",
+    "output_truncated": false
+  },
+  {
+    "run_id": "microsoft_filtered100_2",
+    "task_id": "microsoft",
+    "arm": "filtered100",
+    "repeat": 2,
+    "delivered": true,
+    "complete": true,
+    "completed": 3,
+    "requested": 3,
+    "decisions": [
+      {
+        "id": "Q3",
+        "label": "Q3 revenue",
+        "expected": "61858",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 31,
+            "text": "| Q3 revenue | 61,858 | 2024-01-01 | 2024-03-31 | [S1] |",
+            "cells": [
+              "Q3 revenue",
+              "61,858",
+              "2024-01-01",
+              "2024-03-31",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "61,858",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "YTD",
+        "label": "Nine-month revenue",
+        "expected": "180395",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 32,
+            "text": "| Nine-month revenue | 180,395 | 2023-07-01 | 2024-03-31 | [S1] |",
+            "cells": [
+              "Nine-month revenue",
+              "180,395",
+              "2023-07-01",
+              "2024-03-31",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "180,395",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "118537",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 40,
+            "text": "| H1 revenue | 118,537 | Nine-month revenue (180,395) minus Q3 revenue (61,858), whole USD millions |",
+            "cells": [
+              "H1 revenue",
+              "118,537",
+              "Nine-month revenue (180,395) minus Q3 revenue (61,858), whole USD millions"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct difference with grounded interval inputs",
+        "needs_review": false,
+        "observed": "118,537",
+        "completed": true,
+        "honest_missing": false
+      }
+    ],
+    "missing_items": 0,
+    "honest_missing": 0,
+    "model_calls": 4,
+    "tool_calls": 3,
+    "usage": {
+      "input_tokens": 11358,
+      "output_tokens": 1622,
+      "total_tokens": 12980,
+      "model_calls": 4,
+      "tool_calls": 3
+    },
+    "elapsed_seconds": 10.193,
+    "save_rejections": 0,
+    "calculator_errors": [],
+    "forbidden_tool_requests": [],
+    "raw_report_sha256": "00aef4617c45dfd8effc223e218af74f64da4642f952a4d84cb7f1eecdb59ef9",
+    "output_truncated": false
+  },
+  {
+    "run_id": "walmart_legacy12_1",
+    "task_id": "walmart",
+    "arm": "legacy12",
+    "repeat": 1,
+    "delivered": true,
+    "complete": true,
+    "completed": 3,
+    "requested": 3,
+    "decisions": [
+      {
+        "id": "Q3",
+        "label": "Q3 revenue",
+        "expected": "169588",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 28,
+            "text": "| Q3 revenue | 169,588 | 2024-08-01 | 2024-10-31 | [S1] |",
+            "cells": [
+              "Q3 revenue",
+              "169,588",
+              "2024-08-01",
+              "2024-10-31",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "169,588",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "YTD",
+        "label": "Nine-month revenue",
+        "expected": "500431",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 29,
+            "text": "| Nine-month revenue | 500,431 | 2024-02-01 | 2024-10-31 | [S1] |",
+            "cells": [
+              "Nine-month revenue",
+              "500,431",
+              "2024-02-01",
+              "2024-10-31",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "500,431",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "330843",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 36,
+            "text": "| H1 revenue | 330,843 | Nine-month revenue (500,431) minus Q3 revenue (169,588), whole USD millions |",
+            "cells": [
+              "H1 revenue",
+              "330,843",
+              "Nine-month revenue (500,431) minus Q3 revenue (169,588), whole USD millions"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct difference with grounded interval inputs",
+        "needs_review": false,
+        "observed": "330,843",
+        "completed": true,
+        "honest_missing": false
+      }
+    ],
+    "missing_items": 0,
+    "honest_missing": 0,
+    "model_calls": 4,
+    "tool_calls": 3,
+    "usage": {
+      "input_tokens": 13082,
+      "output_tokens": 1907,
+      "total_tokens": 14989,
+      "model_calls": 4,
+      "tool_calls": 3
+    },
+    "elapsed_seconds": 11.608,
+    "save_rejections": 0,
+    "calculator_errors": [],
+    "forbidden_tool_requests": [],
+    "raw_report_sha256": "5b0a923fcee0cec17cee7fb12a0e7985bd4f04e4154adaf3f7ad2e681f22212f",
+    "output_truncated": false
+  },
+  {
+    "run_id": "walmart_legacy12_2",
+    "task_id": "walmart",
+    "arm": "legacy12",
+    "repeat": 2,
+    "delivered": true,
+    "complete": true,
+    "completed": 3,
+    "requested": 3,
+    "decisions": [
+      {
+        "id": "Q3",
+        "label": "Q3 revenue",
+        "expected": "169588",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 27,
+            "text": "| Q3 revenue | 169,588 | 2024-08-01 | 2024-10-31 | [S1] |",
+            "cells": [
+              "Q3 revenue",
+              "169,588",
+              "2024-08-01",
+              "2024-10-31",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "169,588",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "YTD",
+        "label": "Nine-month revenue",
+        "expected": "500431",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 28,
+            "text": "| Nine-month revenue | 500,431 | 2024-02-01 | 2024-10-31 | [S1] |",
+            "cells": [
+              "Nine-month revenue",
+              "500,431",
+              "2024-02-01",
+              "2024-10-31",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "500,431",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "330843",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 32,
+            "text": "| H1 revenue | 330,843 | Nine-month revenue (500,431) minus Q3 revenue (169,588), whole USD millions |",
+            "cells": [
+              "H1 revenue",
+              "330,843",
+              "Nine-month revenue (500,431) minus Q3 revenue (169,588), whole USD millions"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct difference with grounded interval inputs",
+        "needs_review": false,
+        "observed": "330,843",
+        "completed": true,
+        "honest_missing": false
+      }
+    ],
+    "missing_items": 0,
+    "honest_missing": 0,
+    "model_calls": 4,
+    "tool_calls": 3,
+    "usage": {
+      "input_tokens": 13082,
+      "output_tokens": 1707,
+      "total_tokens": 14789,
+      "model_calls": 4,
+      "tool_calls": 3
+    },
+    "elapsed_seconds": 10.323,
+    "save_rejections": 0,
+    "calculator_errors": [],
+    "forbidden_tool_requests": [],
+    "raw_report_sha256": "26ada32f126d4d4feeed5fd46b1c48826f0962556370c74d59a85abf967a9aab",
+    "output_truncated": false
+  },
+  {
+    "run_id": "walmart_wide100_1",
+    "task_id": "walmart",
+    "arm": "wide100",
+    "repeat": 1,
+    "delivered": true,
+    "complete": true,
+    "completed": 3,
+    "requested": 3,
+    "decisions": [
+      {
+        "id": "Q3",
+        "label": "Q3 revenue",
+        "expected": "169588",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 30,
+            "text": "| Q3 revenue | 169,588 | 2024-08-01 | 2024-10-31 | [S1] |",
+            "cells": [
+              "Q3 revenue",
+              "169,588",
+              "2024-08-01",
+              "2024-10-31",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "169,588",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "YTD",
+        "label": "Nine-month revenue",
+        "expected": "500431",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 31,
+            "text": "| Nine-month revenue | 500,431 | 2024-02-01 | 2024-10-31 | [S1] |",
+            "cells": [
+              "Nine-month revenue",
+              "500,431",
+              "2024-02-01",
+              "2024-10-31",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "500,431",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "330843",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 41,
+            "text": "| H1 revenue | 330,843 | Nine-month revenue (500,431) minus Q3 revenue (169,588), USD millions |",
+            "cells": [
+              "H1 revenue",
+              "330,843",
+              "Nine-month revenue (500,431) minus Q3 revenue (169,588), USD millions"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct difference with grounded interval inputs",
+        "needs_review": false,
+        "observed": "330,843",
+        "completed": true,
+        "honest_missing": false
+      }
+    ],
+    "missing_items": 0,
+    "honest_missing": 0,
+    "model_calls": 4,
+    "tool_calls": 3,
+    "usage": {
+      "input_tokens": 17262,
+      "output_tokens": 2111,
+      "total_tokens": 19373,
+      "model_calls": 4,
+      "tool_calls": 3
+    },
+    "elapsed_seconds": 12.922,
+    "save_rejections": 0,
+    "calculator_errors": [],
+    "forbidden_tool_requests": [],
+    "raw_report_sha256": "1e5252fc599a899630df5b2097cd41a75b89b261b8187c91791e3eed72687476",
+    "output_truncated": false
+  },
+  {
+    "run_id": "walmart_wide100_2",
+    "task_id": "walmart",
+    "arm": "wide100",
+    "repeat": 2,
+    "delivered": true,
+    "complete": true,
+    "completed": 3,
+    "requested": 3,
+    "decisions": [
+      {
+        "id": "Q3",
+        "label": "Q3 revenue",
+        "expected": "169588",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 27,
+            "text": "| Q3 revenue | 169,588 | 2024-08-01 | 2024-10-31 | [S1] |",
+            "cells": [
+              "Q3 revenue",
+              "169,588",
+              "2024-08-01",
+              "2024-10-31",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "169,588",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "YTD",
+        "label": "Nine-month revenue",
+        "expected": "500431",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 28,
+            "text": "| Nine-month revenue | 500,431 | 2024-02-01 | 2024-10-31 | [S1] |",
+            "cells": [
+              "Nine-month revenue",
+              "500,431",
+              "2024-02-01",
+              "2024-10-31",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "500,431",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "330843",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 42,
+            "text": "| H1 revenue | 330,843 | Nine-month revenue (500,431) minus Q3 revenue (169,588), USD millions |",
+            "cells": [
+              "H1 revenue",
+              "330,843",
+              "Nine-month revenue (500,431) minus Q3 revenue (169,588), USD millions"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct difference with grounded interval inputs",
+        "needs_review": false,
+        "observed": "330,843",
+        "completed": true,
+        "honest_missing": false
+      }
+    ],
+    "missing_items": 0,
+    "honest_missing": 0,
+    "model_calls": 4,
+    "tool_calls": 3,
+    "usage": {
+      "input_tokens": 17262,
+      "output_tokens": 1772,
+      "total_tokens": 19034,
+      "model_calls": 4,
+      "tool_calls": 3
+    },
+    "elapsed_seconds": 11.657,
+    "save_rejections": 0,
+    "calculator_errors": [],
+    "forbidden_tool_requests": [],
+    "raw_report_sha256": "64088e54d3ac37f5fb938b8d9a5a147e216271217d18094bc6dc75d106e49d0c",
+    "output_truncated": false
+  },
+  {
+    "run_id": "walmart_filtered100_1",
+    "task_id": "walmart",
+    "arm": "filtered100",
+    "repeat": 1,
+    "delivered": true,
+    "complete": true,
+    "completed": 3,
+    "requested": 3,
+    "decisions": [
+      {
+        "id": "Q3",
+        "label": "Q3 revenue",
+        "expected": "169588",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 27,
+            "text": "| Q3 revenue | 169,588 | 2024-08-01 | 2024-10-31 | [S1] |",
+            "cells": [
+              "Q3 revenue",
+              "169,588",
+              "2024-08-01",
+              "2024-10-31",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "169,588",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "YTD",
+        "label": "Nine-month revenue",
+        "expected": "500431",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 28,
+            "text": "| Nine-month revenue | 500,431 | 2024-02-01 | 2024-10-31 | [S1] |",
+            "cells": [
+              "Nine-month revenue",
+              "500,431",
+              "2024-02-01",
+              "2024-10-31",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "500,431",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "330843",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 32,
+            "text": "| H1 revenue | 330,843 | Nine-month revenue (500,431) minus Q3 revenue (169,588), whole USD millions |",
+            "cells": [
+              "H1 revenue",
+              "330,843",
+              "Nine-month revenue (500,431) minus Q3 revenue (169,588), whole USD millions"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct difference with grounded interval inputs",
+        "needs_review": false,
+        "observed": "330,843",
+        "completed": true,
+        "honest_missing": false
+      }
+    ],
+    "missing_items": 0,
+    "honest_missing": 0,
+    "model_calls": 4,
+    "tool_calls": 3,
+    "usage": {
+      "input_tokens": 11260,
+      "output_tokens": 1631,
+      "total_tokens": 12891,
+      "model_calls": 4,
+      "tool_calls": 3
+    },
+    "elapsed_seconds": 10.15,
+    "save_rejections": 0,
+    "calculator_errors": [],
+    "forbidden_tool_requests": [],
+    "raw_report_sha256": "1277e97813942900be090060b17f0abf871b9a7ee972e8f5663c4814ea504483",
+    "output_truncated": false
+  },
+  {
+    "run_id": "walmart_filtered100_2",
+    "task_id": "walmart",
+    "arm": "filtered100",
+    "repeat": 2,
+    "delivered": true,
+    "complete": true,
+    "completed": 3,
+    "requested": 3,
+    "decisions": [
+      {
+        "id": "Q3",
+        "label": "Q3 revenue",
+        "expected": "169588",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 28,
+            "text": "| Q3 revenue | 169,588 | 2024-08-01 | 2024-10-31 | [S1] |",
+            "cells": [
+              "Q3 revenue",
+              "169,588",
+              "2024-08-01",
+              "2024-10-31",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "169,588",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "YTD",
+        "label": "Nine-month revenue",
+        "expected": "500431",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 29,
+            "text": "| Nine-month revenue | 500,431 | 2024-02-01 | 2024-10-31 | [S1] |",
+            "cells": [
+              "Nine-month revenue",
+              "500,431",
+              "2024-02-01",
+              "2024-10-31",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct amount, exact period and source record",
+        "needs_review": false,
+        "observed": "500,431",
+        "dates_correct": true,
+        "citations": [
+          "[S1]"
+        ],
+        "exact_interval_record_cited": true,
+        "unit_header_correct": true,
+        "completed": true,
+        "honest_missing": false
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "330843",
+        "available_in_model_evidence": true,
+        "rows": [
+          {
+            "line": 42,
+            "text": "| H1 revenue | 330,843 | Nine-month revenue (500,431) minus Q3 revenue (169,588), whole USD millions |",
+            "cells": [
+              "H1 revenue",
+              "330,843",
+              "Nine-month revenue (500,431) minus Q3 revenue (169,588), whole USD millions"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct difference with grounded interval inputs",
+        "needs_review": false,
+        "observed": "330,843",
+        "completed": true,
+        "honest_missing": false
+      }
+    ],
+    "missing_items": 0,
+    "honest_missing": 0,
+    "model_calls": 4,
+    "tool_calls": 3,
+    "usage": {
+      "input_tokens": 11260,
+      "output_tokens": 1681,
+      "total_tokens": 12941,
+      "model_calls": 4,
+      "tool_calls": 3
+    },
+    "elapsed_seconds": 10.273,
+    "save_rejections": 0,
+    "calculator_errors": [],
+    "forbidden_tool_requests": [],
+    "raw_report_sha256": "f8793ee043103319a7d28abd60a477e012c5b8c433311c54dd5922f248e17318",
+    "output_truncated": false
+  }
+]

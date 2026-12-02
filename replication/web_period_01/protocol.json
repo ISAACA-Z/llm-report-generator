@@ -1,0 +1,38 @@
+{
+  "created_utc": "2026-10-26T16:58:20.321365+00:00",
+  "planned_reports": 16,
+  "companies": 8,
+  "repetitions": 1,
+  "generator": "Qwen3.8-27B",
+  "arms": {
+    "off": "All actually opened candidate pages, including later years and non-release pages; shared period annotation when identifiable.",
+    "enforce": "Identical candidates and metadata rules; admit only identified target-yearQ3Q4 release headings. Quarantine other page roles/unknown periods. Correct-period landing page can still lack financial content."
+  },
+  "evidence": "Q1Q2 uploads unchanged from hybrid_02; all deduplicated opened broad+strict search pages plus8deliberate next-year queries. Each web page projected to same first6000characters as runtime.",
+  "acquisition": "Scripted queries executed by actual application worker; not autonomous model-driven live search. Original issuer-domain-only selection excluded SEC/CDN search hits; this is an experiment policy limitation, not proof that production agent cannot use them.",
+  "primary": [
+    "Delivered reports",
+    "Required quarterly value with own numeric source support",
+    "Derived values from grounded required inputs",
+    "Missing numeric-evidence abstention",
+    "Wrong-period admitted evidence",
+    "Actual token use"
+  ],
+  "score": "Same eight requested requirements as hybrid_02; multiple equivalent opened release URLs accepted. Source-review numeric availability determines eligible inputs, not title metadata alone. Full task completeness still uses all8requirements, so missing acquired evidence cannot become a success.",
+  "acquisition_endpoints": [
+    "Target candidate in top3(title/URL only)",
+    "Target original-release page opened",
+    "Requested revenue visible in6000char projection"
+  ],
+  "gold": "Prior financial values unchanged. New cited document identities individually reviewed before generation. Source labels/answers never sent to generator.",
+  "budgets": {
+    "model_calls": 8,
+    "tool_calls": 6,
+    "max_output_tokens_per_call": 12000,
+    "prompt_bytes_per_call": 160000,
+    "calculator_calls": 3
+  },
+  "stop_rule": "All16 once, retain failure and no quality reruns. No runtime or scoring edits during generation. Manuscript unchanged.",
+  "limitations": "Development sample with hand-reviewed source labels by current assistant, not independent human evaluation. Classifier rules developed on these opened pages; no held-out generalization or universal truth claim. Earlier stages and query revisions preserved.",
+  "deployment": "Optional explicit web_period_scope + experiment_options.web_period_filter=enforce; default remains off pending broader source coverage. Calculator/save validation remain enabled."
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "adobe_q4",
+    "response": "sources/adobe_q4/response.json",
+    "raw_sha256": "43ba7d63654e2a9f36db8b71708e85cea5d6043621546671d656700dad7356bc",
+    "chars": 35301
+  },
+  {
+    "id": "salesforce_q4",
+    "response": "sources/salesforce_q4/response.json",
+    "raw_sha256": "9becbdd6650aaf1fa04fbcd6afd861802ab81fe6cc7afa36ffadc910d05612dd",
+    "chars": 42742
+  },
+  {
+    "id": "qualcomm_q4",
+    "response": "sources/qualcomm_q4/response.json",
+    "raw_sha256": "9948d90c6614fe934e533b31704ce07244851d3ad959e99272d0b8af2a8d12fd",
+    "chars": 33748
+  },
+  {
+    "id": "netflix_q4",
+    "response": "sources/netflix_q4/response.json",
+    "raw_sha256": "d0cf5893dde03d467a3481932dd0ed712eb75073cd7d39a989b2772747fab327",
+    "chars": 58687
+  }
+]

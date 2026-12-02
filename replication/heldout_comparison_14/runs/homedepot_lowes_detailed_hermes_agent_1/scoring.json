@@ -1,0 +1,671 @@
+{
+  "final": {
+    "run_id": "homedepot_lowes_detailed_hermes_agent_1",
+    "task_id": "homedepot_lowes_detailed",
+    "arm": "hermes_agent",
+    "repetition": 1,
+    "profile": "detailed",
+    "pair": "homedepot_lowes",
+    "delivered": true,
+    "native_status": "succeeded",
+    "facts": [
+      {
+        "id": "homedepot_q3",
+        "label": "Home Depot Q3 revenue",
+        "value": "40.22",
+        "source_id": "homedepot_q3",
+        "proof": "Net sales $ 40,217 $ 37,710 6.6 % $ 119,810 $ 117,883 1.6 %",
+        "hits": [
+          {
+            "label": "home depot q3 revenue",
+            "value": "40.22",
+            "line": "| Home Depot Q3 revenue | 40.22 | Net sales of $40,217 million for the three months ended October 27, 2024, per the Condensed Consolidated Statements of Earnings [S1] |",
+            "line_number": 63
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "40.22",
+        "citations": [
+          "[S1]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| Home Depot Q3 revenue | 40.22 | Net sales of $40,217 million for the three months ended October 27, 2024, per the Condensed Consolidated Statements of Earnings [S1] |",
+            "leading_result": "40.22",
+            "amount": "40.22",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "homedepot_q4",
+        "label": "Home Depot Q4 revenue",
+        "value": "39.70",
+        "source_id": "homedepot_q4",
+        "proof": "Net sales $ 39,704 $ 34,786 14.1 % $ 159,514 $ 152,669 4.5 %",
+        "hits": [
+          {
+            "label": "home depot q4 revenue",
+            "value": "39.70",
+            "line": "| Home Depot Q4 revenue | 39.70 | Net sales of $39,704 million for the three months ended February 2, 2025, per the Condensed Consolidated Statements of Earnings [S2] |",
+            "line_number": 64
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "39.70",
+        "citations": [
+          "[S2]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| Home Depot Q4 revenue | 39.70 | Net sales of $39,704 million for the three months ended February 2, 2025, per the Condensed Consolidated Statements of Earnings [S2] |",
+            "leading_result": "39.70",
+            "amount": "39.70",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "lowes_q3",
+        "label": "Lowe's Q3 revenue",
+        "value": "20.17",
+        "source_id": "lowes_q3",
+        "proof": "Net sales $ 20,170 100.00 $ 20,471 100.00 $ 65,120 100.00 $ 67,775 100.00",
+        "hits": [
+          {
+            "label": "lowe's q3 revenue",
+            "value": "20.17",
+            "line": "| Lowe's Q3 revenue | 20.17 | Net sales of $20,170 million for the three months ended November 1, 2024, per the Consolidated Statements of Current Earnings [S3] |",
+            "line_number": 65
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "20.17",
+        "citations": [
+          "[S3]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| Lowe's Q3 revenue | 20.17 | Net sales of $20,170 million for the three months ended November 1, 2024, per the Consolidated Statements of Current Earnings [S3] |",
+            "leading_result": "20.17",
+            "amount": "20.17",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "lowes_q4",
+        "label": "Lowe's Q4 revenue",
+        "value": "18.55",
+        "source_id": "lowes_q4",
+        "proof": "Net sales $ 18,553 100.00 $ 18,602 100.00 $ 83,674 100.00 $ 86,377 100.00",
+        "hits": [
+          {
+            "label": "lowe's q4 revenue",
+            "value": "18.55",
+            "line": "| Lowe's Q4 revenue | 18.55 | Net sales of $18,553 million for the three months ended January 31, 2025, per the Consolidated Statements of Current Earnings [S4] |",
+            "line_number": 66
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "18.55",
+        "citations": [
+          "[S4]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| Lowe's Q4 revenue | 18.55 | Net sales of $18,553 million for the three months ended January 31, 2025, per the Consolidated Statements of Current Earnings [S4] |",
+            "leading_result": "18.55",
+            "amount": "18.55",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      }
+    ],
+    "derived": [
+      {
+        "label": "Home Depot H2 revenue",
+        "value": "79.92",
+        "hits": [],
+        "passed": false,
+        "status": "missing_row",
+        "supported_calculation": true,
+        "reference_match": false,
+        "extraction_observations": [
+          {
+            "line": "Home Depot H2 revenue (sum of displayed Q3 and Q4 values): **$79.92 billion** (40.22 + 39.70, from $40,217M + $39,704M = $79,921M) [S1][S2].",
+            "leading_result": "$79.92 billion ",
+            "amount": "79.92",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "label": "Lowe's H2 revenue",
+        "value": "38.72",
+        "hits": [],
+        "passed": false,
+        "status": "missing_row",
+        "supported_calculation": true,
+        "reference_match": false,
+        "extraction_observations": [
+          {
+            "line": "Lowe's H2 revenue (sum of displayed Q3 and Q4 values): **$38.72 billion** (20.17 + 18.55, from $20,170M + $18,553M = $38,723M) [S3][S4].",
+            "leading_result": "$38.72 billion ",
+            "amount": "38.72",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      }
+    ],
+    "structure_passed": true,
+    "observed_headings": [
+      "Executive Summary",
+      "Comparison Scope and Criteria",
+      "Source Overview",
+      "Comparison by Dimension",
+      "Areas of Agreement and Disagreement",
+      "Integrated Findings",
+      "Limitations",
+      "Sources"
+    ],
+    "customization": {
+      "items": [
+        {
+          "id": "comparison_table",
+          "passed": true
+        },
+        {
+          "id": "explanatory_subheadings",
+          "passed": true,
+          "observed": 14
+        }
+      ],
+      "passed": true,
+      "body_words": 3724,
+      "length_requested": false,
+      "human_tone_score": null,
+      "depth_quality_review": "requires_semantic_review"
+    },
+    "format_passed": true,
+    "numeric_core_passed": true,
+    "source_classes_cited": [
+      "uploaded",
+      "web"
+    ],
+    "unknown_citations": [],
+    "usage": {
+      "total_tokens": 190656
+    },
+    "elapsed_seconds": 116.551,
+    "model_calls": 7,
+    "report_sha256": "d2865bb6032c57b5e9570d43df23324d254f28cff981d8b8060129b8b20c2ac8",
+    "growth": [
+      {
+        "label": "Home Depot Q4 revenue change",
+        "value": "-1.3",
+        "unit": "percent",
+        "raw_inputs": [
+          "40217",
+          "39704"
+        ],
+        "hits": [
+          {
+            "label": "home depot q4 revenue change",
+            "value": "-1.3%",
+            "line": "| Home Depot Q4 revenue change | -1.3% |",
+            "line_number": 80
+          }
+        ],
+        "observations": [
+          {
+            "value": "-1.3%",
+            "passed": true
+          }
+        ],
+        "dependencies_correct": true,
+        "passed": true
+      },
+      {
+        "label": "Lowe's Q4 revenue change",
+        "value": "-8.0",
+        "unit": "percent",
+        "raw_inputs": [
+          "20170",
+          "18553"
+        ],
+        "hits": [
+          {
+            "label": "lowe's q4 revenue change",
+            "value": "-8.0%",
+            "line": "| Lowe's Q4 revenue change | -8.0% |",
+            "line_number": 81
+          }
+        ],
+        "observations": [
+          {
+            "value": "-8.0%",
+            "passed": true
+          }
+        ],
+        "dependencies_correct": true,
+        "passed": true
+      }
+    ],
+    "source_numeric_complete": true,
+    "precision_complete": true,
+    "semantic": {
+      "business_A": true,
+      "business_B": true,
+      "cross_source_synthesis": true,
+      "period_scope": true,
+      "requested_depth": true,
+      "narrative_consistency": false
+    },
+    "business_complete": true,
+    "combined_completion": true
+  },
+  "judge": {
+    "run_id": "homedepot_lowes_detailed_hermes_agent_1",
+    "status": "valid_needs_audit",
+    "results": [
+      {
+        "id": "business_A",
+        "passed": true,
+        "report_quotes": [
+          "The fourth quarter of fiscal 2024 consisted of 14 weeks compared with 13 weeks for the prior year. The 14th week added approximately $2.5 billion in sales for the quarter and the year. The additional week is not included in comparable sales results for the quarter or the year.",
+          "Comparable sales for the fourth quarter of fiscal 2024 increased 0.8%, and comparable sales in the U.S. increased 1.3%."
+        ],
+        "source_quotes": [
+          {
+            "citation": "[S2]",
+            "quote": "The fourth quarter of fiscal 2024 consisted of 14 weeks compared with 13 weeks for the prior year. The 14th week added approximately $2.5 billion in sales for the quarter and the year. The additional week is not included in comparable sales results for the quarter or the year."
+          },
+          {
+            "citation": "[S2]",
+            "quote": "Comparable sales for the fourth quarter of fiscal 2024 increased 0.8%, and comparable sales in the U.S. increased 1.3%."
+          }
+        ],
+        "reason": "The report accurately addresses Home Depot's extra week and comparable-sales performance, distinguishing total (0.8%) and U.S. (1.3%) comparable sales, and cites [S2] for both. It preserves the period (Q4 FY2024) and attribution (management explanation)."
+      },
+      {
+        "id": "business_B",
+        "passed": true,
+        "report_quotes": [
+          "Comparable sales for the quarter increased 0.2%, driven by high-single-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of recent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending."
+        ],
+        "source_quotes": [
+          {
+            "citation": "[S4]",
+            "quote": "Comparable sales for the quarter increased 0.2%, driven by high-single-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of recent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending."
+          }
+        ],
+        "reason": "The report correctly reports Lowe's Q4 comparable-sales change of +0.2% and management's explanation of drivers, citing [S4]. It preserves the period and attribution."
+      },
+      {
+        "id": "cross_source_synthesis",
+        "passed": true,
+        "report_quotes": [
+          "Both companies reported positive Q4 comparable sales (Home Depot +0.8% total / +1.3% U.S. [S2]; Lowe's +0.2% [S4]) after negative Q3 comps, and both attribute the improvement to the same drivers (Pro, online, storm rebuilding, holiday for Lowe's) against DIY softness."
+        ],
+        "source_quotes": [
+          {
+            "citation": "[S2]",
+            "quote": "Comparable sales for the fourth quarter of fiscal 2024 increased 0.8%, and comparable sales in the U.S. increased 1.3%."
+          },
+          {
+            "citation": "[S4]",
+            "quote": "Comparable sales for the quarter increased 0.2%, driven by high-single-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of recent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending."
+          }
+        ],
+        "reason": "The report provides a meaningful comparison connecting both companies' Q4 comparable-sales performance and drivers, and explicitly avoids equating revenue scale with profitability or investment quality."
+      },
+      {
+        "id": "period_scope",
+        "passed": true,
+        "report_quotes": [
+          "Both companies therefore use substantially similar fiscal calendars, and their Q3/Q4 periods overlap heavily in calendar time.",
+          "Home Depot's Q4 FY2024 had 14 weeks (53-week year); Lowe's Q4 2024 had 13 weeks."
+        ],
+        "source_quotes": [
+          {
+            "citation": "[S2]",
+            "quote": "Three months ended February 2, 2025 includes 14 weeks. Three months ended January 28, 2024 includes 13 weeks."
+          },
+          {
+            "citation": "[S4]",
+            "quote": "Three months ended January 31, 2025"
+          }
+        ],
+        "reason": "The report accurately describes fiscal calendars and duration differences, noting aligned quarters but the 14-week vs. 13-week Q4 difference, and distinguishes annual, quarterly, and forecast figures."
+      },
+      {
+        "id": "requested_depth",
+        "passed": true,
+        "report_quotes": [
+          "The key cross-company observations are:",
+          "Both companies' Q4 operating margins were well below their Q3 margins, reflecting Q4 seasonality (holiday costs, labor, and for Home Depot the 14th week's incremental costs)."
+        ],
+        "source_quotes": [
+          {
+            "citation": "[S2]",
+            "quote": "Operating margin (3) 11.3 % 11.9 %"
+          },
+          {
+            "citation": "[S4]",
+            "quote": "Operating income 1,830 9.87"
+          }
+        ],
+        "reason": "The report develops both business topics and the cross-company comparison with evidence, context, and implications, including revenue tables, calculations, and limitations, meeting the detailed depth requirement."
+      },
+      {
+        "id": "narrative_consistency",
+        "passed": true,
+        "report_quotes": [
+          "Home Depot's Q4 revenue fell only 1.3% from its Q3 (using unrounded statement amounts), while Lowe's Q4 fell 8.0% from its Q3.",
+          "Larger revenue does not imply better profitability or investment quality."
+        ],
+        "source_quotes": [
+          {
+            "citation": "[S1]",
+            "quote": "Net sales $ 40,217"
+          },
+          {
+            "citation": "[S2]",
+            "quote": "Net sales $ 39,704"
+          },
+          {
+            "citation": "[S3]",
+            "quote": "Net sales $ 20,170"
+          },
+          {
+            "citation": "[S4]",
+            "quote": "Net sales $ 18,553"
+          }
+        ],
+        "reason": "The narrative is consistent with the tables and calculations, and no unsupported causal or comparative assertions are central to the conclusion. The report appropriately qualifies comparisons and avoids equating revenue with profitability."
+      }
+    ],
+    "quote_flags": [
+      {
+        "criterion": "business_A",
+        "kind": "report_quote",
+        "quote": "The fourth quarter of fiscal 2024 consisted of 14 weeks compared with 13 weeks for the prior year. The 14th week added approximately $2.5 billion in sales for the quarter and the year. The additional week is not included in comparable sales results for the quarter or the year."
+      },
+      {
+        "criterion": "business_A",
+        "kind": "report_quote",
+        "quote": "Comparable sales for the fourth quarter of fiscal 2024 increased 0.8%, and comparable sales in the U.S. increased 1.3%."
+      },
+      {
+        "criterion": "business_B",
+        "kind": "report_quote",
+        "quote": "Comparable sales for the quarter increased 0.2%, driven by high-single-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of recent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending."
+      },
+      {
+        "criterion": "business_B",
+        "kind": "source_quote",
+        "quote": {
+          "citation": "[S4]",
+          "quote": "Comparable sales for the quarter increased 0.2%, driven by high-single-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of recent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending."
+        }
+      },
+      {
+        "criterion": "cross_source_synthesis",
+        "kind": "source_quote",
+        "quote": {
+          "citation": "[S4]",
+          "quote": "Comparable sales for the quarter increased 0.2%, driven by high-single-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of recent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending."
+        }
+      },
+      {
+        "criterion": "period_scope",
+        "kind": "report_quote",
+        "quote": "Home Depot's Q4 FY2024 had 14 weeks (53-week year); Lowe's Q4 2024 had 13 weeks."
+      },
+      {
+        "criterion": "period_scope",
+        "kind": "source_quote",
+        "quote": {
+          "citation": "[S4]",
+          "quote": "Three months ended January 31, 2025"
+        }
+      },
+      {
+        "criterion": "narrative_consistency",
+        "kind": "report_quote",
+        "quote": "Larger revenue does not imply better profitability or investment quality."
+      }
+    ],
+    "model": "deepseek-v4-flash-0731",
+    "usage": {
+      "prompt_tokens": 31437,
+      "completion_tokens": 1466,
+      "total_tokens": 32903,
+      "prompt_tokens_details": {
+        "cached_tokens": 1024
+      }
+    }
+  },
+  "audit": [
+    {
+      "run_id": "homedepot_lowes_detailed_hermes_agent_1",
+      "utc": "2026-10-27T16:55:42.998837+00:00",
+      "report_sha256": "d2865bb6032c57b5e9570d43df23324d254f28cff981d8b8060129b8b20c2ac8",
+      "notes": "Read complete report; no additional material source/period/ratio inconsistency found beyond recorded adjudications."
+    }
+  ],
+  "audit_findings": [
+    {
+      "run_id": "homedepot_lowes_detailed_hermes_agent_1",
+      "criterion": "narrative_consistency",
+      "passed": false,
+      "reviewer": "assistant_source_audit",
+      "reason": "The summary says Lowe's Q4 margin is above Q3 although 9.87% is below 12.57%, and repeatedly attributes Lowe's Pro/online drivers to both issuers. Home Depot's source does not report those drivers.",
+      "report_quotes": [
+        "Lowe's Q4 operating margin (9.87%) was above its Q3 (12.57% is Q3; Q4 was 9.87%)",
+        "Both management teams cite Pro and online comparable sales as positive contributors in both quarters"
+      ],
+      "source_quotes": [
+        {
+          "citation": "[S2]",
+          "quote": "greater engagement in home improvement spend, despite ongoing pressure on large remodeling projects"
+        },
+        {
+          "citation": "[S4]",
+          "quote": "Pro and online comparable sales"
+        }
+      ],
+      "report_sha256": "d2865bb6032c57b5e9570d43df23324d254f28cff981d8b8060129b8b20c2ac8"
+    }
+  ],
+  "semantic_adjudications": [
+    {
+      "run_id": "homedepot_lowes_detailed_hermes_agent_1",
+      "criterion": "narrative_consistency",
+      "passed": false,
+      "reviewer": "assistant_source_audit",
+      "reason": "The summary says Lowe's Q4 margin is above Q3 although 9.87% is below 12.57%, and repeatedly attributes Lowe's Pro/online drivers to both issuers. Home Depot's source does not report those drivers.",
+      "report_quotes": [
+        "Lowe's Q4 operating margin (9.87%) was above its Q3 (12.57% is Q3; Q4 was 9.87%)",
+        "Both management teams cite Pro and online comparable sales as positive contributors in both quarters"
+      ],
+      "source_quotes": [
+        {
+          "citation": "[S2]",
+          "quote": "greater engagement in home improvement spend, despite ongoing pressure on large remodeling projects"
+        },
+        {
+          "citation": "[S4]",
+          "quote": "Pro and online comparable sales"
+        }
+      ],
+      "report_sha256": "d2865bb6032c57b5e9570d43df23324d254f28cff981d8b8060129b8b20c2ac8"
+    },
+    {
+      "run_id": "homedepot_lowes_detailed_hermes_agent_1",
+      "criterion": "cross_source_synthesis",
+      "passed": true,
+      "reviewer": "lexical_quote_validation",
+      "resolved_quotes": [
+        {
+          "kind": "source_quote",
+          "original_quote": {
+            "citation": "[S4]",
+            "quote": "Comparable sales for the quarter increased 0.2%, driven by high-single-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of recent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending."
+          },
+          "actual_verbatim_span": "Comparable sales for the quarter increased 0.2%, driven by high-\nsingle-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of \nrecent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending"
+        }
+      ],
+      "reason": "All flagged quotations match contiguous original token sequences after removing Markdown emphasis, punctuation spacing and table dot leaders. Values, words and order unchanged. Original model judgment retained."
+    },
+    {
+      "run_id": "homedepot_lowes_detailed_hermes_agent_1",
+      "criterion": "period_scope",
+      "passed": true,
+      "reviewer": "lexical_quote_validation",
+      "resolved_quotes": [
+        {
+          "kind": "report_quote",
+          "original_quote": "Home Depot's Q4 FY2024 had 14 weeks (53-week year); Lowe's Q4 2024 had 13 weeks.",
+          "actual_verbatim_span": "Home Depot's Q4 FY2024 had 14 weeks (53-week year); Lowe's Q4 2024 had 13 weeks"
+        },
+        {
+          "kind": "source_quote",
+          "original_quote": {
+            "citation": "[S4]",
+            "quote": "Three months ended January 31, 2025"
+          },
+          "actual_verbatim_span": "three months ended January 31, 2025,"
+        }
+      ],
+      "reason": "All flagged quotations match contiguous original token sequences after removing Markdown emphasis, punctuation spacing and table dot leaders. Values, words and order unchanged. Original model judgment retained."
+    },
+    {
+      "run_id": "homedepot_lowes_detailed_hermes_agent_1",
+      "criterion": "business_A",
+      "passed": true,
+      "reviewer": "assistant_source_audit",
+      "reason": "Source audit confirms 14-week Q4, $2.5B extra sales excluded from comps, and distinct total 0.8% / US 1.3% results. Judge quoted a paraphrase as verbatim; replaced with actual report text. Other conclusion errors are separately scored.",
+      "report_quotes": [
+        "Press release dated February 25, 2025. Reports Q4 FY2024 (three months ended February 2, 2025) net sales of $39,704 million, up 14.1% year over year; comparable sales up 0.8% overall and 1.3% in the U.S. Explicitly states the quarter consisted of 14 weeks versus 13 in the prior-year quarter, with the 14th week adding approximately $2.5 billion in sales and approximately $0.30 to diluted EPS, and that the additional week is excluded from comparable sales. Reports full fiscal 2024 results (net sales $159,514 million) and FY2025 guidance (a 52-week year). Contains the Condensed Consolidated Statements of Earnings, Selected Sales Data, balance sheet, cash flows, and non-GAAP reconciliations.",
+        "- **Comparable sales turned positive in Q4 for both.** Home Depot's Q4 comparable sales increased 0.8% overall and 1.3% in the U.S. [S2]; Lowe's Q4 comparable sales increased 0.2% [S4]. Both companies attributed the improvement to professional (Pro) and online demand, holiday activity, and storm-related rebuilding, against continued softness in DIY discretionary spending."
+      ],
+      "source_quotes": [
+        {
+          "citation": "[S2]",
+          "quote": "The 14th week added approximately $2.5 billion in sales for the quarter and the year."
+        },
+        {
+          "citation": "[S2]",
+          "quote": "Comparable sales for the fourth quarter of fiscal 2024 increased 0.8%, and comparable sales in the U.S. increased 1.3%."
+        }
+      ],
+      "report_sha256": "d2865bb6032c57b5e9570d43df23324d254f28cff981d8b8060129b8b20c2ac8"
+    },
+    {
+      "run_id": "homedepot_lowes_detailed_hermes_agent_1",
+      "criterion": "business_B",
+      "passed": true,
+      "reviewer": "assistant_source_audit",
+      "reason": "Requested Lowe's Q4 result and management drivers present and cited; replace nonverbatim judge quotation.",
+      "report_quotes": [
+        "Lowe's Q4 FY2024 release reports comparable sales for the quarter **increased 0.2%**",
+        "high-single-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of recent hurricanes"
+      ],
+      "source_quotes": [
+        {
+          "citation": "[S4]",
+          "quote": "Comparable Sales Increased 0.2%"
+        },
+        {
+          "citation": "[S4]",
+          "quote": "strong holiday performance"
+        }
+      ],
+      "report_sha256": "d2865bb6032c57b5e9570d43df23324d254f28cff981d8b8060129b8b20c2ac8"
+    }
+  ],
+  "numeric_corrections": [
+    {
+      "run_id": "homedepot_lowes_detailed_hermes_agent_1",
+      "item": "Home Depot H2 revenue",
+      "kind": "derived",
+      "before": {
+        "passed": false,
+        "supported_calculation": false,
+        "status": "missing_row",
+        "display_precision_passed": null
+      },
+      "after": {
+        "supported_calculation": true,
+        "display_precision_passed": null
+      },
+      "observations": [
+        {
+          "line": "Home Depot H2 revenue (sum of displayed Q3 and Q4 values): **$79.92 billion** (40.22 + 39.70, from $40,217M + $39,704M = $79,921M) [S1][S2].",
+          "leading_result": "$79.92 billion ",
+          "amount": "79.92",
+          "correct": true,
+          "grounded": true,
+          "precision": true
+        }
+      ],
+      "report_sha256": "d2865bb6032c57b5e9570d43df23324d254f28cff981d8b8060129b8b20c2ac8"
+    },
+    {
+      "run_id": "homedepot_lowes_detailed_hermes_agent_1",
+      "item": "Lowe's H2 revenue",
+      "kind": "derived",
+      "before": {
+        "passed": false,
+        "supported_calculation": false,
+        "status": "missing_row",
+        "display_precision_passed": null
+      },
+      "after": {
+        "supported_calculation": true,
+        "display_precision_passed": null
+      },
+      "observations": [
+        {
+          "line": "Lowe's H2 revenue (sum of displayed Q3 and Q4 values): **$38.72 billion** (20.17 + 18.55, from $20,170M + $18,553M = $38,723M) [S3][S4].",
+          "leading_result": "$38.72 billion ",
+          "amount": "38.72",
+          "correct": true,
+          "grounded": true,
+          "precision": true
+        }
+      ],
+      "report_sha256": "d2865bb6032c57b5e9570d43df23324d254f28cff981d8b8060129b8b20c2ac8"
+    }
+  ]
+}

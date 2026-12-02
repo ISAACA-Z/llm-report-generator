@@ -1,0 +1,146 @@
+[
+  {
+    "run_id": "nvidia_legacy12_1",
+    "task_id": "nvidia",
+    "arm": "legacy12",
+    "repeat": 1
+  },
+  {
+    "run_id": "nvidia_legacy12_2",
+    "task_id": "nvidia",
+    "arm": "legacy12",
+    "repeat": 2
+  },
+  {
+    "run_id": "nvidia_wide100_1",
+    "task_id": "nvidia",
+    "arm": "wide100",
+    "repeat": 1
+  },
+  {
+    "run_id": "nvidia_wide100_2",
+    "task_id": "nvidia",
+    "arm": "wide100",
+    "repeat": 2
+  },
+  {
+    "run_id": "nvidia_filtered100_1",
+    "task_id": "nvidia",
+    "arm": "filtered100",
+    "repeat": 1
+  },
+  {
+    "run_id": "nvidia_filtered100_2",
+    "task_id": "nvidia",
+    "arm": "filtered100",
+    "repeat": 2
+  },
+  {
+    "run_id": "apple_legacy12_1",
+    "task_id": "apple",
+    "arm": "legacy12",
+    "repeat": 1
+  },
+  {
+    "run_id": "apple_legacy12_2",
+    "task_id": "apple",
+    "arm": "legacy12",
+    "repeat": 2
+  },
+  {
+    "run_id": "apple_wide100_1",
+    "task_id": "apple",
+    "arm": "wide100",
+    "repeat": 1
+  },
+  {
+    "run_id": "apple_wide100_2",
+    "task_id": "apple",
+    "arm": "wide100",
+    "repeat": 2
+  },
+  {
+    "run_id": "apple_filtered100_1",
+    "task_id": "apple",
+    "arm": "filtered100",
+    "repeat": 1
+  },
+  {
+    "run_id": "apple_filtered100_2",
+    "task_id": "apple",
+    "arm": "filtered100",
+    "repeat": 2
+  },
+  {
+    "run_id": "microsoft_legacy12_1",
+    "task_id": "microsoft",
+    "arm": "legacy12",
+    "repeat": 1
+  },
+  {
+    "run_id": "microsoft_legacy12_2",
+    "task_id": "microsoft",
+    "arm": "legacy12",
+    "repeat": 2
+  },
+  {
+    "run_id": "microsoft_wide100_1",
+    "task_id": "microsoft",
+    "arm": "wide100",
+    "repeat": 1
+  },
+  {
+    "run_id": "microsoft_wide100_2",
+    "task_id": "microsoft",
+    "arm": "wide100",
+    "repeat": 2
+  },
+  {
+    "run_id": "microsoft_filtered100_1",
+    "task_id": "microsoft",
+    "arm": "filtered100",
+    "repeat": 1
+  },
+  {
+    "run_id": "microsoft_filtered100_2",
+    "task_id": "microsoft",
+    "arm": "filtered100",
+    "repeat": 2
+  },
+  {
+    "run_id": "walmart_legacy12_1",
+    "task_id": "walmart",
+    "arm": "legacy12",
+    "repeat": 1
+  },
+  {
+    "run_id": "walmart_legacy12_2",
+    "task_id": "walmart",
+    "arm": "legacy12",
+    "repeat": 2
+  },
+  {
+    "run_id": "walmart_wide100_1",
+    "task_id": "walmart",
+    "arm": "wide100",
+    "repeat": 1
+  },
+  {
+    "run_id": "walmart_wide100_2",
+    "task_id": "walmart",
+    "arm": "wide100",
+    "repeat": 2
+  },
+  {
+    "run_id": "walmart_filtered100_1",
+    "task_id": "walmart",
+    "arm": "filtered100",
+    "repeat": 1
+  },
+  {
+    "run_id": "walmart_filtered100_2",
+    "task_id": "walmart",
+    "arm": "filtered100",
+    "repeat": 2
+  }
+]

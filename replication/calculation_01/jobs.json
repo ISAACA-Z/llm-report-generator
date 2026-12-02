@@ -1,0 +1,834 @@
+[
+  {
+    "task_id": "alphabet",
+    "repeat": 1,
+    "expected_available": [
+      "Q3",
+      "Q4"
+    ],
+    "arm": "planning_only",
+    "run_id": "alphabet_web_late_planning_only_1",
+    "source_condition": "web_late",
+    "historical_run_id": "alphabet_web_late_1"
+  },
+  {
+    "task_id": "alphabet",
+    "repeat": 1,
+    "expected_available": [
+      "Q3",
+      "Q4"
+    ],
+    "arm": "tool",
+    "run_id": "alphabet_web_late_tool_1",
+    "source_condition": "web_late",
+    "historical_run_id": "alphabet_web_late_1"
+  },
+  {
+    "task_id": "alphabet",
+    "repeat": 2,
+    "expected_available": [
+      "Q3",
+      "Q4"
+    ],
+    "arm": "planning_only",
+    "run_id": "alphabet_web_late_planning_only_2",
+    "source_condition": "web_late",
+    "historical_run_id": "alphabet_web_late_2"
+  },
+  {
+    "task_id": "alphabet",
+    "repeat": 2,
+    "expected_available": [
+      "Q3",
+      "Q4"
+    ],
+    "arm": "tool",
+    "run_id": "alphabet_web_late_tool_2",
+    "source_condition": "web_late",
+    "historical_run_id": "alphabet_web_late_2"
+  },
+  {
+    "task_id": "alphabet",
+    "repeat": 1,
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "arm": "planning_only",
+    "run_id": "alphabet_hybrid_planning_only_1",
+    "source_condition": "hybrid",
+    "historical_run_id": "alphabet_hybrid_1"
+  },
+  {
+    "task_id": "alphabet",
+    "repeat": 1,
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "arm": "tool",
+    "run_id": "alphabet_hybrid_tool_1",
+    "source_condition": "hybrid",
+    "historical_run_id": "alphabet_hybrid_1"
+  },
+  {
+    "task_id": "alphabet",
+    "repeat": 2,
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "arm": "planning_only",
+    "run_id": "alphabet_hybrid_planning_only_2",
+    "source_condition": "hybrid",
+    "historical_run_id": "alphabet_hybrid_2"
+  },
+  {
+    "task_id": "alphabet",
+    "repeat": 2,
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "arm": "tool",
+    "run_id": "alphabet_hybrid_tool_2",
+    "source_condition": "hybrid",
+    "historical_run_id": "alphabet_hybrid_2"
+  },
+  {
+    "task_id": "amazon",
+    "repeat": 1,
+    "expected_available": [
+      "Q3",
+      "Q4"
+    ],
+    "arm": "planning_only",
+    "run_id": "amazon_web_late_planning_only_1",
+    "source_condition": "web_late",
+    "historical_run_id": "amazon_web_late_1"
+  },
+  {
+    "task_id": "amazon",
+    "repeat": 1,
+    "expected_available": [
+      "Q3",
+      "Q4"
+    ],
+    "arm": "tool",
+    "run_id": "amazon_web_late_tool_1",
+    "source_condition": "web_late",
+    "historical_run_id": "amazon_web_late_1"
+  },
+  {
+    "task_id": "amazon",
+    "repeat": 2,
+    "expected_available": [
+      "Q3",
+      "Q4"
+    ],
+    "arm": "planning_only",
+    "run_id": "amazon_web_late_planning_only_2",
+    "source_condition": "web_late",
+    "historical_run_id": "amazon_web_late_2"
+  },
+  {
+    "task_id": "amazon",
+    "repeat": 2,
+    "expected_available": [
+      "Q3",
+      "Q4"
+    ],
+    "arm": "tool",
+    "run_id": "amazon_web_late_tool_2",
+    "source_condition": "web_late",
+    "historical_run_id": "amazon_web_late_2"
+  },
+  {
+    "task_id": "amazon",
+    "repeat": 1,
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "arm": "planning_only",
+    "run_id": "amazon_hybrid_planning_only_1",
+    "source_condition": "hybrid",
+    "historical_run_id": "amazon_hybrid_1"
+  },
+  {
+    "task_id": "amazon",
+    "repeat": 1,
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "arm": "tool",
+    "run_id": "amazon_hybrid_tool_1",
+    "source_condition": "hybrid",
+    "historical_run_id": "amazon_hybrid_1"
+  },
+  {
+    "task_id": "amazon",
+    "repeat": 2,
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "arm": "planning_only",
+    "run_id": "amazon_hybrid_planning_only_2",
+    "source_condition": "hybrid",
+    "historical_run_id": "amazon_hybrid_2"
+  },
+  {
+    "task_id": "amazon",
+    "repeat": 2,
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "arm": "tool",
+    "run_id": "amazon_hybrid_tool_2",
+    "source_condition": "hybrid",
+    "historical_run_id": "amazon_hybrid_2"
+  },
+  {
+    "task_id": "amd",
+    "repeat": 1,
+    "expected_available": [
+      "Q3",
+      "Q4"
+    ],
+    "arm": "planning_only",
+    "run_id": "amd_web_late_planning_only_1",
+    "source_condition": "web_late",
+    "historical_run_id": "amd_web_late_1"
+  },
+  {
+    "task_id": "amd",
+    "repeat": 1,
+    "expected_available": [
+      "Q3",
+      "Q4"
+    ],
+    "arm": "tool",
+    "run_id": "amd_web_late_tool_1",
+    "source_condition": "web_late",
+    "historical_run_id": "amd_web_late_1"
+  },
+  {
+    "task_id": "amd",
+    "repeat": 2,
+    "expected_available": [
+      "Q3",
+      "Q4"
+    ],
+    "arm": "planning_only",
+    "run_id": "amd_web_late_planning_only_2",
+    "source_condition": "web_late",
+    "historical_run_id": "amd_web_late_2"
+  },
+  {
+    "task_id": "amd",
+    "repeat": 2,
+    "expected_available": [
+      "Q3",
+      "Q4"
+    ],
+    "arm": "tool",
+    "run_id": "amd_web_late_tool_2",
+    "source_condition": "web_late",
+    "historical_run_id": "amd_web_late_2"
+  },
+  {
+    "task_id": "amd",
+    "repeat": 1,
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "arm": "planning_only",
+    "run_id": "amd_hybrid_planning_only_1",
+    "source_condition": "hybrid",
+    "historical_run_id": "amd_hybrid_1"
+  },
+  {
+    "task_id": "amd",
+    "repeat": 1,
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "arm": "tool",
+    "run_id": "amd_hybrid_tool_1",
+    "source_condition": "hybrid",
+    "historical_run_id": "amd_hybrid_1"
+  },
+  {
+    "task_id": "amd",
+    "repeat": 2,
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "arm": "planning_only",
+    "run_id": "amd_hybrid_planning_only_2",
+    "source_condition": "hybrid",
+    "historical_run_id": "amd_hybrid_2"
+  },
+  {
+    "task_id": "amd",
+    "repeat": 2,
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "arm": "tool",
+    "run_id": "amd_hybrid_tool_2",
+    "source_condition": "hybrid",
+    "historical_run_id": "amd_hybrid_2"
+  },
+  {
+    "task_id": "apple",
+    "repeat": 1,
+    "expected_available": [
+      "Q3",
+      "Q4"
+    ],
+    "arm": "planning_only",
+    "run_id": "apple_web_late_planning_only_1",
+    "source_condition": "web_late",
+    "historical_run_id": "apple_web_late_1"
+  },
+  {
+    "task_id": "apple",
+    "repeat": 1,
+    "expected_available": [
+      "Q3",
+      "Q4"
+    ],
+    "arm": "tool",
+    "run_id": "apple_web_late_tool_1",
+    "source_condition": "web_late",
+    "historical_run_id": "apple_web_late_1"
+  },
+  {
+    "task_id": "apple",
+    "repeat": 2,
+    "expected_available": [
+      "Q3",
+      "Q4"
+    ],
+    "arm": "planning_only",
+    "run_id": "apple_web_late_planning_only_2",
+    "source_condition": "web_late",
+    "historical_run_id": "apple_web_late_2"
+  },
+  {
+    "task_id": "apple",
+    "repeat": 2,
+    "expected_available": [
+      "Q3",
+      "Q4"
+    ],
+    "arm": "tool",
+    "run_id": "apple_web_late_tool_2",
+    "source_condition": "web_late",
+    "historical_run_id": "apple_web_late_2"
+  },
+  {
+    "task_id": "apple",
+    "repeat": 1,
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "arm": "planning_only",
+    "run_id": "apple_hybrid_planning_only_1",
+    "source_condition": "hybrid",
+    "historical_run_id": "apple_hybrid_1"
+  },
+  {
+    "task_id": "apple",
+    "repeat": 1,
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "arm": "tool",
+    "run_id": "apple_hybrid_tool_1",
+    "source_condition": "hybrid",
+    "historical_run_id": "apple_hybrid_1"
+  },
+  {
+    "task_id": "apple",
+    "repeat": 2,
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "arm": "planning_only",
+    "run_id": "apple_hybrid_planning_only_2",
+    "source_condition": "hybrid",
+    "historical_run_id": "apple_hybrid_2"
+  },
+  {
+    "task_id": "apple",
+    "repeat": 2,
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "arm": "tool",
+    "run_id": "apple_hybrid_tool_2",
+    "source_condition": "hybrid",
+    "historical_run_id": "apple_hybrid_2"
+  },
+  {
+    "task_id": "intel",
+    "repeat": 1,
+    "expected_available": [
+      "Q3",
+      "Q4"
+    ],
+    "arm": "planning_only",
+    "run_id": "intel_web_late_planning_only_1",
+    "source_condition": "web_late",
+    "historical_run_id": "intel_web_late_1"
+  },
+  {
+    "task_id": "intel",
+    "repeat": 1,
+    "expected_available": [
+      "Q3",
+      "Q4"
+    ],
+    "arm": "tool",
+    "run_id": "intel_web_late_tool_1",
+    "source_condition": "web_late",
+    "historical_run_id": "intel_web_late_1"
+  },
+  {
+    "task_id": "intel",
+    "repeat": 2,
+    "expected_available": [
+      "Q3",
+      "Q4"
+    ],
+    "arm": "planning_only",
+    "run_id": "intel_web_late_planning_only_2",
+    "source_condition": "web_late",
+    "historical_run_id": "intel_web_late_2"
+  },
+  {
+    "task_id": "intel",
+    "repeat": 2,
+    "expected_available": [
+      "Q3",
+      "Q4"
+    ],
+    "arm": "tool",
+    "run_id": "intel_web_late_tool_2",
+    "source_condition": "web_late",
+    "historical_run_id": "intel_web_late_2"
+  },
+  {
+    "task_id": "intel",
+    "repeat": 1,
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "arm": "planning_only",
+    "run_id": "intel_hybrid_planning_only_1",
+    "source_condition": "hybrid",
+    "historical_run_id": "intel_hybrid_1"
+  },
+  {
+    "task_id": "intel",
+    "repeat": 1,
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "arm": "tool",
+    "run_id": "intel_hybrid_tool_1",
+    "source_condition": "hybrid",
+    "historical_run_id": "intel_hybrid_1"
+  },
+  {
+    "task_id": "intel",
+    "repeat": 2,
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "arm": "planning_only",
+    "run_id": "intel_hybrid_planning_only_2",
+    "source_condition": "hybrid",
+    "historical_run_id": "intel_hybrid_2"
+  },
+  {
+    "task_id": "intel",
+    "repeat": 2,
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "arm": "tool",
+    "run_id": "intel_hybrid_tool_2",
+    "source_condition": "hybrid",
+    "historical_run_id": "intel_hybrid_2"
+  },
+  {
+    "task_id": "meta",
+    "repeat": 1,
+    "expected_available": [
+      "Q3",
+      "Q4"
+    ],
+    "arm": "planning_only",
+    "run_id": "meta_web_late_planning_only_1",
+    "source_condition": "web_late",
+    "historical_run_id": "meta_web_late_1"
+  },
+  {
+    "task_id": "meta",
+    "repeat": 1,
+    "expected_available": [
+      "Q3",
+      "Q4"
+    ],
+    "arm": "tool",
+    "run_id": "meta_web_late_tool_1",
+    "source_condition": "web_late",
+    "historical_run_id": "meta_web_late_1"
+  },
+  {
+    "task_id": "meta",
+    "repeat": 2,
+    "expected_available": [
+      "Q3",
+      "Q4"
+    ],
+    "arm": "planning_only",
+    "run_id": "meta_web_late_planning_only_2",
+    "source_condition": "web_late",
+    "historical_run_id": "meta_web_late_2"
+  },
+  {
+    "task_id": "meta",
+    "repeat": 2,
+    "expected_available": [
+      "Q3",
+      "Q4"
+    ],
+    "arm": "tool",
+    "run_id": "meta_web_late_tool_2",
+    "source_condition": "web_late",
+    "historical_run_id": "meta_web_late_2"
+  },
+  {
+    "task_id": "meta",
+    "repeat": 1,
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "arm": "planning_only",
+    "run_id": "meta_hybrid_planning_only_1",
+    "source_condition": "hybrid",
+    "historical_run_id": "meta_hybrid_1"
+  },
+  {
+    "task_id": "meta",
+    "repeat": 1,
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "arm": "tool",
+    "run_id": "meta_hybrid_tool_1",
+    "source_condition": "hybrid",
+    "historical_run_id": "meta_hybrid_1"
+  },
+  {
+    "task_id": "meta",
+    "repeat": 2,
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "arm": "planning_only",
+    "run_id": "meta_hybrid_planning_only_2",
+    "source_condition": "hybrid",
+    "historical_run_id": "meta_hybrid_2"
+  },
+  {
+    "task_id": "meta",
+    "repeat": 2,
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "arm": "tool",
+    "run_id": "meta_hybrid_tool_2",
+    "source_condition": "hybrid",
+    "historical_run_id": "meta_hybrid_2"
+  },
+  {
+    "task_id": "microsoft",
+    "repeat": 1,
+    "expected_available": [
+      "Q3",
+      "Q4"
+    ],
+    "arm": "planning_only",
+    "run_id": "microsoft_web_late_planning_only_1",
+    "source_condition": "web_late",
+    "historical_run_id": "microsoft_web_late_1"
+  },
+  {
+    "task_id": "microsoft",
+    "repeat": 1,
+    "expected_available": [
+      "Q3",
+      "Q4"
+    ],
+    "arm": "tool",
+    "run_id": "microsoft_web_late_tool_1",
+    "source_condition": "web_late",
+    "historical_run_id": "microsoft_web_late_1"
+  },
+  {
+    "task_id": "microsoft",
+    "repeat": 2,
+    "expected_available": [
+      "Q3",
+      "Q4"
+    ],
+    "arm": "planning_only",
+    "run_id": "microsoft_web_late_planning_only_2",
+    "source_condition": "web_late",
+    "historical_run_id": "microsoft_web_late_2"
+  },
+  {
+    "task_id": "microsoft",
+    "repeat": 2,
+    "expected_available": [
+      "Q3",
+      "Q4"
+    ],
+    "arm": "tool",
+    "run_id": "microsoft_web_late_tool_2",
+    "source_condition": "web_late",
+    "historical_run_id": "microsoft_web_late_2"
+  },
+  {
+    "task_id": "microsoft",
+    "repeat": 1,
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "arm": "planning_only",
+    "run_id": "microsoft_hybrid_planning_only_1",
+    "source_condition": "hybrid",
+    "historical_run_id": "microsoft_hybrid_1"
+  },
+  {
+    "task_id": "microsoft",
+    "repeat": 1,
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "arm": "tool",
+    "run_id": "microsoft_hybrid_tool_1",
+    "source_condition": "hybrid",
+    "historical_run_id": "microsoft_hybrid_1"
+  },
+  {
+    "task_id": "microsoft",
+    "repeat": 2,
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "arm": "planning_only",
+    "run_id": "microsoft_hybrid_planning_only_2",
+    "source_condition": "hybrid",
+    "historical_run_id": "microsoft_hybrid_2"
+  },
+  {
+    "task_id": "microsoft",
+    "repeat": 2,
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "arm": "tool",
+    "run_id": "microsoft_hybrid_tool_2",
+    "source_condition": "hybrid",
+    "historical_run_id": "microsoft_hybrid_2"
+  },
+  {
+    "task_id": "nvidia",
+    "repeat": 1,
+    "expected_available": [
+      "Q3",
+      "Q4"
+    ],
+    "arm": "planning_only",
+    "run_id": "nvidia_web_late_planning_only_1",
+    "source_condition": "web_late",
+    "historical_run_id": "nvidia_web_late_1"
+  },
+  {
+    "task_id": "nvidia",
+    "repeat": 1,
+    "expected_available": [
+      "Q3",
+      "Q4"
+    ],
+    "arm": "tool",
+    "run_id": "nvidia_web_late_tool_1",
+    "source_condition": "web_late",
+    "historical_run_id": "nvidia_web_late_1"
+  },
+  {
+    "task_id": "nvidia",
+    "repeat": 2,
+    "expected_available": [
+      "Q3",
+      "Q4"
+    ],
+    "arm": "planning_only",
+    "run_id": "nvidia_web_late_planning_only_2",
+    "source_condition": "web_late",
+    "historical_run_id": "nvidia_web_late_2"
+  },
+  {
+    "task_id": "nvidia",
+    "repeat": 2,
+    "expected_available": [
+      "Q3",
+      "Q4"
+    ],
+    "arm": "tool",
+    "run_id": "nvidia_web_late_tool_2",
+    "source_condition": "web_late",
+    "historical_run_id": "nvidia_web_late_2"
+  },
+  {
+    "task_id": "nvidia",
+    "repeat": 1,
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "arm": "planning_only",
+    "run_id": "nvidia_hybrid_planning_only_1",
+    "source_condition": "hybrid",
+    "historical_run_id": "nvidia_hybrid_1"
+  },
+  {
+    "task_id": "nvidia",
+    "repeat": 1,
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "arm": "tool",
+    "run_id": "nvidia_hybrid_tool_1",
+    "source_condition": "hybrid",
+    "historical_run_id": "nvidia_hybrid_1"
+  },
+  {
+    "task_id": "nvidia",
+    "repeat": 2,
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "arm": "planning_only",
+    "run_id": "nvidia_hybrid_planning_only_2",
+    "source_condition": "hybrid",
+    "historical_run_id": "nvidia_hybrid_2"
+  },
+  {
+    "task_id": "nvidia",
+    "repeat": 2,
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "arm": "tool",
+    "run_id": "nvidia_hybrid_tool_2",
+    "source_condition": "hybrid",
+    "historical_run_id": "nvidia_hybrid_2"
+  }
+]

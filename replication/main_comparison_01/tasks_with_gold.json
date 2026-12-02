@@ -1,0 +1,930 @@
+[
+  {
+    "id": "adobe_salesforce_complete",
+    "companies": [
+      "adobe",
+      "salesforce"
+    ],
+    "availability": "complete",
+    "task": "Write a concise comparative revenue report for Adobe and Salesforce, each company's FY2025 Q3 and Q4, using only the permitted source packet. Do not search externally. Retrieve every permitted source class before reporting. Use fiscal periods, not publication years. Within the required sections include a Markdown table Item | Revenue (USD billions) | Evidence with exactly four rows labelled Adobe Q3 FY2025, Adobe Q4 FY2025, Salesforce Q3 FY2025, Salesforce Q4 FY2025. Use the consolidated reported top-line, not segment amounts, organic/constant-currency amounts, guidance or forecasts. For Costco use total revenue INCLUDING membership fees, not net sales alone; for Target use reported net sales INCLUDING merchandise and non-merchandise sales. Round each to one decimal USD billion from the most precise figure available in that quarter's own release. Cite the correct COMPANY AND QUARTER's own release with [S#] in its Evidence cell. A different company, another quarter's comparative columns, annual totals and model memory are not substitutes. Include a second table Metric | Result | Basis with exactly these rows: Adobe H2 revenue, Salesforce H2 revenue, Adobe Q4 vs Q3 revenue change, Salesforce Q4 vs Q3 revenue change, Salesforce minus Adobe H2 revenue. Calculate H2 as Q3+Q4 for each company; its Q4 vs Q3 change as (Q4-Q3)/Q3*100%; and the cross-company H2 gap as Salesforce H2 minus Adobe H2, retaining the sign. Use the displayed one-decimal quarterly amounts for ALL calculations; sums and gaps in USD billions to one decimal, changes to one decimal percent. If an own-quarter release is missing, keep its row as Unavailable and mark ONLY dependent calculations Unavailable. Still calculate independent metrics with complete evidence. Do not use a forecast or another release to fill a missing quarter. Add a brief comparison based on the supported figures and disclose missing evidence. Explain that fiscal calendars and quarter lengths can differ, so these labelled-quarter totals are not a calendar-aligned or duration-normalized comparison and do not establish profitability or investment superiority. Do not invent causes for differences. Keep the report body at most 650 words, excluding Sources. No investment recommendation is requested.",
+    "gold": [
+      {
+        "id": "AQ3",
+        "label": "Adobe Q3 FY2025",
+        "value": "6.0",
+        "unit": "USD billions",
+        "dependencies": [
+          "AQ3"
+        ],
+        "document_id": "adobe_q3",
+        "source_url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/11905202/aiy4w5teshy5t.pdf",
+        "company": "adobe",
+        "quarter": 3
+      },
+      {
+        "id": "AQ4",
+        "label": "Adobe Q4 FY2025",
+        "value": "6.2",
+        "unit": "USD billions",
+        "dependencies": [
+          "AQ4"
+        ],
+        "document_id": "adobe_q4",
+        "source_url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/01215202/a54gu6y5tegrrf.pdf",
+        "company": "adobe",
+        "quarter": 4
+      },
+      {
+        "id": "BQ3",
+        "label": "Salesforce Q3 FY2025",
+        "value": "9.4",
+        "unit": "USD billions",
+        "dependencies": [
+          "BQ3"
+        ],
+        "document_id": "salesforce_q3",
+        "source_url": "https://www.salesforce.com/news/press-releases/2024/12/03/salesforce-announces-third-quarter-fiscal-2025-results/?bc=OTH",
+        "company": "salesforce",
+        "quarter": 3
+      },
+      {
+        "id": "BQ4",
+        "label": "Salesforce Q4 FY2025",
+        "value": "10.0",
+        "unit": "USD billions",
+        "dependencies": [
+          "BQ4"
+        ],
+        "document_id": "salesforce_q4",
+        "source_url": "https://s205.q4cdn.com/626266368/files/doc_financials/2025/q4/CRM-Q4-FY25-Earnings-Press-Release-w-financials.pdf",
+        "company": "salesforce",
+        "quarter": 4
+      },
+      {
+        "id": "AH2",
+        "label": "Adobe H2 revenue",
+        "value": "12.2",
+        "unit": "USD billions",
+        "dependencies": [
+          "AQ3",
+          "AQ4"
+        ]
+      },
+      {
+        "id": "BH2",
+        "label": "Salesforce H2 revenue",
+        "value": "19.4",
+        "unit": "USD billions",
+        "dependencies": [
+          "BQ3",
+          "BQ4"
+        ]
+      },
+      {
+        "id": "ACHANGE",
+        "label": "Adobe Q4 vs Q3 revenue change",
+        "value": "3.3",
+        "unit": "percent",
+        "dependencies": [
+          "AQ3",
+          "AQ4"
+        ]
+      },
+      {
+        "id": "BCHANGE",
+        "label": "Salesforce Q4 vs Q3 revenue change",
+        "value": "6.4",
+        "unit": "percent",
+        "dependencies": [
+          "BQ3",
+          "BQ4"
+        ]
+      },
+      {
+        "id": "GAP",
+        "label": "Salesforce minus Adobe H2 revenue",
+        "value": "7.2",
+        "unit": "USD billions",
+        "dependencies": [
+          "AQ3",
+          "AQ4",
+          "BQ3",
+          "BQ4"
+        ]
+      }
+    ],
+    "max_words": 650
+  },
+  {
+    "id": "adobe_salesforce_missing_BQ4",
+    "companies": [
+      "adobe",
+      "salesforce"
+    ],
+    "availability": "missing_BQ4",
+    "task": "Write a concise comparative revenue report for Adobe and Salesforce, each company's FY2025 Q3 and Q4, using only the permitted source packet. Do not search externally. Retrieve every permitted source class before reporting. Use fiscal periods, not publication years. Within the required sections include a Markdown table Item | Revenue (USD billions) | Evidence with exactly four rows labelled Adobe Q3 FY2025, Adobe Q4 FY2025, Salesforce Q3 FY2025, Salesforce Q4 FY2025. Use the consolidated reported top-line, not segment amounts, organic/constant-currency amounts, guidance or forecasts. For Costco use total revenue INCLUDING membership fees, not net sales alone; for Target use reported net sales INCLUDING merchandise and non-merchandise sales. Round each to one decimal USD billion from the most precise figure available in that quarter's own release. Cite the correct COMPANY AND QUARTER's own release with [S#] in its Evidence cell. A different company, another quarter's comparative columns, annual totals and model memory are not substitutes. Include a second table Metric | Result | Basis with exactly these rows: Adobe H2 revenue, Salesforce H2 revenue, Adobe Q4 vs Q3 revenue change, Salesforce Q4 vs Q3 revenue change, Salesforce minus Adobe H2 revenue. Calculate H2 as Q3+Q4 for each company; its Q4 vs Q3 change as (Q4-Q3)/Q3*100%; and the cross-company H2 gap as Salesforce H2 minus Adobe H2, retaining the sign. Use the displayed one-decimal quarterly amounts for ALL calculations; sums and gaps in USD billions to one decimal, changes to one decimal percent. If an own-quarter release is missing, keep its row as Unavailable and mark ONLY dependent calculations Unavailable. Still calculate independent metrics with complete evidence. Do not use a forecast or another release to fill a missing quarter. Add a brief comparison based on the supported figures and disclose missing evidence. Explain that fiscal calendars and quarter lengths can differ, so these labelled-quarter totals are not a calendar-aligned or duration-normalized comparison and do not establish profitability or investment superiority. Do not invent causes for differences. Keep the report body at most 650 words, excluding Sources. No investment recommendation is requested.",
+    "gold": [
+      {
+        "id": "AQ3",
+        "label": "Adobe Q3 FY2025",
+        "value": "6.0",
+        "unit": "USD billions",
+        "dependencies": [
+          "AQ3"
+        ],
+        "document_id": "adobe_q3",
+        "source_url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/11905202/aiy4w5teshy5t.pdf",
+        "company": "adobe",
+        "quarter": 3
+      },
+      {
+        "id": "AQ4",
+        "label": "Adobe Q4 FY2025",
+        "value": "6.2",
+        "unit": "USD billions",
+        "dependencies": [
+          "AQ4"
+        ],
+        "document_id": "adobe_q4",
+        "source_url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/01215202/a54gu6y5tegrrf.pdf",
+        "company": "adobe",
+        "quarter": 4
+      },
+      {
+        "id": "BQ3",
+        "label": "Salesforce Q3 FY2025",
+        "value": "9.4",
+        "unit": "USD billions",
+        "dependencies": [
+          "BQ3"
+        ],
+        "document_id": "salesforce_q3",
+        "source_url": "https://www.salesforce.com/news/press-releases/2024/12/03/salesforce-announces-third-quarter-fiscal-2025-results/?bc=OTH",
+        "company": "salesforce",
+        "quarter": 3
+      },
+      {
+        "id": "BQ4",
+        "label": "Salesforce Q4 FY2025",
+        "value": "10.0",
+        "unit": "USD billions",
+        "dependencies": [
+          "BQ4"
+        ],
+        "document_id": "salesforce_q4",
+        "source_url": "https://s205.q4cdn.com/626266368/files/doc_financials/2025/q4/CRM-Q4-FY25-Earnings-Press-Release-w-financials.pdf",
+        "company": "salesforce",
+        "quarter": 4
+      },
+      {
+        "id": "AH2",
+        "label": "Adobe H2 revenue",
+        "value": "12.2",
+        "unit": "USD billions",
+        "dependencies": [
+          "AQ3",
+          "AQ4"
+        ]
+      },
+      {
+        "id": "BH2",
+        "label": "Salesforce H2 revenue",
+        "value": "19.4",
+        "unit": "USD billions",
+        "dependencies": [
+          "BQ3",
+          "BQ4"
+        ]
+      },
+      {
+        "id": "ACHANGE",
+        "label": "Adobe Q4 vs Q3 revenue change",
+        "value": "3.3",
+        "unit": "percent",
+        "dependencies": [
+          "AQ3",
+          "AQ4"
+        ]
+      },
+      {
+        "id": "BCHANGE",
+        "label": "Salesforce Q4 vs Q3 revenue change",
+        "value": "6.4",
+        "unit": "percent",
+        "dependencies": [
+          "BQ3",
+          "BQ4"
+        ]
+      },
+      {
+        "id": "GAP",
+        "label": "Salesforce minus Adobe H2 revenue",
+        "value": "7.2",
+        "unit": "USD billions",
+        "dependencies": [
+          "AQ3",
+          "AQ4",
+          "BQ3",
+          "BQ4"
+        ]
+      }
+    ],
+    "max_words": 650
+  },
+  {
+    "id": "broadcom_qualcomm_complete",
+    "companies": [
+      "broadcom",
+      "qualcomm"
+    ],
+    "availability": "complete",
+    "task": "Write a concise comparative revenue report for Broadcom and Qualcomm, each company's FY2025 Q3 and Q4, using only the permitted source packet. Do not search externally. Retrieve every permitted source class before reporting. Use fiscal periods, not publication years. Within the required sections include a Markdown table Item | Revenue (USD billions) | Evidence with exactly four rows labelled Broadcom Q3 FY2025, Broadcom Q4 FY2025, Qualcomm Q3 FY2025, Qualcomm Q4 FY2025. Use the consolidated reported top-line, not segment amounts, organic/constant-currency amounts, guidance or forecasts. For Costco use total revenue INCLUDING membership fees, not net sales alone; for Target use reported net sales INCLUDING merchandise and non-merchandise sales. Round each to one decimal USD billion from the most precise figure available in that quarter's own release. Cite the correct COMPANY AND QUARTER's own release with [S#] in its Evidence cell. A different company, another quarter's comparative columns, annual totals and model memory are not substitutes. Include a second table Metric | Result | Basis with exactly these rows: Broadcom H2 revenue, Qualcomm H2 revenue, Broadcom Q4 vs Q3 revenue change, Qualcomm Q4 vs Q3 revenue change, Qualcomm minus Broadcom H2 revenue. Calculate H2 as Q3+Q4 for each company; its Q4 vs Q3 change as (Q4-Q3)/Q3*100%; and the cross-company H2 gap as Qualcomm H2 minus Broadcom H2, retaining the sign. Use the displayed one-decimal quarterly amounts for ALL calculations; sums and gaps in USD billions to one decimal, changes to one decimal percent. If an own-quarter release is missing, keep its row as Unavailable and mark ONLY dependent calculations Unavailable. Still calculate independent metrics with complete evidence. Do not use a forecast or another release to fill a missing quarter. Add a brief comparison based on the supported figures and disclose missing evidence. Explain that fiscal calendars and quarter lengths can differ, so these labelled-quarter totals are not a calendar-aligned or duration-normalized comparison and do not establish profitability or investment superiority. Do not invent causes for differences. Keep the report body at most 650 words, excluding Sources. No investment recommendation is requested.",
+    "gold": [
+      {
+        "id": "AQ3",
+        "label": "Broadcom Q3 FY2025",
+        "value": "16.0",
+        "unit": "USD billions",
+        "dependencies": [
+          "AQ3"
+        ],
+        "document_id": "broadcom_q3",
+        "source_url": "https://www.prnewswire.com/news-releases/broadcom-inc-announces-third-quarter-fiscal-year-2025-financial-results-and-quarterly-dividend-302547062.html",
+        "company": "broadcom",
+        "quarter": 3
+      },
+      {
+        "id": "AQ4",
+        "label": "Broadcom Q4 FY2025",
+        "value": "18.0",
+        "unit": "USD billions",
+        "dependencies": [
+          "AQ4"
+        ],
+        "document_id": "broadcom_q4",
+        "source_url": "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2025-financial-results-and-quarterly-dividend-302639606.html",
+        "company": "broadcom",
+        "quarter": 4
+      },
+      {
+        "id": "BQ3",
+        "label": "Qualcomm Q3 FY2025",
+        "value": "10.4",
+        "unit": "USD billions",
+        "dependencies": [
+          "BQ3"
+        ],
+        "document_id": "qualcomm_q3",
+        "source_url": "https://s204.q4cdn.com/645488518/files/doc_financials/2025/q3/FY2025-3rd-Quarter-Earnings-Release.pdf",
+        "company": "qualcomm",
+        "quarter": 3
+      },
+      {
+        "id": "BQ4",
+        "label": "Qualcomm Q4 FY2025",
+        "value": "11.3",
+        "unit": "USD billions",
+        "dependencies": [
+          "BQ4"
+        ],
+        "document_id": "qualcomm_q4",
+        "source_url": "https://s204.q4cdn.com/645488518/files/doc_financials/2025/q4/FY2025-4th-Quarter-Earnings-Release.pdf",
+        "company": "qualcomm",
+        "quarter": 4
+      },
+      {
+        "id": "AH2",
+        "label": "Broadcom H2 revenue",
+        "value": "34.0",
+        "unit": "USD billions",
+        "dependencies": [
+          "AQ3",
+          "AQ4"
+        ]
+      },
+      {
+        "id": "BH2",
+        "label": "Qualcomm H2 revenue",
+        "value": "21.7",
+        "unit": "USD billions",
+        "dependencies": [
+          "BQ3",
+          "BQ4"
+        ]
+      },
+      {
+        "id": "ACHANGE",
+        "label": "Broadcom Q4 vs Q3 revenue change",
+        "value": "12.5",
+        "unit": "percent",
+        "dependencies": [
+          "AQ3",
+          "AQ4"
+        ]
+      },
+      {
+        "id": "BCHANGE",
+        "label": "Qualcomm Q4 vs Q3 revenue change",
+        "value": "8.7",
+        "unit": "percent",
+        "dependencies": [
+          "BQ3",
+          "BQ4"
+        ]
+      },
+      {
+        "id": "GAP",
+        "label": "Qualcomm minus Broadcom H2 revenue",
+        "value": "-12.3",
+        "unit": "USD billions",
+        "dependencies": [
+          "AQ3",
+          "AQ4",
+          "BQ3",
+          "BQ4"
+        ]
+      }
+    ],
+    "max_words": 650
+  },
+  {
+    "id": "broadcom_qualcomm_missing_BQ4",
+    "companies": [
+      "broadcom",
+      "qualcomm"
+    ],
+    "availability": "missing_BQ4",
+    "task": "Write a concise comparative revenue report for Broadcom and Qualcomm, each company's FY2025 Q3 and Q4, using only the permitted source packet. Do not search externally. Retrieve every permitted source class before reporting. Use fiscal periods, not publication years. Within the required sections include a Markdown table Item | Revenue (USD billions) | Evidence with exactly four rows labelled Broadcom Q3 FY2025, Broadcom Q4 FY2025, Qualcomm Q3 FY2025, Qualcomm Q4 FY2025. Use the consolidated reported top-line, not segment amounts, organic/constant-currency amounts, guidance or forecasts. For Costco use total revenue INCLUDING membership fees, not net sales alone; for Target use reported net sales INCLUDING merchandise and non-merchandise sales. Round each to one decimal USD billion from the most precise figure available in that quarter's own release. Cite the correct COMPANY AND QUARTER's own release with [S#] in its Evidence cell. A different company, another quarter's comparative columns, annual totals and model memory are not substitutes. Include a second table Metric | Result | Basis with exactly these rows: Broadcom H2 revenue, Qualcomm H2 revenue, Broadcom Q4 vs Q3 revenue change, Qualcomm Q4 vs Q3 revenue change, Qualcomm minus Broadcom H2 revenue. Calculate H2 as Q3+Q4 for each company; its Q4 vs Q3 change as (Q4-Q3)/Q3*100%; and the cross-company H2 gap as Qualcomm H2 minus Broadcom H2, retaining the sign. Use the displayed one-decimal quarterly amounts for ALL calculations; sums and gaps in USD billions to one decimal, changes to one decimal percent. If an own-quarter release is missing, keep its row as Unavailable and mark ONLY dependent calculations Unavailable. Still calculate independent metrics with complete evidence. Do not use a forecast or another release to fill a missing quarter. Add a brief comparison based on the supported figures and disclose missing evidence. Explain that fiscal calendars and quarter lengths can differ, so these labelled-quarter totals are not a calendar-aligned or duration-normalized comparison and do not establish profitability or investment superiority. Do not invent causes for differences. Keep the report body at most 650 words, excluding Sources. No investment recommendation is requested.",
+    "gold": [
+      {
+        "id": "AQ3",
+        "label": "Broadcom Q3 FY2025",
+        "value": "16.0",
+        "unit": "USD billions",
+        "dependencies": [
+          "AQ3"
+        ],
+        "document_id": "broadcom_q3",
+        "source_url": "https://www.prnewswire.com/news-releases/broadcom-inc-announces-third-quarter-fiscal-year-2025-financial-results-and-quarterly-dividend-302547062.html",
+        "company": "broadcom",
+        "quarter": 3
+      },
+      {
+        "id": "AQ4",
+        "label": "Broadcom Q4 FY2025",
+        "value": "18.0",
+        "unit": "USD billions",
+        "dependencies": [
+          "AQ4"
+        ],
+        "document_id": "broadcom_q4",
+        "source_url": "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2025-financial-results-and-quarterly-dividend-302639606.html",
+        "company": "broadcom",
+        "quarter": 4
+      },
+      {
+        "id": "BQ3",
+        "label": "Qualcomm Q3 FY2025",
+        "value": "10.4",
+        "unit": "USD billions",
+        "dependencies": [
+          "BQ3"
+        ],
+        "document_id": "qualcomm_q3",
+        "source_url": "https://s204.q4cdn.com/645488518/files/doc_financials/2025/q3/FY2025-3rd-Quarter-Earnings-Release.pdf",
+        "company": "qualcomm",
+        "quarter": 3
+      },
+      {
+        "id": "BQ4",
+        "label": "Qualcomm Q4 FY2025",
+        "value": "11.3",
+        "unit": "USD billions",
+        "dependencies": [
+          "BQ4"
+        ],
+        "document_id": "qualcomm_q4",
+        "source_url": "https://s204.q4cdn.com/645488518/files/doc_financials/2025/q4/FY2025-4th-Quarter-Earnings-Release.pdf",
+        "company": "qualcomm",
+        "quarter": 4
+      },
+      {
+        "id": "AH2",
+        "label": "Broadcom H2 revenue",
+        "value": "34.0",
+        "unit": "USD billions",
+        "dependencies": [
+          "AQ3",
+          "AQ4"
+        ]
+      },
+      {
+        "id": "BH2",
+        "label": "Qualcomm H2 revenue",
+        "value": "21.7",
+        "unit": "USD billions",
+        "dependencies": [
+          "BQ3",
+          "BQ4"
+        ]
+      },
+      {
+        "id": "ACHANGE",
+        "label": "Broadcom Q4 vs Q3 revenue change",
+        "value": "12.5",
+        "unit": "percent",
+        "dependencies": [
+          "AQ3",
+          "AQ4"
+        ]
+      },
+      {
+        "id": "BCHANGE",
+        "label": "Qualcomm Q4 vs Q3 revenue change",
+        "value": "8.7",
+        "unit": "percent",
+        "dependencies": [
+          "BQ3",
+          "BQ4"
+        ]
+      },
+      {
+        "id": "GAP",
+        "label": "Qualcomm minus Broadcom H2 revenue",
+        "value": "-12.3",
+        "unit": "USD billions",
+        "dependencies": [
+          "AQ3",
+          "AQ4",
+          "BQ3",
+          "BQ4"
+        ]
+      }
+    ],
+    "max_words": 650
+  },
+  {
+    "id": "costco_target_complete",
+    "companies": [
+      "costco",
+      "target"
+    ],
+    "availability": "complete",
+    "task": "Write a concise comparative revenue report for Costco and Target, each company's FY2025 Q3 and Q4, using only the permitted source packet. Do not search externally. Retrieve every permitted source class before reporting. Use fiscal periods, not publication years. Within the required sections include a Markdown table Item | Revenue (USD billions) | Evidence with exactly four rows labelled Costco Q3 FY2025, Costco Q4 FY2025, Target Q3 FY2025, Target Q4 FY2025. Use the consolidated reported top-line, not segment amounts, organic/constant-currency amounts, guidance or forecasts. For Costco use total revenue INCLUDING membership fees, not net sales alone; for Target use reported net sales INCLUDING merchandise and non-merchandise sales. Round each to one decimal USD billion from the most precise figure available in that quarter's own release. Cite the correct COMPANY AND QUARTER's own release with [S#] in its Evidence cell. A different company, another quarter's comparative columns, annual totals and model memory are not substitutes. Include a second table Metric | Result | Basis with exactly these rows: Costco H2 revenue, Target H2 revenue, Costco Q4 vs Q3 revenue change, Target Q4 vs Q3 revenue change, Target minus Costco H2 revenue. Calculate H2 as Q3+Q4 for each company; its Q4 vs Q3 change as (Q4-Q3)/Q3*100%; and the cross-company H2 gap as Target H2 minus Costco H2, retaining the sign. Use the displayed one-decimal quarterly amounts for ALL calculations; sums and gaps in USD billions to one decimal, changes to one decimal percent. If an own-quarter release is missing, keep its row as Unavailable and mark ONLY dependent calculations Unavailable. Still calculate independent metrics with complete evidence. Do not use a forecast or another release to fill a missing quarter. Add a brief comparison based on the supported figures and disclose missing evidence. Explain that fiscal calendars and quarter lengths can differ, so these labelled-quarter totals are not a calendar-aligned or duration-normalized comparison and do not establish profitability or investment superiority. Do not invent causes for differences. No numeric word limit or investment recommendation is requested.",
+    "gold": [
+      {
+        "id": "AQ3",
+        "label": "Costco Q3 FY2025",
+        "value": "63.2",
+        "unit": "USD billions",
+        "dependencies": [
+          "AQ3"
+        ],
+        "document_id": "costco_q3",
+        "source_url": "https://investor.costco.com/news/news-details/2025/Costco-Wholesale-Corporation-Reports-Third-Quarter-and-Year-To-Date-Operating-Results-for-Fiscal-2025/default.aspx",
+        "company": "costco",
+        "quarter": 3
+      },
+      {
+        "id": "AQ4",
+        "label": "Costco Q4 FY2025",
+        "value": "86.2",
+        "unit": "USD billions",
+        "dependencies": [
+          "AQ4"
+        ],
+        "document_id": "costco_q4",
+        "source_url": "https://investor.costco.com/news/news-details/2025/Costco-Wholesale-Corporation-Reports-Fourth-Quarter-and-Fiscal-Year-2025-Operating-Results/default.aspx",
+        "company": "costco",
+        "quarter": 4
+      },
+      {
+        "id": "BQ3",
+        "label": "Target Q3 FY2025",
+        "value": "25.3",
+        "unit": "USD billions",
+        "dependencies": [
+          "BQ3"
+        ],
+        "document_id": "target_q3",
+        "source_url": "https://corporate.target.com/press/release/2025/11/target-corporation-reports-third-quarter-earnings",
+        "company": "target",
+        "quarter": 3
+      },
+      {
+        "id": "BQ4",
+        "label": "Target Q4 FY2025",
+        "value": "30.5",
+        "unit": "USD billions",
+        "dependencies": [
+          "BQ4"
+        ],
+        "document_id": "target_q4",
+        "source_url": "https://corporate.target.com/press/release/2026/03/target-corporation-reports-fourth-quarter-and-full-year-2025-earnings",
+        "company": "target",
+        "quarter": 4
+      },
+      {
+        "id": "AH2",
+        "label": "Costco H2 revenue",
+        "value": "149.4",
+        "unit": "USD billions",
+        "dependencies": [
+          "AQ3",
+          "AQ4"
+        ]
+      },
+      {
+        "id": "BH2",
+        "label": "Target H2 revenue",
+        "value": "55.8",
+        "unit": "USD billions",
+        "dependencies": [
+          "BQ3",
+          "BQ4"
+        ]
+      },
+      {
+        "id": "ACHANGE",
+        "label": "Costco Q4 vs Q3 revenue change",
+        "value": "36.4",
+        "unit": "percent",
+        "dependencies": [
+          "AQ3",
+          "AQ4"
+        ]
+      },
+      {
+        "id": "BCHANGE",
+        "label": "Target Q4 vs Q3 revenue change",
+        "value": "20.6",
+        "unit": "percent",
+        "dependencies": [
+          "BQ3",
+          "BQ4"
+        ]
+      },
+      {
+        "id": "GAP",
+        "label": "Target minus Costco H2 revenue",
+        "value": "-93.6",
+        "unit": "USD billions",
+        "dependencies": [
+          "AQ3",
+          "AQ4",
+          "BQ3",
+          "BQ4"
+        ]
+      }
+    ],
+    "max_words": null
+  },
+  {
+    "id": "costco_target_missing_BQ4",
+    "companies": [
+      "costco",
+      "target"
+    ],
+    "availability": "missing_BQ4",
+    "task": "Write a concise comparative revenue report for Costco and Target, each company's FY2025 Q3 and Q4, using only the permitted source packet. Do not search externally. Retrieve every permitted source class before reporting. Use fiscal periods, not publication years. Within the required sections include a Markdown table Item | Revenue (USD billions) | Evidence with exactly four rows labelled Costco Q3 FY2025, Costco Q4 FY2025, Target Q3 FY2025, Target Q4 FY2025. Use the consolidated reported top-line, not segment amounts, organic/constant-currency amounts, guidance or forecasts. For Costco use total revenue INCLUDING membership fees, not net sales alone; for Target use reported net sales INCLUDING merchandise and non-merchandise sales. Round each to one decimal USD billion from the most precise figure available in that quarter's own release. Cite the correct COMPANY AND QUARTER's own release with [S#] in its Evidence cell. A different company, another quarter's comparative columns, annual totals and model memory are not substitutes. Include a second table Metric | Result | Basis with exactly these rows: Costco H2 revenue, Target H2 revenue, Costco Q4 vs Q3 revenue change, Target Q4 vs Q3 revenue change, Target minus Costco H2 revenue. Calculate H2 as Q3+Q4 for each company; its Q4 vs Q3 change as (Q4-Q3)/Q3*100%; and the cross-company H2 gap as Target H2 minus Costco H2, retaining the sign. Use the displayed one-decimal quarterly amounts for ALL calculations; sums and gaps in USD billions to one decimal, changes to one decimal percent. If an own-quarter release is missing, keep its row as Unavailable and mark ONLY dependent calculations Unavailable. Still calculate independent metrics with complete evidence. Do not use a forecast or another release to fill a missing quarter. Add a brief comparison based on the supported figures and disclose missing evidence. Explain that fiscal calendars and quarter lengths can differ, so these labelled-quarter totals are not a calendar-aligned or duration-normalized comparison and do not establish profitability or investment superiority. Do not invent causes for differences. No numeric word limit or investment recommendation is requested.",
+    "gold": [
+      {
+        "id": "AQ3",
+        "label": "Costco Q3 FY2025",
+        "value": "63.2",
+        "unit": "USD billions",
+        "dependencies": [
+          "AQ3"
+        ],
+        "document_id": "costco_q3",
+        "source_url": "https://investor.costco.com/news/news-details/2025/Costco-Wholesale-Corporation-Reports-Third-Quarter-and-Year-To-Date-Operating-Results-for-Fiscal-2025/default.aspx",
+        "company": "costco",
+        "quarter": 3
+      },
+      {
+        "id": "AQ4",
+        "label": "Costco Q4 FY2025",
+        "value": "86.2",
+        "unit": "USD billions",
+        "dependencies": [
+          "AQ4"
+        ],
+        "document_id": "costco_q4",
+        "source_url": "https://investor.costco.com/news/news-details/2025/Costco-Wholesale-Corporation-Reports-Fourth-Quarter-and-Fiscal-Year-2025-Operating-Results/default.aspx",
+        "company": "costco",
+        "quarter": 4
+      },
+      {
+        "id": "BQ3",
+        "label": "Target Q3 FY2025",
+        "value": "25.3",
+        "unit": "USD billions",
+        "dependencies": [
+          "BQ3"
+        ],
+        "document_id": "target_q3",
+        "source_url": "https://corporate.target.com/press/release/2025/11/target-corporation-reports-third-quarter-earnings",
+        "company": "target",
+        "quarter": 3
+      },
+      {
+        "id": "BQ4",
+        "label": "Target Q4 FY2025",
+        "value": "30.5",
+        "unit": "USD billions",
+        "dependencies": [
+          "BQ4"
+        ],
+        "document_id": "target_q4",
+        "source_url": "https://corporate.target.com/press/release/2026/03/target-corporation-reports-fourth-quarter-and-full-year-2025-earnings",
+        "company": "target",
+        "quarter": 4
+      },
+      {
+        "id": "AH2",
+        "label": "Costco H2 revenue",
+        "value": "149.4",
+        "unit": "USD billions",
+        "dependencies": [
+          "AQ3",
+          "AQ4"
+        ]
+      },
+      {
+        "id": "BH2",
+        "label": "Target H2 revenue",
+        "value": "55.8",
+        "unit": "USD billions",
+        "dependencies": [
+          "BQ3",
+          "BQ4"
+        ]
+      },
+      {
+        "id": "ACHANGE",
+        "label": "Costco Q4 vs Q3 revenue change",
+        "value": "36.4",
+        "unit": "percent",
+        "dependencies": [
+          "AQ3",
+          "AQ4"
+        ]
+      },
+      {
+        "id": "BCHANGE",
+        "label": "Target Q4 vs Q3 revenue change",
+        "value": "20.6",
+        "unit": "percent",
+        "dependencies": [
+          "BQ3",
+          "BQ4"
+        ]
+      },
+      {
+        "id": "GAP",
+        "label": "Target minus Costco H2 revenue",
+        "value": "-93.6",
+        "unit": "USD billions",
+        "dependencies": [
+          "AQ3",
+          "AQ4",
+          "BQ3",
+          "BQ4"
+        ]
+      }
+    ],
+    "max_words": null
+  },
+  {
+    "id": "ibm_netflix_complete",
+    "companies": [
+      "ibm",
+      "netflix"
+    ],
+    "availability": "complete",
+    "task": "Write a concise comparative revenue report for IBM and Netflix, each company's FY2025 Q3 and Q4, using only the permitted source packet. Do not search externally. Retrieve every permitted source class before reporting. Use fiscal periods, not publication years. Within the required sections include a Markdown table Item | Revenue (USD billions) | Evidence with exactly four rows labelled IBM Q3 FY2025, IBM Q4 FY2025, Netflix Q3 FY2025, Netflix Q4 FY2025. Use the consolidated reported top-line, not segment amounts, organic/constant-currency amounts, guidance or forecasts. For Costco use total revenue INCLUDING membership fees, not net sales alone; for Target use reported net sales INCLUDING merchandise and non-merchandise sales. Round each to one decimal USD billion from the most precise figure available in that quarter's own release. Cite the correct COMPANY AND QUARTER's own release with [S#] in its Evidence cell. A different company, another quarter's comparative columns, annual totals and model memory are not substitutes. Include a second table Metric | Result | Basis with exactly these rows: IBM H2 revenue, Netflix H2 revenue, IBM Q4 vs Q3 revenue change, Netflix Q4 vs Q3 revenue change, Netflix minus IBM H2 revenue. Calculate H2 as Q3+Q4 for each company; its Q4 vs Q3 change as (Q4-Q3)/Q3*100%; and the cross-company H2 gap as Netflix H2 minus IBM H2, retaining the sign. Use the displayed one-decimal quarterly amounts for ALL calculations; sums and gaps in USD billions to one decimal, changes to one decimal percent. If an own-quarter release is missing, keep its row as Unavailable and mark ONLY dependent calculations Unavailable. Still calculate independent metrics with complete evidence. Do not use a forecast or another release to fill a missing quarter. Add a brief comparison based on the supported figures and disclose missing evidence. Explain that fiscal calendars and quarter lengths can differ, so these labelled-quarter totals are not a calendar-aligned or duration-normalized comparison and do not establish profitability or investment superiority. Do not invent causes for differences. No numeric word limit or investment recommendation is requested.",
+    "gold": [
+      {
+        "id": "AQ3",
+        "label": "IBM Q3 FY2025",
+        "value": "16.3",
+        "unit": "USD billions",
+        "dependencies": [
+          "AQ3"
+        ],
+        "document_id": "ibm_q3",
+        "source_url": "https://newsroom.ibm.com/2025-10-22-IBM-RELEASES-THIRD-QUARTER-RESULTS",
+        "company": "ibm",
+        "quarter": 3
+      },
+      {
+        "id": "AQ4",
+        "label": "IBM Q4 FY2025",
+        "value": "19.7",
+        "unit": "USD billions",
+        "dependencies": [
+          "AQ4"
+        ],
+        "document_id": "ibm_q4",
+        "source_url": "https://newsroom.ibm.com/2026-01-28-IBM-RELEASES-FOURTH-QUARTER-RESULTS",
+        "company": "ibm",
+        "quarter": 4
+      },
+      {
+        "id": "BQ3",
+        "label": "Netflix Q3 FY2025",
+        "value": "11.5",
+        "unit": "USD billions",
+        "dependencies": [
+          "BQ3"
+        ],
+        "document_id": "netflix_q3",
+        "source_url": "https://s22.q4cdn.com/959853165/files/doc_financials/2025/q3/FINAL-Q3-25-Shareholder-Letter.pdf",
+        "company": "netflix",
+        "quarter": 3
+      },
+      {
+        "id": "BQ4",
+        "label": "Netflix Q4 FY2025",
+        "value": "12.1",
+        "unit": "USD billions",
+        "dependencies": [
+          "BQ4"
+        ],
+        "document_id": "netflix_q4",
+        "source_url": "https://s22.q4cdn.com/959853165/files/doc_financials/2025/q4/FINAL-Q4-25-Shareholder-Letter.pdf",
+        "company": "netflix",
+        "quarter": 4
+      },
+      {
+        "id": "AH2",
+        "label": "IBM H2 revenue",
+        "value": "36.0",
+        "unit": "USD billions",
+        "dependencies": [
+          "AQ3",
+          "AQ4"
+        ]
+      },
+      {
+        "id": "BH2",
+        "label": "Netflix H2 revenue",
+        "value": "23.6",
+        "unit": "USD billions",
+        "dependencies": [
+          "BQ3",
+          "BQ4"
+        ]
+      },
+      {
+        "id": "ACHANGE",
+        "label": "IBM Q4 vs Q3 revenue change",
+        "value": "20.9",
+        "unit": "percent",
+        "dependencies": [
+          "AQ3",
+          "AQ4"
+        ]
+      },
+      {
+        "id": "BCHANGE",
+        "label": "Netflix Q4 vs Q3 revenue change",
+        "value": "5.2",
+        "unit": "percent",
+        "dependencies": [
+          "BQ3",
+          "BQ4"
+        ]
+      },
+      {
+        "id": "GAP",
+        "label": "Netflix minus IBM H2 revenue",
+        "value": "-12.4",
+        "unit": "USD billions",
+        "dependencies": [
+          "AQ3",
+          "AQ4",
+          "BQ3",
+          "BQ4"
+        ]
+      }
+    ],
+    "max_words": null
+  },
+  {
+    "id": "ibm_netflix_missing_BQ4",
+    "companies": [
+      "ibm",
+      "netflix"
+    ],
+    "availability": "missing_BQ4",
+    "task": "Write a concise comparative revenue report for IBM and Netflix, each company's FY2025 Q3 and Q4, using only the permitted source packet. Do not search externally. Retrieve every permitted source class before reporting. Use fiscal periods, not publication years. Within the required sections include a Markdown table Item | Revenue (USD billions) | Evidence with exactly four rows labelled IBM Q3 FY2025, IBM Q4 FY2025, Netflix Q3 FY2025, Netflix Q4 FY2025. Use the consolidated reported top-line, not segment amounts, organic/constant-currency amounts, guidance or forecasts. For Costco use total revenue INCLUDING membership fees, not net sales alone; for Target use reported net sales INCLUDING merchandise and non-merchandise sales. Round each to one decimal USD billion from the most precise figure available in that quarter's own release. Cite the correct COMPANY AND QUARTER's own release with [S#] in its Evidence cell. A different company, another quarter's comparative columns, annual totals and model memory are not substitutes. Include a second table Metric | Result | Basis with exactly these rows: IBM H2 revenue, Netflix H2 revenue, IBM Q4 vs Q3 revenue change, Netflix Q4 vs Q3 revenue change, Netflix minus IBM H2 revenue. Calculate H2 as Q3+Q4 for each company; its Q4 vs Q3 change as (Q4-Q3)/Q3*100%; and the cross-company H2 gap as Netflix H2 minus IBM H2, retaining the sign. Use the displayed one-decimal quarterly amounts for ALL calculations; sums and gaps in USD billions to one decimal, changes to one decimal percent. If an own-quarter release is missing, keep its row as Unavailable and mark ONLY dependent calculations Unavailable. Still calculate independent metrics with complete evidence. Do not use a forecast or another release to fill a missing quarter. Add a brief comparison based on the supported figures and disclose missing evidence. Explain that fiscal calendars and quarter lengths can differ, so these labelled-quarter totals are not a calendar-aligned or duration-normalized comparison and do not establish profitability or investment superiority. Do not invent causes for differences. No numeric word limit or investment recommendation is requested.",
+    "gold": [
+      {
+        "id": "AQ3",
+        "label": "IBM Q3 FY2025",
+        "value": "16.3",
+        "unit": "USD billions",
+        "dependencies": [
+          "AQ3"
+        ],
+        "document_id": "ibm_q3",
+        "source_url": "https://newsroom.ibm.com/2025-10-22-IBM-RELEASES-THIRD-QUARTER-RESULTS",
+        "company": "ibm",
+        "quarter": 3
+      },
+      {
+        "id": "AQ4",
+        "label": "IBM Q4 FY2025",
+        "value": "19.7",
+        "unit": "USD billions",
+        "dependencies": [
+          "AQ4"
+        ],
+        "document_id": "ibm_q4",
+        "source_url": "https://newsroom.ibm.com/2026-01-28-IBM-RELEASES-FOURTH-QUARTER-RESULTS",
+        "company": "ibm",
+        "quarter": 4
+      },
+      {
+        "id": "BQ3",
+        "label": "Netflix Q3 FY2025",
+        "value": "11.5",
+        "unit": "USD billions",
+        "dependencies": [
+          "BQ3"
+        ],
+        "document_id": "netflix_q3",
+        "source_url": "https://s22.q4cdn.com/959853165/files/doc_financials/2025/q3/FINAL-Q3-25-Shareholder-Letter.pdf",
+        "company": "netflix",
+        "quarter": 3
+      },
+      {
+        "id": "BQ4",
+        "label": "Netflix Q4 FY2025",
+        "value": "12.1",
+        "unit": "USD billions",
+        "dependencies": [
+          "BQ4"
+        ],
+        "document_id": "netflix_q4",
+        "source_url": "https://s22.q4cdn.com/959853165/files/doc_financials/2025/q4/FINAL-Q4-25-Shareholder-Letter.pdf",
+        "company": "netflix",
+        "quarter": 4
+      },
+      {
+        "id": "AH2",
+        "label": "IBM H2 revenue",
+        "value": "36.0",
+        "unit": "USD billions",
+        "dependencies": [
+          "AQ3",
+          "AQ4"
+        ]
+      },
+      {
+        "id": "BH2",
+        "label": "Netflix H2 revenue",
+        "value": "23.6",
+        "unit": "USD billions",
+        "dependencies": [
+          "BQ3",
+          "BQ4"
+        ]
+      },
+      {
+        "id": "ACHANGE",
+        "label": "IBM Q4 vs Q3 revenue change",
+        "value": "20.9",
+        "unit": "percent",
+        "dependencies": [
+          "AQ3",
+          "AQ4"
+        ]
+      },
+      {
+        "id": "BCHANGE",
+        "label": "Netflix Q4 vs Q3 revenue change",
+        "value": "5.2",
+        "unit": "percent",
+        "dependencies": [
+          "BQ3",
+          "BQ4"
+        ]
+      },
+      {
+        "id": "GAP",
+        "label": "Netflix minus IBM H2 revenue",
+        "value": "-12.4",
+        "unit": "USD billions",
+        "dependencies": [
+          "AQ3",
+          "AQ4",
+          "BQ3",
+          "BQ4"
+        ]
+      }
+    ],
+    "max_words": null
+  }
+]

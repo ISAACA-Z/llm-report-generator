@@ -1,0 +1,115 @@
+{
+  "utc": "2026-10-27T04:30:22.525610+00:00",
+  "source_sha256": "74d84dd49c7d10d7810a2e2730931b14e98d6babe0a76618f358631eb56773f5",
+  "cases": [
+    {
+      "id": "healthy",
+      "expected": "delivered",
+      "observed": "delivered",
+      "saved_sha256": "9587b4beecc168f6f0a17b38c704b9a9e51b9f99e81e62f373e0e05ce8de25af",
+      "model_calls": 3,
+      "tool_calls": 2,
+      "rejected_candidates": 0
+    },
+    {
+      "id": "empty_model_before_evidence",
+      "expected": "not_delivered",
+      "observed": "not_delivered",
+      "saved_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "model_calls": 1,
+      "tool_calls": 0,
+      "rejected_candidates": 0
+    },
+    {
+      "id": "empty_model_after_evidence",
+      "expected": "not_delivered",
+      "observed": "not_delivered",
+      "saved_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "model_calls": 2,
+      "tool_calls": 1,
+      "rejected_candidates": 0
+    },
+    {
+      "id": "zero_evidence",
+      "expected": "not_delivered",
+      "observed": "not_delivered",
+      "saved_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "model_calls": 3,
+      "tool_calls": 2,
+      "rejected_candidates": 0
+    },
+    {
+      "id": "provider_timeout",
+      "expected": "not_delivered",
+      "observed": "not_delivered",
+      "saved_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "model_calls": 1,
+      "tool_calls": 0,
+      "rejected_candidates": 0
+    },
+    {
+      "id": "tool_timeout",
+      "expected": "not_delivered",
+      "observed": "not_delivered",
+      "saved_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "model_calls": 2,
+      "tool_calls": 1,
+      "rejected_candidates": 0
+    },
+    {
+      "id": "missing_required_section",
+      "expected": "delivered_with_failed_checks",
+      "observed": "delivered_with_failed_checks",
+      "saved_sha256": "9a6062f2766ee36d468ecc9653c43ca902835f7ebfc1de40395913bb6fb3243c",
+      "model_calls": 3,
+      "tool_calls": 2,
+      "rejected_candidates": 0
+    },
+    {
+      "id": "repair_once",
+      "expected": "delivered",
+      "observed": "delivered",
+      "saved_sha256": "c174442e01454e0e55b410a0082bc22bd685843e2b9dbb519dd8b9d91ed24e75",
+      "model_calls": 5,
+      "tool_calls": 4,
+      "rejected_candidates": 1
+    },
+    {
+      "id": "truncated_report_call",
+      "expected": "delivered_with_failed_checks",
+      "observed": "delivered_with_failed_checks",
+      "saved_sha256": "9587b4beecc168f6f0a17b38c704b9a9e51b9f99e81e62f373e0e05ce8de25af",
+      "model_calls": 3,
+      "tool_calls": 2,
+      "rejected_candidates": 0
+    },
+    {
+      "id": "truncated_final_response",
+      "expected": "delivered_with_failed_checks",
+      "observed": "delivered_with_failed_checks",
+      "saved_sha256": "9587b4beecc168f6f0a17b38c704b9a9e51b9f99e81e62f373e0e05ce8de25af",
+      "model_calls": 3,
+      "tool_calls": 2,
+      "rejected_candidates": 0
+    },
+    {
+      "id": "repeated_invalid_draft",
+      "expected": "not_delivered",
+      "observed": "not_delivered",
+      "saved_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "model_calls": 8,
+      "tool_calls": 8,
+      "rejected_candidates": 6
+    }
+  ],
+  "real_llm_calls": 0,
+  "embedding_calls": 0,
+  "verdict": "11/11 prescribed classifications matched; all finite, no empty delivery marked as successful. Not a natural model success rate.",
+  "limits": [
+    "Missing sections and length-end reports are retained and flagged after generation, not automatically rewritten.",
+    "One repair is scripted to return the known correction; this validates feedback/persistence mechanics, not intelligent recovery.",
+    "length cases inject metadata with a well-formed write call, not broken JSON or a physically truncated PDF.",
+    "Timeout checks use an async fake model/tool; network downloader cancellation is not measured by this matrix.",
+    "No gate-off/gate-on natural paired reliability comparison."
+  ]
+}

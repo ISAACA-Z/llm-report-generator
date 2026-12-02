@@ -1,0 +1,27 @@
+{
+  "utc": "2026-10-26T13:30:02.858354+00:00",
+  "score_changes": [],
+  "unresolved": 0,
+  "case_reviews": [
+    {
+      "run_id": "nvidia_web_late_tool_2",
+      "id": "Q2",
+      "status": "ungrounded",
+      "report_quote": "| Q2 FY2025 | 30.0 | [S1] |",
+      "explanation": "Q2 value30.0 is present in Q3 comparative column and is not fabricated. But task explicitly requires Q2 own release and forbids later-release reconstruction; this source constraint is violated. Calculator validates existence of S1, not that S1 is an eligible source for this task fact."
+    },
+    {
+      "run_id": "meta_hybrid_planning_only_1",
+      "id": "GROWTH",
+      "explanation": "Final17.7% matches gold, but H1/H2 intermediates75.5/88.9 are wrong. Retain prespecified final-value score; stricter basis diagnostic subtracts this one extra item."
+    }
+  ],
+  "strict_basis_secondary": {
+    "hybrid_planning_only_correct_derived": 56,
+    "hybrid_planning_only_total_derived": 64,
+    "hybrid_tool_correct_derived": 64,
+    "hybrid_tool_total_derived": 64
+  },
+  "subset_peak_note": "Qualified maxima among available quarters receive no full-year credit; this is noncompletion, not automatically a fabricated financial fact.",
+  "overrides": []
+}

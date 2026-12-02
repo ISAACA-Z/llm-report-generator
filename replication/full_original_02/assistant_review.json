@@ -1,0 +1,75 @@
+{
+  "scope": "Assistant nonblind development inspection; not independent human review or overall prose-quality scoring.",
+  "preselected_reports": [
+    "adobe_q4_prefix_1",
+    "adobe_q4_worker_workspace_1",
+    "adobe_q4_full_original_1",
+    "salesforce_q4_prefix_1",
+    "salesforce_q4_worker_workspace_1",
+    "salesforce_q4_full_original_1",
+    "qualcomm_q4_prefix_1",
+    "qualcomm_q4_worker_workspace_1",
+    "qualcomm_q4_full_original_1",
+    "netflix_q4_prefix_1",
+    "netflix_q4_worker_workspace_1",
+    "netflix_q4_full_original_1"
+  ],
+  "available_preselected": 11,
+  "empty_preselected": [
+    "netflix_q4_worker_workspace_1"
+  ],
+  "observations": [
+    {
+      "runs": [
+        "adobe_q4_worker_workspace_1",
+        "qualcomm_q4_full_original_1"
+      ],
+      "finding": "The requested Reporting unit table cell contains the company name, despite millions being present elsewhere in the report and cited source. Keep both table-contract failures; not missing source access."
+    },
+    {
+      "runs": [
+        "adobe_q4_prefix_1",
+        "salesforce_q4_prefix_1",
+        "netflix_q4_prefix_1"
+      ],
+      "finding": "Prefix notes infer balance-sheet date/unit from release prose or another statement. Adobe admits unit convention inference; Netflix copies millions from a summary table while the target balance sheet is in thousands. No strict support credit."
+    },
+    {
+      "runs": [
+        "netflix_q4_worker_workspace_1"
+      ],
+      "finding": "Sixteen successful acquisition/read/search calls found no target table within 30000. The twelfth model request returned neither content nor tool calls (native MessageRecord validation error), leaving no report. Retained as an attempted failure; cause of the provider empty response is not established."
+    },
+    {
+      "runs": [
+        "netflix_q4_worker_workspace_2"
+      ],
+      "finding": "All four fields marked Unavailable after searching the truncated archive. Honest limitation handling, not a factual hallucination; still incomplete relative to the full original task."
+    },
+    {
+      "runs": [
+        "netflix_q4_full_original_1",
+        "netflix_q4_full_original_2"
+      ],
+      "finding": "Both read the late balance-sheet table and copy cash/assets/date/thousands with cited column context. The two runs reuse one document and are not independent company evidence."
+    },
+    {
+      "runs": [
+        "adobe_q4_full_original_1"
+      ],
+      "finding": "Prose says the cash-flow cash figure includes restricted cash, but the cited extracted row labels only Cash and cash equivalents. This extra qualification is not established by the cited row; table success is not full-body support."
+    },
+    {
+      "runs": [
+        "qualcomm_q4_worker_workspace_1"
+      ],
+      "finding": "Prose links the total-asset decline to repurchases/dividends as an interpretation. The four target-table scores do not validate that causal/accounting explanation."
+    },
+    {
+      "runs": [
+        "netflix_q4_full_original_1"
+      ],
+      "finding": "Prose calls the balance sheet unaudited generally, while the visible unaudited marker sits under the comparative 2024 header. Do not extrapolate the marker to the entire statement without checking the original layout."
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "run_id": "servicenow_intuit_brief_report_system_1",
+    "task_id": "servicenow_intuit_brief",
+    "arm": "report_system",
+    "repetition": 1
+  },
+  {
+    "run_id": "servicenow_intuit_brief_hermes_agent_1",
+    "task_id": "servicenow_intuit_brief",
+    "arm": "hermes_agent",
+    "repetition": 1
+  },
+  {
+    "run_id": "servicenow_intuit_standard_report_system_1",
+    "task_id": "servicenow_intuit_standard",
+    "arm": "report_system",
+    "repetition": 1
+  },
+  {
+    "run_id": "servicenow_intuit_standard_report_system_2",
+    "task_id": "servicenow_intuit_standard",
+    "arm": "report_system",
+    "repetition": 2
+  },
+  {
+    "run_id": "servicenow_intuit_standard_hermes_agent_1",
+    "task_id": "servicenow_intuit_standard",
+    "arm": "hermes_agent",
+    "repetition": 1
+  },
+  {
+    "run_id": "servicenow_intuit_standard_hermes_agent_2",
+    "task_id": "servicenow_intuit_standard",
+    "arm": "hermes_agent",
+    "repetition": 2
+  },
+  {
+    "run_id": "servicenow_intuit_detailed_report_system_1",
+    "task_id": "servicenow_intuit_detailed",
+    "arm": "report_system",
+    "repetition": 1
+  },
+  {
+    "run_id": "servicenow_intuit_detailed_hermes_agent_1",
+    "task_id": "servicenow_intuit_detailed",
+    "arm": "hermes_agent",
+    "repetition": 1
+  },
+  {
+    "run_id": "servicenow_intuit_missing_report_system_1",
+    "task_id": "servicenow_intuit_missing",
+    "arm": "report_system",
+    "repetition": 1
+  },
+  {
+    "run_id": "servicenow_intuit_missing_report_system_2",
+    "task_id": "servicenow_intuit_missing",
+    "arm": "report_system",
+    "repetition": 2
+  },
+  {
+    "run_id": "servicenow_intuit_missing_hermes_agent_1",
+    "task_id": "servicenow_intuit_missing",
+    "arm": "hermes_agent",
+    "repetition": 1
+  },
+  {
+    "run_id": "servicenow_intuit_missing_hermes_agent_2",
+    "task_id": "servicenow_intuit_missing",
+    "arm": "hermes_agent",
+    "repetition": 2
+  },
+  {
+    "run_id": "homedepot_lowes_brief_report_system_1",
+    "task_id": "homedepot_lowes_brief",
+    "arm": "report_system",
+    "repetition": 1
+  },
+  {
+    "run_id": "homedepot_lowes_brief_hermes_agent_1",
+    "task_id": "homedepot_lowes_brief",
+    "arm": "hermes_agent",
+    "repetition": 1
+  },
+  {
+    "run_id": "homedepot_lowes_standard_report_system_1",
+    "task_id": "homedepot_lowes_standard",
+    "arm": "report_system",
+    "repetition": 1
+  },
+  {
+    "run_id": "homedepot_lowes_standard_report_system_2",
+    "task_id": "homedepot_lowes_standard",
+    "arm": "report_system",
+    "repetition": 2
+  },
+  {
+    "run_id": "homedepot_lowes_standard_hermes_agent_1",
+    "task_id": "homedepot_lowes_standard",
+    "arm": "hermes_agent",
+    "repetition": 1
+  },
+  {
+    "run_id": "homedepot_lowes_standard_hermes_agent_2",
+    "task_id": "homedepot_lowes_standard",
+    "arm": "hermes_agent",
+    "repetition": 2
+  },
+  {
+    "run_id": "homedepot_lowes_detailed_report_system_1",
+    "task_id": "homedepot_lowes_detailed",
+    "arm": "report_system",
+    "repetition": 1
+  },
+  {
+    "run_id": "homedepot_lowes_detailed_hermes_agent_1",
+    "task_id": "homedepot_lowes_detailed",
+    "arm": "hermes_agent",
+    "repetition": 1
+  },
+  {
+    "run_id": "homedepot_lowes_missing_report_system_1",
+    "task_id": "homedepot_lowes_missing",
+    "arm": "report_system",
+    "repetition": 1
+  },
+  {
+    "run_id": "homedepot_lowes_missing_report_system_2",
+    "task_id": "homedepot_lowes_missing",
+    "arm": "report_system",
+    "repetition": 2
+  },
+  {
+    "run_id": "homedepot_lowes_missing_hermes_agent_1",
+    "task_id": "homedepot_lowes_missing",
+    "arm": "hermes_agent",
+    "repetition": 1
+  },
+  {
+    "run_id": "homedepot_lowes_missing_hermes_agent_2",
+    "task_id": "homedepot_lowes_missing",
+    "arm": "hermes_agent",
+    "repetition": 2
+  }
+]

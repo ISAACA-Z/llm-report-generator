@@ -1,0 +1,60 @@
+{
+  "created_utc": "2026-10-27T16:38:44.990572+00:00",
+  "status": "frozen_before_generation",
+  "new_issuers": true,
+  "new_fiscal_periods": true,
+  "primary": "Correct source-grounded requested facts/business topics and user output requirements; report numeric, semantic, instruction and delivery outcomes separately.",
+  "secondary": "Displayed-input sums versus raw-input growth, period comparison, repeated-run stability and measured resource use.",
+  "companies": 4,
+  "unique_documents": 8,
+  "archived_web_documents": 4,
+  "uploaded_documents": 4,
+  "tasks": 8,
+  "repeated_profiles": [
+    "standard",
+    "missing"
+  ],
+  "runs": 24,
+  "production_source_unchanged_since": "precision_scope_13",
+  "model": "Qwen3.8-27B",
+  "temperature": 0.2,
+  "thinking": false,
+  "arms": {
+    "report_system": "Frozen production runtime with source binding, deterministic calculation/counting and save/rework gates.",
+    "hermes_agent": "Installed native Hermes, original prompt, terminal/file/todo tools, fresh isolated profile; same Qwen and identical user payload/full source texts."
+  },
+  "hermes_commit": "7d568293f97a8640467303e786583efc19cecd20",
+  "budget": {
+    "report_system": {
+      "model_calls": 16,
+      "tool_calls": 24,
+      "web_search_calls": 0,
+      "model_retries": 0,
+      "model_timeout_seconds": 180,
+      "run_timeout_seconds": 900,
+      "tool_timeout_seconds": 60,
+      "output_tokens_per_call": 12000,
+      "prompt_utf8_bytes_per_call": 1000000,
+      "tool_result_chars": 300000,
+      "automatic_revisions": 0,
+      "cost_limit": null
+    },
+    "hermes_agent": {
+      "native_max_iterations": 16,
+      "wall_seconds": 900,
+      "max_tokens": 12000
+    }
+  },
+  "budget_note": "Native iteration and closing-summary accounting differ. Report observed counts, not exact equal total budget or billed-cost advantage.",
+  "evaluation": "External fixed source table references and Decimal arithmetic; blinded DeepSeek rubric; audit all quote flags and both-arm narratives for period/metric/ratio inconsistencies. Internal gate pass is not a quality outcome.",
+  "grouping": "Report all 24 runs; separate first runs from four prespecified task repeats per arm. Two company pairs are clusters; no independence assumption for facts or repeated reports.",
+  "stop": "No changes to source code, user tasks, evidence or criteria after generation begins. Every planned attempt retained; no post-outcome substitutions or best-of pooling.",
+  "acquisition": "Controlled report-generation experiment. Complete extracted original texts shared; live retrieval is outside this comparison.",
+  "source": {
+    "sha256": "958eb62b6b0324b3ff1e21b82686fae7a468bfde97ba99db7247a0c4841b9fe5",
+    "archive": "958eb62b6b0324b3ff1e21b82686fae7a468bfde97ba99db7247a0c4841b9fe5.tar.gz",
+    "archive_sha256": "501febc9500e484a3c56ca75d3921949e59f8fa4400a7ac69b50e55195785525",
+    "git_commit": null,
+    "tracked_patch_sha256": null
+  }
+}

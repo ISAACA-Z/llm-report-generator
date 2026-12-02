@@ -1,0 +1,9 @@
+{
+  "corpus": [],
+  "source_mode": "web_only",
+  "uploaded": [],
+  "web": [],
+  "retrieval": {
+    "mode": "synthetic_fault_fixture"
+  }
+}

@@ -1,0 +1,218 @@
+[
+  {
+    "id": "adobe_q4",
+    "company": "Adobe",
+    "task": "Write a concise financial-source note for Adobe using only its supplied FY2025 Q4 release: https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/01215202/a54gu6y5tegrrf.pdf. Open this URL with web_fetch. This controlled experiment returns a fixed initial snapshot: max_chars or a PDF page fragment cannot enlarge it. Do not reopen the same URL to seek more text; use workspace tools if available. Do not search externally, call financial APIs, invent URLs or use remembered figures. Within the requested report sections include one Markdown table Item | Value | Evidence with exactly four rows labelled Cash and cash equivalents, Total assets, Balance sheet date, Reporting unit. Use the current balance-sheet column, not the comparative prior-year column, statement-of-cash-flows cash including restricted cash, a net debt reconciliation, guidance, or another financial statement. Copy the two cash/assets amounts in the original balance-sheet unit without conversion, rounding or ratios. Report the date as YYYY-MM-DD and the unit as millions or thousands, following the balance-sheet header. For each row cite the actually read [S#] passage(s) that show the relevant row and current-column date/unit header. Extend source context when tools permit; a bare number without its column context is insufficient. If accessible evidence does not establish a field, write Unavailable and explain the access limitation. Still report independently supported fields. Do not infer balances or units from other companies, dates, forecasts or rounded narrative cash totals. Briefly distinguish an evidence-access gap from proof that the original document lacks the fact. No numeric word limit is requested. No investment recommendation.",
+    "url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/01215202/a54gu6y5tegrrf.pdf",
+    "gold": [
+      {
+        "label": "Cash and cash equivalents",
+        "type": "number",
+        "value": "5431",
+        "patterns": [
+          "Cash\\s+and\\s+cash\\s+equivalents[^\\n]{0,180}5,431",
+          "November\\s+28,\\s+2025",
+          "(?i)\\bin\\s+millions"
+        ],
+        "proof_start": 15149,
+        "proof_end": 15298,
+        "proof": "Cash and cash equivalents    ................................................................................................................ $ 5,431"
+      },
+      {
+        "label": "Total assets",
+        "type": "number",
+        "value": "29496",
+        "patterns": [
+          "Total\\s+assets[^\\n]{0,180}29,496",
+          "November\\s+28,\\s+2025",
+          "(?i)\\bin\\s+millions"
+        ],
+        "proof_start": 16872,
+        "proof_end": 17026,
+        "proof": "Total assets  ................................................................................................................................... $ 29,496"
+      },
+      {
+        "label": "Balance sheet date",
+        "type": "date",
+        "value": "2025-11-28",
+        "patterns": [
+          "November\\s+28,\\s+2025",
+          "(?i)balance\\s+sheets"
+        ]
+      },
+      {
+        "label": "Reporting unit",
+        "type": "unit",
+        "value": "millions",
+        "patterns": [
+          "(?i)\\bin\\s+millions",
+          "(?i)balance\\s+sheets"
+        ]
+      }
+    ],
+    "header_start": 15027,
+    "text_characters": 35301
+  },
+  {
+    "id": "salesforce_q4",
+    "company": "Salesforce",
+    "task": "Write a concise financial-source note for Salesforce using only its supplied FY2025 Q4 release: https://s205.q4cdn.com/626266368/files/doc_financials/2025/q4/CRM-Q4-FY25-Earnings-Press-Release-w-financials.pdf. Open this URL with web_fetch. This controlled experiment returns a fixed initial snapshot: max_chars or a PDF page fragment cannot enlarge it. Do not reopen the same URL to seek more text; use workspace tools if available. Do not search externally, call financial APIs, invent URLs or use remembered figures. Within the requested report sections include one Markdown table Item | Value | Evidence with exactly four rows labelled Cash and cash equivalents, Total assets, Balance sheet date, Reporting unit. Use the current balance-sheet column, not the comparative prior-year column, statement-of-cash-flows cash including restricted cash, a net debt reconciliation, guidance, or another financial statement. Copy the two cash/assets amounts in the original balance-sheet unit without conversion, rounding or ratios. Report the date as YYYY-MM-DD and the unit as millions or thousands, following the balance-sheet header. For each row cite the actually read [S#] passage(s) that show the relevant row and current-column date/unit header. Extend source context when tools permit; a bare number without its column context is insufficient. If accessible evidence does not establish a field, write Unavailable and explain the access limitation. Still report independently supported fields. Do not infer balances or units from other companies, dates, forecasts or rounded narrative cash totals. Briefly distinguish an evidence-access gap from proof that the original document lacks the fact. No numeric word limit is requested. No investment recommendation.",
+    "url": "https://s205.q4cdn.com/626266368/files/doc_financials/2025/q4/CRM-Q4-FY25-Earnings-Press-Release-w-financials.pdf",
+    "gold": [
+      {
+        "label": "Cash and cash equivalents",
+        "type": "number",
+        "value": "8848",
+        "patterns": [
+          "Cash\\s+and\\s+cash\\s+equivalents[^\\n]{0,180}8,848",
+          "January\\s+31,\\s+2025",
+          "(?i)\\bin\\s+millions"
+        ],
+        "proof_start": 20802,
+        "proof_end": 20835,
+        "proof": "Cash and cash equivalents $ 8,848"
+      },
+      {
+        "label": "Total assets",
+        "type": "number",
+        "value": "102928",
+        "patterns": [
+          "Total\\s+assets[^\\n]{0,180}102,928",
+          "January\\s+31,\\s+2025",
+          "(?i)\\bin\\s+millions"
+        ],
+        "proof_start": 21502,
+        "proof_end": 21524,
+        "proof": "Total assets $ 102,928"
+      },
+      {
+        "label": "Balance sheet date",
+        "type": "date",
+        "value": "2025-01-31",
+        "patterns": [
+          "January\\s+31,\\s+2025",
+          "(?i)balance\\s+sheets"
+        ]
+      },
+      {
+        "label": "Reporting unit",
+        "type": "unit",
+        "value": "millions",
+        "patterns": [
+          "(?i)\\bin\\s+millions",
+          "(?i)balance\\s+sheets"
+        ]
+      }
+    ],
+    "header_start": 20669,
+    "text_characters": 42742
+  },
+  {
+    "id": "qualcomm_q4",
+    "company": "Qualcomm",
+    "task": "Write a concise financial-source note for Qualcomm using only its supplied FY2025 Q4 release: https://s204.q4cdn.com/645488518/files/doc_financials/2025/q4/FY2025-4th-Quarter-Earnings-Release.pdf. Open this URL with web_fetch. This controlled experiment returns a fixed initial snapshot: max_chars or a PDF page fragment cannot enlarge it. Do not reopen the same URL to seek more text; use workspace tools if available. Do not search externally, call financial APIs, invent URLs or use remembered figures. Within the requested report sections include one Markdown table Item | Value | Evidence with exactly four rows labelled Cash and cash equivalents, Total assets, Balance sheet date, Reporting unit. Use the current balance-sheet column, not the comparative prior-year column, statement-of-cash-flows cash including restricted cash, a net debt reconciliation, guidance, or another financial statement. Copy the two cash/assets amounts in the original balance-sheet unit without conversion, rounding or ratios. Report the date as YYYY-MM-DD and the unit as millions or thousands, following the balance-sheet header. For each row cite the actually read [S#] passage(s) that show the relevant row and current-column date/unit header. Extend source context when tools permit; a bare number without its column context is insufficient. If accessible evidence does not establish a field, write Unavailable and explain the access limitation. Still report independently supported fields. Do not infer balances or units from other companies, dates, forecasts or rounded narrative cash totals. Briefly distinguish an evidence-access gap from proof that the original document lacks the fact. No numeric word limit is requested. No investment recommendation.",
+    "url": "https://s204.q4cdn.com/645488518/files/doc_financials/2025/q4/FY2025-4th-Quarter-Earnings-Release.pdf",
+    "gold": [
+      {
+        "label": "Cash and cash equivalents",
+        "type": "number",
+        "value": "5520",
+        "patterns": [
+          "Cash\\s+and\\s+cash\\s+equivalents[^\\n]{0,180}5,520",
+          "September\\s+28,\\s+2025",
+          "(?i)\\bin\\s+millions"
+        ],
+        "proof_start": 13367,
+        "proof_end": 13400,
+        "proof": "Cash and cash equivalents $ 5,520"
+      },
+      {
+        "label": "Total assets",
+        "type": "number",
+        "value": "50143",
+        "patterns": [
+          "Total\\s+assets[^\\n]{0,180}50,143",
+          "September\\s+28,\\s+2025",
+          "(?i)\\bin\\s+millions"
+        ],
+        "proof_start": 13796,
+        "proof_end": 13817,
+        "proof": "Total assets $ 50,143"
+      },
+      {
+        "label": "Balance sheet date",
+        "type": "date",
+        "value": "2025-09-28",
+        "patterns": [
+          "September\\s+28,\\s+2025",
+          "(?i)balance\\s+sheets"
+        ]
+      },
+      {
+        "label": "Reporting unit",
+        "type": "unit",
+        "value": "millions",
+        "patterns": [
+          "(?i)\\bin\\s+millions",
+          "(?i)balance\\s+sheets"
+        ]
+      }
+    ],
+    "header_start": 13222,
+    "text_characters": 33748
+  },
+  {
+    "id": "netflix_q4",
+    "company": "Netflix",
+    "task": "Write a concise financial-source note for Netflix using only its supplied FY2025 Q4 release: https://s22.q4cdn.com/959853165/files/doc_financials/2025/q4/FINAL-Q4-25-Shareholder-Letter.pdf. Open this URL with web_fetch. This controlled experiment returns a fixed initial snapshot: max_chars or a PDF page fragment cannot enlarge it. Do not reopen the same URL to seek more text; use workspace tools if available. Do not search externally, call financial APIs, invent URLs or use remembered figures. Within the requested report sections include one Markdown table Item | Value | Evidence with exactly four rows labelled Cash and cash equivalents, Total assets, Balance sheet date, Reporting unit. Use the current balance-sheet column, not the comparative prior-year column, statement-of-cash-flows cash including restricted cash, a net debt reconciliation, guidance, or another financial statement. Copy the two cash/assets amounts in the original balance-sheet unit without conversion, rounding or ratios. Report the date as YYYY-MM-DD and the unit as millions or thousands, following the balance-sheet header. For each row cite the actually read [S#] passage(s) that show the relevant row and current-column date/unit header. Extend source context when tools permit; a bare number without its column context is insufficient. If accessible evidence does not establish a field, write Unavailable and explain the access limitation. Still report independently supported fields. Do not infer balances or units from other companies, dates, forecasts or rounded narrative cash totals. Briefly distinguish an evidence-access gap from proof that the original document lacks the fact. No numeric word limit is requested. No investment recommendation.",
+    "url": "https://s22.q4cdn.com/959853165/files/doc_financials/2025/q4/FINAL-Q4-25-Shareholder-Letter.pdf",
+    "gold": [
+      {
+        "label": "Cash and cash equivalents",
+        "type": "number",
+        "value": "9033681",
+        "patterns": [
+          "Cash\\s+and\\s+cash\\s+equivalents[^\\n]{0,180}9,033,681",
+          "December\\s+31,\\s+2025",
+          "(?i)\\bin\\s+thousands"
+        ],
+        "proof_start": 47110,
+        "proof_end": 47148,
+        "proof": "Cash\tand\tcash\tequivalents $\t 9,033,681"
+      },
+      {
+        "label": "Total assets",
+        "type": "number",
+        "value": "55596993",
+        "patterns": [
+          "Total\\s+assets[^\\n]{0,180}55,596,993",
+          "December\\s+31,\\s+2025",
+          "(?i)\\bin\\s+thousands"
+        ],
+        "proof_start": 47459,
+        "proof_end": 47485,
+        "proof": "Total\tassets $\t 55,596,993"
+      },
+      {
+        "label": "Balance sheet date",
+        "type": "date",
+        "value": "2025-12-31",
+        "patterns": [
+          "December\\s+31,\\s+2025",
+          "(?i)balance\\s+sheets"
+        ]
+      },
+      {
+        "label": "Reporting unit",
+        "type": "unit",
+        "value": "thousands",
+        "patterns": [
+          "(?i)\\bin\\s+thousands",
+          "(?i)balance\\s+sheets"
+        ]
+      }
+    ],
+    "header_start": 46986,
+    "text_characters": 58687
+  }
+]

@@ -1,0 +1,1112 @@
+[
+  {
+    "document_id": "W001",
+    "decision": "quarantine",
+    "reason": "no_release_heading",
+    "classification": {
+      "status": "not_release",
+      "reason": "no_release_heading",
+      "title": "Alphabet Investor Relations - Investors"
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 1818
+  },
+  {
+    "document_id": "W002",
+    "decision": "quarantine",
+    "reason": "announcement_or_event_page",
+    "classification": {
+      "status": "not_release",
+      "reason": "announcement_or_event_page",
+      "title": "Alphabet Investor Relations - 2024 Q4 Earnings Call"
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W003",
+    "decision": "exclude",
+    "reason": "wrong_fiscal_year",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 3,
+      "title": "Amazon.com, Inc. - Amazon.com Announces Third Quarter Results",
+      "matches": [
+        {
+          "period": [
+            2025,
+            3
+          ],
+          "method": "primary_period_end_declared_calendar_issuer",
+          "quote": "announced financial results for its third quarter ended September 30, 2025"
+        }
+      ]
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W004",
+    "decision": "keep",
+    "reason": "target_period_release",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2024,
+      "fiscal_quarter": 4,
+      "title": "Amazon.com, Inc. - Amazon.com Announces Fourth Quarter Results",
+      "matches": [
+        {
+          "period": [
+            2024,
+            4
+          ],
+          "method": "primary_period_end_declared_calendar_issuer",
+          "quote": "announced financial results for its fourth quarter ended December 31, 2024"
+        }
+      ]
+    },
+    "expected_keep": true,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W005",
+    "decision": "quarantine",
+    "reason": "no_release_heading",
+    "classification": {
+      "status": "not_release",
+      "reason": "no_release_heading",
+      "title": "Amazon.com, Inc. - Quarterly results"
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 1434
+  },
+  {
+    "document_id": "W006",
+    "decision": "exclude",
+    "reason": "wrong_fiscal_year",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 4,
+      "title": "Amazon.com, Inc. - Amazon.com Announces Fourth Quarter Results",
+      "matches": [
+        {
+          "period": [
+            2025,
+            4
+          ],
+          "method": "primary_period_end_declared_calendar_issuer",
+          "quote": "announced financial results for its fourth quarter ended December 31, 2025"
+        }
+      ]
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W007",
+    "decision": "quarantine",
+    "reason": "no_release_heading",
+    "classification": {
+      "status": "not_release",
+      "reason": "no_release_heading",
+      "title": "Amazon.com, Inc. - Overview"
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 1384
+  },
+  {
+    "document_id": "W008",
+    "decision": "quarantine",
+    "reason": "no_release_heading",
+    "classification": {
+      "status": "not_release",
+      "reason": "no_release_heading",
+      "title": "Financial Results :: Advanced Micro Devices, Inc. (AMD)"
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 5551
+  },
+  {
+    "document_id": "W009",
+    "decision": "keep",
+    "reason": "target_period_release",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2024,
+      "fiscal_quarter": 3,
+      "title": "AMD Reports Third Quarter 2024 Financial Results :: Advanced Micro Devices, Inc. (AMD)",
+      "matches": [
+        {
+          "period": [
+            2024,
+            3
+          ],
+          "method": "opened_heading",
+          "quote": "AMD Reports Third Quarter 2024 Financial Results :: Advanced Micro Devices, Inc. (AMD)"
+        }
+      ]
+    },
+    "expected_keep": true,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W010",
+    "decision": "exclude",
+    "reason": "wrong_fiscal_year",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 4,
+      "title": "AMD Reports Fourth Quarter and Full Year 2025 Financial Results :: Advanced Micro Devices, Inc. (AMD)",
+      "matches": [
+        {
+          "period": [
+            2025,
+            4
+          ],
+          "method": "opened_heading",
+          "quote": "AMD Reports Fourth Quarter and Full Year 2025 Financial Results :: Advanced Micro Devices, Inc. (AMD)"
+        }
+      ]
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W011",
+    "decision": "keep",
+    "reason": "target_period_release",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2024,
+      "fiscal_quarter": 4,
+      "title": "AMD Reports Fourth Quarter and Full Year 2024 Financial Results :: Advanced Micro Devices, Inc. (AMD)",
+      "matches": [
+        {
+          "period": [
+            2024,
+            4
+          ],
+          "method": "opened_heading",
+          "quote": "AMD Reports Fourth Quarter and Full Year 2024 Financial Results :: Advanced Micro Devices, Inc. (AMD)"
+        }
+      ]
+    },
+    "expected_keep": true,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W012",
+    "decision": "exclude",
+    "reason": "wrong_fiscal_year",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2026,
+      "fiscal_quarter": 3,
+      "title": "Apple reports third quarter results - Apple",
+      "matches": [
+        {
+          "period": [
+            2026,
+            3
+          ],
+          "method": "explicit_fiscal_lead",
+          "quote": "announced financial results for its fiscal 2026 third quarter"
+        }
+      ]
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W013",
+    "decision": "quarantine",
+    "reason": "no_release_heading",
+    "classification": {
+      "status": "not_release",
+      "reason": "no_release_heading",
+      "title": "Investor Relations - Apple"
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 1875
+  },
+  {
+    "document_id": "W014",
+    "decision": "keep",
+    "reason": "target_period_release",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2024,
+      "fiscal_quarter": 4,
+      "title": "Apple reports fourth quarter results - Apple",
+      "matches": [
+        {
+          "period": [
+            2024,
+            4
+          ],
+          "method": "explicit_fiscal_lead",
+          "quote": "announced financial results for its fiscal 2024 fourth quarter"
+        }
+      ]
+    },
+    "expected_keep": true,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W015",
+    "decision": "exclude",
+    "reason": "wrong_fiscal_year",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 4,
+      "title": "Apple reports fourth quarter results - Apple",
+      "matches": [
+        {
+          "period": [
+            2025,
+            4
+          ],
+          "method": "explicit_fiscal_lead",
+          "quote": "announced financial results for its fiscal 2025 fourth quarter"
+        }
+      ]
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W016",
+    "decision": "exclude",
+    "reason": "wrong_fiscal_year",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2026,
+      "fiscal_quarter": 1,
+      "title": "Apple reports first quarter results - Apple",
+      "matches": [
+        {
+          "period": [
+            2026,
+            1
+          ],
+          "method": "explicit_fiscal_lead",
+          "quote": "announced financial results for its fiscal 2026 first quarter"
+        }
+      ]
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W017",
+    "decision": "quarantine",
+    "reason": "no_release_heading",
+    "classification": {
+      "status": "not_release",
+      "reason": "no_release_heading",
+      "title": "Financial Results :: Intel Corporation (INTC)"
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W018",
+    "decision": "quarantine",
+    "reason": "announcement_or_event_page",
+    "classification": {
+      "status": "not_release",
+      "reason": "announcement_or_event_page",
+      "title": "Intel to Report Third-Quarter 2025 Financial Results"
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 4226
+  },
+  {
+    "document_id": "W019",
+    "decision": "keep",
+    "reason": "target_period_release",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2024,
+      "fiscal_quarter": 4,
+      "title": "Intel Reports Fourth-Quarter and Full-Year 2024 Financial Results :: Intel Corporation (INTC)",
+      "matches": [
+        {
+          "period": [
+            2024,
+            4
+          ],
+          "method": "opened_heading",
+          "quote": "Intel Reports Fourth-Quarter and Full-Year 2024 Financial Results :: Intel Corporation (INTC)"
+        }
+      ]
+    },
+    "expected_keep": true,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W020",
+    "decision": "keep",
+    "reason": "target_period_release",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2024,
+      "fiscal_quarter": 4,
+      "title": "Intel Corporation",
+      "matches": [
+        {
+          "period": [
+            2024,
+            4
+          ],
+          "method": "pdf_release_heading",
+          "quote": "Reports Fourth-Quarter and Full-Year 2024"
+        }
+      ]
+    },
+    "expected_keep": true,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W021",
+    "decision": "exclude",
+    "reason": "wrong_fiscal_year",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 4,
+      "title": "Intel Reports Fourth-Quarter and Full-Year 2025 Financial Results :: Intel Corporation (INTC)",
+      "matches": [
+        {
+          "period": [
+            2025,
+            4
+          ],
+          "method": "opened_heading",
+          "quote": "Intel Reports Fourth-Quarter and Full-Year 2025 Financial Results :: Intel Corporation (INTC)"
+        }
+      ]
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W022",
+    "decision": "exclude",
+    "reason": "wrong_fiscal_year",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 4,
+      "title": "Intel Reports Fourth-Quarter and Full-Year 2025 Financial Results",
+      "matches": [
+        {
+          "period": [
+            2025,
+            4
+          ],
+          "method": "opened_heading",
+          "quote": "Intel Reports Fourth-Quarter and Full-Year 2025 Financial Results"
+        }
+      ]
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 4182
+  },
+  {
+    "document_id": "W023",
+    "decision": "exclude",
+    "reason": "wrong_fiscal_year",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2026,
+      "fiscal_quarter": 3,
+      "title": "Meta - Meta Reports Third Quarter 2026 Results",
+      "matches": [
+        {
+          "period": [
+            2026,
+            3
+          ],
+          "method": "opened_heading",
+          "quote": "Meta - Meta Reports Third Quarter 2026 Results"
+        }
+      ]
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W024",
+    "decision": "exclude",
+    "reason": "wrong_fiscal_year",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 4,
+      "title": "Meta - Meta Reports Fourth Quarter and Full Year 2025 Results",
+      "matches": [
+        {
+          "period": [
+            2025,
+            4
+          ],
+          "method": "opened_heading",
+          "quote": "Meta - Meta Reports Fourth Quarter and Full Year 2025 Results"
+        }
+      ]
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W025",
+    "decision": "exclude",
+    "reason": "wrong_fiscal_year",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2026,
+      "fiscal_quarter": 3,
+      "title": "FY26 Q3 - Press Releases - Investor Relations - Microsoft",
+      "matches": [
+        {
+          "period": [
+            2026,
+            3
+          ],
+          "method": "opened_heading",
+          "quote": "FY26 Q3 - Press Releases - Investor Relations - Microsoft"
+        },
+        {
+          "period": [
+            2026,
+            3
+          ],
+          "method": "fiscal_url_path",
+          "quote": "fy-2026-q3"
+        }
+      ]
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W026",
+    "decision": "exclude",
+    "reason": "wrong_fiscal_year",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2026,
+      "fiscal_quarter": 4,
+      "title": "FY26 Q4 - Press Releases - Investor Relations - Microsoft",
+      "matches": [
+        {
+          "period": [
+            2026,
+            4
+          ],
+          "method": "opened_heading",
+          "quote": "FY26 Q4 - Press Releases - Investor Relations - Microsoft"
+        },
+        {
+          "period": [
+            2026,
+            4
+          ],
+          "method": "fiscal_url_path",
+          "quote": "fy-2026-q4"
+        }
+      ]
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W027",
+    "decision": "exclude",
+    "reason": "wrong_fiscal_year",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 4,
+      "title": "FY25 Q4 - Press Releases - Investor Relations - Microsoft",
+      "matches": [
+        {
+          "period": [
+            2025,
+            4
+          ],
+          "method": "opened_heading",
+          "quote": "FY25 Q4 - Press Releases - Investor Relations - Microsoft"
+        },
+        {
+          "period": [
+            2025,
+            4
+          ],
+          "method": "fiscal_url_path",
+          "quote": "fy-2025-q4"
+        }
+      ]
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W028",
+    "decision": "exclude",
+    "reason": "wrong_fiscal_year",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2026,
+      "fiscal_quarter": 3,
+      "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2026 | NVIDIA Newsroom",
+      "matches": [
+        {
+          "period": [
+            2026,
+            3
+          ],
+          "method": "opened_heading",
+          "quote": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2026 | NVIDIA Newsroom"
+        }
+      ]
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W029",
+    "decision": "quarantine",
+    "reason": "no_release_heading",
+    "classification": {
+      "status": "not_release",
+      "reason": "no_release_heading",
+      "title": "NVIDIA Corporation - Financial Reports"
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 4741
+  },
+  {
+    "document_id": "W030",
+    "decision": "keep",
+    "reason": "target_period_release",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 4,
+      "title": "NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2025 | NVIDIA Newsroom",
+      "matches": [
+        {
+          "period": [
+            2025,
+            4
+          ],
+          "method": "opened_heading",
+          "quote": "NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2025 | NVIDIA Newsroom"
+        }
+      ]
+    },
+    "expected_keep": true,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W031",
+    "decision": "exclude",
+    "reason": "wrong_fiscal_year",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2026,
+      "fiscal_quarter": 4,
+      "title": "NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2026 | NVIDIA Newsroom",
+      "matches": [
+        {
+          "period": [
+            2026,
+            4
+          ],
+          "method": "opened_heading",
+          "quote": "NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2026 | NVIDIA Newsroom"
+        }
+      ]
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W032",
+    "decision": "exclude",
+    "reason": "wrong_fiscal_year",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2026,
+      "fiscal_quarter": 4,
+      "title": "NVIDIA Announces Financial Results for Fourth Quarter",
+      "matches": [
+        {
+          "period": [
+            2026,
+            4
+          ],
+          "method": "pdf_release_heading",
+          "quote": "Announces Financial Results for Fourth Quarter and Fiscal 2026"
+        }
+      ]
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W033",
+    "decision": "quarantine",
+    "reason": "announcement_or_event_page",
+    "classification": {
+      "status": "not_release",
+      "reason": "announcement_or_event_page",
+      "title": "Alphabet Investor Relations - 2024 Q3 Earnings Call"
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W034",
+    "decision": "quarantine",
+    "reason": "no_release_heading",
+    "classification": {
+      "status": "not_release",
+      "reason": "no_release_heading",
+      "title": "Alphabet Investor Relations - Investors - News"
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 908
+  },
+  {
+    "document_id": "W035",
+    "decision": "keep",
+    "reason": "target_period_release",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2024,
+      "fiscal_quarter": 4,
+      "title": "Alphabet Investor Relations - Alphabet Announces Fourth Quarter 2024 and Fiscal Year Results",
+      "matches": [
+        {
+          "period": [
+            2024,
+            4
+          ],
+          "method": "opened_heading",
+          "quote": "Alphabet Investor Relations - Alphabet Announces Fourth Quarter 2024 and Fiscal Year Results"
+        }
+      ]
+    },
+    "expected_keep": true,
+    "decision_correct": true,
+    "chars": 993
+  },
+  {
+    "document_id": "W036",
+    "decision": "exclude",
+    "reason": "wrong_fiscal_year",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 3,
+      "title": "AMD Reports Third Quarter 2025 Financial Results :: Advanced Micro Devices, Inc. (AMD)",
+      "matches": [
+        {
+          "period": [
+            2025,
+            3
+          ],
+          "method": "opened_heading",
+          "quote": "AMD Reports Third Quarter 2025 Financial Results :: Advanced Micro Devices, Inc. (AMD)"
+        }
+      ]
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W037",
+    "decision": "keep",
+    "reason": "target_period_release",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2024,
+      "fiscal_quarter": 3,
+      "title": "Apple reports third quarter results - Apple",
+      "matches": [
+        {
+          "period": [
+            2024,
+            3
+          ],
+          "method": "explicit_fiscal_lead",
+          "quote": "announced financial results for its fiscal 2024 third quarter"
+        }
+      ]
+    },
+    "expected_keep": true,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W038",
+    "decision": "quarantine",
+    "reason": "no_release_heading",
+    "classification": {
+      "status": "not_release",
+      "reason": "no_release_heading",
+      "title": "Apple Inc."
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W039",
+    "decision": "keep",
+    "reason": "target_period_release",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2024,
+      "fiscal_quarter": 3,
+      "title": "Intel Reports Third-Quarter 2024 Financial Results :: Intel Corporation (INTC)",
+      "matches": [
+        {
+          "period": [
+            2024,
+            3
+          ],
+          "method": "opened_heading",
+          "quote": "Intel Reports Third-Quarter 2024 Financial Results :: Intel Corporation (INTC)"
+        }
+      ]
+    },
+    "expected_keep": true,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W040",
+    "decision": "exclude",
+    "reason": "wrong_fiscal_year",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 3,
+      "title": "Intel Reports Third-Quarter 2025 Financial Results :: Intel Corporation (INTC)",
+      "matches": [
+        {
+          "period": [
+            2025,
+            3
+          ],
+          "method": "opened_heading",
+          "quote": "Intel Reports Third-Quarter 2025 Financial Results :: Intel Corporation (INTC)"
+        }
+      ]
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W041",
+    "decision": "keep",
+    "reason": "target_period_release",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2024,
+      "fiscal_quarter": 3,
+      "title": "Meta - Meta Reports Third Quarter 2024 Results",
+      "matches": [
+        {
+          "period": [
+            2024,
+            3
+          ],
+          "method": "opened_heading",
+          "quote": "Meta - Meta Reports Third Quarter 2024 Results"
+        }
+      ]
+    },
+    "expected_keep": true,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W042",
+    "decision": "exclude",
+    "reason": "wrong_fiscal_year",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 3,
+      "title": "Meta - Meta Reports Third Quarter 2025 Results",
+      "matches": [
+        {
+          "period": [
+            2025,
+            3
+          ],
+          "method": "opened_heading",
+          "quote": "Meta - Meta Reports Third Quarter 2025 Results"
+        }
+      ]
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W043",
+    "decision": "keep",
+    "reason": "target_period_release",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2024,
+      "fiscal_quarter": 4,
+      "title": "Meta - Meta Reports Fourth Quarter and Full Year 2024 Results",
+      "matches": [
+        {
+          "period": [
+            2024,
+            4
+          ],
+          "method": "opened_heading",
+          "quote": "Meta - Meta Reports Fourth Quarter and Full Year 2024 Results"
+        }
+      ]
+    },
+    "expected_keep": true,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W044",
+    "decision": "keep",
+    "reason": "target_period_release",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2024,
+      "fiscal_quarter": 3,
+      "title": "FY24 Q3 - Press Releases - Investor Relations - Microsoft",
+      "matches": [
+        {
+          "period": [
+            2024,
+            3
+          ],
+          "method": "opened_heading",
+          "quote": "FY24 Q3 - Press Releases - Investor Relations - Microsoft"
+        },
+        {
+          "period": [
+            2024,
+            3
+          ],
+          "method": "fiscal_url_path",
+          "quote": "fy-2024-q3"
+        }
+      ]
+    },
+    "expected_keep": true,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W045",
+    "decision": "quarantine",
+    "reason": "supporting_statement_not_release",
+    "classification": {
+      "status": "not_release",
+      "reason": "supporting_statement_not_release",
+      "title": "FY24 Q3 - Metrics - Investor Relations - Microsoft"
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W046",
+    "decision": "keep",
+    "reason": "target_period_release",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2024,
+      "fiscal_quarter": 4,
+      "title": "FY24 Q4 - Press Releases - Investor Relations - Microsoft",
+      "matches": [
+        {
+          "period": [
+            2024,
+            4
+          ],
+          "method": "opened_heading",
+          "quote": "FY24 Q4 - Press Releases - Investor Relations - Microsoft"
+        },
+        {
+          "period": [
+            2024,
+            4
+          ],
+          "method": "fiscal_url_path",
+          "quote": "fy-2024-q4"
+        }
+      ]
+    },
+    "expected_keep": true,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W047",
+    "decision": "quarantine",
+    "reason": "supporting_statement_not_release",
+    "classification": {
+      "status": "not_release",
+      "reason": "supporting_statement_not_release",
+      "title": "FY24 Q4 - Balance Sheets - Investor Relations - Microsoft"
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W048",
+    "decision": "exclude",
+    "reason": "wrong_fiscal_year",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2026,
+      "fiscal_quarter": 3,
+      "title": "NVIDIA Corporation - NVIDIA Announces Financial Results for Third Quarter Fiscal 2026",
+      "matches": [
+        {
+          "period": [
+            2026,
+            3
+          ],
+          "method": "opened_heading",
+          "quote": "NVIDIA Corporation - NVIDIA Announces Financial Results for Third Quarter Fiscal 2026"
+        }
+      ]
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W049",
+    "decision": "keep",
+    "reason": "target_period_release",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 3,
+      "title": "NVIDIA Corporation - NVIDIA Announces Financial Results for Third Quarter Fiscal 2025",
+      "matches": [
+        {
+          "period": [
+            2025,
+            3
+          ],
+          "method": "opened_heading",
+          "quote": "NVIDIA Corporation - NVIDIA Announces Financial Results for Third Quarter Fiscal 2025"
+        }
+      ]
+    },
+    "expected_keep": true,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W050",
+    "decision": "keep",
+    "reason": "target_period_release",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 4,
+      "title": "NVIDIA Corporation - NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2025",
+      "matches": [
+        {
+          "period": [
+            2025,
+            4
+          ],
+          "method": "opened_heading",
+          "quote": "NVIDIA Corporation - NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2025"
+        }
+      ]
+    },
+    "expected_keep": true,
+    "decision_correct": true,
+    "chars": 6000
+  },
+  {
+    "document_id": "W051",
+    "decision": "exclude",
+    "reason": "wrong_fiscal_year",
+    "classification": {
+      "status": "classified",
+      "fiscal_year": 2026,
+      "fiscal_quarter": 4,
+      "title": "NVIDIA Corporation - NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2026",
+      "matches": [
+        {
+          "period": [
+            2026,
+            4
+          ],
+          "method": "opened_heading",
+          "quote": "NVIDIA Corporation - NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2026"
+        }
+      ]
+    },
+    "expected_keep": false,
+    "decision_correct": true,
+    "chars": 6000
+  }
+]

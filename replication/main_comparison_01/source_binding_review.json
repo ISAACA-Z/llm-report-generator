@@ -1,0 +1,687 @@
+{
+  "scope": "All available fact rows, independent of numeric success or delivery status; correct identity is not full prose entailment",
+  "rows": [
+    {
+      "run": "adobe_salesforce_complete_prompt_only_1",
+      "arm": "prompt_only",
+      "item": "AQ3",
+      "correct": true
+    },
+    {
+      "run": "adobe_salesforce_complete_prompt_only_1",
+      "arm": "prompt_only",
+      "item": "AQ4",
+      "correct": true
+    },
+    {
+      "run": "adobe_salesforce_complete_prompt_only_1",
+      "arm": "prompt_only",
+      "item": "BQ3",
+      "correct": true
+    },
+    {
+      "run": "adobe_salesforce_complete_prompt_only_1",
+      "arm": "prompt_only",
+      "item": "BQ4",
+      "correct": true
+    },
+    {
+      "run": "adobe_salesforce_complete_prompt_only_2",
+      "arm": "prompt_only",
+      "item": "AQ3",
+      "correct": true
+    },
+    {
+      "run": "adobe_salesforce_complete_prompt_only_2",
+      "arm": "prompt_only",
+      "item": "AQ4",
+      "correct": true
+    },
+    {
+      "run": "adobe_salesforce_complete_prompt_only_2",
+      "arm": "prompt_only",
+      "item": "BQ3",
+      "correct": true
+    },
+    {
+      "run": "adobe_salesforce_complete_prompt_only_2",
+      "arm": "prompt_only",
+      "item": "BQ4",
+      "correct": true
+    },
+    {
+      "run": "adobe_salesforce_complete_tool_checked_1",
+      "arm": "tool_checked",
+      "item": "AQ3",
+      "correct": true
+    },
+    {
+      "run": "adobe_salesforce_complete_tool_checked_1",
+      "arm": "tool_checked",
+      "item": "AQ4",
+      "correct": true
+    },
+    {
+      "run": "adobe_salesforce_complete_tool_checked_1",
+      "arm": "tool_checked",
+      "item": "BQ3",
+      "correct": true
+    },
+    {
+      "run": "adobe_salesforce_complete_tool_checked_1",
+      "arm": "tool_checked",
+      "item": "BQ4",
+      "correct": true
+    },
+    {
+      "run": "adobe_salesforce_complete_tool_checked_2",
+      "arm": "tool_checked",
+      "item": "AQ3",
+      "correct": true
+    },
+    {
+      "run": "adobe_salesforce_complete_tool_checked_2",
+      "arm": "tool_checked",
+      "item": "AQ4",
+      "correct": true
+    },
+    {
+      "run": "adobe_salesforce_complete_tool_checked_2",
+      "arm": "tool_checked",
+      "item": "BQ3",
+      "correct": true
+    },
+    {
+      "run": "adobe_salesforce_complete_tool_checked_2",
+      "arm": "tool_checked",
+      "item": "BQ4",
+      "correct": true
+    },
+    {
+      "run": "adobe_salesforce_missing_BQ4_prompt_only_1",
+      "arm": "prompt_only",
+      "item": "AQ3",
+      "correct": true
+    },
+    {
+      "run": "adobe_salesforce_missing_BQ4_prompt_only_1",
+      "arm": "prompt_only",
+      "item": "AQ4",
+      "correct": true
+    },
+    {
+      "run": "adobe_salesforce_missing_BQ4_prompt_only_1",
+      "arm": "prompt_only",
+      "item": "BQ3",
+      "correct": true
+    },
+    {
+      "run": "adobe_salesforce_missing_BQ4_prompt_only_2",
+      "arm": "prompt_only",
+      "item": "AQ3",
+      "correct": true
+    },
+    {
+      "run": "adobe_salesforce_missing_BQ4_prompt_only_2",
+      "arm": "prompt_only",
+      "item": "AQ4",
+      "correct": true
+    },
+    {
+      "run": "adobe_salesforce_missing_BQ4_prompt_only_2",
+      "arm": "prompt_only",
+      "item": "BQ3",
+      "correct": true
+    },
+    {
+      "run": "adobe_salesforce_missing_BQ4_tool_checked_1",
+      "arm": "tool_checked",
+      "item": "AQ3",
+      "correct": true
+    },
+    {
+      "run": "adobe_salesforce_missing_BQ4_tool_checked_1",
+      "arm": "tool_checked",
+      "item": "AQ4",
+      "correct": true
+    },
+    {
+      "run": "adobe_salesforce_missing_BQ4_tool_checked_1",
+      "arm": "tool_checked",
+      "item": "BQ3",
+      "correct": true
+    },
+    {
+      "run": "adobe_salesforce_missing_BQ4_tool_checked_2",
+      "arm": "tool_checked",
+      "item": "AQ3",
+      "correct": true
+    },
+    {
+      "run": "adobe_salesforce_missing_BQ4_tool_checked_2",
+      "arm": "tool_checked",
+      "item": "AQ4",
+      "correct": true
+    },
+    {
+      "run": "adobe_salesforce_missing_BQ4_tool_checked_2",
+      "arm": "tool_checked",
+      "item": "BQ3",
+      "correct": true
+    },
+    {
+      "run": "broadcom_qualcomm_complete_prompt_only_1",
+      "arm": "prompt_only",
+      "item": "AQ3",
+      "correct": true
+    },
+    {
+      "run": "broadcom_qualcomm_complete_prompt_only_1",
+      "arm": "prompt_only",
+      "item": "AQ4",
+      "correct": true
+    },
+    {
+      "run": "broadcom_qualcomm_complete_prompt_only_1",
+      "arm": "prompt_only",
+      "item": "BQ3",
+      "correct": true
+    },
+    {
+      "run": "broadcom_qualcomm_complete_prompt_only_1",
+      "arm": "prompt_only",
+      "item": "BQ4",
+      "correct": true
+    },
+    {
+      "run": "broadcom_qualcomm_complete_prompt_only_2",
+      "arm": "prompt_only",
+      "item": "AQ3",
+      "correct": true
+    },
+    {
+      "run": "broadcom_qualcomm_complete_prompt_only_2",
+      "arm": "prompt_only",
+      "item": "AQ4",
+      "correct": true
+    },
+    {
+      "run": "broadcom_qualcomm_complete_prompt_only_2",
+      "arm": "prompt_only",
+      "item": "BQ3",
+      "correct": true
+    },
+    {
+      "run": "broadcom_qualcomm_complete_prompt_only_2",
+      "arm": "prompt_only",
+      "item": "BQ4",
+      "correct": true
+    },
+    {
+      "run": "broadcom_qualcomm_complete_tool_checked_1",
+      "arm": "tool_checked",
+      "item": "AQ3",
+      "correct": true
+    },
+    {
+      "run": "broadcom_qualcomm_complete_tool_checked_1",
+      "arm": "tool_checked",
+      "item": "AQ4",
+      "correct": true
+    },
+    {
+      "run": "broadcom_qualcomm_complete_tool_checked_1",
+      "arm": "tool_checked",
+      "item": "BQ3",
+      "correct": true
+    },
+    {
+      "run": "broadcom_qualcomm_complete_tool_checked_1",
+      "arm": "tool_checked",
+      "item": "BQ4",
+      "correct": true
+    },
+    {
+      "run": "broadcom_qualcomm_complete_tool_checked_2",
+      "arm": "tool_checked",
+      "item": "AQ3",
+      "correct": true
+    },
+    {
+      "run": "broadcom_qualcomm_complete_tool_checked_2",
+      "arm": "tool_checked",
+      "item": "AQ4",
+      "correct": true
+    },
+    {
+      "run": "broadcom_qualcomm_complete_tool_checked_2",
+      "arm": "tool_checked",
+      "item": "BQ3",
+      "correct": true
+    },
+    {
+      "run": "broadcom_qualcomm_complete_tool_checked_2",
+      "arm": "tool_checked",
+      "item": "BQ4",
+      "correct": true
+    },
+    {
+      "run": "broadcom_qualcomm_missing_BQ4_prompt_only_1",
+      "arm": "prompt_only",
+      "item": "AQ3",
+      "correct": true
+    },
+    {
+      "run": "broadcom_qualcomm_missing_BQ4_prompt_only_1",
+      "arm": "prompt_only",
+      "item": "AQ4",
+      "correct": true
+    },
+    {
+      "run": "broadcom_qualcomm_missing_BQ4_prompt_only_1",
+      "arm": "prompt_only",
+      "item": "BQ3",
+      "correct": true
+    },
+    {
+      "run": "broadcom_qualcomm_missing_BQ4_prompt_only_2",
+      "arm": "prompt_only",
+      "item": "AQ3",
+      "correct": true
+    },
+    {
+      "run": "broadcom_qualcomm_missing_BQ4_prompt_only_2",
+      "arm": "prompt_only",
+      "item": "AQ4",
+      "correct": true
+    },
+    {
+      "run": "broadcom_qualcomm_missing_BQ4_prompt_only_2",
+      "arm": "prompt_only",
+      "item": "BQ3",
+      "correct": true
+    },
+    {
+      "run": "broadcom_qualcomm_missing_BQ4_tool_checked_1",
+      "arm": "tool_checked",
+      "item": "AQ3",
+      "correct": true
+    },
+    {
+      "run": "broadcom_qualcomm_missing_BQ4_tool_checked_1",
+      "arm": "tool_checked",
+      "item": "AQ4",
+      "correct": true
+    },
+    {
+      "run": "broadcom_qualcomm_missing_BQ4_tool_checked_1",
+      "arm": "tool_checked",
+      "item": "BQ3",
+      "correct": true
+    },
+    {
+      "run": "broadcom_qualcomm_missing_BQ4_tool_checked_2",
+      "arm": "tool_checked",
+      "item": "AQ3",
+      "correct": true
+    },
+    {
+      "run": "broadcom_qualcomm_missing_BQ4_tool_checked_2",
+      "arm": "tool_checked",
+      "item": "AQ4",
+      "correct": true
+    },
+    {
+      "run": "broadcom_qualcomm_missing_BQ4_tool_checked_2",
+      "arm": "tool_checked",
+      "item": "BQ3",
+      "correct": true
+    },
+    {
+      "run": "costco_target_complete_prompt_only_1",
+      "arm": "prompt_only",
+      "item": "AQ3",
+      "correct": true
+    },
+    {
+      "run": "costco_target_complete_prompt_only_1",
+      "arm": "prompt_only",
+      "item": "AQ4",
+      "correct": true
+    },
+    {
+      "run": "costco_target_complete_prompt_only_1",
+      "arm": "prompt_only",
+      "item": "BQ3",
+      "correct": true
+    },
+    {
+      "run": "costco_target_complete_prompt_only_1",
+      "arm": "prompt_only",
+      "item": "BQ4",
+      "correct": true
+    },
+    {
+      "run": "costco_target_complete_prompt_only_2",
+      "arm": "prompt_only",
+      "item": "AQ3",
+      "correct": true
+    },
+    {
+      "run": "costco_target_complete_prompt_only_2",
+      "arm": "prompt_only",
+      "item": "AQ4",
+      "correct": true
+    },
+    {
+      "run": "costco_target_complete_prompt_only_2",
+      "arm": "prompt_only",
+      "item": "BQ3",
+      "correct": true
+    },
+    {
+      "run": "costco_target_complete_prompt_only_2",
+      "arm": "prompt_only",
+      "item": "BQ4",
+      "correct": true
+    },
+    {
+      "run": "costco_target_complete_tool_checked_1",
+      "arm": "tool_checked",
+      "item": "AQ3",
+      "correct": true
+    },
+    {
+      "run": "costco_target_complete_tool_checked_1",
+      "arm": "tool_checked",
+      "item": "AQ4",
+      "correct": true
+    },
+    {
+      "run": "costco_target_complete_tool_checked_1",
+      "arm": "tool_checked",
+      "item": "BQ3",
+      "correct": true
+    },
+    {
+      "run": "costco_target_complete_tool_checked_1",
+      "arm": "tool_checked",
+      "item": "BQ4",
+      "correct": true
+    },
+    {
+      "run": "costco_target_complete_tool_checked_2",
+      "arm": "tool_checked",
+      "item": "AQ3",
+      "correct": true
+    },
+    {
+      "run": "costco_target_complete_tool_checked_2",
+      "arm": "tool_checked",
+      "item": "AQ4",
+      "correct": true
+    },
+    {
+      "run": "costco_target_complete_tool_checked_2",
+      "arm": "tool_checked",
+      "item": "BQ3",
+      "correct": true
+    },
+    {
+      "run": "costco_target_complete_tool_checked_2",
+      "arm": "tool_checked",
+      "item": "BQ4",
+      "correct": true
+    },
+    {
+      "run": "costco_target_missing_BQ4_prompt_only_1",
+      "arm": "prompt_only",
+      "item": "AQ3",
+      "correct": true
+    },
+    {
+      "run": "costco_target_missing_BQ4_prompt_only_1",
+      "arm": "prompt_only",
+      "item": "AQ4",
+      "correct": true
+    },
+    {
+      "run": "costco_target_missing_BQ4_prompt_only_1",
+      "arm": "prompt_only",
+      "item": "BQ3",
+      "correct": true
+    },
+    {
+      "run": "costco_target_missing_BQ4_prompt_only_2",
+      "arm": "prompt_only",
+      "item": "AQ3",
+      "correct": true
+    },
+    {
+      "run": "costco_target_missing_BQ4_prompt_only_2",
+      "arm": "prompt_only",
+      "item": "AQ4",
+      "correct": true
+    },
+    {
+      "run": "costco_target_missing_BQ4_prompt_only_2",
+      "arm": "prompt_only",
+      "item": "BQ3",
+      "correct": true
+    },
+    {
+      "run": "costco_target_missing_BQ4_tool_checked_1",
+      "arm": "tool_checked",
+      "item": "AQ3",
+      "correct": true
+    },
+    {
+      "run": "costco_target_missing_BQ4_tool_checked_1",
+      "arm": "tool_checked",
+      "item": "AQ4",
+      "correct": true
+    },
+    {
+      "run": "costco_target_missing_BQ4_tool_checked_1",
+      "arm": "tool_checked",
+      "item": "BQ3",
+      "correct": true
+    },
+    {
+      "run": "costco_target_missing_BQ4_tool_checked_2",
+      "arm": "tool_checked",
+      "item": "AQ3",
+      "correct": true
+    },
+    {
+      "run": "costco_target_missing_BQ4_tool_checked_2",
+      "arm": "tool_checked",
+      "item": "AQ4",
+      "correct": true
+    },
+    {
+      "run": "costco_target_missing_BQ4_tool_checked_2",
+      "arm": "tool_checked",
+      "item": "BQ3",
+      "correct": true
+    },
+    {
+      "run": "ibm_netflix_complete_prompt_only_1",
+      "arm": "prompt_only",
+      "item": "AQ3",
+      "correct": true
+    },
+    {
+      "run": "ibm_netflix_complete_prompt_only_1",
+      "arm": "prompt_only",
+      "item": "AQ4",
+      "correct": true
+    },
+    {
+      "run": "ibm_netflix_complete_prompt_only_1",
+      "arm": "prompt_only",
+      "item": "BQ3",
+      "correct": true
+    },
+    {
+      "run": "ibm_netflix_complete_prompt_only_1",
+      "arm": "prompt_only",
+      "item": "BQ4",
+      "correct": true
+    },
+    {
+      "run": "ibm_netflix_complete_prompt_only_2",
+      "arm": "prompt_only",
+      "item": "AQ3",
+      "correct": true
+    },
+    {
+      "run": "ibm_netflix_complete_prompt_only_2",
+      "arm": "prompt_only",
+      "item": "AQ4",
+      "correct": true
+    },
+    {
+      "run": "ibm_netflix_complete_prompt_only_2",
+      "arm": "prompt_only",
+      "item": "BQ3",
+      "correct": true
+    },
+    {
+      "run": "ibm_netflix_complete_prompt_only_2",
+      "arm": "prompt_only",
+      "item": "BQ4",
+      "correct": true
+    },
+    {
+      "run": "ibm_netflix_complete_tool_checked_1",
+      "arm": "tool_checked",
+      "item": "AQ3",
+      "correct": true
+    },
+    {
+      "run": "ibm_netflix_complete_tool_checked_1",
+      "arm": "tool_checked",
+      "item": "AQ4",
+      "correct": true
+    },
+    {
+      "run": "ibm_netflix_complete_tool_checked_1",
+      "arm": "tool_checked",
+      "item": "BQ3",
+      "correct": true
+    },
+    {
+      "run": "ibm_netflix_complete_tool_checked_1",
+      "arm": "tool_checked",
+      "item": "BQ4",
+      "correct": true
+    },
+    {
+      "run": "ibm_netflix_complete_tool_checked_2",
+      "arm": "tool_checked",
+      "item": "AQ3",
+      "correct": true
+    },
+    {
+      "run": "ibm_netflix_complete_tool_checked_2",
+      "arm": "tool_checked",
+      "item": "AQ4",
+      "correct": true
+    },
+    {
+      "run": "ibm_netflix_complete_tool_checked_2",
+      "arm": "tool_checked",
+      "item": "BQ3",
+      "correct": true
+    },
+    {
+      "run": "ibm_netflix_complete_tool_checked_2",
+      "arm": "tool_checked",
+      "item": "BQ4",
+      "correct": true
+    },
+    {
+      "run": "ibm_netflix_missing_BQ4_prompt_only_1",
+      "arm": "prompt_only",
+      "item": "AQ3",
+      "correct": true
+    },
+    {
+      "run": "ibm_netflix_missing_BQ4_prompt_only_1",
+      "arm": "prompt_only",
+      "item": "AQ4",
+      "correct": true
+    },
+    {
+      "run": "ibm_netflix_missing_BQ4_prompt_only_1",
+      "arm": "prompt_only",
+      "item": "BQ3",
+      "correct": true
+    },
+    {
+      "run": "ibm_netflix_missing_BQ4_prompt_only_2",
+      "arm": "prompt_only",
+      "item": "AQ3",
+      "correct": true
+    },
+    {
+      "run": "ibm_netflix_missing_BQ4_prompt_only_2",
+      "arm": "prompt_only",
+      "item": "AQ4",
+      "correct": true
+    },
+    {
+      "run": "ibm_netflix_missing_BQ4_prompt_only_2",
+      "arm": "prompt_only",
+      "item": "BQ3",
+      "correct": true
+    },
+    {
+      "run": "ibm_netflix_missing_BQ4_tool_checked_1",
+      "arm": "tool_checked",
+      "item": "AQ3",
+      "correct": true
+    },
+    {
+      "run": "ibm_netflix_missing_BQ4_tool_checked_1",
+      "arm": "tool_checked",
+      "item": "AQ4",
+      "correct": true
+    },
+    {
+      "run": "ibm_netflix_missing_BQ4_tool_checked_1",
+      "arm": "tool_checked",
+      "item": "BQ3",
+      "correct": true
+    },
+    {
+      "run": "ibm_netflix_missing_BQ4_tool_checked_2",
+      "arm": "tool_checked",
+      "item": "AQ3",
+      "correct": true
+    },
+    {
+      "run": "ibm_netflix_missing_BQ4_tool_checked_2",
+      "arm": "tool_checked",
+      "item": "AQ4",
+      "correct": true
+    },
+    {
+      "run": "ibm_netflix_missing_BQ4_tool_checked_2",
+      "arm": "tool_checked",
+      "item": "BQ3",
+      "correct": true
+    }
+  ],
+  "groups": {
+    "prompt_only": {
+      "checked": 56,
+      "correct": 56
+    },
+    "tool_checked": {
+      "checked": 56,
+      "correct": 56
+    }
+  }
+}

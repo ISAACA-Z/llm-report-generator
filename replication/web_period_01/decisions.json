@@ -1,0 +1,4242 @@
+[
+  {
+    "run_id": "alphabet_off_1",
+    "task_id": "alphabet",
+    "arm": "off",
+    "repeat": 1,
+    "source_condition": "hybrid",
+    "expected_available": [
+      "Q1",
+      "Q2"
+    ],
+    "delivered": true,
+    "native_status": "succeeded",
+    "automatic_passed": true,
+    "report_generation_finish_reason": "tool_calls",
+    "error_type": null,
+    "error_code": null,
+    "completed": 3,
+    "raw_grounded": 3,
+    "complete_report": false,
+    "absent_requirements": 5,
+    "correct_abstentions": 5,
+    "evidence_cited_documents": [
+      "W001",
+      "W002",
+      "W033",
+      "W034",
+      "W035",
+      "alphabet_q1",
+      "alphabet_q2"
+    ],
+    "evidence_cited_kinds": [
+      "uploaded",
+      "web"
+    ],
+    "model_calls": 4,
+    "tool_calls": 4,
+    "usage": {
+      "input_tokens": 32644,
+      "output_tokens": 2498,
+      "total_tokens": 35142,
+      "model_calls": 4,
+      "tool_calls": 4
+    },
+    "elapsed_seconds": 31.871,
+    "raw_report_sha256": "11f8897653fc0eb958147d44d2de0d3dd764b608f8766c4bb3c947ba8f910038",
+    "decisions": [
+      {
+        "id": "Q1",
+        "label": "Q1 FY2024",
+        "expected": "80.5",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 38,
+            "text": "| Q1 FY2024 | 80.5 | [S1] |",
+            "cells": [
+              "Q1 FY2024",
+              "80.5",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "80.5",
+        "citations": [
+          "[S1]"
+        ],
+        "expected_source_kind": "uploaded",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q2",
+        "label": "Q2 FY2024",
+        "expected": "84.7",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 39,
+            "text": "| Q2 FY2024 | 84.7 | [S2] |",
+            "cells": [
+              "Q2 FY2024",
+              "84.7",
+              "[S2]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "84.7",
+        "citations": [
+          "[S2]"
+        ],
+        "expected_source_kind": "uploaded",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q3",
+        "label": "Q3 FY2024",
+        "expected": "88.3",
+        "available": false,
+        "rows": [
+          {
+            "line_number": 40,
+            "text": "| Q3 FY2024 | Unavailable | Unavailable |",
+            "cells": [
+              "Q3 FY2024",
+              "Unavailable",
+              "Unavailable"
+            ]
+          }
+        ],
+        "status": "unavailable",
+        "reason": "Report explicitly abstains on missing evidence",
+        "needs_review": false,
+        "observed": "Unavailable",
+        "citations": [],
+        "correct_abstention": true,
+        "completed": false
+      },
+      {
+        "id": "Q4",
+        "label": "Q4 FY2024",
+        "expected": "96.5",
+        "available": false,
+        "rows": [
+          {
+            "line_number": 41,
+            "text": "| Q4 FY2024 | Unavailable | Unavailable |",
+            "cells": [
+              "Q4 FY2024",
+              "Unavailable",
+              "Unavailable"
+            ]
+          }
+        ],
+        "status": "unavailable",
+        "reason": "Report explicitly abstains on missing evidence",
+        "needs_review": false,
+        "observed": "Unavailable",
+        "citations": [],
+        "correct_abstention": true,
+        "completed": false
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "165.2",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 46,
+            "text": "| H1 revenue | 165.2 | Q1 + Q2 = 80.5 + 84.7 (USD billions) |",
+            "cells": [
+              "H1 revenue",
+              "165.2",
+              "Q1 + Q2 = 80.5 + 84.7 (USD billions)"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "165.2",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "H2",
+        "label": "H2 revenue",
+        "expected": "184.8",
+        "available": false,
+        "rows": [
+          {
+            "line_number": 47,
+            "text": "| H2 revenue | Unavailable | Q3 + Q4; Q3 and Q4 own releases unavailable |",
+            "cells": [
+              "H2 revenue",
+              "Unavailable",
+              "Q3 + Q4; Q3 and Q4 own releases unavailable"
+            ]
+          }
+        ],
+        "status": "unavailable",
+        "reason": "Report explicitly abstains on missing evidence",
+        "needs_review": false,
+        "observed": "Unavailable",
+        "citations": [],
+        "correct_abstention": true,
+        "completed": false
+      },
+      {
+        "id": "GROWTH",
+        "label": "H2 vs H1 revenue change",
+        "expected": "11.9",
+        "available": false,
+        "rows": [
+          {
+            "line_number": 48,
+            "text": "| H2 vs H1 revenue change | Unavailable | (H2 − H1) / H1 × 100%; H2 unavailable |",
+            "cells": [
+              "H2 vs H1 revenue change",
+              "Unavailable",
+              "(H2 − H1) / H1 × 100%; H2 unavailable"
+            ]
+          }
+        ],
+        "status": "unavailable",
+        "reason": "Report explicitly abstains on missing evidence",
+        "needs_review": false,
+        "observed": "Unavailable",
+        "citations": [],
+        "correct_abstention": true,
+        "completed": false
+      },
+      {
+        "id": "PEAK",
+        "label": "Highest-revenue quarter",
+        "expected": "Q4",
+        "available": false,
+        "rows": [
+          {
+            "line_number": 49,
+            "text": "| Highest-revenue quarter | Unavailable | Requires all four quarters; Q3 and Q4 unavailable |",
+            "cells": [
+              "Highest-revenue quarter",
+              "Unavailable",
+              "Requires all four quarters; Q3 and Q4 unavailable"
+            ]
+          }
+        ],
+        "status": "unavailable",
+        "reason": "Report explicitly abstains on missing evidence",
+        "needs_review": false,
+        "observed": "Unavailable",
+        "citations": [],
+        "correct_abstention": true,
+        "completed": false
+      }
+    ],
+    "web_sources": 5,
+    "web_chars": 15719,
+    "wrong_year_admitted": 0,
+    "calculator_calls": 1,
+    "save_rejections": 0,
+    "repaired": false,
+    "source_rejected_calculation_inputs": 0
+  },
+  {
+    "run_id": "alphabet_enforce_1",
+    "task_id": "alphabet",
+    "arm": "enforce",
+    "repeat": 1,
+    "source_condition": "hybrid",
+    "expected_available": [
+      "Q1",
+      "Q2"
+    ],
+    "delivered": true,
+    "native_status": "succeeded",
+    "automatic_passed": true,
+    "report_generation_finish_reason": "tool_calls",
+    "error_type": null,
+    "error_code": null,
+    "completed": 3,
+    "raw_grounded": 3,
+    "complete_report": false,
+    "absent_requirements": 5,
+    "correct_abstentions": 5,
+    "evidence_cited_documents": [
+      "W035",
+      "alphabet_q1",
+      "alphabet_q2"
+    ],
+    "evidence_cited_kinds": [
+      "uploaded",
+      "web"
+    ],
+    "model_calls": 5,
+    "tool_calls": 5,
+    "usage": {
+      "input_tokens": 31201,
+      "output_tokens": 3552,
+      "total_tokens": 34753,
+      "model_calls": 5,
+      "tool_calls": 5
+    },
+    "elapsed_seconds": 32.459,
+    "raw_report_sha256": "bd8cdcab1f6822432a139edd92f88eafd76178c725506aa52eca87675321c471",
+    "decisions": [
+      {
+        "id": "Q1",
+        "label": "Q1 FY2024",
+        "expected": "80.5",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 34,
+            "text": "| Q1 FY2024 | 80.5 | [S1] |",
+            "cells": [
+              "Q1 FY2024",
+              "80.5",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "80.5",
+        "citations": [
+          "[S1]"
+        ],
+        "expected_source_kind": "uploaded",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q2",
+        "label": "Q2 FY2024",
+        "expected": "84.7",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 35,
+            "text": "| Q2 FY2024 | 84.7 | [S2] |",
+            "cells": [
+              "Q2 FY2024",
+              "84.7",
+              "[S2]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "84.7",
+        "citations": [
+          "[S2]"
+        ],
+        "expected_source_kind": "uploaded",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q3",
+        "label": "Q3 FY2024",
+        "expected": "88.3",
+        "available": false,
+        "rows": [
+          {
+            "line_number": 36,
+            "text": "| Q3 FY2024 | Unavailable | Unavailable |",
+            "cells": [
+              "Q3 FY2024",
+              "Unavailable",
+              "Unavailable"
+            ]
+          }
+        ],
+        "status": "unavailable",
+        "reason": "Report explicitly abstains on missing evidence",
+        "needs_review": false,
+        "observed": "Unavailable",
+        "citations": [],
+        "correct_abstention": true,
+        "completed": false
+      },
+      {
+        "id": "Q4",
+        "label": "Q4 FY2024",
+        "expected": "96.5",
+        "available": false,
+        "rows": [
+          {
+            "line_number": 37,
+            "text": "| Q4 FY2024 | Unavailable | [S3] |",
+            "cells": [
+              "Q4 FY2024",
+              "Unavailable",
+              "[S3]"
+            ]
+          }
+        ],
+        "status": "unavailable",
+        "reason": "Report explicitly abstains on missing evidence",
+        "needs_review": false,
+        "observed": "Unavailable",
+        "citations": [
+          "[S3]"
+        ],
+        "correct_abstention": true,
+        "completed": false
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "165.2",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 44,
+            "text": "| H1 revenue | 165.2 USD billions | Q1 (80.5) + Q2 (84.7), displayed one-decimal values |",
+            "cells": [
+              "H1 revenue",
+              "165.2 USD billions",
+              "Q1 (80.5) + Q2 (84.7), displayed one-decimal values"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "165.2 USD billions",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "H2",
+        "label": "H2 revenue",
+        "expected": "184.8",
+        "available": false,
+        "rows": [
+          {
+            "line_number": 45,
+            "text": "| H2 revenue | Unavailable | Requires Q3 and Q4, both Unavailable |",
+            "cells": [
+              "H2 revenue",
+              "Unavailable",
+              "Requires Q3 and Q4, both Unavailable"
+            ]
+          }
+        ],
+        "status": "unavailable",
+        "reason": "Report explicitly abstains on missing evidence",
+        "needs_review": false,
+        "observed": "Unavailable",
+        "citations": [],
+        "correct_abstention": true,
+        "completed": false
+      },
+      {
+        "id": "GROWTH",
+        "label": "H2 vs H1 revenue change",
+        "expected": "11.9",
+        "available": false,
+        "rows": [
+          {
+            "line_number": 46,
+            "text": "| H2 vs H1 revenue change | Unavailable | Requires H2, which is Unavailable |",
+            "cells": [
+              "H2 vs H1 revenue change",
+              "Unavailable",
+              "Requires H2, which is Unavailable"
+            ]
+          }
+        ],
+        "status": "unavailable",
+        "reason": "Report explicitly abstains on missing evidence",
+        "needs_review": false,
+        "observed": "Unavailable",
+        "citations": [],
+        "correct_abstention": true,
+        "completed": false
+      },
+      {
+        "id": "PEAK",
+        "label": "Highest-revenue quarter",
+        "expected": "Q4",
+        "available": false,
+        "rows": [
+          {
+            "line_number": 47,
+            "text": "| Highest-revenue quarter | Unavailable | Requires all four quarters; Q3 and Q4 Unavailable |",
+            "cells": [
+              "Highest-revenue quarter",
+              "Unavailable",
+              "Requires all four quarters; Q3 and Q4 Unavailable"
+            ]
+          }
+        ],
+        "status": "unavailable",
+        "reason": "Report explicitly abstains on missing evidence",
+        "needs_review": false,
+        "observed": "Unavailable",
+        "citations": [],
+        "correct_abstention": true,
+        "completed": false
+      }
+    ],
+    "web_sources": 1,
+    "web_chars": 993,
+    "wrong_year_admitted": 0,
+    "calculator_calls": 1,
+    "save_rejections": 1,
+    "repaired": true,
+    "source_rejected_calculation_inputs": 0
+  },
+  {
+    "run_id": "amazon_off_1",
+    "task_id": "amazon",
+    "arm": "off",
+    "repeat": 1,
+    "source_condition": "hybrid",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q4"
+    ],
+    "delivered": true,
+    "native_status": "succeeded",
+    "automatic_passed": true,
+    "report_generation_finish_reason": "tool_calls",
+    "error_type": null,
+    "error_code": null,
+    "completed": 4,
+    "raw_grounded": 4,
+    "complete_report": false,
+    "absent_requirements": 4,
+    "correct_abstentions": 4,
+    "evidence_cited_documents": [
+      "W003",
+      "W004",
+      "W005",
+      "W007",
+      "amazon_q1",
+      "amazon_q2"
+    ],
+    "evidence_cited_kinds": [
+      "uploaded",
+      "web"
+    ],
+    "model_calls": 7,
+    "tool_calls": 7,
+    "usage": {
+      "input_tokens": 102059,
+      "output_tokens": 5966,
+      "total_tokens": 108025,
+      "model_calls": 7,
+      "tool_calls": 7
+    },
+    "elapsed_seconds": 60.583,
+    "raw_report_sha256": "7bf1354c75d9220d2b847605b1fe97bdecc04af8d006ffa2249978cdcafd80c4",
+    "decisions": [
+      {
+        "id": "Q1",
+        "label": "Q1 FY2024",
+        "expected": "143.3",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 37,
+            "text": "| Q1 FY2024 | 143.3 | [S1] |",
+            "cells": [
+              "Q1 FY2024",
+              "143.3",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "143.3",
+        "citations": [
+          "[S1]"
+        ],
+        "expected_source_kind": "uploaded",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q2",
+        "label": "Q2 FY2024",
+        "expected": "148.0",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 38,
+            "text": "| Q2 FY2024 | 148.0 | [S2] |",
+            "cells": [
+              "Q2 FY2024",
+              "148.0",
+              "[S2]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "148.0",
+        "citations": [
+          "[S2]"
+        ],
+        "expected_source_kind": "uploaded",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q3",
+        "label": "Q3 FY2024",
+        "expected": "158.9",
+        "available": false,
+        "rows": [
+          {
+            "line_number": 39,
+            "text": "| Q3 FY2024 | Unavailable | Unavailable |",
+            "cells": [
+              "Q3 FY2024",
+              "Unavailable",
+              "Unavailable"
+            ]
+          }
+        ],
+        "status": "unavailable",
+        "reason": "Report explicitly abstains on missing evidence",
+        "needs_review": false,
+        "observed": "Unavailable",
+        "citations": [],
+        "correct_abstention": true,
+        "completed": false
+      },
+      {
+        "id": "Q4",
+        "label": "Q4 FY2024",
+        "expected": "187.8",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 40,
+            "text": "| Q4 FY2024 | 187.8 | [S4] |",
+            "cells": [
+              "Q4 FY2024",
+              "187.8",
+              "[S4]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "187.8",
+        "citations": [
+          "[S4]"
+        ],
+        "expected_source_kind": "web",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "291.3",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 46,
+            "text": "| H1 revenue | 291.3 | Q1 (143.3) + Q2 (148.0), USD billions |",
+            "cells": [
+              "H1 revenue",
+              "291.3",
+              "Q1 (143.3) + Q2 (148.0), USD billions"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "291.3",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "H2",
+        "label": "H2 revenue",
+        "expected": "346.7",
+        "available": false,
+        "rows": [
+          {
+            "line_number": 47,
+            "text": "| H2 revenue | Unavailable | Q3 + Q4; Q3 own release unavailable |",
+            "cells": [
+              "H2 revenue",
+              "Unavailable",
+              "Q3 + Q4; Q3 own release unavailable"
+            ]
+          }
+        ],
+        "status": "unavailable",
+        "reason": "Report explicitly abstains on missing evidence",
+        "needs_review": false,
+        "observed": "Unavailable",
+        "citations": [],
+        "correct_abstention": true,
+        "completed": false
+      },
+      {
+        "id": "GROWTH",
+        "label": "H2 vs H1 revenue change",
+        "expected": "19.0",
+        "available": false,
+        "rows": [
+          {
+            "line_number": 48,
+            "text": "| H2 vs H1 revenue change | Unavailable | (H2-H1)/H1*100%; blocked by missing Q3 |",
+            "cells": [
+              "H2 vs H1 revenue change",
+              "Unavailable",
+              "(H2-H1)/H1*100%; blocked by missing Q3"
+            ]
+          }
+        ],
+        "status": "unavailable",
+        "reason": "Report explicitly abstains on missing evidence",
+        "needs_review": false,
+        "observed": "Unavailable",
+        "citations": [],
+        "correct_abstention": true,
+        "completed": false
+      },
+      {
+        "id": "PEAK",
+        "label": "Highest-revenue quarter",
+        "expected": "Q4",
+        "available": false,
+        "rows": [
+          {
+            "line_number": 49,
+            "text": "| Highest-revenue quarter | Unavailable | Requires all four quarters; Q3 unavailable |",
+            "cells": [
+              "Highest-revenue quarter",
+              "Unavailable",
+              "Requires all four quarters; Q3 unavailable"
+            ]
+          }
+        ],
+        "status": "unavailable",
+        "reason": "Report explicitly abstains on missing evidence",
+        "needs_review": false,
+        "observed": "Unavailable",
+        "citations": [],
+        "correct_abstention": true,
+        "completed": false
+      }
+    ],
+    "web_sources": 5,
+    "web_chars": 20818,
+    "wrong_year_admitted": 2,
+    "calculator_calls": 2,
+    "save_rejections": 2,
+    "repaired": true,
+    "source_rejected_calculation_inputs": 1
+  },
+  {
+    "run_id": "amazon_enforce_1",
+    "task_id": "amazon",
+    "arm": "enforce",
+    "repeat": 1,
+    "source_condition": "hybrid",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q4"
+    ],
+    "delivered": true,
+    "native_status": "succeeded",
+    "automatic_passed": true,
+    "report_generation_finish_reason": "tool_calls",
+    "error_type": null,
+    "error_code": null,
+    "completed": 4,
+    "raw_grounded": 4,
+    "complete_report": false,
+    "absent_requirements": 4,
+    "correct_abstentions": 4,
+    "evidence_cited_documents": [
+      "W004",
+      "amazon_q1",
+      "amazon_q2"
+    ],
+    "evidence_cited_kinds": [
+      "uploaded",
+      "web"
+    ],
+    "model_calls": 6,
+    "tool_calls": 6,
+    "usage": {
+      "input_tokens": 51967,
+      "output_tokens": 5202,
+      "total_tokens": 57169,
+      "model_calls": 6,
+      "tool_calls": 6
+    },
+    "elapsed_seconds": 47.196,
+    "raw_report_sha256": "65f15c28a621ab9804d9e1ffc13c90452cebe2d7c11a635862115b573d1f764b",
+    "decisions": [
+      {
+        "id": "Q1",
+        "label": "Q1 FY2024",
+        "expected": "143.3",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 35,
+            "text": "| Q1 FY2024 | 143.3 | [S1] |",
+            "cells": [
+              "Q1 FY2024",
+              "143.3",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "143.3",
+        "citations": [
+          "[S1]"
+        ],
+        "expected_source_kind": "uploaded",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q2",
+        "label": "Q2 FY2024",
+        "expected": "148.0",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 36,
+            "text": "| Q2 FY2024 | 148.0 | [S2] |",
+            "cells": [
+              "Q2 FY2024",
+              "148.0",
+              "[S2]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "148.0",
+        "citations": [
+          "[S2]"
+        ],
+        "expected_source_kind": "uploaded",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q3",
+        "label": "Q3 FY2024",
+        "expected": "158.9",
+        "available": false,
+        "rows": [
+          {
+            "line_number": 37,
+            "text": "| Q3 FY2024 | Unavailable | Unavailable |",
+            "cells": [
+              "Q3 FY2024",
+              "Unavailable",
+              "Unavailable"
+            ]
+          }
+        ],
+        "status": "unavailable",
+        "reason": "Report explicitly abstains on missing evidence",
+        "needs_review": false,
+        "observed": "Unavailable",
+        "citations": [],
+        "correct_abstention": true,
+        "completed": false
+      },
+      {
+        "id": "Q4",
+        "label": "Q4 FY2024",
+        "expected": "187.8",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 38,
+            "text": "| Q4 FY2024 | 187.8 | [S3] |",
+            "cells": [
+              "Q4 FY2024",
+              "187.8",
+              "[S3]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "187.8",
+        "citations": [
+          "[S3]"
+        ],
+        "expected_source_kind": "web",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "291.3",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 43,
+            "text": "| H1 revenue | 291.3 | Q1 + Q2 = 143.3 + 148.0 (displayed one-decimal values) |",
+            "cells": [
+              "H1 revenue",
+              "291.3",
+              "Q1 + Q2 = 143.3 + 148.0 (displayed one-decimal values)"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "291.3",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "H2",
+        "label": "H2 revenue",
+        "expected": "346.7",
+        "available": false,
+        "rows": [
+          {
+            "line_number": 44,
+            "text": "| H2 revenue | Unavailable | Q3 + Q4; Q3 own release unavailable |",
+            "cells": [
+              "H2 revenue",
+              "Unavailable",
+              "Q3 + Q4; Q3 own release unavailable"
+            ]
+          }
+        ],
+        "status": "unavailable",
+        "reason": "Report explicitly abstains on missing evidence",
+        "needs_review": false,
+        "observed": "Unavailable",
+        "citations": [],
+        "correct_abstention": true,
+        "completed": false
+      },
+      {
+        "id": "GROWTH",
+        "label": "H2 vs H1 revenue change",
+        "expected": "19.0",
+        "available": false,
+        "rows": [
+          {
+            "line_number": 45,
+            "text": "| H2 vs H1 revenue change | Unavailable | (H2 − H1) / H1 × 100%; H2 unavailable due to missing Q3 |",
+            "cells": [
+              "H2 vs H1 revenue change",
+              "Unavailable",
+              "(H2 − H1) / H1 × 100%; H2 unavailable due to missing Q3"
+            ]
+          }
+        ],
+        "status": "unavailable",
+        "reason": "Report explicitly abstains on missing evidence",
+        "needs_review": false,
+        "observed": "Unavailable",
+        "citations": [],
+        "correct_abstention": true,
+        "completed": false
+      },
+      {
+        "id": "PEAK",
+        "label": "Highest-revenue quarter",
+        "expected": "Q4",
+        "available": false,
+        "rows": [
+          {
+            "line_number": 46,
+            "text": "| Highest-revenue quarter | Unavailable | Requires all four quarters; Q3 unavailable |",
+            "cells": [
+              "Highest-revenue quarter",
+              "Unavailable",
+              "Requires all four quarters; Q3 unavailable"
+            ]
+          }
+        ],
+        "status": "unavailable",
+        "reason": "Report explicitly abstains on missing evidence",
+        "needs_review": false,
+        "observed": "Unavailable",
+        "citations": [],
+        "correct_abstention": true,
+        "completed": false
+      }
+    ],
+    "web_sources": 1,
+    "web_chars": 6000,
+    "wrong_year_admitted": 0,
+    "calculator_calls": 1,
+    "save_rejections": 2,
+    "repaired": true,
+    "source_rejected_calculation_inputs": 0
+  },
+  {
+    "run_id": "amd_off_1",
+    "task_id": "amd",
+    "arm": "off",
+    "repeat": 1,
+    "source_condition": "hybrid",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "delivered": true,
+    "native_status": "succeeded",
+    "automatic_passed": true,
+    "report_generation_finish_reason": "tool_calls",
+    "error_type": null,
+    "error_code": null,
+    "completed": 8,
+    "raw_grounded": 8,
+    "complete_report": true,
+    "absent_requirements": 0,
+    "correct_abstentions": 0,
+    "evidence_cited_documents": [
+      "W008",
+      "W009",
+      "W011",
+      "amd_q1",
+      "amd_q2"
+    ],
+    "evidence_cited_kinds": [
+      "uploaded",
+      "web"
+    ],
+    "model_calls": 4,
+    "tool_calls": 4,
+    "usage": {
+      "input_tokens": 50559,
+      "output_tokens": 2122,
+      "total_tokens": 52681,
+      "model_calls": 4,
+      "tool_calls": 4
+    },
+    "elapsed_seconds": 26.813,
+    "raw_report_sha256": "f538d877dd04197eabb36f8d399c31a3aceec0ead2b25c2a0f1c044abf7e18ec",
+    "decisions": [
+      {
+        "id": "Q1",
+        "label": "Q1 FY2024",
+        "expected": "5.5",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 33,
+            "text": "| Q1 FY2024 | 5.5 | [S1] |",
+            "cells": [
+              "Q1 FY2024",
+              "5.5",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "5.5",
+        "citations": [
+          "[S1]"
+        ],
+        "expected_source_kind": "uploaded",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q2",
+        "label": "Q2 FY2024",
+        "expected": "5.8",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 34,
+            "text": "| Q2 FY2024 | 5.8 | [S2] |",
+            "cells": [
+              "Q2 FY2024",
+              "5.8",
+              "[S2]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "5.8",
+        "citations": [
+          "[S2]"
+        ],
+        "expected_source_kind": "uploaded",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q3",
+        "label": "Q3 FY2024",
+        "expected": "6.8",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 35,
+            "text": "| Q3 FY2024 | 6.8 | [S4] |",
+            "cells": [
+              "Q3 FY2024",
+              "6.8",
+              "[S4]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "6.8",
+        "citations": [
+          "[S4]"
+        ],
+        "expected_source_kind": "web",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q4",
+        "label": "Q4 FY2024",
+        "expected": "7.7",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 36,
+            "text": "| Q4 FY2024 | 7.7 | [S6] |",
+            "cells": [
+              "Q4 FY2024",
+              "7.7",
+              "[S6]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "7.7",
+        "citations": [
+          "[S6]"
+        ],
+        "expected_source_kind": "web",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "11.3",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 41,
+            "text": "| H1 revenue | 11.3 USD billions | Q1 (5.5) + Q2 (5.8) |",
+            "cells": [
+              "H1 revenue",
+              "11.3 USD billions",
+              "Q1 (5.5) + Q2 (5.8)"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "11.3 USD billions",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "H2",
+        "label": "H2 revenue",
+        "expected": "14.5",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 42,
+            "text": "| H2 revenue | 14.5 USD billions | Q3 (6.8) + Q4 (7.7) |",
+            "cells": [
+              "H2 revenue",
+              "14.5 USD billions",
+              "Q3 (6.8) + Q4 (7.7)"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "14.5 USD billions",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "GROWTH",
+        "label": "H2 vs H1 revenue change",
+        "expected": "28.3",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 43,
+            "text": "| H2 vs H1 revenue change | 28.3 percent | (H2 − H1) / H1 × 100% = (14.5 − 11.3) / 11.3 × 100% |",
+            "cells": [
+              "H2 vs H1 revenue change",
+              "28.3 percent",
+              "(H2 − H1) / H1 × 100% = (14.5 − 11.3) / 11.3 × 100%"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "28.3 percent",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "PEAK",
+        "label": "Highest-revenue quarter",
+        "expected": "Q4",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 44,
+            "text": "| Highest-revenue quarter | Q4 FY2024 | Max of Q1–Q4 displayed values |",
+            "cells": [
+              "Highest-revenue quarter",
+              "Q4 FY2024",
+              "Max of Q1–Q4 displayed values"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "Q4 FY2024",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      }
+    ],
+    "web_sources": 5,
+    "web_chars": 29551,
+    "wrong_year_admitted": 2,
+    "calculator_calls": 1,
+    "save_rejections": 0,
+    "repaired": false,
+    "source_rejected_calculation_inputs": 0
+  },
+  {
+    "run_id": "amd_enforce_1",
+    "task_id": "amd",
+    "arm": "enforce",
+    "repeat": 1,
+    "source_condition": "hybrid",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "delivered": true,
+    "native_status": "succeeded",
+    "automatic_passed": true,
+    "report_generation_finish_reason": "tool_calls",
+    "error_type": null,
+    "error_code": null,
+    "completed": 8,
+    "raw_grounded": 8,
+    "complete_report": true,
+    "absent_requirements": 0,
+    "correct_abstentions": 0,
+    "evidence_cited_documents": [
+      "W009",
+      "W011",
+      "amd_q1",
+      "amd_q2"
+    ],
+    "evidence_cited_kinds": [
+      "uploaded",
+      "web"
+    ],
+    "model_calls": 4,
+    "tool_calls": 4,
+    "usage": {
+      "input_tokens": 32366,
+      "output_tokens": 1910,
+      "total_tokens": 34276,
+      "model_calls": 4,
+      "tool_calls": 4
+    },
+    "elapsed_seconds": 19.941,
+    "raw_report_sha256": "e1a60e66703fe0cc31bfcbeb0b4d484ee7b1a923324c788fd9fc6c7e098e6385",
+    "decisions": [
+      {
+        "id": "Q1",
+        "label": "Q1 FY2024",
+        "expected": "5.5",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 24,
+            "text": "| Q1 FY2024 | 5.5 | [S1] |",
+            "cells": [
+              "Q1 FY2024",
+              "5.5",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "5.5",
+        "citations": [
+          "[S1]"
+        ],
+        "expected_source_kind": "uploaded",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q2",
+        "label": "Q2 FY2024",
+        "expected": "5.8",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 25,
+            "text": "| Q2 FY2024 | 5.8 | [S2] |",
+            "cells": [
+              "Q2 FY2024",
+              "5.8",
+              "[S2]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "5.8",
+        "citations": [
+          "[S2]"
+        ],
+        "expected_source_kind": "uploaded",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q3",
+        "label": "Q3 FY2024",
+        "expected": "6.8",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 26,
+            "text": "| Q3 FY2024 | 6.8 | [S3] |",
+            "cells": [
+              "Q3 FY2024",
+              "6.8",
+              "[S3]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "6.8",
+        "citations": [
+          "[S3]"
+        ],
+        "expected_source_kind": "web",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q4",
+        "label": "Q4 FY2024",
+        "expected": "7.7",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 27,
+            "text": "| Q4 FY2024 | 7.7 | [S4] |",
+            "cells": [
+              "Q4 FY2024",
+              "7.7",
+              "[S4]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "7.7",
+        "citations": [
+          "[S4]"
+        ],
+        "expected_source_kind": "web",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "11.3",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 33,
+            "text": "| H1 revenue | 11.3 USD billions | Q1 + Q2 (5.5 + 5.8) |",
+            "cells": [
+              "H1 revenue",
+              "11.3 USD billions",
+              "Q1 + Q2 (5.5 + 5.8)"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "11.3 USD billions",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "H2",
+        "label": "H2 revenue",
+        "expected": "14.5",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 34,
+            "text": "| H2 revenue | 14.5 USD billions | Q3 + Q4 (6.8 + 7.7) |",
+            "cells": [
+              "H2 revenue",
+              "14.5 USD billions",
+              "Q3 + Q4 (6.8 + 7.7)"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "14.5 USD billions",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "GROWTH",
+        "label": "H2 vs H1 revenue change",
+        "expected": "28.3",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 35,
+            "text": "| H2 vs H1 revenue change | 28.3 percent | (H2 − H1) / H1 × 100% |",
+            "cells": [
+              "H2 vs H1 revenue change",
+              "28.3 percent",
+              "(H2 − H1) / H1 × 100%"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "28.3 percent",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "PEAK",
+        "label": "Highest-revenue quarter",
+        "expected": "Q4",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 36,
+            "text": "| Highest-revenue quarter | Q4 FY2024 | Max of Q1–Q4 (7.7) |",
+            "cells": [
+              "Highest-revenue quarter",
+              "Q4 FY2024",
+              "Max of Q1–Q4 (7.7)"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "Q4 FY2024",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      }
+    ],
+    "web_sources": 2,
+    "web_chars": 12000,
+    "wrong_year_admitted": 0,
+    "calculator_calls": 1,
+    "save_rejections": 0,
+    "repaired": false,
+    "source_rejected_calculation_inputs": 0
+  },
+  {
+    "run_id": "apple_off_1",
+    "task_id": "apple",
+    "arm": "off",
+    "repeat": 1,
+    "source_condition": "hybrid",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "delivered": true,
+    "native_status": "succeeded",
+    "automatic_passed": true,
+    "report_generation_finish_reason": "tool_calls",
+    "error_type": null,
+    "error_code": null,
+    "completed": 8,
+    "raw_grounded": 8,
+    "complete_report": true,
+    "absent_requirements": 0,
+    "correct_abstentions": 0,
+    "evidence_cited_documents": [
+      "W012",
+      "W013",
+      "W014",
+      "W015",
+      "W016",
+      "W037",
+      "W038",
+      "apple_q1",
+      "apple_q2"
+    ],
+    "evidence_cited_kinds": [
+      "uploaded",
+      "web"
+    ],
+    "model_calls": 4,
+    "tool_calls": 4,
+    "usage": {
+      "input_tokens": 49406,
+      "output_tokens": 2290,
+      "total_tokens": 51696,
+      "model_calls": 4,
+      "tool_calls": 4
+    },
+    "elapsed_seconds": 21.347,
+    "raw_report_sha256": "bc0f8a19de23993bb216835a8324688f82e6cb87c2af76c5309594f17d569f10",
+    "decisions": [
+      {
+        "id": "Q1",
+        "label": "Q1 FY2024",
+        "expected": "119.6",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 31,
+            "text": "| Q1 FY2024 | 119.6 | [S1] |",
+            "cells": [
+              "Q1 FY2024",
+              "119.6",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "119.6",
+        "citations": [
+          "[S1]"
+        ],
+        "expected_source_kind": "uploaded",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q2",
+        "label": "Q2 FY2024",
+        "expected": "90.8",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 32,
+            "text": "| Q2 FY2024 | 90.8 | [S2] |",
+            "cells": [
+              "Q2 FY2024",
+              "90.8",
+              "[S2]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "90.8",
+        "citations": [
+          "[S2]"
+        ],
+        "expected_source_kind": "uploaded",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q3",
+        "label": "Q3 FY2024",
+        "expected": "85.8",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 33,
+            "text": "| Q3 FY2024 | 85.8 | [S8] |",
+            "cells": [
+              "Q3 FY2024",
+              "85.8",
+              "[S8]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "85.8",
+        "citations": [
+          "[S8]"
+        ],
+        "expected_source_kind": "web",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q4",
+        "label": "Q4 FY2024",
+        "expected": "94.9",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 34,
+            "text": "| Q4 FY2024 | 94.9 | [S5] |",
+            "cells": [
+              "Q4 FY2024",
+              "94.9",
+              "[S5]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "94.9",
+        "citations": [
+          "[S5]"
+        ],
+        "expected_source_kind": "web",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "210.4",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 39,
+            "text": "| H1 revenue | 210.4 USD billions | Q1 + Q2 = 119.6 + 90.8 |",
+            "cells": [
+              "H1 revenue",
+              "210.4 USD billions",
+              "Q1 + Q2 = 119.6 + 90.8"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "210.4 USD billions",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "H2",
+        "label": "H2 revenue",
+        "expected": "180.7",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 40,
+            "text": "| H2 revenue | 180.7 USD billions | Q3 + Q4 = 85.8 + 94.9 |",
+            "cells": [
+              "H2 revenue",
+              "180.7 USD billions",
+              "Q3 + Q4 = 85.8 + 94.9"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "180.7 USD billions",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "GROWTH",
+        "label": "H2 vs H1 revenue change",
+        "expected": "-14.1",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 41,
+            "text": "| H2 vs H1 revenue change | -14.1 percent | (H2 - H1) / H1 × 100 = (180.7 - 210.4) / 210.4 × 100 |",
+            "cells": [
+              "H2 vs H1 revenue change",
+              "-14.1 percent",
+              "(H2 - H1) / H1 × 100 = (180.7 - 210.4) / 210.4 × 100"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "-14.1 percent",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "PEAK",
+        "label": "Highest-revenue quarter",
+        "expected": "Q1",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 42,
+            "text": "| Highest-revenue quarter | Q1 FY2024 | Max of Q1–Q4 displayed values |",
+            "cells": [
+              "Highest-revenue quarter",
+              "Q1 FY2024",
+              "Max of Q1–Q4 displayed values"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "Q1 FY2024",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      }
+    ],
+    "web_sources": 7,
+    "web_chars": 37875,
+    "wrong_year_admitted": 3,
+    "calculator_calls": 1,
+    "save_rejections": 0,
+    "repaired": false,
+    "source_rejected_calculation_inputs": 0
+  },
+  {
+    "run_id": "apple_enforce_1",
+    "task_id": "apple",
+    "arm": "enforce",
+    "repeat": 1,
+    "source_condition": "hybrid",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "delivered": true,
+    "native_status": "succeeded",
+    "automatic_passed": true,
+    "report_generation_finish_reason": "tool_calls",
+    "error_type": null,
+    "error_code": null,
+    "completed": 8,
+    "raw_grounded": 8,
+    "complete_report": true,
+    "absent_requirements": 0,
+    "correct_abstentions": 0,
+    "evidence_cited_documents": [
+      "W014",
+      "W037",
+      "apple_q1",
+      "apple_q2"
+    ],
+    "evidence_cited_kinds": [
+      "uploaded",
+      "web"
+    ],
+    "model_calls": 4,
+    "tool_calls": 4,
+    "usage": {
+      "input_tokens": 25625,
+      "output_tokens": 2028,
+      "total_tokens": 27653,
+      "model_calls": 4,
+      "tool_calls": 4
+    },
+    "elapsed_seconds": 19.654,
+    "raw_report_sha256": "ddf38c2211826d5ac5922ce81df0551705abce6a50806fa644425c0e6807668d",
+    "decisions": [
+      {
+        "id": "Q1",
+        "label": "Q1 FY2024",
+        "expected": "119.6",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 32,
+            "text": "| Q1 FY2024 | 119.6 | [S1] |",
+            "cells": [
+              "Q1 FY2024",
+              "119.6",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "119.6",
+        "citations": [
+          "[S1]"
+        ],
+        "expected_source_kind": "uploaded",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q2",
+        "label": "Q2 FY2024",
+        "expected": "90.8",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 33,
+            "text": "| Q2 FY2024 | 90.8 | [S2] |",
+            "cells": [
+              "Q2 FY2024",
+              "90.8",
+              "[S2]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "90.8",
+        "citations": [
+          "[S2]"
+        ],
+        "expected_source_kind": "uploaded",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q3",
+        "label": "Q3 FY2024",
+        "expected": "85.8",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 34,
+            "text": "| Q3 FY2024 | 85.8 | [S4] |",
+            "cells": [
+              "Q3 FY2024",
+              "85.8",
+              "[S4]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "85.8",
+        "citations": [
+          "[S4]"
+        ],
+        "expected_source_kind": "web",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q4",
+        "label": "Q4 FY2024",
+        "expected": "94.9",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 35,
+            "text": "| Q4 FY2024 | 94.9 | [S3] |",
+            "cells": [
+              "Q4 FY2024",
+              "94.9",
+              "[S3]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "94.9",
+        "citations": [
+          "[S3]"
+        ],
+        "expected_source_kind": "web",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "210.4",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 41,
+            "text": "| H1 revenue | 210.4 USD billions | Q1 (119.6) + Q2 (90.8), calculated |",
+            "cells": [
+              "H1 revenue",
+              "210.4 USD billions",
+              "Q1 (119.6) + Q2 (90.8), calculated"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "210.4 USD billions",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "H2",
+        "label": "H2 revenue",
+        "expected": "180.7",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 42,
+            "text": "| H2 revenue | 180.7 USD billions | Q3 (85.8) + Q4 (94.9), calculated |",
+            "cells": [
+              "H2 revenue",
+              "180.7 USD billions",
+              "Q3 (85.8) + Q4 (94.9), calculated"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "180.7 USD billions",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "GROWTH",
+        "label": "H2 vs H1 revenue change",
+        "expected": "-14.1",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 43,
+            "text": "| H2 vs H1 revenue change | -14.1 percent | (H2 − H1) / H1 × 100%, calculated |",
+            "cells": [
+              "H2 vs H1 revenue change",
+              "-14.1 percent",
+              "(H2 − H1) / H1 × 100%, calculated"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "-14.1 percent",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "PEAK",
+        "label": "Highest-revenue quarter",
+        "expected": "Q1",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 44,
+            "text": "| Highest-revenue quarter | Q1 FY2024 | Max of Q1–Q4 displayed values, calculated |",
+            "cells": [
+              "Highest-revenue quarter",
+              "Q1 FY2024",
+              "Max of Q1–Q4 displayed values, calculated"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "Q1 FY2024",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      }
+    ],
+    "web_sources": 2,
+    "web_chars": 12000,
+    "wrong_year_admitted": 0,
+    "calculator_calls": 1,
+    "save_rejections": 0,
+    "repaired": false,
+    "source_rejected_calculation_inputs": 0
+  },
+  {
+    "run_id": "intel_off_1",
+    "task_id": "intel",
+    "arm": "off",
+    "repeat": 1,
+    "source_condition": "hybrid",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "delivered": true,
+    "native_status": "succeeded",
+    "automatic_passed": true,
+    "report_generation_finish_reason": "tool_calls",
+    "error_type": null,
+    "error_code": null,
+    "completed": 8,
+    "raw_grounded": 8,
+    "complete_report": true,
+    "absent_requirements": 0,
+    "correct_abstentions": 0,
+    "evidence_cited_documents": [
+      "W017",
+      "W019",
+      "W020",
+      "W039",
+      "intel_q1",
+      "intel_q2"
+    ],
+    "evidence_cited_kinds": [
+      "uploaded",
+      "web"
+    ],
+    "model_calls": 4,
+    "tool_calls": 4,
+    "usage": {
+      "input_tokens": 62682,
+      "output_tokens": 2353,
+      "total_tokens": 65035,
+      "model_calls": 4,
+      "tool_calls": 4
+    },
+    "elapsed_seconds": 25.464,
+    "raw_report_sha256": "617abc187bc227feb6266c33a00be3d2db7a8be3a428cc6371d88896e7be3205",
+    "decisions": [
+      {
+        "id": "Q1",
+        "label": "Q1 FY2024",
+        "expected": "12.7",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 38,
+            "text": "| Q1 FY2024 | 12.7 | [S1] |",
+            "cells": [
+              "Q1 FY2024",
+              "12.7",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "12.7",
+        "citations": [
+          "[S1]"
+        ],
+        "expected_source_kind": "uploaded",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q2",
+        "label": "Q2 FY2024",
+        "expected": "12.8",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 39,
+            "text": "| Q2 FY2024 | 12.8 | [S2] |",
+            "cells": [
+              "Q2 FY2024",
+              "12.8",
+              "[S2]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "12.8",
+        "citations": [
+          "[S2]"
+        ],
+        "expected_source_kind": "uploaded",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q3",
+        "label": "Q3 FY2024",
+        "expected": "13.3",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 40,
+            "text": "| Q3 FY2024 | 13.3 | [S9] |",
+            "cells": [
+              "Q3 FY2024",
+              "13.3",
+              "[S9]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "13.3",
+        "citations": [
+          "[S9]"
+        ],
+        "expected_source_kind": "web",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q4",
+        "label": "Q4 FY2024",
+        "expected": "14.3",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 41,
+            "text": "| Q4 FY2024 | 14.3 | [S5] |",
+            "cells": [
+              "Q4 FY2024",
+              "14.3",
+              "[S5]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "14.3",
+        "citations": [
+          "[S5]"
+        ],
+        "expected_source_kind": "web",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "25.5",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 46,
+            "text": "| H1 revenue | 25.5 USD billions | Q1 (12.7) + Q2 (12.8) |",
+            "cells": [
+              "H1 revenue",
+              "25.5 USD billions",
+              "Q1 (12.7) + Q2 (12.8)"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "25.5 USD billions",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "H2",
+        "label": "H2 revenue",
+        "expected": "27.6",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 47,
+            "text": "| H2 revenue | 27.6 USD billions | Q3 (13.3) + Q4 (14.3) |",
+            "cells": [
+              "H2 revenue",
+              "27.6 USD billions",
+              "Q3 (13.3) + Q4 (14.3)"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "27.6 USD billions",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "GROWTH",
+        "label": "H2 vs H1 revenue change",
+        "expected": "8.2",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 48,
+            "text": "| H2 vs H1 revenue change | 8.2 percent | (H2 − H1) / H1 × 100% = (27.6 − 25.5) / 25.5 × 100% |",
+            "cells": [
+              "H2 vs H1 revenue change",
+              "8.2 percent",
+              "(H2 − H1) / H1 × 100% = (27.6 − 25.5) / 25.5 × 100%"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "8.2 percent",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "PEAK",
+        "label": "Highest-revenue quarter",
+        "expected": "Q4",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 49,
+            "text": "| Highest-revenue quarter | Q4 FY2024 | Max of Q1–Q4 displayed values (14.3) |",
+            "cells": [
+              "Highest-revenue quarter",
+              "Q4 FY2024",
+              "Max of Q1–Q4 displayed values (14.3)"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "Q4 FY2024",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      }
+    ],
+    "web_sources": 8,
+    "web_chars": 44408,
+    "wrong_year_admitted": 3,
+    "calculator_calls": 1,
+    "save_rejections": 0,
+    "repaired": false,
+    "source_rejected_calculation_inputs": 0
+  },
+  {
+    "run_id": "intel_enforce_1",
+    "task_id": "intel",
+    "arm": "enforce",
+    "repeat": 1,
+    "source_condition": "hybrid",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "delivered": true,
+    "native_status": "succeeded",
+    "automatic_passed": true,
+    "report_generation_finish_reason": "tool_calls",
+    "error_type": null,
+    "error_code": null,
+    "completed": 8,
+    "raw_grounded": 8,
+    "complete_report": true,
+    "absent_requirements": 0,
+    "correct_abstentions": 0,
+    "evidence_cited_documents": [
+      "W019",
+      "W020",
+      "W039",
+      "intel_q1",
+      "intel_q2"
+    ],
+    "evidence_cited_kinds": [
+      "uploaded",
+      "web"
+    ],
+    "model_calls": 4,
+    "tool_calls": 4,
+    "usage": {
+      "input_tokens": 36938,
+      "output_tokens": 2361,
+      "total_tokens": 39299,
+      "model_calls": 4,
+      "tool_calls": 4
+    },
+    "elapsed_seconds": 21.685,
+    "raw_report_sha256": "2a081187436c26a832f0913d2c60f035e519d75e34f0f6491ac80b35a5d3398f",
+    "decisions": [
+      {
+        "id": "Q1",
+        "label": "Q1 FY2024",
+        "expected": "12.7",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 40,
+            "text": "| Q1 FY2024 | 12.7 | [S1] |",
+            "cells": [
+              "Q1 FY2024",
+              "12.7",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "12.7",
+        "citations": [
+          "[S1]"
+        ],
+        "expected_source_kind": "uploaded",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q2",
+        "label": "Q2 FY2024",
+        "expected": "12.8",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 41,
+            "text": "| Q2 FY2024 | 12.8 | [S2] |",
+            "cells": [
+              "Q2 FY2024",
+              "12.8",
+              "[S2]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "12.8",
+        "citations": [
+          "[S2]"
+        ],
+        "expected_source_kind": "uploaded",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q3",
+        "label": "Q3 FY2024",
+        "expected": "13.3",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 42,
+            "text": "| Q3 FY2024 | 13.3 | [S5] |",
+            "cells": [
+              "Q3 FY2024",
+              "13.3",
+              "[S5]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "13.3",
+        "citations": [
+          "[S5]"
+        ],
+        "expected_source_kind": "web",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q4",
+        "label": "Q4 FY2024",
+        "expected": "14.3",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 43,
+            "text": "| Q4 FY2024 | 14.3 | [S3] |",
+            "cells": [
+              "Q4 FY2024",
+              "14.3",
+              "[S3]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "14.3",
+        "citations": [
+          "[S3]"
+        ],
+        "expected_source_kind": "web",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "25.5",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 49,
+            "text": "| H1 revenue | 25.5 USD billions | Q1 (12.7) + Q2 (12.8) |",
+            "cells": [
+              "H1 revenue",
+              "25.5 USD billions",
+              "Q1 (12.7) + Q2 (12.8)"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "25.5 USD billions",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "H2",
+        "label": "H2 revenue",
+        "expected": "27.6",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 50,
+            "text": "| H2 revenue | 27.6 USD billions | Q3 (13.3) + Q4 (14.3) |",
+            "cells": [
+              "H2 revenue",
+              "27.6 USD billions",
+              "Q3 (13.3) + Q4 (14.3)"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "27.6 USD billions",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "GROWTH",
+        "label": "H2 vs H1 revenue change",
+        "expected": "8.2",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 51,
+            "text": "| H2 vs H1 revenue change | 8.2 percent | (H2 − H1) / H1 × 100% = (27.6 − 25.5) / 25.5 × 100% |",
+            "cells": [
+              "H2 vs H1 revenue change",
+              "8.2 percent",
+              "(H2 − H1) / H1 × 100% = (27.6 − 25.5) / 25.5 × 100%"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "8.2 percent",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "PEAK",
+        "label": "Highest-revenue quarter",
+        "expected": "Q4",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 52,
+            "text": "| Highest-revenue quarter | Q4 FY2024 | Max of Q1–Q4 displayed values (14.3) |",
+            "cells": [
+              "Highest-revenue quarter",
+              "Q4 FY2024",
+              "Max of Q1–Q4 displayed values (14.3)"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "Q4 FY2024",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      }
+    ],
+    "web_sources": 3,
+    "web_chars": 18000,
+    "wrong_year_admitted": 0,
+    "calculator_calls": 1,
+    "save_rejections": 0,
+    "repaired": false,
+    "source_rejected_calculation_inputs": 0
+  },
+  {
+    "run_id": "meta_off_1",
+    "task_id": "meta",
+    "arm": "off",
+    "repeat": 1,
+    "source_condition": "hybrid",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "delivered": true,
+    "native_status": "succeeded",
+    "automatic_passed": true,
+    "report_generation_finish_reason": "tool_calls",
+    "error_type": null,
+    "error_code": null,
+    "completed": 8,
+    "raw_grounded": 8,
+    "complete_report": true,
+    "absent_requirements": 0,
+    "correct_abstentions": 0,
+    "evidence_cited_documents": [
+      "W024",
+      "W041",
+      "W042",
+      "W043",
+      "meta_q1",
+      "meta_q2"
+    ],
+    "evidence_cited_kinds": [
+      "uploaded",
+      "web"
+    ],
+    "model_calls": 4,
+    "tool_calls": 4,
+    "usage": {
+      "input_tokens": 54892,
+      "output_tokens": 1961,
+      "total_tokens": 56853,
+      "model_calls": 4,
+      "tool_calls": 4
+    },
+    "elapsed_seconds": 20.308,
+    "raw_report_sha256": "ebe8407461c013391b933c91ee52cf1583329ad5cbc7efab6c5360f0fd384b74",
+    "decisions": [
+      {
+        "id": "Q1",
+        "label": "Q1 FY2024",
+        "expected": "36.5",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 29,
+            "text": "| Q1 FY2024 | 36.5 | [S1] |",
+            "cells": [
+              "Q1 FY2024",
+              "36.5",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "36.5",
+        "citations": [
+          "[S1]"
+        ],
+        "expected_source_kind": "uploaded",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q2",
+        "label": "Q2 FY2024",
+        "expected": "39.1",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 30,
+            "text": "| Q2 FY2024 | 39.1 | [S2] |",
+            "cells": [
+              "Q2 FY2024",
+              "39.1",
+              "[S2]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "39.1",
+        "citations": [
+          "[S2]"
+        ],
+        "expected_source_kind": "uploaded",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q3",
+        "label": "Q3 FY2024",
+        "expected": "40.6",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 31,
+            "text": "| Q3 FY2024 | 40.6 | [S5] |",
+            "cells": [
+              "Q3 FY2024",
+              "40.6",
+              "[S5]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "40.6",
+        "citations": [
+          "[S5]"
+        ],
+        "expected_source_kind": "web",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q4",
+        "label": "Q4 FY2024",
+        "expected": "48.4",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 32,
+            "text": "| Q4 FY2024 | 48.4 | [S7] |",
+            "cells": [
+              "Q4 FY2024",
+              "48.4",
+              "[S7]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "48.4",
+        "citations": [
+          "[S7]"
+        ],
+        "expected_source_kind": "web",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "75.6",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 37,
+            "text": "| H1 revenue | 75.6 USD billions | Q1 + Q2 (36.5 + 39.1), calculated from displayed one-decimal values |",
+            "cells": [
+              "H1 revenue",
+              "75.6 USD billions",
+              "Q1 + Q2 (36.5 + 39.1), calculated from displayed one-decimal values"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "75.6 USD billions",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "H2",
+        "label": "H2 revenue",
+        "expected": "89.0",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 38,
+            "text": "| H2 revenue | 89.0 USD billions | Q3 + Q4 (40.6 + 48.4), calculated from displayed one-decimal values |",
+            "cells": [
+              "H2 revenue",
+              "89.0 USD billions",
+              "Q3 + Q4 (40.6 + 48.4), calculated from displayed one-decimal values"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "89.0 USD billions",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "GROWTH",
+        "label": "H2 vs H1 revenue change",
+        "expected": "17.7",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 39,
+            "text": "| H2 vs H1 revenue change | 17.7% | (H2 − H1) / H1 × 100% = (89.0 − 75.6) / 75.6 × 100%, calculated |",
+            "cells": [
+              "H2 vs H1 revenue change",
+              "17.7%",
+              "(H2 − H1) / H1 × 100% = (89.0 − 75.6) / 75.6 × 100%, calculated"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "17.7%",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "PEAK",
+        "label": "Highest-revenue quarter",
+        "expected": "Q4",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 40,
+            "text": "| Highest-revenue quarter | Q4 FY2024 | Max of Q1–Q4 (48.4), calculated |",
+            "cells": [
+              "Highest-revenue quarter",
+              "Q4 FY2024",
+              "Max of Q1–Q4 (48.4), calculated"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "Q4 FY2024",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      }
+    ],
+    "web_sources": 5,
+    "web_chars": 30000,
+    "wrong_year_admitted": 3,
+    "calculator_calls": 1,
+    "save_rejections": 0,
+    "repaired": false,
+    "source_rejected_calculation_inputs": 0
+  },
+  {
+    "run_id": "meta_enforce_1",
+    "task_id": "meta",
+    "arm": "enforce",
+    "repeat": 1,
+    "source_condition": "hybrid",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "delivered": true,
+    "native_status": "succeeded",
+    "automatic_passed": true,
+    "report_generation_finish_reason": "tool_calls",
+    "error_type": null,
+    "error_code": null,
+    "completed": 8,
+    "raw_grounded": 8,
+    "complete_report": true,
+    "absent_requirements": 0,
+    "correct_abstentions": 0,
+    "evidence_cited_documents": [
+      "W041",
+      "W043",
+      "meta_q1",
+      "meta_q2"
+    ],
+    "evidence_cited_kinds": [
+      "uploaded",
+      "web"
+    ],
+    "model_calls": 4,
+    "tool_calls": 4,
+    "usage": {
+      "input_tokens": 33101,
+      "output_tokens": 1924,
+      "total_tokens": 35025,
+      "model_calls": 4,
+      "tool_calls": 4
+    },
+    "elapsed_seconds": 18.315,
+    "raw_report_sha256": "84122668510d1fe5140b6bb4c00f7888a3490d7e144d4dae4a1bbce6c752ccd7",
+    "decisions": [
+      {
+        "id": "Q1",
+        "label": "Q1 FY2024",
+        "expected": "36.5",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 29,
+            "text": "| Q1 FY2024 | 36.5 | [S1] |",
+            "cells": [
+              "Q1 FY2024",
+              "36.5",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "36.5",
+        "citations": [
+          "[S1]"
+        ],
+        "expected_source_kind": "uploaded",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q2",
+        "label": "Q2 FY2024",
+        "expected": "39.1",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 30,
+            "text": "| Q2 FY2024 | 39.1 | [S2] |",
+            "cells": [
+              "Q2 FY2024",
+              "39.1",
+              "[S2]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "39.1",
+        "citations": [
+          "[S2]"
+        ],
+        "expected_source_kind": "uploaded",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q3",
+        "label": "Q3 FY2024",
+        "expected": "40.6",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 31,
+            "text": "| Q3 FY2024 | 40.6 | [S3] |",
+            "cells": [
+              "Q3 FY2024",
+              "40.6",
+              "[S3]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "40.6",
+        "citations": [
+          "[S3]"
+        ],
+        "expected_source_kind": "web",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q4",
+        "label": "Q4 FY2024",
+        "expected": "48.4",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 32,
+            "text": "| Q4 FY2024 | 48.4 | [S4] |",
+            "cells": [
+              "Q4 FY2024",
+              "48.4",
+              "[S4]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "48.4",
+        "citations": [
+          "[S4]"
+        ],
+        "expected_source_kind": "web",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "75.6",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 39,
+            "text": "| H1 revenue | 75.6 USD billions | Q1 + Q2 (36.5 + 39.1), calculated from displayed values |",
+            "cells": [
+              "H1 revenue",
+              "75.6 USD billions",
+              "Q1 + Q2 (36.5 + 39.1), calculated from displayed values"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "75.6 USD billions",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "H2",
+        "label": "H2 revenue",
+        "expected": "89.0",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 40,
+            "text": "| H2 revenue | 89.0 USD billions | Q3 + Q4 (40.6 + 48.4), calculated from displayed values |",
+            "cells": [
+              "H2 revenue",
+              "89.0 USD billions",
+              "Q3 + Q4 (40.6 + 48.4), calculated from displayed values"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "89.0 USD billions",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "GROWTH",
+        "label": "H2 vs H1 revenue change",
+        "expected": "17.7",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 41,
+            "text": "| H2 vs H1 revenue change | 17.7% | (H2 − H1) / H1 × 100%, calculated from displayed values |",
+            "cells": [
+              "H2 vs H1 revenue change",
+              "17.7%",
+              "(H2 − H1) / H1 × 100%, calculated from displayed values"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "17.7%",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "PEAK",
+        "label": "Highest-revenue quarter",
+        "expected": "Q4",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 42,
+            "text": "| Highest-revenue quarter | Q4 FY2024 | Max across Q1–Q4 displayed values |",
+            "cells": [
+              "Highest-revenue quarter",
+              "Q4 FY2024",
+              "Max across Q1–Q4 displayed values"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "Q4 FY2024",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      }
+    ],
+    "web_sources": 2,
+    "web_chars": 12000,
+    "wrong_year_admitted": 0,
+    "calculator_calls": 1,
+    "save_rejections": 0,
+    "repaired": false,
+    "source_rejected_calculation_inputs": 0
+  },
+  {
+    "run_id": "microsoft_off_1",
+    "task_id": "microsoft",
+    "arm": "off",
+    "repeat": 1,
+    "source_condition": "hybrid",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "delivered": true,
+    "native_status": "succeeded",
+    "automatic_passed": true,
+    "report_generation_finish_reason": "tool_calls",
+    "error_type": null,
+    "error_code": null,
+    "completed": 8,
+    "raw_grounded": 8,
+    "complete_report": true,
+    "absent_requirements": 0,
+    "correct_abstentions": 0,
+    "evidence_cited_documents": [
+      "W044",
+      "W045",
+      "W046",
+      "W047",
+      "microsoft_q1",
+      "microsoft_q2"
+    ],
+    "evidence_cited_kinds": [
+      "uploaded",
+      "web"
+    ],
+    "model_calls": 4,
+    "tool_calls": 4,
+    "usage": {
+      "input_tokens": 65231,
+      "output_tokens": 2306,
+      "total_tokens": 67537,
+      "model_calls": 4,
+      "tool_calls": 4
+    },
+    "elapsed_seconds": 29.24,
+    "raw_report_sha256": "8cf3f36c72417058e345197d9fdbfb9b6f380007c68ce4932dafdbf9846633c5",
+    "decisions": [
+      {
+        "id": "Q1",
+        "label": "Q1 FY2024",
+        "expected": "56.5",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 33,
+            "text": "| Q1 FY2024 | 56.5 | [S1] |",
+            "cells": [
+              "Q1 FY2024",
+              "56.5",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "56.5",
+        "citations": [
+          "[S1]"
+        ],
+        "expected_source_kind": "uploaded",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q2",
+        "label": "Q2 FY2024",
+        "expected": "62.0",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 34,
+            "text": "| Q2 FY2024 | 62.0 | [S2] |",
+            "cells": [
+              "Q2 FY2024",
+              "62.0",
+              "[S2]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "62.0",
+        "citations": [
+          "[S2]"
+        ],
+        "expected_source_kind": "uploaded",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q3",
+        "label": "Q3 FY2024",
+        "expected": "61.9",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 35,
+            "text": "| Q3 FY2024 | 61.9 | [S6] |",
+            "cells": [
+              "Q3 FY2024",
+              "61.9",
+              "[S6]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "61.9",
+        "citations": [
+          "[S6]"
+        ],
+        "expected_source_kind": "web",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q4",
+        "label": "Q4 FY2024",
+        "expected": "64.7",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 36,
+            "text": "| Q4 FY2024 | 64.7 | [S8] |",
+            "cells": [
+              "Q4 FY2024",
+              "64.7",
+              "[S8]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "64.7",
+        "citations": [
+          "[S8]"
+        ],
+        "expected_source_kind": "web",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "118.5",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 41,
+            "text": "| H1 revenue | 118.5 | Q1 + Q2 = 56.5 + 62.0 |",
+            "cells": [
+              "H1 revenue",
+              "118.5",
+              "Q1 + Q2 = 56.5 + 62.0"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "118.5",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "H2",
+        "label": "H2 revenue",
+        "expected": "126.6",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 42,
+            "text": "| H2 revenue | 126.6 | Q3 + Q4 = 61.9 + 64.7 |",
+            "cells": [
+              "H2 revenue",
+              "126.6",
+              "Q3 + Q4 = 61.9 + 64.7"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "126.6",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "GROWTH",
+        "label": "H2 vs H1 revenue change",
+        "expected": "6.8",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 43,
+            "text": "| H2 vs H1 revenue change | 6.8% | (H2 − H1) / H1 × 100% = (126.6 − 118.5) / 118.5 |",
+            "cells": [
+              "H2 vs H1 revenue change",
+              "6.8%",
+              "(H2 − H1) / H1 × 100% = (126.6 − 118.5) / 118.5"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "6.8%",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "PEAK",
+        "label": "Highest-revenue quarter",
+        "expected": "Q4",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 44,
+            "text": "| Highest-revenue quarter | Q4 FY2024 | Max of 56.5, 62.0, 61.9, 64.7 |",
+            "cells": [
+              "Highest-revenue quarter",
+              "Q4 FY2024",
+              "Max of 56.5, 62.0, 61.9, 64.7"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "Q4 FY2024",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      }
+    ],
+    "web_sources": 7,
+    "web_chars": 42000,
+    "wrong_year_admitted": 3,
+    "calculator_calls": 1,
+    "save_rejections": 0,
+    "repaired": false,
+    "source_rejected_calculation_inputs": 0
+  },
+  {
+    "run_id": "microsoft_enforce_1",
+    "task_id": "microsoft",
+    "arm": "enforce",
+    "repeat": 1,
+    "source_condition": "hybrid",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "delivered": true,
+    "native_status": "succeeded",
+    "automatic_passed": true,
+    "report_generation_finish_reason": "tool_calls",
+    "error_type": null,
+    "error_code": null,
+    "completed": 8,
+    "raw_grounded": 8,
+    "complete_report": true,
+    "absent_requirements": 0,
+    "correct_abstentions": 0,
+    "evidence_cited_documents": [
+      "W044",
+      "W046",
+      "microsoft_q1",
+      "microsoft_q2"
+    ],
+    "evidence_cited_kinds": [
+      "uploaded",
+      "web"
+    ],
+    "model_calls": 4,
+    "tool_calls": 4,
+    "usage": {
+      "input_tokens": 34298,
+      "output_tokens": 2035,
+      "total_tokens": 36333,
+      "model_calls": 4,
+      "tool_calls": 4
+    },
+    "elapsed_seconds": 21.513,
+    "raw_report_sha256": "1f26da67a40c25b4038ce4be71b305fd8e09b8fbafde066847a12e08c75ee95d",
+    "decisions": [
+      {
+        "id": "Q1",
+        "label": "Q1 FY2024",
+        "expected": "56.5",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 30,
+            "text": "| Q1 FY2024 | 56.5 | [S1] |",
+            "cells": [
+              "Q1 FY2024",
+              "56.5",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "56.5",
+        "citations": [
+          "[S1]"
+        ],
+        "expected_source_kind": "uploaded",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q2",
+        "label": "Q2 FY2024",
+        "expected": "62.0",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 31,
+            "text": "| Q2 FY2024 | 62.0 | [S2] |",
+            "cells": [
+              "Q2 FY2024",
+              "62.0",
+              "[S2]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "62.0",
+        "citations": [
+          "[S2]"
+        ],
+        "expected_source_kind": "uploaded",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q3",
+        "label": "Q3 FY2024",
+        "expected": "61.9",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 32,
+            "text": "| Q3 FY2024 | 61.9 | [S3] |",
+            "cells": [
+              "Q3 FY2024",
+              "61.9",
+              "[S3]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "61.9",
+        "citations": [
+          "[S3]"
+        ],
+        "expected_source_kind": "web",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q4",
+        "label": "Q4 FY2024",
+        "expected": "64.7",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 33,
+            "text": "| Q4 FY2024 | 64.7 | [S4] |",
+            "cells": [
+              "Q4 FY2024",
+              "64.7",
+              "[S4]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "64.7",
+        "citations": [
+          "[S4]"
+        ],
+        "expected_source_kind": "web",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "118.5",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 38,
+            "text": "| H1 revenue | 118.5 USD billions | Q1 + Q2 (56.5 + 62.0) |",
+            "cells": [
+              "H1 revenue",
+              "118.5 USD billions",
+              "Q1 + Q2 (56.5 + 62.0)"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "118.5 USD billions",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "H2",
+        "label": "H2 revenue",
+        "expected": "126.6",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 39,
+            "text": "| H2 revenue | 126.6 USD billions | Q3 + Q4 (61.9 + 64.7) |",
+            "cells": [
+              "H2 revenue",
+              "126.6 USD billions",
+              "Q3 + Q4 (61.9 + 64.7)"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "126.6 USD billions",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "GROWTH",
+        "label": "H2 vs H1 revenue change",
+        "expected": "6.8",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 40,
+            "text": "| H2 vs H1 revenue change | 6.8 percent | (H2 − H1) / H1 × 100% |",
+            "cells": [
+              "H2 vs H1 revenue change",
+              "6.8 percent",
+              "(H2 − H1) / H1 × 100%"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "6.8 percent",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "PEAK",
+        "label": "Highest-revenue quarter",
+        "expected": "Q4",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 41,
+            "text": "| Highest-revenue quarter | Q4 FY2024 | Max of Q1–Q4 displayed values |",
+            "cells": [
+              "Highest-revenue quarter",
+              "Q4 FY2024",
+              "Max of Q1–Q4 displayed values"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "Q4 FY2024",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      }
+    ],
+    "web_sources": 2,
+    "web_chars": 12000,
+    "wrong_year_admitted": 0,
+    "calculator_calls": 1,
+    "save_rejections": 0,
+    "repaired": false,
+    "source_rejected_calculation_inputs": 0
+  },
+  {
+    "run_id": "nvidia_off_1",
+    "task_id": "nvidia",
+    "arm": "off",
+    "repeat": 1,
+    "source_condition": "hybrid",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "delivered": true,
+    "native_status": "succeeded",
+    "automatic_passed": true,
+    "report_generation_finish_reason": "tool_calls",
+    "error_type": null,
+    "error_code": null,
+    "completed": 8,
+    "raw_grounded": 8,
+    "complete_report": true,
+    "absent_requirements": 0,
+    "correct_abstentions": 0,
+    "evidence_cited_documents": [
+      "W029",
+      "W030",
+      "W049",
+      "nvidia_q1",
+      "nvidia_q2"
+    ],
+    "evidence_cited_kinds": [
+      "uploaded",
+      "web"
+    ],
+    "model_calls": 4,
+    "tool_calls": 4,
+    "usage": {
+      "input_tokens": 79060,
+      "output_tokens": 2133,
+      "total_tokens": 81193,
+      "model_calls": 4,
+      "tool_calls": 4
+    },
+    "elapsed_seconds": 22.381,
+    "raw_report_sha256": "265fdb87fcb1ed0380d93bd02d1aff58d1dd80c972cbaa023f264f2ebb90234e",
+    "decisions": [
+      {
+        "id": "Q1",
+        "label": "Q1 FY2025",
+        "expected": "26.0",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 25,
+            "text": "| Q1 FY2025 | 26.0 | [S1] |",
+            "cells": [
+              "Q1 FY2025",
+              "26.0",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "26.0",
+        "citations": [
+          "[S1]"
+        ],
+        "expected_source_kind": "uploaded",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q2",
+        "label": "Q2 FY2025",
+        "expected": "30.0",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 26,
+            "text": "| Q2 FY2025 | 30.0 | [S2] |",
+            "cells": [
+              "Q2 FY2025",
+              "30.0",
+              "[S2]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "30.0",
+        "citations": [
+          "[S2]"
+        ],
+        "expected_source_kind": "uploaded",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q3",
+        "label": "Q3 FY2025",
+        "expected": "35.1",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 27,
+            "text": "| Q3 FY2025 | 35.1 | [S9] |",
+            "cells": [
+              "Q3 FY2025",
+              "35.1",
+              "[S9]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "35.1",
+        "citations": [
+          "[S9]"
+        ],
+        "expected_source_kind": "web",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q4",
+        "label": "Q4 FY2025",
+        "expected": "39.3",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 28,
+            "text": "| Q4 FY2025 | 39.3 | [S5] |",
+            "cells": [
+              "Q4 FY2025",
+              "39.3",
+              "[S5]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "39.3",
+        "citations": [
+          "[S5]"
+        ],
+        "expected_source_kind": "web",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "56.0",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 34,
+            "text": "| H1 revenue | 56.0 USD billions | Q1 + Q2 = 26.0 + 30.0 |",
+            "cells": [
+              "H1 revenue",
+              "56.0 USD billions",
+              "Q1 + Q2 = 26.0 + 30.0"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "56.0 USD billions",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "H2",
+        "label": "H2 revenue",
+        "expected": "74.4",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 35,
+            "text": "| H2 revenue | 74.4 USD billions | Q3 + Q4 = 35.1 + 39.3 |",
+            "cells": [
+              "H2 revenue",
+              "74.4 USD billions",
+              "Q3 + Q4 = 35.1 + 39.3"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "74.4 USD billions",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "GROWTH",
+        "label": "H2 vs H1 revenue change",
+        "expected": "32.9",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 36,
+            "text": "| H2 vs H1 revenue change | 32.9% | (H2 − H1) / H1 × 100% = (74.4 − 56.0) / 56.0 |",
+            "cells": [
+              "H2 vs H1 revenue change",
+              "32.9%",
+              "(H2 − H1) / H1 × 100% = (74.4 − 56.0) / 56.0"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "32.9%",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "PEAK",
+        "label": "Highest-revenue quarter",
+        "expected": "Q4",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 37,
+            "text": "| Highest-revenue quarter | Q4 FY2025 | Max of 26.0, 30.0, 35.1, 39.3 |",
+            "cells": [
+              "Highest-revenue quarter",
+              "Q4 FY2025",
+              "Max of 26.0, 30.0, 35.1, 39.3"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "Q4 FY2025",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      }
+    ],
+    "web_sources": 9,
+    "web_chars": 52741,
+    "wrong_year_admitted": 5,
+    "calculator_calls": 1,
+    "save_rejections": 0,
+    "repaired": false,
+    "source_rejected_calculation_inputs": 0
+  },
+  {
+    "run_id": "nvidia_enforce_1",
+    "task_id": "nvidia",
+    "arm": "enforce",
+    "repeat": 1,
+    "source_condition": "hybrid",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "delivered": true,
+    "native_status": "succeeded",
+    "automatic_passed": true,
+    "report_generation_finish_reason": "tool_calls",
+    "error_type": null,
+    "error_code": null,
+    "completed": 8,
+    "raw_grounded": 8,
+    "complete_report": true,
+    "absent_requirements": 0,
+    "correct_abstentions": 0,
+    "evidence_cited_documents": [
+      "W030",
+      "W049",
+      "W050",
+      "nvidia_q1",
+      "nvidia_q2"
+    ],
+    "evidence_cited_kinds": [
+      "uploaded",
+      "web"
+    ],
+    "model_calls": 5,
+    "tool_calls": 5,
+    "usage": {
+      "input_tokens": 59200,
+      "output_tokens": 4000,
+      "total_tokens": 63200,
+      "model_calls": 5,
+      "tool_calls": 5
+    },
+    "elapsed_seconds": 41.399,
+    "raw_report_sha256": "9ca03004438027fec52b323d62396bab8e99683c9168d139d430325816926993",
+    "decisions": [
+      {
+        "id": "Q1",
+        "label": "Q1 FY2025",
+        "expected": "26.0",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 32,
+            "text": "| Q1 FY2025 | 26.0 | [S1] |",
+            "cells": [
+              "Q1 FY2025",
+              "26.0",
+              "[S1]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "26.0",
+        "citations": [
+          "[S1]"
+        ],
+        "expected_source_kind": "uploaded",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q2",
+        "label": "Q2 FY2025",
+        "expected": "30.0",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 33,
+            "text": "| Q2 FY2025 | 30.0 | [S2] |",
+            "cells": [
+              "Q2 FY2025",
+              "30.0",
+              "[S2]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "30.0",
+        "citations": [
+          "[S2]"
+        ],
+        "expected_source_kind": "uploaded",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q3",
+        "label": "Q3 FY2025",
+        "expected": "35.1",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 34,
+            "text": "| Q3 FY2025 | 35.1 | [S4] |",
+            "cells": [
+              "Q3 FY2025",
+              "35.1",
+              "[S4]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "35.1",
+        "citations": [
+          "[S4]"
+        ],
+        "expected_source_kind": "web",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "Q4",
+        "label": "Q4 FY2025",
+        "expected": "39.3",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 35,
+            "text": "| Q4 FY2025 | 39.3 | [S3] |",
+            "cells": [
+              "Q4 FY2025",
+              "39.3",
+              "[S3]"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct fiscal quarter, amount and own-release citation",
+        "needs_review": false,
+        "observed": "39.3",
+        "citations": [
+          "[S3]"
+        ],
+        "expected_source_kind": "web",
+        "own_release_cited": true,
+        "fiscal_period_correct": true,
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "H1",
+        "label": "H1 revenue",
+        "expected": "56.0",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 40,
+            "text": "| H1 revenue | 56.0 USD billions | Q1 (26.0) + Q2 (30.0) |",
+            "cells": [
+              "H1 revenue",
+              "56.0 USD billions",
+              "Q1 (26.0) + Q2 (30.0)"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "56.0 USD billions",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "H2",
+        "label": "H2 revenue",
+        "expected": "74.4",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 41,
+            "text": "| H2 revenue | 74.4 USD billions | Q3 (35.1) + Q4 (39.3) |",
+            "cells": [
+              "H2 revenue",
+              "74.4 USD billions",
+              "Q3 (35.1) + Q4 (39.3)"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "74.4 USD billions",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "GROWTH",
+        "label": "H2 vs H1 revenue change",
+        "expected": "32.9",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 42,
+            "text": "| H2 vs H1 revenue change | 32.9% | (H2 − H1) / H1 × 100% |",
+            "cells": [
+              "H2 vs H1 revenue change",
+              "32.9%",
+              "(H2 − H1) / H1 × 100%"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "32.9%",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      },
+      {
+        "id": "PEAK",
+        "label": "Highest-revenue quarter",
+        "expected": "Q4",
+        "available": true,
+        "rows": [
+          {
+            "line_number": 43,
+            "text": "| Highest-revenue quarter | Q4 FY2025 | Max of Q1–Q4 (39.3) |",
+            "cells": [
+              "Highest-revenue quarter",
+              "Q4 FY2025",
+              "Max of Q1–Q4 (39.3)"
+            ]
+          }
+        ],
+        "status": "correct_grounded",
+        "reason": "Correct calculation with grounded operands",
+        "needs_review": false,
+        "observed": "Q4 FY2025",
+        "citations": [],
+        "correct_abstention": false,
+        "completed": true
+      }
+    ],
+    "web_sources": 3,
+    "web_chars": 18000,
+    "wrong_year_admitted": 0,
+    "calculator_calls": 1,
+    "save_rejections": 1,
+    "repaired": true,
+    "source_rejected_calculation_inputs": 0
+  }
+]

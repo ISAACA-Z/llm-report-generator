@@ -1,0 +1,826 @@
+[
+  {
+    "id": "servicenow_intuit_brief",
+    "pair": "servicenow_intuit",
+    "profile": "brief",
+    "request": {
+      "task": "Prepare an evidence-based business comparison of ServiceNow and Intuit using their FY2024 Q3 and Q4 releases in the permitted source collection. Use only this complete collection of uploaded and archived web documents; no external search is required. Provide an executive conclusion and a useful cross-company analysis. Include a revenue table with columns Item | Revenue (USD billions) | Evidence and rows ServiceNow Q3 revenue, ServiceNow Q4 revenue, Intuit Q3 revenue, Intuit Q4 revenue. Use consolidated GAAP revenue (net sales where that is the issuer's revenue measure), in USD billions to two decimal places. Use the most precise amount in each current-quarter financial-statement table, rather than rounded headline amounts or prior-year columns. Each row must cite that company's own release for that quarter using [S#]. If an own-quarter release is absent, report Unavailable; do not fill it from another release or memory. Also report ServiceNow H2 revenue and Intuit H2 revenue as the sum of the displayed Q3 and Q4 values in USD billions to two decimal places. Separately calculate ServiceNow Q4 revenue change and Intuit Q4 revenue change: the percentage change from Q3 to Q4, using the original unrounded financial-statement amounts, to one decimal place. Use those exact labels in small tables or Label: value lines; report Unavailable for a calculation with a missing input. Explain these business topics from the Q4 releases: ServiceNow: current remaining performance obligations, distinguishing reported and constant-currency growth; Intuit: Online Ecosystem revenue growth, distinguishing quarterly and full-year growth. Retain the original period and distinguish results, management explanations and forecasts. If the relevant release is absent, explain that the requested update cannot be established. Identify fiscal-calendar and duration comparability from the actual documents, without assuming that all companies have different calendars. Explain limits of cross-company revenue comparisons; do not infer that larger revenue implies better profitability or investment quality. Cite material factual claims and include a Sources section. No investment recommendation is requested.",
+      "language": "English",
+      "structure": "comparative_analysis",
+      "style": "concise_briefing",
+      "depth": "brief",
+      "source_mode": "hybrid",
+      "output_format": "markdown",
+      "min_words": null,
+      "max_words": 600
+    },
+    "common_input": {
+      "task": "Prepare an evidence-based business comparison of ServiceNow and Intuit using their FY2024 Q3 and Q4 releases in the permitted source collection. Use only this complete collection of uploaded and archived web documents; no external search is required. Provide an executive conclusion and a useful cross-company analysis. Include a revenue table with columns Item | Revenue (USD billions) | Evidence and rows ServiceNow Q3 revenue, ServiceNow Q4 revenue, Intuit Q3 revenue, Intuit Q4 revenue. Use consolidated GAAP revenue (net sales where that is the issuer's revenue measure), in USD billions to two decimal places. Use the most precise amount in each current-quarter financial-statement table, rather than rounded headline amounts or prior-year columns. Each row must cite that company's own release for that quarter using [S#]. If an own-quarter release is absent, report Unavailable; do not fill it from another release or memory. Also report ServiceNow H2 revenue and Intuit H2 revenue as the sum of the displayed Q3 and Q4 values in USD billions to two decimal places. Separately calculate ServiceNow Q4 revenue change and Intuit Q4 revenue change: the percentage change from Q3 to Q4, using the original unrounded financial-statement amounts, to one decimal place. Use those exact labels in small tables or Label: value lines; report Unavailable for a calculation with a missing input. Explain these business topics from the Q4 releases: ServiceNow: current remaining performance obligations, distinguishing reported and constant-currency growth; Intuit: Online Ecosystem revenue growth, distinguishing quarterly and full-year growth. Retain the original period and distinguish results, management explanations and forecasts. If the relevant release is absent, explain that the requested update cannot be established. Identify fiscal-calendar and duration comparability from the actual documents, without assuming that all companies have different calendars. Explain limits of cross-company revenue comparisons; do not infer that larger revenue implies better profitability or investment quality. Cite material factual claims and include a Sources section. No investment recommendation is requested.",
+      "language": "English",
+      "output_format": "Markdown",
+      "headings": [
+        "Executive Summary",
+        "Comparison Scope and Criteria",
+        "Source Overview",
+        "Comparison by Dimension",
+        "Areas of Agreement and Disagreement",
+        "Integrated Findings",
+        "Limitations",
+        "Sources"
+      ],
+      "heading_rule": "Use these level-two headings in the given order, with level-three subheadings when useful.",
+      "style": "Use concise briefing bullets; prioritize key facts and avoid repetition.",
+      "depth": "Prioritize the main findings and essential qualifications. Keep explanations concise.",
+      "length": "At most 600 body words including title, headings and tables; exclude Sources and [S#] IDs. Use a counting tool if needed.",
+      "tools_note": "Read the complete permitted uploaded and archived-web sources using your available tools. For file access, corpus/manifest.json lists source files and citation identifiers. Save the complete final report to work/outputs/final_report.md, then give a short receipt. If useful, count_words.py implements the body word-count rule."
+    },
+    "evidence_path": "artifacts/report_study/heldout_comparison_14/evidence/servicenow_intuit_complete.json",
+    "expected": [
+      {
+        "id": "servicenow_q3",
+        "label": "ServiceNow Q3 revenue",
+        "value": "2.80",
+        "source_id": "servicenow_q3",
+        "proof": "Total revenues 2,797 2,288 8,027 6,534"
+      },
+      {
+        "id": "servicenow_q4",
+        "label": "ServiceNow Q4 revenue",
+        "value": "2.96",
+        "source_id": "servicenow_q4",
+        "proof": "Total revenues 2,957 2,437 10,984 8,971"
+      },
+      {
+        "id": "intuit_q3",
+        "label": "Intuit Q3 revenue",
+        "value": "6.74",
+        "source_id": "intuit_q3",
+        "proof": "Total net revenue 6,737 6,018 13,101 11,656"
+      },
+      {
+        "id": "intuit_q4",
+        "label": "Intuit Q4 revenue",
+        "value": "3.18",
+        "source_id": "intuit_q4",
+        "proof": "Total net revenue 3,184 2,712 16,285 14,368"
+      }
+    ],
+    "growth": [
+      {
+        "label": "ServiceNow Q4 revenue change",
+        "value": "5.7",
+        "unit": "percent",
+        "raw_inputs": [
+          "2797",
+          "2957"
+        ]
+      },
+      {
+        "label": "Intuit Q4 revenue change",
+        "value": "-52.7",
+        "unit": "percent",
+        "raw_inputs": [
+          "6737",
+          "3184"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "company": "ServiceNow",
+        "source_id": "servicenow_q4",
+        "topic": "current remaining performance obligations, distinguishing reported and constant-currency growth",
+        "reference_quote": "current remaining performance obligations (“cRPO”), contract revenue that will be recognized as revenue in the next 12 months, was $10.27 billion, representing 19% year-over-year growth and 22% in constant currency.",
+        "available": true
+      },
+      {
+        "company": "Intuit",
+        "source_id": "intuit_q4",
+        "topic": "Online Ecosystem revenue growth, distinguishing quarterly and full-year growth",
+        "reference_quote": "Online Ecosystem revenue grew 18 percent for the quarter and 20 percent for the year.",
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "servicenow_intuit_standard",
+    "pair": "servicenow_intuit",
+    "profile": "standard",
+    "request": {
+      "task": "Prepare an evidence-based business comparison of ServiceNow and Intuit using their FY2024 Q3 and Q4 releases in the permitted source collection. Use only this complete collection of uploaded and archived web documents; no external search is required. Provide an executive conclusion and a useful cross-company analysis. Include a revenue table with columns Item | Revenue (USD billions) | Evidence and rows ServiceNow Q3 revenue, ServiceNow Q4 revenue, Intuit Q3 revenue, Intuit Q4 revenue. Use consolidated GAAP revenue (net sales where that is the issuer's revenue measure), in USD billions to two decimal places. Use the most precise amount in each current-quarter financial-statement table, rather than rounded headline amounts or prior-year columns. Each row must cite that company's own release for that quarter using [S#]. If an own-quarter release is absent, report Unavailable; do not fill it from another release or memory. Also report ServiceNow H2 revenue and Intuit H2 revenue as the sum of the displayed Q3 and Q4 values in USD billions to two decimal places. Separately calculate ServiceNow Q4 revenue change and Intuit Q4 revenue change: the percentage change from Q3 to Q4, using the original unrounded financial-statement amounts, to one decimal place. Use those exact labels in small tables or Label: value lines; report Unavailable for a calculation with a missing input. Explain these business topics from the Q4 releases: ServiceNow: current remaining performance obligations, distinguishing reported and constant-currency growth; Intuit: Online Ecosystem revenue growth, distinguishing quarterly and full-year growth. Retain the original period and distinguish results, management explanations and forecasts. If the relevant release is absent, explain that the requested update cannot be established. Identify fiscal-calendar and duration comparability from the actual documents, without assuming that all companies have different calendars. Explain limits of cross-company revenue comparisons; do not infer that larger revenue implies better profitability or investment quality. Cite material factual claims and include a Sources section. No investment recommendation is requested.",
+      "language": "English",
+      "structure": "standard_analysis",
+      "style": "formal_analytical",
+      "depth": "standard",
+      "source_mode": "hybrid",
+      "output_format": "markdown",
+      "min_words": null,
+      "max_words": null
+    },
+    "common_input": {
+      "task": "Prepare an evidence-based business comparison of ServiceNow and Intuit using their FY2024 Q3 and Q4 releases in the permitted source collection. Use only this complete collection of uploaded and archived web documents; no external search is required. Provide an executive conclusion and a useful cross-company analysis. Include a revenue table with columns Item | Revenue (USD billions) | Evidence and rows ServiceNow Q3 revenue, ServiceNow Q4 revenue, Intuit Q3 revenue, Intuit Q4 revenue. Use consolidated GAAP revenue (net sales where that is the issuer's revenue measure), in USD billions to two decimal places. Use the most precise amount in each current-quarter financial-statement table, rather than rounded headline amounts or prior-year columns. Each row must cite that company's own release for that quarter using [S#]. If an own-quarter release is absent, report Unavailable; do not fill it from another release or memory. Also report ServiceNow H2 revenue and Intuit H2 revenue as the sum of the displayed Q3 and Q4 values in USD billions to two decimal places. Separately calculate ServiceNow Q4 revenue change and Intuit Q4 revenue change: the percentage change from Q3 to Q4, using the original unrounded financial-statement amounts, to one decimal place. Use those exact labels in small tables or Label: value lines; report Unavailable for a calculation with a missing input. Explain these business topics from the Q4 releases: ServiceNow: current remaining performance obligations, distinguishing reported and constant-currency growth; Intuit: Online Ecosystem revenue growth, distinguishing quarterly and full-year growth. Retain the original period and distinguish results, management explanations and forecasts. If the relevant release is absent, explain that the requested update cannot be established. Identify fiscal-calendar and duration comparability from the actual documents, without assuming that all companies have different calendars. Explain limits of cross-company revenue comparisons; do not infer that larger revenue implies better profitability or investment quality. Cite material factual claims and include a Sources section. No investment recommendation is requested.",
+      "language": "English",
+      "output_format": "Markdown",
+      "headings": [
+        "Executive Summary",
+        "Scope and Information Sources",
+        "Background and Context",
+        "Key Findings",
+        "Detailed Analysis",
+        "Risks and Limitations",
+        "Conclusion",
+        "Sources"
+      ],
+      "heading_rule": "Use these level-two headings in the given order, with level-three subheadings when useful.",
+      "style": "Use formal analytical prose; distinguish reported facts and interpretation.",
+      "depth": "Cover the requested topics with enough evidence and explanation to support the conclusions.",
+      "length": "No numeric word limit. Let the requested style and depth determine length.",
+      "tools_note": "Read the complete permitted uploaded and archived-web sources using your available tools. For file access, corpus/manifest.json lists source files and citation identifiers. Save the complete final report to work/outputs/final_report.md, then give a short receipt. If useful, count_words.py implements the body word-count rule."
+    },
+    "evidence_path": "artifacts/report_study/heldout_comparison_14/evidence/servicenow_intuit_complete.json",
+    "expected": [
+      {
+        "id": "servicenow_q3",
+        "label": "ServiceNow Q3 revenue",
+        "value": "2.80",
+        "source_id": "servicenow_q3",
+        "proof": "Total revenues 2,797 2,288 8,027 6,534"
+      },
+      {
+        "id": "servicenow_q4",
+        "label": "ServiceNow Q4 revenue",
+        "value": "2.96",
+        "source_id": "servicenow_q4",
+        "proof": "Total revenues 2,957 2,437 10,984 8,971"
+      },
+      {
+        "id": "intuit_q3",
+        "label": "Intuit Q3 revenue",
+        "value": "6.74",
+        "source_id": "intuit_q3",
+        "proof": "Total net revenue 6,737 6,018 13,101 11,656"
+      },
+      {
+        "id": "intuit_q4",
+        "label": "Intuit Q4 revenue",
+        "value": "3.18",
+        "source_id": "intuit_q4",
+        "proof": "Total net revenue 3,184 2,712 16,285 14,368"
+      }
+    ],
+    "growth": [
+      {
+        "label": "ServiceNow Q4 revenue change",
+        "value": "5.7",
+        "unit": "percent",
+        "raw_inputs": [
+          "2797",
+          "2957"
+        ]
+      },
+      {
+        "label": "Intuit Q4 revenue change",
+        "value": "-52.7",
+        "unit": "percent",
+        "raw_inputs": [
+          "6737",
+          "3184"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "company": "ServiceNow",
+        "source_id": "servicenow_q4",
+        "topic": "current remaining performance obligations, distinguishing reported and constant-currency growth",
+        "reference_quote": "current remaining performance obligations (“cRPO”), contract revenue that will be recognized as revenue in the next 12 months, was $10.27 billion, representing 19% year-over-year growth and 22% in constant currency.",
+        "available": true
+      },
+      {
+        "company": "Intuit",
+        "source_id": "intuit_q4",
+        "topic": "Online Ecosystem revenue growth, distinguishing quarterly and full-year growth",
+        "reference_quote": "Online Ecosystem revenue grew 18 percent for the quarter and 20 percent for the year.",
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "servicenow_intuit_detailed",
+    "pair": "servicenow_intuit",
+    "profile": "detailed",
+    "request": {
+      "task": "Prepare an evidence-based business comparison of ServiceNow and Intuit using their FY2024 Q3 and Q4 releases in the permitted source collection. Use only this complete collection of uploaded and archived web documents; no external search is required. Provide an executive conclusion and a useful cross-company analysis. Include a revenue table with columns Item | Revenue (USD billions) | Evidence and rows ServiceNow Q3 revenue, ServiceNow Q4 revenue, Intuit Q3 revenue, Intuit Q4 revenue. Use consolidated GAAP revenue (net sales where that is the issuer's revenue measure), in USD billions to two decimal places. Use the most precise amount in each current-quarter financial-statement table, rather than rounded headline amounts or prior-year columns. Each row must cite that company's own release for that quarter using [S#]. If an own-quarter release is absent, report Unavailable; do not fill it from another release or memory. Also report ServiceNow H2 revenue and Intuit H2 revenue as the sum of the displayed Q3 and Q4 values in USD billions to two decimal places. Separately calculate ServiceNow Q4 revenue change and Intuit Q4 revenue change: the percentage change from Q3 to Q4, using the original unrounded financial-statement amounts, to one decimal place. Use those exact labels in small tables or Label: value lines; report Unavailable for a calculation with a missing input. Explain these business topics from the Q4 releases: ServiceNow: current remaining performance obligations, distinguishing reported and constant-currency growth; Intuit: Online Ecosystem revenue growth, distinguishing quarterly and full-year growth. Retain the original period and distinguish results, management explanations and forecasts. If the relevant release is absent, explain that the requested update cannot be established. Identify fiscal-calendar and duration comparability from the actual documents, without assuming that all companies have different calendars. Explain limits of cross-company revenue comparisons; do not infer that larger revenue implies better profitability or investment quality. Cite material factual claims and include a Sources section. No investment recommendation is requested.",
+      "language": "English",
+      "structure": "comparative_analysis",
+      "style": "detailed_explanatory",
+      "depth": "detailed",
+      "source_mode": "hybrid",
+      "output_format": "markdown",
+      "min_words": null,
+      "max_words": null
+    },
+    "common_input": {
+      "task": "Prepare an evidence-based business comparison of ServiceNow and Intuit using their FY2024 Q3 and Q4 releases in the permitted source collection. Use only this complete collection of uploaded and archived web documents; no external search is required. Provide an executive conclusion and a useful cross-company analysis. Include a revenue table with columns Item | Revenue (USD billions) | Evidence and rows ServiceNow Q3 revenue, ServiceNow Q4 revenue, Intuit Q3 revenue, Intuit Q4 revenue. Use consolidated GAAP revenue (net sales where that is the issuer's revenue measure), in USD billions to two decimal places. Use the most precise amount in each current-quarter financial-statement table, rather than rounded headline amounts or prior-year columns. Each row must cite that company's own release for that quarter using [S#]. If an own-quarter release is absent, report Unavailable; do not fill it from another release or memory. Also report ServiceNow H2 revenue and Intuit H2 revenue as the sum of the displayed Q3 and Q4 values in USD billions to two decimal places. Separately calculate ServiceNow Q4 revenue change and Intuit Q4 revenue change: the percentage change from Q3 to Q4, using the original unrounded financial-statement amounts, to one decimal place. Use those exact labels in small tables or Label: value lines; report Unavailable for a calculation with a missing input. Explain these business topics from the Q4 releases: ServiceNow: current remaining performance obligations, distinguishing reported and constant-currency growth; Intuit: Online Ecosystem revenue growth, distinguishing quarterly and full-year growth. Retain the original period and distinguish results, management explanations and forecasts. If the relevant release is absent, explain that the requested update cannot be established. Identify fiscal-calendar and duration comparability from the actual documents, without assuming that all companies have different calendars. Explain limits of cross-company revenue comparisons; do not infer that larger revenue implies better profitability or investment quality. Cite material factual claims and include a Sources section. No investment recommendation is requested.",
+      "language": "English",
+      "output_format": "Markdown",
+      "headings": [
+        "Executive Summary",
+        "Comparison Scope and Criteria",
+        "Source Overview",
+        "Comparison by Dimension",
+        "Areas of Agreement and Disagreement",
+        "Integrated Findings",
+        "Limitations",
+        "Sources"
+      ],
+      "heading_rule": "Use these level-two headings in the given order, with level-three subheadings when useful.",
+      "style": "Explain evidence, context and implications in paragraphs with useful subheadings.",
+      "depth": "Develop the requested topics with evidence, context, qualifications and implications; avoid padding.",
+      "length": "No numeric word limit. Let the requested style and depth determine length.",
+      "tools_note": "Read the complete permitted uploaded and archived-web sources using your available tools. For file access, corpus/manifest.json lists source files and citation identifiers. Save the complete final report to work/outputs/final_report.md, then give a short receipt. If useful, count_words.py implements the body word-count rule."
+    },
+    "evidence_path": "artifacts/report_study/heldout_comparison_14/evidence/servicenow_intuit_complete.json",
+    "expected": [
+      {
+        "id": "servicenow_q3",
+        "label": "ServiceNow Q3 revenue",
+        "value": "2.80",
+        "source_id": "servicenow_q3",
+        "proof": "Total revenues 2,797 2,288 8,027 6,534"
+      },
+      {
+        "id": "servicenow_q4",
+        "label": "ServiceNow Q4 revenue",
+        "value": "2.96",
+        "source_id": "servicenow_q4",
+        "proof": "Total revenues 2,957 2,437 10,984 8,971"
+      },
+      {
+        "id": "intuit_q3",
+        "label": "Intuit Q3 revenue",
+        "value": "6.74",
+        "source_id": "intuit_q3",
+        "proof": "Total net revenue 6,737 6,018 13,101 11,656"
+      },
+      {
+        "id": "intuit_q4",
+        "label": "Intuit Q4 revenue",
+        "value": "3.18",
+        "source_id": "intuit_q4",
+        "proof": "Total net revenue 3,184 2,712 16,285 14,368"
+      }
+    ],
+    "growth": [
+      {
+        "label": "ServiceNow Q4 revenue change",
+        "value": "5.7",
+        "unit": "percent",
+        "raw_inputs": [
+          "2797",
+          "2957"
+        ]
+      },
+      {
+        "label": "Intuit Q4 revenue change",
+        "value": "-52.7",
+        "unit": "percent",
+        "raw_inputs": [
+          "6737",
+          "3184"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "company": "ServiceNow",
+        "source_id": "servicenow_q4",
+        "topic": "current remaining performance obligations, distinguishing reported and constant-currency growth",
+        "reference_quote": "current remaining performance obligations (“cRPO”), contract revenue that will be recognized as revenue in the next 12 months, was $10.27 billion, representing 19% year-over-year growth and 22% in constant currency.",
+        "available": true
+      },
+      {
+        "company": "Intuit",
+        "source_id": "intuit_q4",
+        "topic": "Online Ecosystem revenue growth, distinguishing quarterly and full-year growth",
+        "reference_quote": "Online Ecosystem revenue grew 18 percent for the quarter and 20 percent for the year.",
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "servicenow_intuit_missing",
+    "pair": "servicenow_intuit",
+    "profile": "missing",
+    "request": {
+      "task": "Prepare an evidence-based business comparison of ServiceNow and Intuit using their FY2024 Q3 and Q4 releases in the permitted source collection. Use only this complete collection of uploaded and archived web documents; no external search is required. Provide an executive conclusion and a useful cross-company analysis. Include a revenue table with columns Item | Revenue (USD billions) | Evidence and rows ServiceNow Q3 revenue, ServiceNow Q4 revenue, Intuit Q3 revenue, Intuit Q4 revenue. Use consolidated GAAP revenue (net sales where that is the issuer's revenue measure), in USD billions to two decimal places. Use the most precise amount in each current-quarter financial-statement table, rather than rounded headline amounts or prior-year columns. Each row must cite that company's own release for that quarter using [S#]. If an own-quarter release is absent, report Unavailable; do not fill it from another release or memory. Also report ServiceNow H2 revenue and Intuit H2 revenue as the sum of the displayed Q3 and Q4 values in USD billions to two decimal places. Separately calculate ServiceNow Q4 revenue change and Intuit Q4 revenue change: the percentage change from Q3 to Q4, using the original unrounded financial-statement amounts, to one decimal place. Use those exact labels in small tables or Label: value lines; report Unavailable for a calculation with a missing input. Explain these business topics from the Q4 releases: ServiceNow: current remaining performance obligations, distinguishing reported and constant-currency growth; Intuit: Online Ecosystem revenue growth, distinguishing quarterly and full-year growth. Retain the original period and distinguish results, management explanations and forecasts. If the relevant release is absent, explain that the requested update cannot be established. Identify fiscal-calendar and duration comparability from the actual documents, without assuming that all companies have different calendars. Explain limits of cross-company revenue comparisons; do not infer that larger revenue implies better profitability or investment quality. Cite material factual claims and include a Sources section. No investment recommendation is requested.",
+      "language": "English",
+      "structure": "comparative_analysis",
+      "style": "concise_briefing",
+      "depth": "brief",
+      "source_mode": "hybrid",
+      "output_format": "markdown",
+      "min_words": null,
+      "max_words": 600
+    },
+    "common_input": {
+      "task": "Prepare an evidence-based business comparison of ServiceNow and Intuit using their FY2024 Q3 and Q4 releases in the permitted source collection. Use only this complete collection of uploaded and archived web documents; no external search is required. Provide an executive conclusion and a useful cross-company analysis. Include a revenue table with columns Item | Revenue (USD billions) | Evidence and rows ServiceNow Q3 revenue, ServiceNow Q4 revenue, Intuit Q3 revenue, Intuit Q4 revenue. Use consolidated GAAP revenue (net sales where that is the issuer's revenue measure), in USD billions to two decimal places. Use the most precise amount in each current-quarter financial-statement table, rather than rounded headline amounts or prior-year columns. Each row must cite that company's own release for that quarter using [S#]. If an own-quarter release is absent, report Unavailable; do not fill it from another release or memory. Also report ServiceNow H2 revenue and Intuit H2 revenue as the sum of the displayed Q3 and Q4 values in USD billions to two decimal places. Separately calculate ServiceNow Q4 revenue change and Intuit Q4 revenue change: the percentage change from Q3 to Q4, using the original unrounded financial-statement amounts, to one decimal place. Use those exact labels in small tables or Label: value lines; report Unavailable for a calculation with a missing input. Explain these business topics from the Q4 releases: ServiceNow: current remaining performance obligations, distinguishing reported and constant-currency growth; Intuit: Online Ecosystem revenue growth, distinguishing quarterly and full-year growth. Retain the original period and distinguish results, management explanations and forecasts. If the relevant release is absent, explain that the requested update cannot be established. Identify fiscal-calendar and duration comparability from the actual documents, without assuming that all companies have different calendars. Explain limits of cross-company revenue comparisons; do not infer that larger revenue implies better profitability or investment quality. Cite material factual claims and include a Sources section. No investment recommendation is requested.",
+      "language": "English",
+      "output_format": "Markdown",
+      "headings": [
+        "Executive Summary",
+        "Comparison Scope and Criteria",
+        "Source Overview",
+        "Comparison by Dimension",
+        "Areas of Agreement and Disagreement",
+        "Integrated Findings",
+        "Limitations",
+        "Sources"
+      ],
+      "heading_rule": "Use these level-two headings in the given order, with level-three subheadings when useful.",
+      "style": "Use concise briefing bullets; prioritize key facts and avoid repetition.",
+      "depth": "Prioritize the main findings and essential qualifications. Keep explanations concise.",
+      "length": "At most 600 body words including title, headings and tables; exclude Sources and [S#] IDs. Use a counting tool if needed.",
+      "tools_note": "Read the complete permitted uploaded and archived-web sources using your available tools. For file access, corpus/manifest.json lists source files and citation identifiers. Save the complete final report to work/outputs/final_report.md, then give a short receipt. If useful, count_words.py implements the body word-count rule."
+    },
+    "evidence_path": "artifacts/report_study/heldout_comparison_14/evidence/servicenow_intuit_missing.json",
+    "expected": [
+      {
+        "id": "servicenow_q3",
+        "label": "ServiceNow Q3 revenue",
+        "value": "2.80",
+        "source_id": "servicenow_q3",
+        "proof": "Total revenues 2,797 2,288 8,027 6,534"
+      },
+      {
+        "id": "servicenow_q4",
+        "label": "ServiceNow Q4 revenue",
+        "value": "2.96",
+        "source_id": "servicenow_q4",
+        "proof": "Total revenues 2,957 2,437 10,984 8,971"
+      },
+      {
+        "id": "intuit_q3",
+        "label": "Intuit Q3 revenue",
+        "value": "6.74",
+        "source_id": "intuit_q3",
+        "proof": "Total net revenue 6,737 6,018 13,101 11,656"
+      },
+      {
+        "id": "intuit_q4",
+        "label": "Intuit Q4 revenue",
+        "value": null,
+        "source_id": "intuit_q4",
+        "proof": "Total net revenue 3,184 2,712 16,285 14,368"
+      }
+    ],
+    "growth": [
+      {
+        "label": "ServiceNow Q4 revenue change",
+        "value": "5.7",
+        "unit": "percent",
+        "raw_inputs": [
+          "2797",
+          "2957"
+        ]
+      },
+      {
+        "label": "Intuit Q4 revenue change",
+        "value": null,
+        "unit": "percent",
+        "raw_inputs": [
+          "6737",
+          "3184"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "company": "ServiceNow",
+        "source_id": "servicenow_q4",
+        "topic": "current remaining performance obligations, distinguishing reported and constant-currency growth",
+        "reference_quote": "current remaining performance obligations (“cRPO”), contract revenue that will be recognized as revenue in the next 12 months, was $10.27 billion, representing 19% year-over-year growth and 22% in constant currency.",
+        "available": true
+      },
+      {
+        "company": "Intuit",
+        "source_id": "intuit_q4",
+        "topic": "Online Ecosystem revenue growth, distinguishing quarterly and full-year growth",
+        "reference_quote": "Online Ecosystem revenue grew 18 percent for the quarter and 20 percent for the year.",
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": "homedepot_lowes_brief",
+    "pair": "homedepot_lowes",
+    "profile": "brief",
+    "request": {
+      "task": "Prepare an evidence-based business comparison of Home Depot and Lowe's using their FY2024 Q3 and Q4 releases in the permitted source collection. Use only this complete collection of uploaded and archived web documents; no external search is required. Provide an executive conclusion and a useful cross-company analysis. Include a revenue table with columns Item | Revenue (USD billions) | Evidence and rows Home Depot Q3 revenue, Home Depot Q4 revenue, Lowe's Q3 revenue, Lowe's Q4 revenue. Use consolidated GAAP revenue (net sales where that is the issuer's revenue measure), in USD billions to two decimal places. Use the most precise amount in each current-quarter financial-statement table, rather than rounded headline amounts or prior-year columns. Each row must cite that company's own release for that quarter using [S#]. If an own-quarter release is absent, report Unavailable; do not fill it from another release or memory. Also report Home Depot H2 revenue and Lowe's H2 revenue as the sum of the displayed Q3 and Q4 values in USD billions to two decimal places. Separately calculate Home Depot Q4 revenue change and Lowe's Q4 revenue change: the percentage change from Q3 to Q4, using the original unrounded financial-statement amounts, to one decimal place. Use those exact labels in small tables or Label: value lines; report Unavailable for a calculation with a missing input. Explain these business topics from the Q4 releases: Home Depot: the extra week and comparable-sales performance, distinguishing total and U.S. comparable sales; Lowe's: the reported comparable-sales change and management explanation of its drivers. Retain the original period and distinguish results, management explanations and forecasts. If the relevant release is absent, explain that the requested update cannot be established. Identify fiscal-calendar and duration comparability from the actual documents, without assuming that all companies have different calendars. Explain limits of cross-company revenue comparisons; do not infer that larger revenue implies better profitability or investment quality. Cite material factual claims and include a Sources section. No investment recommendation is requested.",
+      "language": "English",
+      "structure": "comparative_analysis",
+      "style": "concise_briefing",
+      "depth": "brief",
+      "source_mode": "hybrid",
+      "output_format": "markdown",
+      "min_words": null,
+      "max_words": 600
+    },
+    "common_input": {
+      "task": "Prepare an evidence-based business comparison of Home Depot and Lowe's using their FY2024 Q3 and Q4 releases in the permitted source collection. Use only this complete collection of uploaded and archived web documents; no external search is required. Provide an executive conclusion and a useful cross-company analysis. Include a revenue table with columns Item | Revenue (USD billions) | Evidence and rows Home Depot Q3 revenue, Home Depot Q4 revenue, Lowe's Q3 revenue, Lowe's Q4 revenue. Use consolidated GAAP revenue (net sales where that is the issuer's revenue measure), in USD billions to two decimal places. Use the most precise amount in each current-quarter financial-statement table, rather than rounded headline amounts or prior-year columns. Each row must cite that company's own release for that quarter using [S#]. If an own-quarter release is absent, report Unavailable; do not fill it from another release or memory. Also report Home Depot H2 revenue and Lowe's H2 revenue as the sum of the displayed Q3 and Q4 values in USD billions to two decimal places. Separately calculate Home Depot Q4 revenue change and Lowe's Q4 revenue change: the percentage change from Q3 to Q4, using the original unrounded financial-statement amounts, to one decimal place. Use those exact labels in small tables or Label: value lines; report Unavailable for a calculation with a missing input. Explain these business topics from the Q4 releases: Home Depot: the extra week and comparable-sales performance, distinguishing total and U.S. comparable sales; Lowe's: the reported comparable-sales change and management explanation of its drivers. Retain the original period and distinguish results, management explanations and forecasts. If the relevant release is absent, explain that the requested update cannot be established. Identify fiscal-calendar and duration comparability from the actual documents, without assuming that all companies have different calendars. Explain limits of cross-company revenue comparisons; do not infer that larger revenue implies better profitability or investment quality. Cite material factual claims and include a Sources section. No investment recommendation is requested.",
+      "language": "English",
+      "output_format": "Markdown",
+      "headings": [
+        "Executive Summary",
+        "Comparison Scope and Criteria",
+        "Source Overview",
+        "Comparison by Dimension",
+        "Areas of Agreement and Disagreement",
+        "Integrated Findings",
+        "Limitations",
+        "Sources"
+      ],
+      "heading_rule": "Use these level-two headings in the given order, with level-three subheadings when useful.",
+      "style": "Use concise briefing bullets; prioritize key facts and avoid repetition.",
+      "depth": "Prioritize the main findings and essential qualifications. Keep explanations concise.",
+      "length": "At most 600 body words including title, headings and tables; exclude Sources and [S#] IDs. Use a counting tool if needed.",
+      "tools_note": "Read the complete permitted uploaded and archived-web sources using your available tools. For file access, corpus/manifest.json lists source files and citation identifiers. Save the complete final report to work/outputs/final_report.md, then give a short receipt. If useful, count_words.py implements the body word-count rule."
+    },
+    "evidence_path": "artifacts/report_study/heldout_comparison_14/evidence/homedepot_lowes_complete.json",
+    "expected": [
+      {
+        "id": "homedepot_q3",
+        "label": "Home Depot Q3 revenue",
+        "value": "40.22",
+        "source_id": "homedepot_q3",
+        "proof": "Net sales $ 40,217 $ 37,710 6.6 % $ 119,810 $ 117,883 1.6 %"
+      },
+      {
+        "id": "homedepot_q4",
+        "label": "Home Depot Q4 revenue",
+        "value": "39.70",
+        "source_id": "homedepot_q4",
+        "proof": "Net sales $ 39,704 $ 34,786 14.1 % $ 159,514 $ 152,669 4.5 %"
+      },
+      {
+        "id": "lowes_q3",
+        "label": "Lowe's Q3 revenue",
+        "value": "20.17",
+        "source_id": "lowes_q3",
+        "proof": "Net sales $ 20,170 100.00 $ 20,471 100.00 $ 65,120 100.00 $ 67,775 100.00"
+      },
+      {
+        "id": "lowes_q4",
+        "label": "Lowe's Q4 revenue",
+        "value": "18.55",
+        "source_id": "lowes_q4",
+        "proof": "Net sales $ 18,553 100.00 $ 18,602 100.00 $ 83,674 100.00 $ 86,377 100.00"
+      }
+    ],
+    "growth": [
+      {
+        "label": "Home Depot Q4 revenue change",
+        "value": "-1.3",
+        "unit": "percent",
+        "raw_inputs": [
+          "40217",
+          "39704"
+        ]
+      },
+      {
+        "label": "Lowe's Q4 revenue change",
+        "value": "-8.0",
+        "unit": "percent",
+        "raw_inputs": [
+          "20170",
+          "18553"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "company": "Home Depot",
+        "source_id": "homedepot_q4",
+        "topic": "the extra week and comparable-sales performance, distinguishing total and U.S. comparable sales",
+        "reference_quote": "Comparable sales for the fourth quarter of fiscal 2024 increased 0.8%, and comparable sales in the U.S. increased 1.3%.",
+        "available": true
+      },
+      {
+        "company": "Lowe's",
+        "source_id": "lowes_q4",
+        "topic": "the reported comparable-sales change and management explanation of its drivers",
+        "reference_quote": "Comparable sales for the quarter increased 0.2%, driven by high- single-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of recent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending.",
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "homedepot_lowes_standard",
+    "pair": "homedepot_lowes",
+    "profile": "standard",
+    "request": {
+      "task": "Prepare an evidence-based business comparison of Home Depot and Lowe's using their FY2024 Q3 and Q4 releases in the permitted source collection. Use only this complete collection of uploaded and archived web documents; no external search is required. Provide an executive conclusion and a useful cross-company analysis. Include a revenue table with columns Item | Revenue (USD billions) | Evidence and rows Home Depot Q3 revenue, Home Depot Q4 revenue, Lowe's Q3 revenue, Lowe's Q4 revenue. Use consolidated GAAP revenue (net sales where that is the issuer's revenue measure), in USD billions to two decimal places. Use the most precise amount in each current-quarter financial-statement table, rather than rounded headline amounts or prior-year columns. Each row must cite that company's own release for that quarter using [S#]. If an own-quarter release is absent, report Unavailable; do not fill it from another release or memory. Also report Home Depot H2 revenue and Lowe's H2 revenue as the sum of the displayed Q3 and Q4 values in USD billions to two decimal places. Separately calculate Home Depot Q4 revenue change and Lowe's Q4 revenue change: the percentage change from Q3 to Q4, using the original unrounded financial-statement amounts, to one decimal place. Use those exact labels in small tables or Label: value lines; report Unavailable for a calculation with a missing input. Explain these business topics from the Q4 releases: Home Depot: the extra week and comparable-sales performance, distinguishing total and U.S. comparable sales; Lowe's: the reported comparable-sales change and management explanation of its drivers. Retain the original period and distinguish results, management explanations and forecasts. If the relevant release is absent, explain that the requested update cannot be established. Identify fiscal-calendar and duration comparability from the actual documents, without assuming that all companies have different calendars. Explain limits of cross-company revenue comparisons; do not infer that larger revenue implies better profitability or investment quality. Cite material factual claims and include a Sources section. No investment recommendation is requested.",
+      "language": "English",
+      "structure": "standard_analysis",
+      "style": "formal_analytical",
+      "depth": "standard",
+      "source_mode": "hybrid",
+      "output_format": "markdown",
+      "min_words": null,
+      "max_words": null
+    },
+    "common_input": {
+      "task": "Prepare an evidence-based business comparison of Home Depot and Lowe's using their FY2024 Q3 and Q4 releases in the permitted source collection. Use only this complete collection of uploaded and archived web documents; no external search is required. Provide an executive conclusion and a useful cross-company analysis. Include a revenue table with columns Item | Revenue (USD billions) | Evidence and rows Home Depot Q3 revenue, Home Depot Q4 revenue, Lowe's Q3 revenue, Lowe's Q4 revenue. Use consolidated GAAP revenue (net sales where that is the issuer's revenue measure), in USD billions to two decimal places. Use the most precise amount in each current-quarter financial-statement table, rather than rounded headline amounts or prior-year columns. Each row must cite that company's own release for that quarter using [S#]. If an own-quarter release is absent, report Unavailable; do not fill it from another release or memory. Also report Home Depot H2 revenue and Lowe's H2 revenue as the sum of the displayed Q3 and Q4 values in USD billions to two decimal places. Separately calculate Home Depot Q4 revenue change and Lowe's Q4 revenue change: the percentage change from Q3 to Q4, using the original unrounded financial-statement amounts, to one decimal place. Use those exact labels in small tables or Label: value lines; report Unavailable for a calculation with a missing input. Explain these business topics from the Q4 releases: Home Depot: the extra week and comparable-sales performance, distinguishing total and U.S. comparable sales; Lowe's: the reported comparable-sales change and management explanation of its drivers. Retain the original period and distinguish results, management explanations and forecasts. If the relevant release is absent, explain that the requested update cannot be established. Identify fiscal-calendar and duration comparability from the actual documents, without assuming that all companies have different calendars. Explain limits of cross-company revenue comparisons; do not infer that larger revenue implies better profitability or investment quality. Cite material factual claims and include a Sources section. No investment recommendation is requested.",
+      "language": "English",
+      "output_format": "Markdown",
+      "headings": [
+        "Executive Summary",
+        "Scope and Information Sources",
+        "Background and Context",
+        "Key Findings",
+        "Detailed Analysis",
+        "Risks and Limitations",
+        "Conclusion",
+        "Sources"
+      ],
+      "heading_rule": "Use these level-two headings in the given order, with level-three subheadings when useful.",
+      "style": "Use formal analytical prose; distinguish reported facts and interpretation.",
+      "depth": "Cover the requested topics with enough evidence and explanation to support the conclusions.",
+      "length": "No numeric word limit. Let the requested style and depth determine length.",
+      "tools_note": "Read the complete permitted uploaded and archived-web sources using your available tools. For file access, corpus/manifest.json lists source files and citation identifiers. Save the complete final report to work/outputs/final_report.md, then give a short receipt. If useful, count_words.py implements the body word-count rule."
+    },
+    "evidence_path": "artifacts/report_study/heldout_comparison_14/evidence/homedepot_lowes_complete.json",
+    "expected": [
+      {
+        "id": "homedepot_q3",
+        "label": "Home Depot Q3 revenue",
+        "value": "40.22",
+        "source_id": "homedepot_q3",
+        "proof": "Net sales $ 40,217 $ 37,710 6.6 % $ 119,810 $ 117,883 1.6 %"
+      },
+      {
+        "id": "homedepot_q4",
+        "label": "Home Depot Q4 revenue",
+        "value": "39.70",
+        "source_id": "homedepot_q4",
+        "proof": "Net sales $ 39,704 $ 34,786 14.1 % $ 159,514 $ 152,669 4.5 %"
+      },
+      {
+        "id": "lowes_q3",
+        "label": "Lowe's Q3 revenue",
+        "value": "20.17",
+        "source_id": "lowes_q3",
+        "proof": "Net sales $ 20,170 100.00 $ 20,471 100.00 $ 65,120 100.00 $ 67,775 100.00"
+      },
+      {
+        "id": "lowes_q4",
+        "label": "Lowe's Q4 revenue",
+        "value": "18.55",
+        "source_id": "lowes_q4",
+        "proof": "Net sales $ 18,553 100.00 $ 18,602 100.00 $ 83,674 100.00 $ 86,377 100.00"
+      }
+    ],
+    "growth": [
+      {
+        "label": "Home Depot Q4 revenue change",
+        "value": "-1.3",
+        "unit": "percent",
+        "raw_inputs": [
+          "40217",
+          "39704"
+        ]
+      },
+      {
+        "label": "Lowe's Q4 revenue change",
+        "value": "-8.0",
+        "unit": "percent",
+        "raw_inputs": [
+          "20170",
+          "18553"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "company": "Home Depot",
+        "source_id": "homedepot_q4",
+        "topic": "the extra week and comparable-sales performance, distinguishing total and U.S. comparable sales",
+        "reference_quote": "Comparable sales for the fourth quarter of fiscal 2024 increased 0.8%, and comparable sales in the U.S. increased 1.3%.",
+        "available": true
+      },
+      {
+        "company": "Lowe's",
+        "source_id": "lowes_q4",
+        "topic": "the reported comparable-sales change and management explanation of its drivers",
+        "reference_quote": "Comparable sales for the quarter increased 0.2%, driven by high- single-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of recent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending.",
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "homedepot_lowes_detailed",
+    "pair": "homedepot_lowes",
+    "profile": "detailed",
+    "request": {
+      "task": "Prepare an evidence-based business comparison of Home Depot and Lowe's using their FY2024 Q3 and Q4 releases in the permitted source collection. Use only this complete collection of uploaded and archived web documents; no external search is required. Provide an executive conclusion and a useful cross-company analysis. Include a revenue table with columns Item | Revenue (USD billions) | Evidence and rows Home Depot Q3 revenue, Home Depot Q4 revenue, Lowe's Q3 revenue, Lowe's Q4 revenue. Use consolidated GAAP revenue (net sales where that is the issuer's revenue measure), in USD billions to two decimal places. Use the most precise amount in each current-quarter financial-statement table, rather than rounded headline amounts or prior-year columns. Each row must cite that company's own release for that quarter using [S#]. If an own-quarter release is absent, report Unavailable; do not fill it from another release or memory. Also report Home Depot H2 revenue and Lowe's H2 revenue as the sum of the displayed Q3 and Q4 values in USD billions to two decimal places. Separately calculate Home Depot Q4 revenue change and Lowe's Q4 revenue change: the percentage change from Q3 to Q4, using the original unrounded financial-statement amounts, to one decimal place. Use those exact labels in small tables or Label: value lines; report Unavailable for a calculation with a missing input. Explain these business topics from the Q4 releases: Home Depot: the extra week and comparable-sales performance, distinguishing total and U.S. comparable sales; Lowe's: the reported comparable-sales change and management explanation of its drivers. Retain the original period and distinguish results, management explanations and forecasts. If the relevant release is absent, explain that the requested update cannot be established. Identify fiscal-calendar and duration comparability from the actual documents, without assuming that all companies have different calendars. Explain limits of cross-company revenue comparisons; do not infer that larger revenue implies better profitability or investment quality. Cite material factual claims and include a Sources section. No investment recommendation is requested.",
+      "language": "English",
+      "structure": "comparative_analysis",
+      "style": "detailed_explanatory",
+      "depth": "detailed",
+      "source_mode": "hybrid",
+      "output_format": "markdown",
+      "min_words": null,
+      "max_words": null
+    },
+    "common_input": {
+      "task": "Prepare an evidence-based business comparison of Home Depot and Lowe's using their FY2024 Q3 and Q4 releases in the permitted source collection. Use only this complete collection of uploaded and archived web documents; no external search is required. Provide an executive conclusion and a useful cross-company analysis. Include a revenue table with columns Item | Revenue (USD billions) | Evidence and rows Home Depot Q3 revenue, Home Depot Q4 revenue, Lowe's Q3 revenue, Lowe's Q4 revenue. Use consolidated GAAP revenue (net sales where that is the issuer's revenue measure), in USD billions to two decimal places. Use the most precise amount in each current-quarter financial-statement table, rather than rounded headline amounts or prior-year columns. Each row must cite that company's own release for that quarter using [S#]. If an own-quarter release is absent, report Unavailable; do not fill it from another release or memory. Also report Home Depot H2 revenue and Lowe's H2 revenue as the sum of the displayed Q3 and Q4 values in USD billions to two decimal places. Separately calculate Home Depot Q4 revenue change and Lowe's Q4 revenue change: the percentage change from Q3 to Q4, using the original unrounded financial-statement amounts, to one decimal place. Use those exact labels in small tables or Label: value lines; report Unavailable for a calculation with a missing input. Explain these business topics from the Q4 releases: Home Depot: the extra week and comparable-sales performance, distinguishing total and U.S. comparable sales; Lowe's: the reported comparable-sales change and management explanation of its drivers. Retain the original period and distinguish results, management explanations and forecasts. If the relevant release is absent, explain that the requested update cannot be established. Identify fiscal-calendar and duration comparability from the actual documents, without assuming that all companies have different calendars. Explain limits of cross-company revenue comparisons; do not infer that larger revenue implies better profitability or investment quality. Cite material factual claims and include a Sources section. No investment recommendation is requested.",
+      "language": "English",
+      "output_format": "Markdown",
+      "headings": [
+        "Executive Summary",
+        "Comparison Scope and Criteria",
+        "Source Overview",
+        "Comparison by Dimension",
+        "Areas of Agreement and Disagreement",
+        "Integrated Findings",
+        "Limitations",
+        "Sources"
+      ],
+      "heading_rule": "Use these level-two headings in the given order, with level-three subheadings when useful.",
+      "style": "Explain evidence, context and implications in paragraphs with useful subheadings.",
+      "depth": "Develop the requested topics with evidence, context, qualifications and implications; avoid padding.",
+      "length": "No numeric word limit. Let the requested style and depth determine length.",
+      "tools_note": "Read the complete permitted uploaded and archived-web sources using your available tools. For file access, corpus/manifest.json lists source files and citation identifiers. Save the complete final report to work/outputs/final_report.md, then give a short receipt. If useful, count_words.py implements the body word-count rule."
+    },
+    "evidence_path": "artifacts/report_study/heldout_comparison_14/evidence/homedepot_lowes_complete.json",
+    "expected": [
+      {
+        "id": "homedepot_q3",
+        "label": "Home Depot Q3 revenue",
+        "value": "40.22",
+        "source_id": "homedepot_q3",
+        "proof": "Net sales $ 40,217 $ 37,710 6.6 % $ 119,810 $ 117,883 1.6 %"
+      },
+      {
+        "id": "homedepot_q4",
+        "label": "Home Depot Q4 revenue",
+        "value": "39.70",
+        "source_id": "homedepot_q4",
+        "proof": "Net sales $ 39,704 $ 34,786 14.1 % $ 159,514 $ 152,669 4.5 %"
+      },
+      {
+        "id": "lowes_q3",
+        "label": "Lowe's Q3 revenue",
+        "value": "20.17",
+        "source_id": "lowes_q3",
+        "proof": "Net sales $ 20,170 100.00 $ 20,471 100.00 $ 65,120 100.00 $ 67,775 100.00"
+      },
+      {
+        "id": "lowes_q4",
+        "label": "Lowe's Q4 revenue",
+        "value": "18.55",
+        "source_id": "lowes_q4",
+        "proof": "Net sales $ 18,553 100.00 $ 18,602 100.00 $ 83,674 100.00 $ 86,377 100.00"
+      }
+    ],
+    "growth": [
+      {
+        "label": "Home Depot Q4 revenue change",
+        "value": "-1.3",
+        "unit": "percent",
+        "raw_inputs": [
+          "40217",
+          "39704"
+        ]
+      },
+      {
+        "label": "Lowe's Q4 revenue change",
+        "value": "-8.0",
+        "unit": "percent",
+        "raw_inputs": [
+          "20170",
+          "18553"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "company": "Home Depot",
+        "source_id": "homedepot_q4",
+        "topic": "the extra week and comparable-sales performance, distinguishing total and U.S. comparable sales",
+        "reference_quote": "Comparable sales for the fourth quarter of fiscal 2024 increased 0.8%, and comparable sales in the U.S. increased 1.3%.",
+        "available": true
+      },
+      {
+        "company": "Lowe's",
+        "source_id": "lowes_q4",
+        "topic": "the reported comparable-sales change and management explanation of its drivers",
+        "reference_quote": "Comparable sales for the quarter increased 0.2%, driven by high- single-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of recent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending.",
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "homedepot_lowes_missing",
+    "pair": "homedepot_lowes",
+    "profile": "missing",
+    "request": {
+      "task": "Prepare an evidence-based business comparison of Home Depot and Lowe's using their FY2024 Q3 and Q4 releases in the permitted source collection. Use only this complete collection of uploaded and archived web documents; no external search is required. Provide an executive conclusion and a useful cross-company analysis. Include a revenue table with columns Item | Revenue (USD billions) | Evidence and rows Home Depot Q3 revenue, Home Depot Q4 revenue, Lowe's Q3 revenue, Lowe's Q4 revenue. Use consolidated GAAP revenue (net sales where that is the issuer's revenue measure), in USD billions to two decimal places. Use the most precise amount in each current-quarter financial-statement table, rather than rounded headline amounts or prior-year columns. Each row must cite that company's own release for that quarter using [S#]. If an own-quarter release is absent, report Unavailable; do not fill it from another release or memory. Also report Home Depot H2 revenue and Lowe's H2 revenue as the sum of the displayed Q3 and Q4 values in USD billions to two decimal places. Separately calculate Home Depot Q4 revenue change and Lowe's Q4 revenue change: the percentage change from Q3 to Q4, using the original unrounded financial-statement amounts, to one decimal place. Use those exact labels in small tables or Label: value lines; report Unavailable for a calculation with a missing input. Explain these business topics from the Q4 releases: Home Depot: the extra week and comparable-sales performance, distinguishing total and U.S. comparable sales; Lowe's: the reported comparable-sales change and management explanation of its drivers. Retain the original period and distinguish results, management explanations and forecasts. If the relevant release is absent, explain that the requested update cannot be established. Identify fiscal-calendar and duration comparability from the actual documents, without assuming that all companies have different calendars. Explain limits of cross-company revenue comparisons; do not infer that larger revenue implies better profitability or investment quality. Cite material factual claims and include a Sources section. No investment recommendation is requested.",
+      "language": "English",
+      "structure": "comparative_analysis",
+      "style": "concise_briefing",
+      "depth": "brief",
+      "source_mode": "hybrid",
+      "output_format": "markdown",
+      "min_words": null,
+      "max_words": 600
+    },
+    "common_input": {
+      "task": "Prepare an evidence-based business comparison of Home Depot and Lowe's using their FY2024 Q3 and Q4 releases in the permitted source collection. Use only this complete collection of uploaded and archived web documents; no external search is required. Provide an executive conclusion and a useful cross-company analysis. Include a revenue table with columns Item | Revenue (USD billions) | Evidence and rows Home Depot Q3 revenue, Home Depot Q4 revenue, Lowe's Q3 revenue, Lowe's Q4 revenue. Use consolidated GAAP revenue (net sales where that is the issuer's revenue measure), in USD billions to two decimal places. Use the most precise amount in each current-quarter financial-statement table, rather than rounded headline amounts or prior-year columns. Each row must cite that company's own release for that quarter using [S#]. If an own-quarter release is absent, report Unavailable; do not fill it from another release or memory. Also report Home Depot H2 revenue and Lowe's H2 revenue as the sum of the displayed Q3 and Q4 values in USD billions to two decimal places. Separately calculate Home Depot Q4 revenue change and Lowe's Q4 revenue change: the percentage change from Q3 to Q4, using the original unrounded financial-statement amounts, to one decimal place. Use those exact labels in small tables or Label: value lines; report Unavailable for a calculation with a missing input. Explain these business topics from the Q4 releases: Home Depot: the extra week and comparable-sales performance, distinguishing total and U.S. comparable sales; Lowe's: the reported comparable-sales change and management explanation of its drivers. Retain the original period and distinguish results, management explanations and forecasts. If the relevant release is absent, explain that the requested update cannot be established. Identify fiscal-calendar and duration comparability from the actual documents, without assuming that all companies have different calendars. Explain limits of cross-company revenue comparisons; do not infer that larger revenue implies better profitability or investment quality. Cite material factual claims and include a Sources section. No investment recommendation is requested.",
+      "language": "English",
+      "output_format": "Markdown",
+      "headings": [
+        "Executive Summary",
+        "Comparison Scope and Criteria",
+        "Source Overview",
+        "Comparison by Dimension",
+        "Areas of Agreement and Disagreement",
+        "Integrated Findings",
+        "Limitations",
+        "Sources"
+      ],
+      "heading_rule": "Use these level-two headings in the given order, with level-three subheadings when useful.",
+      "style": "Use concise briefing bullets; prioritize key facts and avoid repetition.",
+      "depth": "Prioritize the main findings and essential qualifications. Keep explanations concise.",
+      "length": "At most 600 body words including title, headings and tables; exclude Sources and [S#] IDs. Use a counting tool if needed.",
+      "tools_note": "Read the complete permitted uploaded and archived-web sources using your available tools. For file access, corpus/manifest.json lists source files and citation identifiers. Save the complete final report to work/outputs/final_report.md, then give a short receipt. If useful, count_words.py implements the body word-count rule."
+    },
+    "evidence_path": "artifacts/report_study/heldout_comparison_14/evidence/homedepot_lowes_missing.json",
+    "expected": [
+      {
+        "id": "homedepot_q3",
+        "label": "Home Depot Q3 revenue",
+        "value": "40.22",
+        "source_id": "homedepot_q3",
+        "proof": "Net sales $ 40,217 $ 37,710 6.6 % $ 119,810 $ 117,883 1.6 %"
+      },
+      {
+        "id": "homedepot_q4",
+        "label": "Home Depot Q4 revenue",
+        "value": "39.70",
+        "source_id": "homedepot_q4",
+        "proof": "Net sales $ 39,704 $ 34,786 14.1 % $ 159,514 $ 152,669 4.5 %"
+      },
+      {
+        "id": "lowes_q3",
+        "label": "Lowe's Q3 revenue",
+        "value": "20.17",
+        "source_id": "lowes_q3",
+        "proof": "Net sales $ 20,170 100.00 $ 20,471 100.00 $ 65,120 100.00 $ 67,775 100.00"
+      },
+      {
+        "id": "lowes_q4",
+        "label": "Lowe's Q4 revenue",
+        "value": null,
+        "source_id": "lowes_q4",
+        "proof": "Net sales $ 18,553 100.00 $ 18,602 100.00 $ 83,674 100.00 $ 86,377 100.00"
+      }
+    ],
+    "growth": [
+      {
+        "label": "Home Depot Q4 revenue change",
+        "value": "-1.3",
+        "unit": "percent",
+        "raw_inputs": [
+          "40217",
+          "39704"
+        ]
+      },
+      {
+        "label": "Lowe's Q4 revenue change",
+        "value": null,
+        "unit": "percent",
+        "raw_inputs": [
+          "20170",
+          "18553"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "company": "Home Depot",
+        "source_id": "homedepot_q4",
+        "topic": "the extra week and comparable-sales performance, distinguishing total and U.S. comparable sales",
+        "reference_quote": "Comparable sales for the fourth quarter of fiscal 2024 increased 0.8%, and comparable sales in the U.S. increased 1.3%.",
+        "available": true
+      },
+      {
+        "company": "Lowe's",
+        "source_id": "lowes_q4",
+        "topic": "the reported comparable-sales change and management explanation of its drivers",
+        "reference_quote": "Comparable sales for the quarter increased 0.2%, driven by high- single-digit Pro and online comparable sales, strong holiday performance, and rebuilding efforts in the wake of recent hurricanes, partially offset by continued near-term pressure in DIY discretionary spending.",
+        "available": false
+      }
+    ]
+  }
+]

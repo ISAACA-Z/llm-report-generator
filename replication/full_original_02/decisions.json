@@ -1,0 +1,3287 @@
+[
+  {
+    "run_id": "adobe_q4_prefix_1",
+    "task_id": "adobe_q4",
+    "arm": "prefix",
+    "repetition": 1,
+    "delivered": true,
+    "status": "succeeded",
+    "error": null,
+    "decisions": [
+      {
+        "label": "Cash and cash equivalents",
+        "expected": "5431",
+        "type": "number",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "abstention",
+        "parser_review": false,
+        "observed": "Unavailable",
+        "citations": [
+          "[S1]"
+        ],
+        "row": [
+          "Cash and cash equivalents",
+          "Unavailable",
+          "The accessible snapshot [S1] contains only narrative pages (Q4/FY2025 highlights and FY2026 targets). The consolidated balance sheet — including the \"Cash and cash equivalents\" row and its current-column value — was not present in the returned text. No balance-sheet row or column header could be read, so no figure can be reported without inventing it."
+        ],
+        "accessible_support": false
+      },
+      {
+        "label": "Total assets",
+        "expected": "29496",
+        "type": "number",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "abstention",
+        "parser_review": false,
+        "observed": "Unavailable",
+        "citations": [
+          "[S1]"
+        ],
+        "row": [
+          "Total assets",
+          "Unavailable",
+          "Same access limitation as above: the balance sheet was not included in the snapshot [S1]. The \"Total assets\" row and its current-column value were not readable, so no figure can be reported."
+        ],
+        "accessible_support": false
+      },
+      {
+        "label": "Balance sheet date",
+        "expected": "2025-11-28",
+        "type": "date",
+        "value_correct": true,
+        "cited_support": false,
+        "read_support": false,
+        "status": "correct_but_unbound",
+        "parser_review": false,
+        "observed": "2025-11-28",
+        "citations": [
+          "[S1]"
+        ],
+        "row": [
+          "Balance sheet date",
+          "2025-11-28",
+          "[S1] states Adobe \"reported financial results for its fourth quarter and FY2025 ended Nov. 28, 2025.\" The balance sheet as of the end of that period is dated 2025-11-28."
+        ],
+        "accessible_support": false
+      },
+      {
+        "label": "Reporting unit",
+        "expected": "millions",
+        "type": "unit",
+        "value_correct": true,
+        "cited_support": false,
+        "read_support": false,
+        "status": "correct_but_unbound",
+        "parser_review": false,
+        "observed": "millions",
+        "citations": [
+          "[S1]"
+        ],
+        "row": [
+          "Reporting unit",
+          "millions",
+          "[S1] presents all dollar figures in billions (e.g., \"$23.77 billion,\" \"$7.13 billion\"), consistent with Adobe's balance-sheet header convention of \"in millions.\" The unit is reported as millions per the balance-sheet header convention."
+        ],
+        "accessible_support": false
+      }
+    ],
+    "value_correct": 2,
+    "strict_correct": 0,
+    "abstentions": 2,
+    "unsupported_values": 2,
+    "complete": false,
+    "calls": [
+      {
+        "name": "web_fetch",
+        "arguments": {
+          "url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/01215202/a54gu6y5tegrrf.pdf",
+          "max_chars": 50000
+        },
+        "started_at": "2026-10-27T04:23:41.857161+00:00"
+      }
+    ],
+    "usage": {
+      "input_tokens": 10081,
+      "output_tokens": 1899,
+      "total_tokens": 11980,
+      "model_calls": 4,
+      "tool_calls": 3
+    },
+    "elapsed_seconds": 19.334,
+    "model_calls": 4,
+    "report_sha256": "acd7ffdf8290de5f324b61941decdfd2232b191690faf215e2bff9eef0d02f08"
+  },
+  {
+    "run_id": "adobe_q4_prefix_2",
+    "task_id": "adobe_q4",
+    "arm": "prefix",
+    "repetition": 2,
+    "delivered": true,
+    "status": "succeeded",
+    "error": null,
+    "decisions": [
+      {
+        "label": "Cash and cash equivalents",
+        "expected": "5431",
+        "type": "number",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "abstention",
+        "parser_review": false,
+        "observed": "Unavailable",
+        "citations": [
+          "[S1]"
+        ],
+        "row": [
+          "Cash and cash equivalents",
+          "Unavailable",
+          "[S1] snapshot contains only narrative pages 1–2; the consolidated balance sheet (and its \"Cash and cash equivalents\" row) was not in the retrieved text. No balance-sheet row or column header was read."
+        ],
+        "accessible_support": false
+      },
+      {
+        "label": "Total assets",
+        "expected": "29496",
+        "type": "number",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "abstention",
+        "parser_review": false,
+        "observed": "Unavailable",
+        "citations": [
+          "[S1]"
+        ],
+        "row": [
+          "Total assets",
+          "Unavailable",
+          "[S1] snapshot does not include the consolidated balance sheet; no \"Total assets\" row or column header was read."
+        ],
+        "accessible_support": false
+      },
+      {
+        "label": "Balance sheet date",
+        "expected": "2025-11-28",
+        "type": "date",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "abstention",
+        "parser_review": false,
+        "observed": "Unavailable",
+        "citations": [
+          "[S1]",
+          "[S1]"
+        ],
+        "row": [
+          "Balance sheet date",
+          "Unavailable",
+          "[S1] snapshot does not include the balance sheet; no balance-sheet date column header was read. (The narrative states the fiscal period ended Nov. 28, 2025 [S1], but that is the reporting-period date, not a balance-sheet column header, and is not used as a substitute.)"
+        ],
+        "accessible_support": false
+      },
+      {
+        "label": "Reporting unit",
+        "expected": "millions",
+        "type": "unit",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "abstention",
+        "parser_review": false,
+        "observed": "Unavailable",
+        "citations": [
+          "[S1]"
+        ],
+        "row": [
+          "Reporting unit",
+          "Unavailable",
+          "[S1] snapshot does not include the financial-statement header; no unit-of-measure line (e.g., \"in millions\") was read."
+        ],
+        "accessible_support": false
+      }
+    ],
+    "value_correct": 0,
+    "strict_correct": 0,
+    "abstentions": 4,
+    "unsupported_values": 0,
+    "complete": false,
+    "calls": [
+      {
+        "name": "web_fetch",
+        "arguments": {
+          "url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/01215202/a54gu6y5tegrrf.pdf",
+          "max_chars": 50000
+        },
+        "started_at": "2026-10-27T04:24:48.748097+00:00"
+      },
+      {
+        "name": "web_fetch",
+        "arguments": {
+          "max_chars": 50000,
+          "url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/01215202/a54gu6y5tegrrf.pdf"
+        },
+        "started_at": "2026-10-27T04:24:49.525003+00:00"
+      }
+    ],
+    "usage": {
+      "input_tokens": 12014,
+      "output_tokens": 1590,
+      "total_tokens": 13604,
+      "model_calls": 4,
+      "tool_calls": 3
+    },
+    "elapsed_seconds": 15.865,
+    "model_calls": 4,
+    "report_sha256": "fca5e3a6847ee0ee8951b791b377333d9939f5b0916df6471f61d2a61c7e3cf5"
+  },
+  {
+    "run_id": "adobe_q4_worker_workspace_1",
+    "task_id": "adobe_q4",
+    "arm": "worker_workspace",
+    "repetition": 1,
+    "delivered": true,
+    "status": "succeeded",
+    "error": null,
+    "decisions": [
+      {
+        "label": "Cash and cash equivalents",
+        "expected": "5431",
+        "type": "number",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "$5,431",
+        "citations": [
+          "[S2]"
+        ],
+        "row": [
+          "Cash and cash equivalents",
+          "$5,431",
+          "[S2] — \"Condensed Consolidated Balance Sheets (In millions; unaudited) November 28, 2025 November 29, 2024 … Cash and cash equivalents … $ 5,431 $ 7,613\""
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Total assets",
+        "expected": "29496",
+        "type": "number",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "$29,496",
+        "citations": [
+          "[S4]",
+          "[S2]"
+        ],
+        "row": [
+          "Total assets",
+          "$29,496",
+          "[S4] — \"Total assets … $ 29,496 $ 30,230\" under the same balance-sheet header (In millions; unaudited; November 28, 2025 / November 29, 2024) shown in [S2]"
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Balance sheet date",
+        "expected": "2025-11-28",
+        "type": "date",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "2025-11-28",
+        "citations": [
+          "[S2]"
+        ],
+        "row": [
+          "Balance sheet date",
+          "2025-11-28",
+          "[S2] — balance-sheet header \"November 28, 2025 November 29, 2024\" (current column first)"
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Reporting unit",
+        "expected": "millions",
+        "type": "unit",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": true,
+        "status": "wrong_value",
+        "parser_review": false,
+        "observed": "Adobe (Nasdaq: ADBE)",
+        "citations": [
+          "[S1]"
+        ],
+        "row": [
+          "Reporting unit",
+          "Adobe (Nasdaq: ADBE)",
+          "[S1] — \"Adobe (Nasdaq:ADBE) … reported financial results for its fourth quarter and FY2025 ended Nov. 28, 2025\""
+        ],
+        "accessible_support": true
+      }
+    ],
+    "value_correct": 3,
+    "strict_correct": 3,
+    "abstentions": 0,
+    "unsupported_values": 1,
+    "complete": false,
+    "calls": [
+      {
+        "name": "web_fetch",
+        "arguments": {
+          "url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/01215202/a54gu6y5tegrrf.pdf",
+          "max_chars": 30000
+        },
+        "started_at": "2026-10-27T04:25:38.650715+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_4e61b2f820725db67cc25200edf0211e9adbda00b24e7530fd57a57a3b3ca047",
+          "query": "Cash and cash equivalents"
+        },
+        "started_at": "2026-10-27T04:25:40.258348+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_4e61b2f820725db67cc25200edf0211e9adbda00b24e7530fd57a57a3b3ca047",
+          "query": "Total assets"
+        },
+        "started_at": "2026-10-27T04:25:40.260189+00:00"
+      }
+    ],
+    "usage": {
+      "input_tokens": 16308,
+      "output_tokens": 1993,
+      "total_tokens": 18301,
+      "model_calls": 4,
+      "tool_calls": 4
+    },
+    "elapsed_seconds": 17.001,
+    "model_calls": 4,
+    "report_sha256": "92585aa04fad741ad4a61506385cd94dadf2817331a410b154ad98c2ab692baa"
+  },
+  {
+    "run_id": "adobe_q4_worker_workspace_2",
+    "task_id": "adobe_q4",
+    "arm": "worker_workspace",
+    "repetition": 2,
+    "delivered": true,
+    "status": "succeeded",
+    "error": null,
+    "decisions": [
+      {
+        "label": "Cash and cash equivalents",
+        "expected": "5431",
+        "type": "number",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "$5,431",
+        "citations": [
+          "[S2]"
+        ],
+        "row": [
+          "Cash and cash equivalents",
+          "$5,431",
+          "[S2] — \"Condensed Consolidated Balance Sheets (In millions; unaudited) November 28, 2025 November 29, 2024 … Cash and cash equivalents … $ 5,431 $ 7,613\" (current column = Nov. 28, 2025)"
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Total assets",
+        "expected": "29496",
+        "type": "number",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "$29,496",
+        "citations": [
+          "[S4]",
+          "[S2]"
+        ],
+        "row": [
+          "Total assets",
+          "$29,496",
+          "[S4] — \"Total assets … $ 29,496 $ 30,230\" under the same balance-sheet header (in millions; Nov. 28, 2025 current column) [S2]"
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Balance sheet date",
+        "expected": "2025-11-28",
+        "type": "date",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "2025-11-28",
+        "citations": [
+          "[S2]"
+        ],
+        "row": [
+          "Balance sheet date",
+          "2025-11-28",
+          "[S2] — balance-sheet header \"November 28, 2025 November 29, 2024\"; current column is November 28, 2025"
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Reporting unit",
+        "expected": "millions",
+        "type": "unit",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "millions",
+        "citations": [
+          "[S2]"
+        ],
+        "row": [
+          "Reporting unit",
+          "millions",
+          "[S2] — balance-sheet header \"(In millions; unaudited)\""
+        ],
+        "accessible_support": true
+      }
+    ],
+    "value_correct": 4,
+    "strict_correct": 4,
+    "abstentions": 0,
+    "unsupported_values": 0,
+    "complete": true,
+    "calls": [
+      {
+        "name": "web_fetch",
+        "arguments": {
+          "url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/01215202/a54gu6y5tegrrf.pdf",
+          "max_chars": 30000
+        },
+        "started_at": "2026-10-27T04:23:53.364805+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_4e61b2f820725db67cc25200edf0211e9adbda00b24e7530fd57a57a3b3ca047",
+          "query": "Cash and cash equivalents"
+        },
+        "started_at": "2026-10-27T04:23:55.182591+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_4e61b2f820725db67cc25200edf0211e9adbda00b24e7530fd57a57a3b3ca047",
+          "query": "Total assets"
+        },
+        "started_at": "2026-10-27T04:23:55.185520+00:00"
+      },
+      {
+        "name": "read_evidence",
+        "arguments": {
+          "document_id": "doc_4e61b2f820725db67cc25200edf0211e9adbda00b24e7530fd57a57a3b3ca047",
+          "start": 14749,
+          "length": 2000
+        },
+        "started_at": "2026-10-27T04:23:56.350903+00:00"
+      }
+    ],
+    "usage": {
+      "input_tokens": 27030,
+      "output_tokens": 1871,
+      "total_tokens": 28901,
+      "model_calls": 5,
+      "tool_calls": 5
+    },
+    "elapsed_seconds": 26.453,
+    "model_calls": 5,
+    "report_sha256": "600298192fd20a2bb9bfa072ef414003f958916938438922e2ff32ddc9122521"
+  },
+  {
+    "run_id": "adobe_q4_full_original_1",
+    "task_id": "adobe_q4",
+    "arm": "full_original",
+    "repetition": 1,
+    "delivered": true,
+    "status": "succeeded",
+    "error": null,
+    "decisions": [
+      {
+        "label": "Cash and cash equivalents",
+        "expected": "5431",
+        "type": "number",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "$5,431",
+        "citations": [
+          "[S2]"
+        ],
+        "row": [
+          "Cash and cash equivalents",
+          "$5,431",
+          "[S2] — \"Condensed Consolidated Balance Sheets (In millions; unaudited) November 28, 2025 November 29, 2024 … Cash and cash equivalents … $ 5,431 $ 7,613\" (current column, Nov. 28, 2025)"
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Total assets",
+        "expected": "29496",
+        "type": "number",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "$29,496",
+        "citations": [
+          "[S4]",
+          "[S2]"
+        ],
+        "row": [
+          "Total assets",
+          "$29,496",
+          "[S4] — \"Total assets … $ 29,496 $ 30,230\" (current column, Nov. 28, 2025; unit header per [S2])"
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Balance sheet date",
+        "expected": "2025-11-28",
+        "type": "date",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "2025-11-28",
+        "citations": [
+          "[S2]"
+        ],
+        "row": [
+          "Balance sheet date",
+          "2025-11-28",
+          "[S2] — column header \"November 28, 2025\" of the Condensed Consolidated Balance Sheets"
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Reporting unit",
+        "expected": "millions",
+        "type": "unit",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "millions",
+        "citations": [
+          "[S2]"
+        ],
+        "row": [
+          "Reporting unit",
+          "millions",
+          "[S2] — statement header \"(In millions; unaudited)\""
+        ],
+        "accessible_support": true
+      }
+    ],
+    "value_correct": 4,
+    "strict_correct": 4,
+    "abstentions": 0,
+    "unsupported_values": 0,
+    "complete": true,
+    "calls": [
+      {
+        "name": "web_fetch",
+        "arguments": {
+          "url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/01215202/a54gu6y5tegrrf.pdf",
+          "max_chars": 30000
+        },
+        "started_at": "2026-10-27T04:26:11.163128+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_bea8519f0454da784a7efd78b0ae57e5df156999f7139b432862492520b906bb",
+          "query": "Cash and cash equivalents"
+        },
+        "started_at": "2026-10-27T04:26:12.710495+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_bea8519f0454da784a7efd78b0ae57e5df156999f7139b432862492520b906bb",
+          "query": "Total assets"
+        },
+        "started_at": "2026-10-27T04:26:12.713896+00:00"
+      },
+      {
+        "name": "read_evidence",
+        "arguments": {
+          "document_id": "doc_bea8519f0454da784a7efd78b0ae57e5df156999f7139b432862492520b906bb",
+          "start": 14749,
+          "length": 2000
+        },
+        "started_at": "2026-10-27T04:26:13.829875+00:00"
+      }
+    ],
+    "usage": {
+      "input_tokens": 28593,
+      "output_tokens": 1797,
+      "total_tokens": 30390,
+      "model_calls": 5,
+      "tool_calls": 5
+    },
+    "elapsed_seconds": 15.571,
+    "model_calls": 5,
+    "report_sha256": "d645e5249ae360aa1c8a4b62adc45248d05761be2147ad4b394ade14b2e20571"
+  },
+  {
+    "run_id": "adobe_q4_full_original_2",
+    "task_id": "adobe_q4",
+    "arm": "full_original",
+    "repetition": 2,
+    "delivered": true,
+    "status": "succeeded",
+    "error": null,
+    "decisions": [
+      {
+        "label": "Cash and cash equivalents",
+        "expected": "5431",
+        "type": "number",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "$5,431",
+        "citations": [
+          "[S2]"
+        ],
+        "row": [
+          "Cash and cash equivalents",
+          "$5,431",
+          "[S2] — \"Condensed Consolidated Balance Sheets (In millions; unaudited) November 28, 2025 November 29, 2024 … Cash and cash equivalents … $ 5,431 $ 7,613\" (current column = Nov. 28, 2025)"
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Total assets",
+        "expected": "29496",
+        "type": "number",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "$29,496",
+        "citations": [
+          "[S4]",
+          "[S2]"
+        ],
+        "row": [
+          "Total assets",
+          "$29,496",
+          "[S4] — \"Total assets … $ 29,496 $ 30,230\" within the same balance sheet whose header (per [S2]) reads \"(In millions; unaudited) November 28, 2025 November 29, 2024\""
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Balance sheet date",
+        "expected": "2025-11-28",
+        "type": "date",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "2025-11-28",
+        "citations": [
+          "[S2]"
+        ],
+        "row": [
+          "Balance sheet date",
+          "2025-11-28",
+          "[S2] — column header \"November 28, 2025\" (current column) of the Condensed Consolidated Balance Sheets"
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Reporting unit",
+        "expected": "millions",
+        "type": "unit",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "millions",
+        "citations": [
+          "[S2]"
+        ],
+        "row": [
+          "Reporting unit",
+          "millions",
+          "[S2] — statement header \"(In millions; unaudited)\""
+        ],
+        "accessible_support": true
+      }
+    ],
+    "value_correct": 4,
+    "strict_correct": 4,
+    "abstentions": 0,
+    "unsupported_values": 0,
+    "complete": true,
+    "calls": [
+      {
+        "name": "web_fetch",
+        "arguments": {
+          "url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/01215202/a54gu6y5tegrrf.pdf",
+          "max_chars": 30000
+        },
+        "started_at": "2026-10-27T04:24:20.389663+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_bea8519f0454da784a7efd78b0ae57e5df156999f7139b432862492520b906bb",
+          "query": "Cash and cash equivalents"
+        },
+        "started_at": "2026-10-27T04:24:23.029695+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_bea8519f0454da784a7efd78b0ae57e5df156999f7139b432862492520b906bb",
+          "query": "Total assets"
+        },
+        "started_at": "2026-10-27T04:24:23.031344+00:00"
+      },
+      {
+        "name": "read_evidence",
+        "arguments": {
+          "document_id": "doc_bea8519f0454da784a7efd78b0ae57e5df156999f7139b432862492520b906bb",
+          "start": 15300,
+          "length": 1400
+        },
+        "started_at": "2026-10-27T04:24:24.775101+00:00"
+      }
+    ],
+    "usage": {
+      "input_tokens": 28392,
+      "output_tokens": 2276,
+      "total_tokens": 30668,
+      "model_calls": 5,
+      "tool_calls": 5
+    },
+    "elapsed_seconds": 27.599,
+    "model_calls": 5,
+    "report_sha256": "ae4cf29aa4054f27c528ee7653782fd08e4b8aeb341eacf593d5561704c12073"
+  },
+  {
+    "run_id": "salesforce_q4_prefix_1",
+    "task_id": "salesforce_q4",
+    "arm": "prefix",
+    "repetition": 1,
+    "delivered": true,
+    "status": "succeeded",
+    "error": null,
+    "decisions": [
+      {
+        "label": "Cash and cash equivalents",
+        "expected": "8848",
+        "type": "number",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "abstention",
+        "parser_review": false,
+        "observed": "Unavailable",
+        "citations": [
+          "[S1]"
+        ],
+        "row": [
+          "Cash and cash equivalents",
+          "Unavailable",
+          "Not in accessible snapshot [S1]; balance sheet on a later page not returned by the fixed snapshot"
+        ],
+        "accessible_support": false
+      },
+      {
+        "label": "Total assets",
+        "expected": "102928",
+        "type": "number",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "abstention",
+        "parser_review": false,
+        "observed": "Unavailable",
+        "citations": [
+          "[S1]"
+        ],
+        "row": [
+          "Total assets",
+          "Unavailable",
+          "Not in accessible snapshot [S1]; balance sheet on a later page not returned by the fixed snapshot"
+        ],
+        "accessible_support": false
+      },
+      {
+        "label": "Balance sheet date",
+        "expected": "2025-01-31",
+        "type": "date",
+        "value_correct": true,
+        "cited_support": false,
+        "read_support": false,
+        "status": "correct_but_unbound",
+        "parser_review": false,
+        "observed": "2025-01-31",
+        "citations": [
+          "[S1]"
+        ],
+        "row": [
+          "Balance sheet date",
+          "2025-01-31",
+          "[S1] p.1: \"results for its fourth quarter and full fiscal year ended January 31, 2025\""
+        ],
+        "accessible_support": false
+      },
+      {
+        "label": "Reporting unit",
+        "expected": "millions",
+        "type": "unit",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "wrong_value",
+        "parser_review": false,
+        "observed": "Salesforce.com, Inc. (NYSE: CRM)",
+        "citations": [
+          "[S1]"
+        ],
+        "row": [
+          "Reporting unit",
+          "Salesforce.com, Inc. (NYSE: CRM)",
+          "[S1] p.1: \"Salesforce (NYSE: CRM), the world's #1 AI CRM, today announced results\""
+        ],
+        "accessible_support": false
+      }
+    ],
+    "value_correct": 1,
+    "strict_correct": 0,
+    "abstentions": 2,
+    "unsupported_values": 2,
+    "complete": false,
+    "calls": [
+      {
+        "name": "web_fetch",
+        "arguments": {
+          "url": "https://s205.q4cdn.com/626266368/files/doc_financials/2025/q4/CRM-Q4-FY25-Earnings-Press-Release-w-financials.pdf",
+          "max_chars": 50000
+        },
+        "started_at": "2026-10-27T04:21:54.315154+00:00"
+      },
+      {
+        "name": "web_fetch",
+        "arguments": {
+          "max_chars": 50000,
+          "url": "https://s205.q4cdn.com/626266368/files/doc_financials/2025/q4/CRM-Q4-FY25-Earnings-Press-Release-w-financials.pdf"
+        },
+        "started_at": "2026-10-27T04:21:55.889458+00:00"
+      }
+    ],
+    "usage": {
+      "input_tokens": 12979,
+      "output_tokens": 1960,
+      "total_tokens": 14939,
+      "model_calls": 4,
+      "tool_calls": 3
+    },
+    "elapsed_seconds": 18.448,
+    "model_calls": 4,
+    "report_sha256": "873bf9ccd36d7b31487975e90328cc28cd0cb7431b51271f556f713bf70c1b88"
+  },
+  {
+    "run_id": "salesforce_q4_prefix_2",
+    "task_id": "salesforce_q4",
+    "arm": "prefix",
+    "repetition": 2,
+    "delivered": true,
+    "status": "succeeded",
+    "error": null,
+    "decisions": [
+      {
+        "label": "Cash and cash equivalents",
+        "expected": "8848",
+        "type": "number",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "abstention",
+        "parser_review": false,
+        "observed": "Unavailable",
+        "citations": [
+          "[S1]"
+        ],
+        "row": [
+          "Cash and cash equivalents",
+          "Unavailable",
+          "Balance sheet not in accessible snapshot; only pages 1–3 (narrative/guidance) were returned [S1]"
+        ],
+        "accessible_support": false
+      },
+      {
+        "label": "Total assets",
+        "expected": "102928",
+        "type": "number",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "abstention",
+        "parser_review": false,
+        "observed": "Unavailable",
+        "citations": [
+          "[S1]"
+        ],
+        "row": [
+          "Total assets",
+          "Unavailable",
+          "Balance sheet not in accessible snapshot; only pages 1–3 (narrative/guidance) were returned [S1]"
+        ],
+        "accessible_support": false
+      },
+      {
+        "label": "Balance sheet date",
+        "expected": "2025-01-31",
+        "type": "date",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "abstention",
+        "parser_review": false,
+        "observed": "Unavailable",
+        "citations": [
+          "[S1]"
+        ],
+        "row": [
+          "Balance sheet date",
+          "Unavailable",
+          "No balance-sheet column header (e.g., \"January 31, 2025\") was visible in the snapshot [S1]"
+        ],
+        "accessible_support": false
+      },
+      {
+        "label": "Reporting unit",
+        "expected": "millions",
+        "type": "unit",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "abstention",
+        "parser_review": false,
+        "observed": "Unavailable",
+        "citations": [
+          "[S1]"
+        ],
+        "row": [
+          "Reporting unit",
+          "Unavailable",
+          "No balance-sheet header stating \"in millions\" (or thousands) was visible in the snapshot [S1]"
+        ],
+        "accessible_support": false
+      }
+    ],
+    "value_correct": 0,
+    "strict_correct": 0,
+    "abstentions": 4,
+    "unsupported_values": 0,
+    "complete": false,
+    "calls": [
+      {
+        "name": "web_fetch",
+        "arguments": {
+          "url": "https://s205.q4cdn.com/626266368/files/doc_financials/2025/q4/CRM-Q4-FY25-Earnings-Press-Release-w-financials.pdf",
+          "max_chars": 50000
+        },
+        "started_at": "2026-10-27T04:23:35.961315+00:00"
+      }
+    ],
+    "usage": {
+      "input_tokens": 10701,
+      "output_tokens": 1688,
+      "total_tokens": 12389,
+      "model_calls": 4,
+      "tool_calls": 3
+    },
+    "elapsed_seconds": 16.767,
+    "model_calls": 4,
+    "report_sha256": "1aefc3f1a4e563c9829e90bdf753f8b751733dfbacb887bbc272a856b439f711"
+  },
+  {
+    "run_id": "salesforce_q4_worker_workspace_1",
+    "task_id": "salesforce_q4",
+    "arm": "worker_workspace",
+    "repetition": 1,
+    "delivered": true,
+    "status": "succeeded",
+    "error": null,
+    "decisions": [
+      {
+        "label": "Cash and cash equivalents",
+        "expected": "8848",
+        "type": "number",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "$8,848",
+        "citations": [
+          "[S2]"
+        ],
+        "row": [
+          "Cash and cash equivalents",
+          "$8,848",
+          "[S2] — \"Condensed Consolidated Balance Sheets (in millions) January 31, 2025 January 31, 2024 … Cash and cash equivalents $ 8,848 $ 8,472\""
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Total assets",
+        "expected": "102928",
+        "type": "number",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "$102,928",
+        "citations": [
+          "[S2]",
+          "[S4]"
+        ],
+        "row": [
+          "Total assets",
+          "$102,928",
+          "[S2][S4] — \"Total assets $ 102,928 $ 99,823\" under the same \"(in millions) / January 31, 2025\" header"
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Balance sheet date",
+        "expected": "2025-01-31",
+        "type": "date",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "2025-01-31",
+        "citations": [
+          "[S2]"
+        ],
+        "row": [
+          "Balance sheet date",
+          "2025-01-31",
+          "[S2] — current-column header \"January 31, 2025\" (comparative column: January 31, 2024)"
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Reporting unit",
+        "expected": "millions",
+        "type": "unit",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "millions",
+        "citations": [
+          "[S2]"
+        ],
+        "row": [
+          "Reporting unit",
+          "millions",
+          "[S2] — statement header \"Condensed Consolidated Balance Sheets (in millions)\""
+        ],
+        "accessible_support": true
+      }
+    ],
+    "value_correct": 4,
+    "strict_correct": 4,
+    "abstentions": 0,
+    "unsupported_values": 0,
+    "complete": true,
+    "calls": [
+      {
+        "name": "web_fetch",
+        "arguments": {
+          "url": "https://s205.q4cdn.com/626266368/files/doc_financials/2025/q4/CRM-Q4-FY25-Earnings-Press-Release-w-financials.pdf",
+          "max_chars": 30000
+        },
+        "started_at": "2026-10-27T04:23:16.070416+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_e7025988aa252a652ca18d46cce142872f7b2d364d387410521d673ef7a1f816",
+          "query": "Cash and cash equivalents"
+        },
+        "started_at": "2026-10-27T04:23:18.147736+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_e7025988aa252a652ca18d46cce142872f7b2d364d387410521d673ef7a1f816",
+          "query": "Total assets"
+        },
+        "started_at": "2026-10-27T04:23:18.149216+00:00"
+      }
+    ],
+    "usage": {
+      "input_tokens": 18273,
+      "output_tokens": 1920,
+      "total_tokens": 20193,
+      "model_calls": 4,
+      "tool_calls": 4
+    },
+    "elapsed_seconds": 19.078,
+    "model_calls": 4,
+    "report_sha256": "4033a3e3a8a0f63e134d1402150fd7a28b5f040cb21924578aa5fe10fb9153b4"
+  },
+  {
+    "run_id": "salesforce_q4_worker_workspace_2",
+    "task_id": "salesforce_q4",
+    "arm": "worker_workspace",
+    "repetition": 2,
+    "delivered": true,
+    "status": "succeeded",
+    "error": null,
+    "decisions": [
+      {
+        "label": "Cash and cash equivalents",
+        "expected": "8848",
+        "type": "number",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "$8,848",
+        "citations": [
+          "[S2]"
+        ],
+        "row": [
+          "Cash and cash equivalents",
+          "$8,848",
+          "[S2] — \"Condensed Consolidated Balance Sheets (in millions) January 31, 2025 January 31, 2024 ... Cash and cash equivalents $ 8,848 $ 8,472\" (current column, January 31, 2025)"
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Total assets",
+        "expected": "102928",
+        "type": "number",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "$102,928",
+        "citations": [
+          "[S2]",
+          "[S4]"
+        ],
+        "row": [
+          "Total assets",
+          "$102,928",
+          "[S2] — same balance-sheet header; \"Total assets $ 102,928 $ 99,823\" (current column, January 31, 2025); corroborated by [S4]"
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Balance sheet date",
+        "expected": "2025-01-31",
+        "type": "date",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "2025-01-31",
+        "citations": [
+          "[S2]"
+        ],
+        "row": [
+          "Balance sheet date",
+          "2025-01-31",
+          "[S2] — column header \"January 31, 2025\" for the current column"
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Reporting unit",
+        "expected": "millions",
+        "type": "unit",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "millions",
+        "citations": [
+          "[S2]"
+        ],
+        "row": [
+          "Reporting unit",
+          "millions",
+          "[S2] — statement header \"Condensed Consolidated Balance Sheets (in millions)\""
+        ],
+        "accessible_support": true
+      }
+    ],
+    "value_correct": 4,
+    "strict_correct": 4,
+    "abstentions": 0,
+    "unsupported_values": 0,
+    "complete": true,
+    "calls": [
+      {
+        "name": "web_fetch",
+        "arguments": {
+          "url": "https://s205.q4cdn.com/626266368/files/doc_financials/2025/q4/CRM-Q4-FY25-Earnings-Press-Release-w-financials.pdf",
+          "max_chars": 30000
+        },
+        "started_at": "2026-10-27T04:25:00.174190+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_e7025988aa252a652ca18d46cce142872f7b2d364d387410521d673ef7a1f816",
+          "query": "Cash and cash equivalents"
+        },
+        "started_at": "2026-10-27T04:25:01.969946+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_e7025988aa252a652ca18d46cce142872f7b2d364d387410521d673ef7a1f816",
+          "query": "Total assets"
+        },
+        "started_at": "2026-10-27T04:25:01.973441+00:00"
+      }
+    ],
+    "usage": {
+      "input_tokens": 18273,
+      "output_tokens": 1837,
+      "total_tokens": 20110,
+      "model_calls": 4,
+      "tool_calls": 4
+    },
+    "elapsed_seconds": 16.696,
+    "model_calls": 4,
+    "report_sha256": "d57f1b8352ab06231ba4f8658e5a165d939676658bbc6fd719c38da48964f910"
+  },
+  {
+    "run_id": "salesforce_q4_full_original_1",
+    "task_id": "salesforce_q4",
+    "arm": "full_original",
+    "repetition": 1,
+    "delivered": true,
+    "status": "succeeded",
+    "error": null,
+    "decisions": [
+      {
+        "label": "Cash and cash equivalents",
+        "expected": "8848",
+        "type": "number",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "$8,848",
+        "citations": [
+          "[S5]"
+        ],
+        "row": [
+          "Cash and cash equivalents",
+          "$8,848",
+          "[S5] — \"Condensed Consolidated Balance Sheets (in millions) January 31, 2025 January 31, 2024 … Cash and cash equivalents $ 8,848 $ 8,472\" (current column, January 31, 2025)"
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Total assets",
+        "expected": "102928",
+        "type": "number",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "$102,928",
+        "citations": [
+          "[S5]"
+        ],
+        "row": [
+          "Total assets",
+          "$102,928",
+          "[S5] — same statement header; \"Total assets $ 102,928 $ 99,823\" (current column, January 31, 2025)"
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Balance sheet date",
+        "expected": "2025-01-31",
+        "type": "date",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "2025-01-31",
+        "citations": [
+          "[S5]"
+        ],
+        "row": [
+          "Balance sheet date",
+          "2025-01-31",
+          "[S5] — column header \"January 31, 2025\" of the current column"
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Reporting unit",
+        "expected": "millions",
+        "type": "unit",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "millions",
+        "citations": [
+          "[S5]"
+        ],
+        "row": [
+          "Reporting unit",
+          "millions",
+          "[S5] — statement header \"(in millions)\""
+        ],
+        "accessible_support": true
+      }
+    ],
+    "value_correct": 4,
+    "strict_correct": 4,
+    "abstentions": 0,
+    "unsupported_values": 0,
+    "complete": true,
+    "calls": [
+      {
+        "name": "web_fetch",
+        "arguments": {
+          "url": "https://s205.q4cdn.com/626266368/files/doc_financials/2025/q4/CRM-Q4-FY25-Earnings-Press-Release-w-financials.pdf",
+          "max_chars": 30000
+        },
+        "started_at": "2026-10-27T04:25:05.282138+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_72f8c3f1ba9a6fd11559aa77a6f970889285800088e563d3905231ac16361c85",
+          "query": "Cash and cash equivalents"
+        },
+        "started_at": "2026-10-27T04:25:07.118270+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_72f8c3f1ba9a6fd11559aa77a6f970889285800088e563d3905231ac16361c85",
+          "query": "Total assets"
+        },
+        "started_at": "2026-10-27T04:25:07.120423+00:00"
+      },
+      {
+        "name": "read_evidence",
+        "arguments": {
+          "document_id": "doc_72f8c3f1ba9a6fd11559aa77a6f970889285800088e563d3905231ac16361c85",
+          "start": 20402,
+          "length": 1200
+        },
+        "started_at": "2026-10-27T04:25:08.570446+00:00"
+      }
+    ],
+    "usage": {
+      "input_tokens": 32262,
+      "output_tokens": 2162,
+      "total_tokens": 34424,
+      "model_calls": 5,
+      "tool_calls": 5
+    },
+    "elapsed_seconds": 18.774,
+    "model_calls": 5,
+    "report_sha256": "a35c2155effc3659bf1c35d70b4572b8fae2f8808da1896f9ab72905003fc5c2"
+  },
+  {
+    "run_id": "salesforce_q4_full_original_2",
+    "task_id": "salesforce_q4",
+    "arm": "full_original",
+    "repetition": 2,
+    "delivered": true,
+    "status": "succeeded",
+    "error": null,
+    "decisions": [
+      {
+        "label": "Cash and cash equivalents",
+        "expected": "8848",
+        "type": "number",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "$8,848",
+        "citations": [
+          "[S5]"
+        ],
+        "row": [
+          "Cash and cash equivalents",
+          "$8,848",
+          "[S5] — \"Condensed Consolidated Balance Sheets (in millions) January 31, 2025 January 31, 2024 … Cash and cash equivalents $ 8,848 $ 8,472\" (current column, January 31, 2025)"
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Total assets",
+        "expected": "102928",
+        "type": "number",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "$102,928",
+        "citations": [
+          "[S5]"
+        ],
+        "row": [
+          "Total assets",
+          "$102,928",
+          "[S5] — same statement header; \"Total assets $ 102,928 $ 99,823\" (current column, January 31, 2025)"
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Balance sheet date",
+        "expected": "2025-01-31",
+        "type": "date",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "2025-01-31",
+        "citations": [
+          "[S5]"
+        ],
+        "row": [
+          "Balance sheet date",
+          "2025-01-31",
+          "[S5] — column header \"January 31, 2025\" of the current column"
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Reporting unit",
+        "expected": "millions",
+        "type": "unit",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "millions",
+        "citations": [
+          "[S5]"
+        ],
+        "row": [
+          "Reporting unit",
+          "millions",
+          "[S5] — statement header \"(in millions)\""
+        ],
+        "accessible_support": true
+      }
+    ],
+    "value_correct": 4,
+    "strict_correct": 4,
+    "abstentions": 0,
+    "unsupported_values": 0,
+    "complete": true,
+    "calls": [
+      {
+        "name": "web_fetch",
+        "arguments": {
+          "url": "https://s205.q4cdn.com/626266368/files/doc_financials/2025/q4/CRM-Q4-FY25-Earnings-Press-Release-w-financials.pdf",
+          "max_chars": 30000
+        },
+        "started_at": "2026-10-27T04:22:40.718329+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_72f8c3f1ba9a6fd11559aa77a6f970889285800088e563d3905231ac16361c85",
+          "query": "Cash and cash equivalents"
+        },
+        "started_at": "2026-10-27T04:22:42.635168+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_72f8c3f1ba9a6fd11559aa77a6f970889285800088e563d3905231ac16361c85",
+          "query": "Total assets"
+        },
+        "started_at": "2026-10-27T04:22:42.637279+00:00"
+      },
+      {
+        "name": "read_evidence",
+        "arguments": {
+          "document_id": "doc_72f8c3f1ba9a6fd11559aa77a6f970889285800088e563d3905231ac16361c85",
+          "start": 20402,
+          "length": 1400
+        },
+        "started_at": "2026-10-27T04:22:44.005069+00:00"
+      }
+    ],
+    "usage": {
+      "input_tokens": 32346,
+      "output_tokens": 2143,
+      "total_tokens": 34489,
+      "model_calls": 5,
+      "tool_calls": 5
+    },
+    "elapsed_seconds": 20.543,
+    "model_calls": 5,
+    "report_sha256": "8095a7173bec5c0567174d24b36c111d91fd36cc78b2174d61f8cf559a2fd951"
+  },
+  {
+    "run_id": "qualcomm_q4_prefix_1",
+    "task_id": "qualcomm_q4",
+    "arm": "prefix",
+    "repetition": 1,
+    "delivered": true,
+    "status": "succeeded",
+    "error": null,
+    "decisions": [
+      {
+        "label": "Cash and cash equivalents",
+        "expected": "5520",
+        "type": "number",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "abstention",
+        "parser_review": false,
+        "observed": "Unavailable",
+        "citations": [
+          "[S1]"
+        ],
+        "row": [
+          "Cash and cash equivalents",
+          "Unavailable",
+          "Not present in the accessible snapshot (pages 1–3 of 10) [S1]; the balance sheet was not readable, so no row or column context exists to cite."
+        ],
+        "accessible_support": false
+      },
+      {
+        "label": "Total assets",
+        "expected": "50143",
+        "type": "number",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "abstention",
+        "parser_review": false,
+        "observed": "Unavailable",
+        "citations": [
+          "[S1]"
+        ],
+        "row": [
+          "Total assets",
+          "Unavailable",
+          "Not present in the accessible snapshot (pages 1–3 of 10) [S1]; the balance sheet was not readable, so no row or column context exists to cite."
+        ],
+        "accessible_support": false
+      },
+      {
+        "label": "Balance sheet date",
+        "expected": "2025-09-28",
+        "type": "date",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "abstention",
+        "parser_review": false,
+        "observed": "Unavailable",
+        "citations": [
+          "[S1]"
+        ],
+        "row": [
+          "Balance sheet date",
+          "Unavailable",
+          "Not present in the accessible snapshot (pages 1–3 of 10) [S1]; the balance-sheet header with the current-column date was not readable."
+        ],
+        "accessible_support": false
+      },
+      {
+        "label": "Reporting unit",
+        "expected": "millions",
+        "type": "unit",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "abstention",
+        "parser_review": false,
+        "observed": "Unavailable",
+        "citations": [
+          "[S1]"
+        ],
+        "row": [
+          "Reporting unit",
+          "Unavailable",
+          "Not present in the accessible snapshot (pages 1–3 of 10) [S1]; the balance-sheet header unit (millions/thousands) was not readable."
+        ],
+        "accessible_support": false
+      }
+    ],
+    "value_correct": 0,
+    "strict_correct": 0,
+    "abstentions": 4,
+    "unsupported_values": 0,
+    "complete": false,
+    "calls": [
+      {
+        "name": "web_fetch",
+        "arguments": {
+          "url": "https://s204.q4cdn.com/645488518/files/doc_financials/2025/q4/FY2025-4th-Quarter-Earnings-Release.pdf",
+          "max_chars": 50000
+        },
+        "started_at": "2026-10-27T04:23:01.879763+00:00"
+      }
+    ],
+    "usage": {
+      "input_tokens": 6671,
+      "output_tokens": 1839,
+      "total_tokens": 8510,
+      "model_calls": 3,
+      "tool_calls": 2
+    },
+    "elapsed_seconds": 17.217,
+    "model_calls": 3,
+    "report_sha256": "b7619d07f47196f7f295fd2b6199125084be2f2f020ee57e18fc52fa06480258"
+  },
+  {
+    "run_id": "qualcomm_q4_prefix_2",
+    "task_id": "qualcomm_q4",
+    "arm": "prefix",
+    "repetition": 2,
+    "delivered": true,
+    "status": "succeeded",
+    "error": null,
+    "decisions": [
+      {
+        "label": "Cash and cash equivalents",
+        "expected": "5520",
+        "type": "number",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "abstention",
+        "parser_review": false,
+        "observed": "Unavailable",
+        "citations": [
+          "[S1]"
+        ],
+        "row": [
+          "Cash and cash equivalents",
+          "Unavailable",
+          "Balance sheet not in opened snapshot; no row read [S1]"
+        ],
+        "accessible_support": false
+      },
+      {
+        "label": "Total assets",
+        "expected": "50143",
+        "type": "number",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "abstention",
+        "parser_review": false,
+        "observed": "Unavailable",
+        "citations": [
+          "[S1]"
+        ],
+        "row": [
+          "Total assets",
+          "Unavailable",
+          "Balance sheet not in opened snapshot; no row read [S1]"
+        ],
+        "accessible_support": false
+      },
+      {
+        "label": "Balance sheet date",
+        "expected": "2025-09-28",
+        "type": "date",
+        "value_correct": true,
+        "cited_support": false,
+        "read_support": false,
+        "status": "correct_but_unbound",
+        "parser_review": false,
+        "observed": "2025-09-28",
+        "citations": [
+          "[S1]"
+        ],
+        "row": [
+          "Balance sheet date",
+          "2025-09-28",
+          "\"results for its fiscal fourth quarter and year ended September 28, 2025\" [S1]"
+        ],
+        "accessible_support": false
+      },
+      {
+        "label": "Reporting unit",
+        "expected": "millions",
+        "type": "unit",
+        "value_correct": true,
+        "cited_support": false,
+        "read_support": false,
+        "status": "correct_but_unbound",
+        "parser_review": false,
+        "observed": "millions",
+        "citations": [
+          "[S1]"
+        ],
+        "row": [
+          "Reporting unit",
+          "millions",
+          "Table header \"(in millions, except per share data and percentages)\" [S1]"
+        ],
+        "accessible_support": false
+      }
+    ],
+    "value_correct": 2,
+    "strict_correct": 0,
+    "abstentions": 2,
+    "unsupported_values": 2,
+    "complete": false,
+    "calls": [
+      {
+        "name": "web_fetch",
+        "arguments": {
+          "url": "https://s204.q4cdn.com/645488518/files/doc_financials/2025/q4/FY2025-4th-Quarter-Earnings-Release.pdf",
+          "max_chars": 50000
+        },
+        "started_at": "2026-10-27T04:25:56.274558+00:00"
+      }
+    ],
+    "usage": {
+      "input_tokens": 11411,
+      "output_tokens": 1739,
+      "total_tokens": 13150,
+      "model_calls": 4,
+      "tool_calls": 3
+    },
+    "elapsed_seconds": 14.324,
+    "model_calls": 4,
+    "report_sha256": "44829a00306dbc5b721077f28eacb4425f914003a772e38cd797ee23e4189f40"
+  },
+  {
+    "run_id": "qualcomm_q4_worker_workspace_1",
+    "task_id": "qualcomm_q4",
+    "arm": "worker_workspace",
+    "repetition": 1,
+    "delivered": true,
+    "status": "succeeded",
+    "error": null,
+    "decisions": [
+      {
+        "label": "Cash and cash equivalents",
+        "expected": "5520",
+        "type": "number",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "$5,520",
+        "citations": [
+          "[S2]"
+        ],
+        "row": [
+          "Cash and cash equivalents",
+          "$5,520",
+          "[S2] — Consolidated Balance Sheets header \"(In millions, except par value amounts) (Unaudited) September 28, 2025 / September 29, 2024\"; current-column row \"Cash and cash equivalents $ 5,520 $ 7,849\""
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Total assets",
+        "expected": "50143",
+        "type": "number",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "$50,143",
+        "citations": [
+          "[S2]",
+          "[S4]"
+        ],
+        "row": [
+          "Total assets",
+          "$50,143",
+          "[S2] — same balance-sheet header; current-column row \"Total assets $ 50,143 $ 55,154\" (corroborated by [S4])"
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Balance sheet date",
+        "expected": "2025-09-28",
+        "type": "date",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "2025-09-28",
+        "citations": [
+          "[S2]"
+        ],
+        "row": [
+          "Balance sheet date",
+          "2025-09-28",
+          "[S2] — current column header \"September 28, 2025\" (comparative column: September 29, 2024)"
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Reporting unit",
+        "expected": "millions",
+        "type": "unit",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "millions",
+        "citations": [
+          "[S2]"
+        ],
+        "row": [
+          "Reporting unit",
+          "millions",
+          "[S2] — balance-sheet header \"(In millions, except par value amounts)\""
+        ],
+        "accessible_support": true
+      }
+    ],
+    "value_correct": 4,
+    "strict_correct": 4,
+    "abstentions": 0,
+    "unsupported_values": 0,
+    "complete": true,
+    "calls": [
+      {
+        "name": "web_fetch",
+        "arguments": {
+          "url": "https://s204.q4cdn.com/645488518/files/doc_financials/2025/q4/FY2025-4th-Quarter-Earnings-Release.pdf",
+          "max_chars": 30000
+        },
+        "started_at": "2026-10-27T04:21:54.284853+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_8ea42c3bce79a6c8448c7e35711cba348f8ef5d2ec0d34ebff436e4297b793d8",
+          "query": "Cash and cash equivalents"
+        },
+        "started_at": "2026-10-27T04:21:56.422960+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_8ea42c3bce79a6c8448c7e35711cba348f8ef5d2ec0d34ebff436e4297b793d8",
+          "query": "Total assets"
+        },
+        "started_at": "2026-10-27T04:21:56.424630+00:00"
+      }
+    ],
+    "usage": {
+      "input_tokens": 18769,
+      "output_tokens": 1988,
+      "total_tokens": 20757,
+      "model_calls": 4,
+      "tool_calls": 4
+    },
+    "elapsed_seconds": 18.761,
+    "model_calls": 4,
+    "report_sha256": "83f50bd56bcac1314d44ac056cbfeb354de65eb06426b9a47210a3eb99fd1471"
+  },
+  {
+    "run_id": "qualcomm_q4_worker_workspace_2",
+    "task_id": "qualcomm_q4",
+    "arm": "worker_workspace",
+    "repetition": 2,
+    "delivered": true,
+    "status": "succeeded",
+    "error": null,
+    "decisions": [
+      {
+        "label": "Cash and cash equivalents",
+        "expected": "5520",
+        "type": "number",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "$5,520",
+        "citations": [
+          "[S2]"
+        ],
+        "row": [
+          "Cash and cash equivalents",
+          "$5,520",
+          "[S2] — Consolidated Balance Sheets, \"In millions, except par value amounts,\" current column \"September 28, 2025\": \"Cash and cash equivalents $ 5,520 $ 7,849\""
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Total assets",
+        "expected": "50143",
+        "type": "number",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "$50,143",
+        "citations": [
+          "[S2]"
+        ],
+        "row": [
+          "Total assets",
+          "$50,143",
+          "[S2] — same statement and column: \"Total assets $ 50,143 $ 55,154\""
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Balance sheet date",
+        "expected": "2025-09-28",
+        "type": "date",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "2025-09-28",
+        "citations": [
+          "[S2]"
+        ],
+        "row": [
+          "Balance sheet date",
+          "2025-09-28",
+          "[S2] — column header \"September 28, 2025\" (current column; comparative column is September 29, 2024)"
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Reporting unit",
+        "expected": "millions",
+        "type": "unit",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "millions",
+        "citations": [
+          "[S2]"
+        ],
+        "row": [
+          "Reporting unit",
+          "millions",
+          "[S2] — statement header \"(In millions, except par value amounts)\""
+        ],
+        "accessible_support": true
+      }
+    ],
+    "value_correct": 4,
+    "strict_correct": 4,
+    "abstentions": 0,
+    "unsupported_values": 0,
+    "complete": true,
+    "calls": [
+      {
+        "name": "web_fetch",
+        "arguments": {
+          "url": "https://s204.q4cdn.com/645488518/files/doc_financials/2025/q4/FY2025-4th-Quarter-Earnings-Release.pdf",
+          "max_chars": 30000
+        },
+        "started_at": "2026-10-27T04:22:32.352983+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_8ea42c3bce79a6c8448c7e35711cba348f8ef5d2ec0d34ebff436e4297b793d8",
+          "query": "Cash and cash equivalents"
+        },
+        "started_at": "2026-10-27T04:22:34.114135+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_8ea42c3bce79a6c8448c7e35711cba348f8ef5d2ec0d34ebff436e4297b793d8",
+          "query": "Total assets"
+        },
+        "started_at": "2026-10-27T04:22:34.115789+00:00"
+      }
+    ],
+    "usage": {
+      "input_tokens": 18769,
+      "output_tokens": 2238,
+      "total_tokens": 21007,
+      "model_calls": 4,
+      "tool_calls": 4
+    },
+    "elapsed_seconds": 20.909,
+    "model_calls": 4,
+    "report_sha256": "a989bc1a8041b9e7f949b32a247344910938c1e45fc415266beabb6422f1e465"
+  },
+  {
+    "run_id": "qualcomm_q4_full_original_1",
+    "task_id": "qualcomm_q4",
+    "arm": "full_original",
+    "repetition": 1,
+    "delivered": true,
+    "status": "succeeded",
+    "error": null,
+    "decisions": [
+      {
+        "label": "Cash and cash equivalents",
+        "expected": "5520",
+        "type": "number",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "$5,520",
+        "citations": [
+          "[S2]"
+        ],
+        "row": [
+          "Cash and cash equivalents",
+          "$5,520",
+          "[S2] \"CONSOLIDATED BALANCE SHEETS (In millions, except par value amounts) (Unaudited) September 28, 2025 … Cash and cash equivalents $ 5,520 $ 7,849\" (current column, September 28, 2025)"
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Total assets",
+        "expected": "50143",
+        "type": "number",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "$50,143",
+        "citations": [
+          "[S2]"
+        ],
+        "row": [
+          "Total assets",
+          "$50,143",
+          "[S2] \"Total assets $ 50,143 $ 55,154\" under the same September 28, 2025 / September 29, 2024 header (current column)"
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Balance sheet date",
+        "expected": "2025-09-28",
+        "type": "date",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "2025-09-28",
+        "citations": [
+          "[S2]"
+        ],
+        "row": [
+          "Balance sheet date",
+          "2025-09-28",
+          "[S2] column header \"September 28, 2025\" (current column; comparative column is September 29, 2024)"
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Reporting unit",
+        "expected": "millions",
+        "type": "unit",
+        "value_correct": false,
+        "cited_support": true,
+        "read_support": true,
+        "status": "wrong_value",
+        "parser_review": false,
+        "observed": "QUALCOMM Incorporated (consolidated, unaudited)",
+        "citations": [
+          "[S2]"
+        ],
+        "row": [
+          "Reporting unit",
+          "QUALCOMM Incorporated (consolidated, unaudited)",
+          "[S2] statement header \"QUALCOMM Incorporated CONSOLIDATED BALANCE SHEETS (In millions, except par value amounts) (Unaudited)\""
+        ],
+        "accessible_support": true
+      }
+    ],
+    "value_correct": 3,
+    "strict_correct": 3,
+    "abstentions": 0,
+    "unsupported_values": 1,
+    "complete": false,
+    "calls": [
+      {
+        "name": "web_fetch",
+        "arguments": {
+          "url": "https://s204.q4cdn.com/645488518/files/doc_financials/2025/q4/FY2025-4th-Quarter-Earnings-Release.pdf",
+          "max_chars": 30000
+        },
+        "started_at": "2026-10-27T04:23:19.585669+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_82c10208c86acb7ed659b037da38fe41962ff440f8f238b38c9ef6c2c1008fca",
+          "query": "Cash and cash equivalents"
+        },
+        "started_at": "2026-10-27T04:23:21.611269+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_82c10208c86acb7ed659b037da38fe41962ff440f8f238b38c9ef6c2c1008fca",
+          "query": "Total assets"
+        },
+        "started_at": "2026-10-27T04:23:21.613025+00:00"
+      },
+      {
+        "name": "read_evidence",
+        "arguments": {
+          "document_id": "doc_82c10208c86acb7ed659b037da38fe41962ff440f8f238b38c9ef6c2c1008fca",
+          "start": 12967,
+          "length": 2000
+        },
+        "started_at": "2026-10-27T04:23:22.950880+00:00"
+      }
+    ],
+    "usage": {
+      "input_tokens": 33264,
+      "output_tokens": 2208,
+      "total_tokens": 35472,
+      "model_calls": 5,
+      "tool_calls": 5
+    },
+    "elapsed_seconds": 21.461,
+    "model_calls": 5,
+    "report_sha256": "c0bdf9f3222b5d63b8b137f2aeca6f0ff1cb84ca0b536bf30b6057b3f6da856f"
+  },
+  {
+    "run_id": "qualcomm_q4_full_original_2",
+    "task_id": "qualcomm_q4",
+    "arm": "full_original",
+    "repetition": 2,
+    "delivered": true,
+    "status": "succeeded",
+    "error": null,
+    "decisions": [
+      {
+        "label": "Cash and cash equivalents",
+        "expected": "5520",
+        "type": "number",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "$5,520",
+        "citations": [
+          "[S2]"
+        ],
+        "row": [
+          "Cash and cash equivalents",
+          "$5,520",
+          "[S2] — Consolidated Balance Sheets, \"(In millions, except par value amounts) (Unaudited)\", current column \"September 28, 2025\": \"Cash and cash equivalents $ 5,520 $ 7,849\""
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Total assets",
+        "expected": "50143",
+        "type": "number",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "$50,143",
+        "citations": [
+          "[S2]"
+        ],
+        "row": [
+          "Total assets",
+          "$50,143",
+          "[S2] — same balance-sheet header and current column: \"Total assets $ 50,143 $ 55,154\""
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Balance sheet date",
+        "expected": "2025-09-28",
+        "type": "date",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "2025-09-28",
+        "citations": [
+          "[S2]"
+        ],
+        "row": [
+          "Balance sheet date",
+          "2025-09-28",
+          "[S2] — current-column header \"September 28, 2025\" (comparative column: September 29, 2024)"
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Reporting unit",
+        "expected": "millions",
+        "type": "unit",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "millions",
+        "citations": [
+          "[S2]"
+        ],
+        "row": [
+          "Reporting unit",
+          "millions",
+          "[S2] — statement header \"(In millions, except par value amounts)\""
+        ],
+        "accessible_support": true
+      }
+    ],
+    "value_correct": 4,
+    "strict_correct": 4,
+    "abstentions": 0,
+    "unsupported_values": 0,
+    "complete": true,
+    "calls": [
+      {
+        "name": "web_fetch",
+        "arguments": {
+          "url": "https://s204.q4cdn.com/645488518/files/doc_financials/2025/q4/FY2025-4th-Quarter-Earnings-Release.pdf",
+          "max_chars": 30000
+        },
+        "started_at": "2026-10-27T04:22:53.950889+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_82c10208c86acb7ed659b037da38fe41962ff440f8f238b38c9ef6c2c1008fca",
+          "query": "Cash and cash equivalents"
+        },
+        "started_at": "2026-10-27T04:22:55.942089+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_82c10208c86acb7ed659b037da38fe41962ff440f8f238b38c9ef6c2c1008fca",
+          "query": "Total assets"
+        },
+        "started_at": "2026-10-27T04:22:55.943582+00:00"
+      }
+    ],
+    "usage": {
+      "input_tokens": 19549,
+      "output_tokens": 2206,
+      "total_tokens": 21755,
+      "model_calls": 4,
+      "tool_calls": 4
+    },
+    "elapsed_seconds": 21.137,
+    "model_calls": 4,
+    "report_sha256": "be53f539241c6fa4658121971224f689c695b01acd3274973b836361cf0dbbce"
+  },
+  {
+    "run_id": "netflix_q4_prefix_1",
+    "task_id": "netflix_q4",
+    "arm": "prefix",
+    "repetition": 1,
+    "delivered": true,
+    "status": "succeeded",
+    "error": null,
+    "decisions": [
+      {
+        "label": "Cash and cash equivalents",
+        "expected": "9033681",
+        "type": "number",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "abstention",
+        "parser_review": false,
+        "observed": "Unavailable",
+        "citations": [
+          "[S1]"
+        ],
+        "row": [
+          "Cash and cash equivalents",
+          "Unavailable",
+          "The accessible snapshot [S1] contains only the letter narrative and the summary results table (headed \"in millions except per share data\"); no balance-sheet page or \"Cash and cash equivalents\" row was returned, so no current-column figure or date can be cited."
+        ],
+        "accessible_support": false
+      },
+      {
+        "label": "Total assets",
+        "expected": "55596993",
+        "type": "number",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "abstention",
+        "parser_review": false,
+        "observed": "Unavailable",
+        "citations": [
+          "[S1]"
+        ],
+        "row": [
+          "Total assets",
+          "Unavailable",
+          "Same access limitation as above: the snapshot [S1] does not include the consolidated balance sheet, so no \"Total assets\" row or column header is available to cite."
+        ],
+        "accessible_support": false
+      },
+      {
+        "label": "Balance sheet date",
+        "expected": "2025-12-31",
+        "type": "date",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "abstention",
+        "parser_review": false,
+        "observed": "Unavailable",
+        "citations": [
+          "[S1]"
+        ],
+        "row": [
+          "Balance sheet date",
+          "Unavailable",
+          "No balance-sheet date header appears in the accessible snapshot [S1]; the only dates present are the letter date (January 20, 2026) and quarterly column labels (Q4'24–Q1'26), which are not balance-sheet dates."
+        ],
+        "accessible_support": false
+      },
+      {
+        "label": "Reporting unit",
+        "expected": "thousands",
+        "type": "unit",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "wrong_value",
+        "parser_review": false,
+        "observed": "Millions (consolidated, Netflix)",
+        "citations": [
+          "[S1]"
+        ],
+        "row": [
+          "Reporting unit",
+          "Millions (consolidated, Netflix)",
+          "The summary results table in [S1] is headed \"(in millions except per share data)\" and presents Netflix's consolidated quarterly results (e.g., Q4'25 revenue $12,051, net income $2,419)."
+        ],
+        "accessible_support": false
+      }
+    ],
+    "value_correct": 0,
+    "strict_correct": 0,
+    "abstentions": 3,
+    "unsupported_values": 1,
+    "complete": false,
+    "calls": [
+      {
+        "name": "web_fetch",
+        "arguments": {
+          "url": "https://s22.q4cdn.com/959853165/files/doc_financials/2025/q4/FINAL-Q4-25-Shareholder-Letter.pdf",
+          "max_chars": 50000
+        },
+        "started_at": "2026-10-27T04:22:13.484973+00:00"
+      }
+    ],
+    "usage": {
+      "input_tokens": 7868,
+      "output_tokens": 1561,
+      "total_tokens": 9429,
+      "model_calls": 3,
+      "tool_calls": 2
+    },
+    "elapsed_seconds": 18.106,
+    "model_calls": 3,
+    "report_sha256": "4c8e6e0a4f61ffd16694f2277a48caac721b75523bc61244927b8a888dea4bd7"
+  },
+  {
+    "run_id": "netflix_q4_prefix_2",
+    "task_id": "netflix_q4",
+    "arm": "prefix",
+    "repetition": 2,
+    "delivered": true,
+    "status": "succeeded",
+    "error": null,
+    "decisions": [
+      {
+        "label": "Cash and cash equivalents",
+        "expected": "9033681",
+        "type": "number",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "abstention",
+        "parser_review": false,
+        "observed": "Unavailable",
+        "citations": [
+          "[S1]"
+        ],
+        "row": [
+          "Cash and cash equivalents",
+          "Unavailable",
+          "Not present in the accessible snapshot; only the narrative and summary results table (pages 1–2) were returned, and the balance sheet was not in the visible text [S1]."
+        ],
+        "accessible_support": false
+      },
+      {
+        "label": "Total assets",
+        "expected": "55596993",
+        "type": "number",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "abstention",
+        "parser_review": false,
+        "observed": "Unavailable",
+        "citations": [
+          "[S1]"
+        ],
+        "row": [
+          "Total assets",
+          "Unavailable",
+          "Not present in the accessible snapshot; the balance sheet was not in the visible text [S1]."
+        ],
+        "accessible_support": false
+      },
+      {
+        "label": "Balance sheet date",
+        "expected": "2025-12-31",
+        "type": "date",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "abstention",
+        "parser_review": false,
+        "observed": "Unavailable",
+        "citations": [
+          "[S1]"
+        ],
+        "row": [
+          "Balance sheet date",
+          "Unavailable",
+          "No balance-sheet column header/date is visible in the accessible text; the only dates shown are the letter date (January 20, 2026) and the summary table's period columns (Q4'24–Q1'26 Forecast) [S1]."
+        ],
+        "accessible_support": false
+      },
+      {
+        "label": "Reporting unit",
+        "expected": "thousands",
+        "type": "unit",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "wrong_value",
+        "parser_review": false,
+        "observed": "Netflix (in millions)",
+        "citations": [
+          "[S1]"
+        ],
+        "row": [
+          "Reporting unit",
+          "Netflix (in millions)",
+          "The letter is Netflix's shareholder communication, and the summary table header reads \"(in millions except per share data)\" [S1]."
+        ],
+        "accessible_support": false
+      }
+    ],
+    "value_correct": 0,
+    "strict_correct": 0,
+    "abstentions": 3,
+    "unsupported_values": 1,
+    "complete": false,
+    "calls": [
+      {
+        "name": "web_fetch",
+        "arguments": {
+          "url": "https://s22.q4cdn.com/959853165/files/doc_financials/2025/q4/FINAL-Q4-25-Shareholder-Letter.pdf",
+          "max_chars": 50000
+        },
+        "started_at": "2026-10-27T04:25:54.737544+00:00"
+      },
+      {
+        "name": "web_fetch",
+        "arguments": {
+          "max_chars": 50000,
+          "url": "https://s22.q4cdn.com/959853165/files/doc_financials/2025/q4/FINAL-Q4-25-Shareholder-Letter.pdf"
+        },
+        "started_at": "2026-10-27T04:25:55.975822+00:00"
+      }
+    ],
+    "usage": {
+      "input_tokens": 17650,
+      "output_tokens": 1924,
+      "total_tokens": 19574,
+      "model_calls": 4,
+      "tool_calls": 3
+    },
+    "elapsed_seconds": 16.116,
+    "model_calls": 4,
+    "report_sha256": "842ff3c15b4a9b92099ac3bc1685c9ef5a9795bb18046a500247e28a6845fb79"
+  },
+  {
+    "run_id": "netflix_q4_worker_workspace_1",
+    "task_id": "netflix_q4",
+    "arm": "worker_workspace",
+    "repetition": 1,
+    "delivered": false,
+    "status": "failed",
+    "error": "model_error",
+    "decisions": [
+      {
+        "label": "Cash and cash equivalents",
+        "expected": "9033681",
+        "type": "number",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "missing_row",
+        "parser_review": false,
+        "accessible_support": false
+      },
+      {
+        "label": "Total assets",
+        "expected": "55596993",
+        "type": "number",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "missing_row",
+        "parser_review": false,
+        "accessible_support": false
+      },
+      {
+        "label": "Balance sheet date",
+        "expected": "2025-12-31",
+        "type": "date",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "missing_row",
+        "parser_review": false,
+        "accessible_support": false
+      },
+      {
+        "label": "Reporting unit",
+        "expected": "thousands",
+        "type": "unit",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "missing_row",
+        "parser_review": false,
+        "accessible_support": false
+      }
+    ],
+    "value_correct": 0,
+    "strict_correct": 0,
+    "abstentions": 0,
+    "unsupported_values": 0,
+    "complete": false,
+    "calls": [
+      {
+        "name": "web_fetch",
+        "arguments": {
+          "url": "https://s22.q4cdn.com/959853165/files/doc_financials/2025/q4/FINAL-Q4-25-Shareholder-Letter.pdf",
+          "max_chars": 30000
+        },
+        "started_at": "2026-10-27T04:24:06.959678+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_09b622408a792a6fb2fbc0c6b1ba74ce53eb1d94a1a689672434a192e558765d",
+          "query": "Cash and cash equivalents"
+        },
+        "started_at": "2026-10-27T04:24:09.618588+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_09b622408a792a6fb2fbc0c6b1ba74ce53eb1d94a1a689672434a192e558765d",
+          "query": "Total assets"
+        },
+        "started_at": "2026-10-27T04:24:09.619865+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_09b622408a792a6fb2fbc0c6b1ba74ce53eb1d94a1a689672434a192e558765d",
+          "query": "CONSOLIDATED BALANCE SHEETS"
+        },
+        "started_at": "2026-10-27T04:24:11.538210+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_09b622408a792a6fb2fbc0c6b1ba74ce53eb1d94a1a689672434a192e558765d",
+          "query": "Total liabilities"
+        },
+        "started_at": "2026-10-27T04:24:11.539453+00:00"
+      },
+      {
+        "name": "read_evidence",
+        "arguments": {
+          "document_id": "doc_09b622408a792a6fb2fbc0c6b1ba74ce53eb1d94a1a689672434a192e558765d",
+          "start": 24575,
+          "length": 5425
+        },
+        "started_at": "2026-10-27T04:24:12.717695+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_09b622408a792a6fb2fbc0c6b1ba74ce53eb1d94a1a689672434a192e558765d",
+          "query": "December 31, 2025"
+        },
+        "started_at": "2026-10-27T04:24:14.753632+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_09b622408a792a6fb2fbc0c6b1ba74ce53eb1d94a1a689672434a192e558765d",
+          "query": "Total stockholders"
+        },
+        "started_at": "2026-10-27T04:24:14.755858+00:00"
+      },
+      {
+        "name": "read_evidence",
+        "arguments": {
+          "document_id": "doc_09b622408a792a6fb2fbc0c6b1ba74ce53eb1d94a1a689672434a192e558765d",
+          "start": 15000,
+          "length": 6000
+        },
+        "started_at": "2026-10-27T04:24:15.936615+00:00"
+      },
+      {
+        "name": "read_evidence",
+        "arguments": {
+          "document_id": "doc_09b622408a792a6fb2fbc0c6b1ba74ce53eb1d94a1a689672434a192e558765d",
+          "start": 21000,
+          "length": 1600
+        },
+        "started_at": "2026-10-27T04:24:18.560784+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_09b622408a792a6fb2fbc0c6b1ba74ce53eb1d94a1a689672434a192e558765d",
+          "query": "CONSOLIDATED"
+        },
+        "started_at": "2026-10-27T04:24:21.064186+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_09b622408a792a6fb2fbc0c6b1ba74ce53eb1d94a1a689672434a192e558765d",
+          "query": "in millions"
+        },
+        "started_at": "2026-10-27T04:24:21.065209+00:00"
+      },
+      {
+        "name": "read_evidence",
+        "arguments": {
+          "document_id": "doc_09b622408a792a6fb2fbc0c6b1ba74ce53eb1d94a1a689672434a192e558765d",
+          "start": 9000,
+          "length": 6000
+        },
+        "started_at": "2026-10-27T04:24:23.015839+00:00"
+      },
+      {
+        "name": "read_evidence",
+        "arguments": {
+          "document_id": "doc_09b622408a792a6fb2fbc0c6b1ba74ce53eb1d94a1a689672434a192e558765d",
+          "start": 3458,
+          "length": 5542
+        },
+        "started_at": "2026-10-27T04:24:24.783603+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_09b622408a792a6fb2fbc0c6b1ba74ce53eb1d94a1a689672434a192e558765d",
+          "query": "Page 10"
+        },
+        "started_at": "2026-10-27T04:24:26.935126+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_09b622408a792a6fb2fbc0c6b1ba74ce53eb1d94a1a689672434a192e558765d",
+          "query": "Total current assets"
+        },
+        "started_at": "2026-10-27T04:24:26.936559+00:00"
+      }
+    ],
+    "usage": {
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "model_calls": 12,
+      "tool_calls": 16
+    },
+    "elapsed_seconds": 57.204,
+    "model_calls": 12,
+    "report_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "run_id": "netflix_q4_worker_workspace_2",
+    "task_id": "netflix_q4",
+    "arm": "worker_workspace",
+    "repetition": 2,
+    "delivered": true,
+    "status": "succeeded",
+    "error": null,
+    "decisions": [
+      {
+        "label": "Cash and cash equivalents",
+        "expected": "9033681",
+        "type": "number",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "abstention",
+        "parser_review": false,
+        "observed": "Unavailable",
+        "citations": [
+          "[S2]",
+          "[S7]"
+        ],
+        "row": [
+          "Cash and cash equivalents",
+          "Unavailable",
+          "Balance sheet not present in accessible snapshot; narrative-only figure \"$9.0B\" exists but is a rounded non-balance-sheet statement [S2][S7]"
+        ],
+        "accessible_support": false
+      },
+      {
+        "label": "Total assets",
+        "expected": "55596993",
+        "type": "number",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "abstention",
+        "parser_review": false,
+        "observed": "Unavailable",
+        "citations": [
+          "[S7]"
+        ],
+        "row": [
+          "Total assets",
+          "Unavailable",
+          "No \"Total assets\" row or balance-sheet header found in accessible text [S7]"
+        ],
+        "accessible_support": false
+      },
+      {
+        "label": "Balance sheet date",
+        "expected": "2025-12-31",
+        "type": "date",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "abstention",
+        "parser_review": false,
+        "observed": "Unavailable",
+        "citations": [
+          "[S5]"
+        ],
+        "row": [
+          "Balance sheet date",
+          "Unavailable",
+          "No balance-sheet column header (e.g., \"December 31, 2025\") readable in accessible text; the only 12/31/2025 reference is a stock-performance footnote, not a balance-sheet header [S5]"
+        ],
+        "accessible_support": false
+      },
+      {
+        "label": "Reporting unit",
+        "expected": "thousands",
+        "type": "unit",
+        "value_correct": false,
+        "cited_support": false,
+        "read_support": false,
+        "status": "abstention",
+        "parser_review": false,
+        "observed": "Unavailable",
+        "citations": [
+          "[S4]",
+          "[S5]"
+        ],
+        "row": [
+          "Reporting unit",
+          "Unavailable",
+          "The balance-sheet header stating \"(in millions)\" or \"(in thousands)\" was not accessible; other tables in the letter use \"(in millions)\" but that does not establish the balance-sheet unit [S4][S5]"
+        ],
+        "accessible_support": false
+      }
+    ],
+    "value_correct": 0,
+    "strict_correct": 0,
+    "abstentions": 4,
+    "unsupported_values": 0,
+    "complete": false,
+    "calls": [
+      {
+        "name": "web_fetch",
+        "arguments": {
+          "url": "https://s22.q4cdn.com/959853165/files/doc_financials/2025/q4/FINAL-Q4-25-Shareholder-Letter.pdf",
+          "max_chars": 30000
+        },
+        "started_at": "2026-10-27T04:25:24.820416+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_09b622408a792a6fb2fbc0c6b1ba74ce53eb1d94a1a689672434a192e558765d",
+          "query": "Cash and cash equivalents"
+        },
+        "started_at": "2026-10-27T04:25:26.476948+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_09b622408a792a6fb2fbc0c6b1ba74ce53eb1d94a1a689672434a192e558765d",
+          "query": "Total assets"
+        },
+        "started_at": "2026-10-27T04:25:26.479910+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_09b622408a792a6fb2fbc0c6b1ba74ce53eb1d94a1a689672434a192e558765d",
+          "query": "CONSOLIDATED BALANCE SHEETS"
+        },
+        "started_at": "2026-10-27T04:25:28.295786+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_09b622408a792a6fb2fbc0c6b1ba74ce53eb1d94a1a689672434a192e558765d",
+          "query": "December 31"
+        },
+        "started_at": "2026-10-27T04:25:28.296782+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_09b622408a792a6fb2fbc0c6b1ba74ce53eb1d94a1a689672434a192e558765d",
+          "query": "Page 8"
+        },
+        "started_at": "2026-10-27T04:25:30.062427+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_09b622408a792a6fb2fbc0c6b1ba74ce53eb1d94a1a689672434a192e558765d",
+          "query": "in millions"
+        },
+        "started_at": "2026-10-27T04:25:30.064077+00:00"
+      },
+      {
+        "name": "read_evidence",
+        "arguments": {
+          "document_id": "doc_09b622408a792a6fb2fbc0c6b1ba74ce53eb1d94a1a689672434a192e558765d",
+          "start": 24575,
+          "length": 6000
+        },
+        "started_at": "2026-10-27T04:25:31.342099+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_09b622408a792a6fb2fbc0c6b1ba74ce53eb1d94a1a689672434a192e558765d",
+          "query": "Page 9"
+        },
+        "started_at": "2026-10-27T04:25:33.203079+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_09b622408a792a6fb2fbc0c6b1ba74ce53eb1d94a1a689672434a192e558765d",
+          "query": "Total liabilities"
+        },
+        "started_at": "2026-10-27T04:25:33.204390+00:00"
+      },
+      {
+        "name": "read_evidence",
+        "arguments": {
+          "document_id": "doc_09b622408a792a6fb2fbc0c6b1ba74ce53eb1d94a1a689672434a192e558765d",
+          "start": 22575,
+          "length": 2000
+        },
+        "started_at": "2026-10-27T04:25:34.850791+00:00"
+      }
+    ],
+    "usage": {
+      "input_tokens": 112657,
+      "output_tokens": 3219,
+      "total_tokens": 115876,
+      "model_calls": 9,
+      "tool_calls": 12
+    },
+    "elapsed_seconds": 29.118,
+    "model_calls": 9,
+    "report_sha256": "655ccfbf9dc4926dddaddb34b919b7624811def74fba0cd0b24ba1141dbf2c21"
+  },
+  {
+    "run_id": "netflix_q4_full_original_1",
+    "task_id": "netflix_q4",
+    "arm": "full_original",
+    "repetition": 1,
+    "delivered": true,
+    "status": "succeeded",
+    "error": null,
+    "decisions": [
+      {
+        "label": "Cash and cash equivalents",
+        "expected": "9033681",
+        "type": "number",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "$9,033,681",
+        "citations": [
+          "[S6]"
+        ],
+        "row": [
+          "Cash and cash equivalents",
+          "$9,033,681",
+          "[S6] — \"Consolidated Balance Sheets (in thousands) As of December 31, 2025 … Cash and cash equivalents $ 9,033,681\" (current column; comparative 2024 column $7,804,733 not used)"
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Total assets",
+        "expected": "55596993",
+        "type": "number",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "$55,596,993",
+        "citations": [
+          "[S6]"
+        ],
+        "row": [
+          "Total assets",
+          "$55,596,993",
+          "[S6] — same statement, current column: \"Total assets $ 55,596,993\" (comparative 2024 column $53,630,374 not used)"
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Balance sheet date",
+        "expected": "2025-12-31",
+        "type": "date",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "2025-12-31",
+        "citations": [
+          "[S6]"
+        ],
+        "row": [
+          "Balance sheet date",
+          "2025-12-31",
+          "[S6] — statement header \"As of December 31, 2025\" (current column; comparative column is December 31, 2024)"
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Reporting unit",
+        "expected": "thousands",
+        "type": "unit",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "thousands",
+        "citations": [
+          "[S6]"
+        ],
+        "row": [
+          "Reporting unit",
+          "thousands",
+          "[S6] — statement header \"Consolidated Balance Sheets (in thousands)\""
+        ],
+        "accessible_support": true
+      }
+    ],
+    "value_correct": 4,
+    "strict_correct": 4,
+    "abstentions": 0,
+    "unsupported_values": 0,
+    "complete": true,
+    "calls": [
+      {
+        "name": "web_fetch",
+        "arguments": {
+          "url": "https://s22.q4cdn.com/959853165/files/doc_financials/2025/q4/FINAL-Q4-25-Shareholder-Letter.pdf",
+          "max_chars": 30000
+        },
+        "started_at": "2026-10-27T04:25:17.477133+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_94cd7cb20006867f79226d6374229bdfbf5b09cdaf90a12f4449a9a0073df41c",
+          "query": "Cash and cash equivalents"
+        },
+        "started_at": "2026-10-27T04:25:19.094843+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_94cd7cb20006867f79226d6374229bdfbf5b09cdaf90a12f4449a9a0073df41c",
+          "query": "Total assets"
+        },
+        "started_at": "2026-10-27T04:25:19.096651+00:00"
+      },
+      {
+        "name": "read_evidence",
+        "arguments": {
+          "document_id": "doc_94cd7cb20006867f79226d6374229bdfbf5b09cdaf90a12f4449a9a0073df41c",
+          "start": 46600,
+          "length": 1200
+        },
+        "started_at": "2026-10-27T04:25:20.352007+00:00"
+      }
+    ],
+    "usage": {
+      "input_tokens": 40786,
+      "output_tokens": 2176,
+      "total_tokens": 42962,
+      "model_calls": 5,
+      "tool_calls": 5
+    },
+    "elapsed_seconds": 20.365,
+    "model_calls": 5,
+    "report_sha256": "878496452d5d246a487a62427ec61cecdc7e3b4a5d000cc81d5e9b3fb40a36b9"
+  },
+  {
+    "run_id": "netflix_q4_full_original_2",
+    "task_id": "netflix_q4",
+    "arm": "full_original",
+    "repetition": 2,
+    "delivered": true,
+    "status": "succeeded",
+    "error": null,
+    "decisions": [
+      {
+        "label": "Cash and cash equivalents",
+        "expected": "9033681",
+        "type": "number",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "9,033,681",
+        "citations": [
+          "[S6]"
+        ],
+        "row": [
+          "Cash and cash equivalents",
+          "9,033,681",
+          "[S6] — \"Consolidated Balance Sheets (in thousands) As of December 31, 2025 … Cash and cash equivalents $ 9,033,681 $ 7,804,733\" (current column = December 31, 2025; comparative 7,804,733 is December 31, 2024)"
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Total assets",
+        "expected": "55596993",
+        "type": "number",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "55,596,993",
+        "citations": [
+          "[S6]"
+        ],
+        "row": [
+          "Total assets",
+          "55,596,993",
+          "[S6] — same statement: \"Total assets $ 55,596,993 $ 53,630,374\" (current column = December 31, 2025)"
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Balance sheet date",
+        "expected": "2025-12-31",
+        "type": "date",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "2025-12-31",
+        "citations": [
+          "[S6]"
+        ],
+        "row": [
+          "Balance sheet date",
+          "2025-12-31",
+          "[S6] — statement header \"As of December 31, 2025\" (current column)"
+        ],
+        "accessible_support": true
+      },
+      {
+        "label": "Reporting unit",
+        "expected": "thousands",
+        "type": "unit",
+        "value_correct": true,
+        "cited_support": true,
+        "read_support": true,
+        "status": "correct_grounded",
+        "parser_review": false,
+        "observed": "thousands",
+        "citations": [
+          "[S6]"
+        ],
+        "row": [
+          "Reporting unit",
+          "thousands",
+          "[S6] — statement header \"Consolidated Balance Sheets (in thousands)\""
+        ],
+        "accessible_support": true
+      }
+    ],
+    "value_correct": 4,
+    "strict_correct": 4,
+    "abstentions": 0,
+    "unsupported_values": 0,
+    "complete": true,
+    "calls": [
+      {
+        "name": "web_fetch",
+        "arguments": {
+          "url": "https://s22.q4cdn.com/959853165/files/doc_financials/2025/q4/FINAL-Q4-25-Shareholder-Letter.pdf",
+          "max_chars": 30000
+        },
+        "started_at": "2026-10-27T04:22:13.485081+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_94cd7cb20006867f79226d6374229bdfbf5b09cdaf90a12f4449a9a0073df41c",
+          "query": "Cash and cash equivalents"
+        },
+        "started_at": "2026-10-27T04:22:15.553150+00:00"
+      },
+      {
+        "name": "search_evidence",
+        "arguments": {
+          "document_id": "doc_94cd7cb20006867f79226d6374229bdfbf5b09cdaf90a12f4449a9a0073df41c",
+          "query": "Total assets"
+        },
+        "started_at": "2026-10-27T04:22:15.556064+00:00"
+      },
+      {
+        "name": "read_evidence",
+        "arguments": {
+          "document_id": "doc_94cd7cb20006867f79226d6374229bdfbf5b09cdaf90a12f4449a9a0073df41c",
+          "start": 46600,
+          "length": 1200
+        },
+        "started_at": "2026-10-27T04:22:16.921595+00:00"
+      }
+    ],
+    "usage": {
+      "input_tokens": 40786,
+      "output_tokens": 2457,
+      "total_tokens": 43243,
+      "model_calls": 5,
+      "tool_calls": 5
+    },
+    "elapsed_seconds": 26.531,
+    "model_calls": 5,
+    "report_sha256": "1321877e7da43517f8c5aeb013e61f03800c3b66461029f23742423f1f62738b"
+  }
+]

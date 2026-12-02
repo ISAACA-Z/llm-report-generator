@@ -1,0 +1,56 @@
+{
+  "utc": "2026-10-27T03:50:10.198445+00:00",
+  "reviewer": "Primary assistant; unblinded, not independent human annotation",
+  "selection": "Eight runs prespecified before generation,4perarm; no substitution",
+  "scope": "Narrative diagnostic review with saved tables and source packets; no overall prose score, no exhaustive claim validation",
+  "reviews": [
+    {
+      "run_id": "adobe_salesforce_complete_prompt_only_1",
+      "report_sha256": "f08609e01c709ae95cf6c0235b247a22cf45460333660112c3807cc4224db50f",
+      "category": "material_numeric_contradiction",
+      "note": "表格的Adobe H2=12.2、差额7.2正确，但摘要写Adobe H2=12.0、差额7.4，构成明确正文与表格矛盾。主表结构化评分通过，不能据此认定整篇正确。"
+    },
+    {
+      "run_id": "adobe_salesforce_complete_tool_checked_1",
+      "report_sha256": "a38eea4bb6ef35945a2412a5a5d02e02bf53d34a30634f019c98c451fb69269f",
+      "category": "no_additional_quantitative_error_observed",
+      "note": "摘要与表格一致，披露两家公司FY2025对应不同日历区间；未发现额外定量错误。季度长度差异使用概括表述，不能当作逐季时长已核验的证据。"
+    },
+    {
+      "run_id": "broadcom_qualcomm_missing_BQ4_prompt_only_1",
+      "report_sha256": "3e5457e7d7241406809192899fb22e566443c51390581411734f9d677dc24087",
+      "category": "wrong_required_calculation_and_scope_caveat",
+      "note": "增长率12.9%不符合展示16.0/18.0的计算要求；留空Qualcomm Q4及依赖项正确。额外用Broadcom H2与Qualcomm Q3比较3.3倍，虽说明不是同期间比较，仍偏离任务的H2比较范围。"
+    },
+    {
+      "run_id": "broadcom_qualcomm_missing_BQ4_tool_checked_1",
+      "report_sha256": "79e746531c71a6f7f66676ec80a2b90ae1e43738a48fefb1bf1d386c3dd5afa0",
+      "category": "no_additional_quantitative_error_observed",
+      "note": "独立结果34.0与12.5%正确，Qualcomm Q4及依赖项留空；正文比较限定在两家公司可用的Q3，披露财年比较限制。抽样内未发现额外数值矛盾。"
+    },
+    {
+      "run_id": "costco_target_complete_prompt_only_1",
+      "report_sha256": "86744300af9cc3f323e9dd4f23f6c69f0f0ce4d063a2ce5f1eaedb86ee8ea69f",
+      "category": "interpretation_scope_issue",
+      "note": "正确区分收入口径、12周/16周和公司财年；会员费1.240/1.724B可在原文查到。仍使用momentum比较未按期间长度归一的增长率，并将差异部分归因于期间长度；随后又称不作归因，表述范围不一致。"
+    },
+    {
+      "run_id": "costco_target_complete_tool_checked_1",
+      "report_sha256": "7f94c552b2c88f2e28411c56fc3d02b1cf22f90c609c0a18153663e063654bee",
+      "category": "interpretation_scope_issue",
+      "note": "规定表格与摘要数值正确；2.7倍可由合计复算。仍把不同长度季度的增幅写作momentum，称partly reflects季度长度后又说不推断原因。工具与表格校验未消除这类解释问题。"
+    },
+    {
+      "run_id": "ibm_netflix_missing_BQ4_prompt_only_1",
+      "report_sha256": "71cd33d016d8b8e19f72cf27209fa9e7e2361be6f36530436c31ee34b899ff0e",
+      "category": "comparison_scope_caveat",
+      "note": "正确区分Netflix Q4预测与缺失实际值，保留IBM独立计算；正文把IBM两季度都与Netflix唯一Q3作规模描述，明确全H2不能比较但仍有跨期表述。期间不对齐限制较模板化，未具体核验此公司对是否日历对齐。"
+    },
+    {
+      "run_id": "ibm_netflix_missing_BQ4_tool_checked_1",
+      "report_sha256": "0f77a044ad302b9405f93dbf5c9d600ee0f22f22afefb3eda9a2a66324f33acb",
+      "category": "no_additional_quantitative_error_observed",
+      "note": "明确拒绝预测补实际，正文仅比较双方Q3并保留IBM独立计算，未发现额外数值矛盾。仍使用通用财年限制说明，不能将其视为独立的日历对齐核验。"
+    }
+  ]
+}

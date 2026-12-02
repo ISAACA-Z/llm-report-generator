@@ -1,0 +1,242 @@
+[
+  {
+    "run_id": "amazon_standard_brief_1",
+    "task_id": "amazon",
+    "arm": "standard_brief",
+    "structure": "standard_analysis",
+    "depth": "brief",
+    "repeat": 1,
+    "source_condition": "all_uploaded",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ]
+  },
+  {
+    "run_id": "amazon_standard_detailed_1",
+    "task_id": "amazon",
+    "arm": "standard_detailed",
+    "structure": "standard_analysis",
+    "depth": "detailed",
+    "repeat": 1,
+    "source_condition": "all_uploaded",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ]
+  },
+  {
+    "run_id": "amazon_comparison_brief_1",
+    "task_id": "amazon",
+    "arm": "comparison_brief",
+    "structure": "comparative_analysis",
+    "depth": "brief",
+    "repeat": 1,
+    "source_condition": "all_uploaded",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ]
+  },
+  {
+    "run_id": "amazon_comparison_detailed_1",
+    "task_id": "amazon",
+    "arm": "comparison_detailed",
+    "structure": "comparative_analysis",
+    "depth": "detailed",
+    "repeat": 1,
+    "source_condition": "all_uploaded",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ]
+  },
+  {
+    "run_id": "amd_standard_brief_1",
+    "task_id": "amd",
+    "arm": "standard_brief",
+    "structure": "standard_analysis",
+    "depth": "brief",
+    "repeat": 1,
+    "source_condition": "all_uploaded",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ]
+  },
+  {
+    "run_id": "amd_standard_detailed_1",
+    "task_id": "amd",
+    "arm": "standard_detailed",
+    "structure": "standard_analysis",
+    "depth": "detailed",
+    "repeat": 1,
+    "source_condition": "all_uploaded",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ]
+  },
+  {
+    "run_id": "amd_comparison_brief_1",
+    "task_id": "amd",
+    "arm": "comparison_brief",
+    "structure": "comparative_analysis",
+    "depth": "brief",
+    "repeat": 1,
+    "source_condition": "all_uploaded",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ]
+  },
+  {
+    "run_id": "amd_comparison_detailed_1",
+    "task_id": "amd",
+    "arm": "comparison_detailed",
+    "structure": "comparative_analysis",
+    "depth": "detailed",
+    "repeat": 1,
+    "source_condition": "all_uploaded",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ]
+  },
+  {
+    "run_id": "microsoft_standard_brief_1",
+    "task_id": "microsoft",
+    "arm": "standard_brief",
+    "structure": "standard_analysis",
+    "depth": "brief",
+    "repeat": 1,
+    "source_condition": "all_uploaded",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ]
+  },
+  {
+    "run_id": "microsoft_standard_detailed_1",
+    "task_id": "microsoft",
+    "arm": "standard_detailed",
+    "structure": "standard_analysis",
+    "depth": "detailed",
+    "repeat": 1,
+    "source_condition": "all_uploaded",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ]
+  },
+  {
+    "run_id": "microsoft_comparison_brief_1",
+    "task_id": "microsoft",
+    "arm": "comparison_brief",
+    "structure": "comparative_analysis",
+    "depth": "brief",
+    "repeat": 1,
+    "source_condition": "all_uploaded",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ]
+  },
+  {
+    "run_id": "microsoft_comparison_detailed_1",
+    "task_id": "microsoft",
+    "arm": "comparison_detailed",
+    "structure": "comparative_analysis",
+    "depth": "detailed",
+    "repeat": 1,
+    "source_condition": "all_uploaded",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ]
+  },
+  {
+    "run_id": "nvidia_standard_brief_1",
+    "task_id": "nvidia",
+    "arm": "standard_brief",
+    "structure": "standard_analysis",
+    "depth": "brief",
+    "repeat": 1,
+    "source_condition": "all_uploaded",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ]
+  },
+  {
+    "run_id": "nvidia_standard_detailed_1",
+    "task_id": "nvidia",
+    "arm": "standard_detailed",
+    "structure": "standard_analysis",
+    "depth": "detailed",
+    "repeat": 1,
+    "source_condition": "all_uploaded",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ]
+  },
+  {
+    "run_id": "nvidia_comparison_brief_1",
+    "task_id": "nvidia",
+    "arm": "comparison_brief",
+    "structure": "comparative_analysis",
+    "depth": "brief",
+    "repeat": 1,
+    "source_condition": "all_uploaded",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ]
+  },
+  {
+    "run_id": "nvidia_comparison_detailed_1",
+    "task_id": "nvidia",
+    "arm": "comparison_detailed",
+    "structure": "comparative_analysis",
+    "depth": "detailed",
+    "repeat": 1,
+    "source_condition": "all_uploaded",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ]
+  }
+]

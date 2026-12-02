@@ -1,0 +1,82 @@
+[
+  {
+    "id": "servicenow_q3",
+    "reported_value": "2797",
+    "reported_unit": "USD millions",
+    "proof": "Total revenues 2,797 2,288 8,027 6,534",
+    "period_end": "2024-09-30",
+    "fiscal_year": 2024,
+    "quarter": 3,
+    "gold_basis": "Most precise current-quarter consolidated financial-statement row; visual table inspected for PDFs, full issuer-distributed HTML table checked for Home Depot Q3."
+  },
+  {
+    "id": "servicenow_q4",
+    "reported_value": "2957",
+    "reported_unit": "USD millions",
+    "proof": "Total revenues 2,957 2,437 10,984 8,971",
+    "period_end": "2024-12-31",
+    "fiscal_year": 2024,
+    "quarter": 4,
+    "gold_basis": "Most precise current-quarter consolidated financial-statement row; visual table inspected for PDFs, full issuer-distributed HTML table checked for Home Depot Q3."
+  },
+  {
+    "id": "intuit_q3",
+    "reported_value": "6737",
+    "reported_unit": "USD millions",
+    "proof": "Total net revenue 6,737 6,018 13,101 11,656",
+    "period_end": "2024-04-30",
+    "fiscal_year": 2024,
+    "quarter": 3,
+    "gold_basis": "Most precise current-quarter consolidated financial-statement row; visual table inspected for PDFs, full issuer-distributed HTML table checked for Home Depot Q3."
+  },
+  {
+    "id": "intuit_q4",
+    "reported_value": "3184",
+    "reported_unit": "USD millions",
+    "proof": "Total net revenue 3,184 2,712 16,285 14,368",
+    "period_end": "2024-07-31",
+    "fiscal_year": 2024,
+    "quarter": 4,
+    "gold_basis": "Most precise current-quarter consolidated financial-statement row; visual table inspected for PDFs, full issuer-distributed HTML table checked for Home Depot Q3."
+  },
+  {
+    "id": "homedepot_q3",
+    "reported_value": "40217",
+    "reported_unit": "USD millions",
+    "proof": "Net sales $ 40,217 $ 37,710 6.6 % $ 119,810 $ 117,883 1.6 %",
+    "period_end": "2024-10-27",
+    "fiscal_year": 2024,
+    "quarter": 3,
+    "gold_basis": "Most precise current-quarter consolidated financial-statement row; visual table inspected for PDFs, full issuer-distributed HTML table checked for Home Depot Q3."
+  },
+  {
+    "id": "homedepot_q4",
+    "reported_value": "39704",
+    "reported_unit": "USD millions",
+    "proof": "Net sales $ 39,704 $ 34,786 14.1 % $ 159,514 $ 152,669 4.5 %",
+    "period_end": "2025-02-02",
+    "fiscal_year": 2024,
+    "quarter": 4,
+    "gold_basis": "Most precise current-quarter consolidated financial-statement row; visual table inspected for PDFs, full issuer-distributed HTML table checked for Home Depot Q3."
+  },
+  {
+    "id": "lowes_q3",
+    "reported_value": "20170",
+    "reported_unit": "USD millions",
+    "proof": "Net sales $ 20,170 100.00 $ 20,471 100.00 $ 65,120 100.00 $ 67,775 100.00",
+    "period_end": "2024-11-01",
+    "fiscal_year": 2024,
+    "quarter": 3,
+    "gold_basis": "Most precise current-quarter consolidated financial-statement row; visual table inspected for PDFs, full issuer-distributed HTML table checked for Home Depot Q3."
+  },
+  {
+    "id": "lowes_q4",
+    "reported_value": "18553",
+    "reported_unit": "USD millions",
+    "proof": "Net sales $ 18,553 100.00 $ 18,602 100.00 $ 83,674 100.00 $ 86,377 100.00",
+    "period_end": "2025-01-31",
+    "fiscal_year": 2024,
+    "quarter": 4,
+    "gold_basis": "Most precise current-quarter consolidated financial-statement row; visual table inspected for PDFs, full issuer-distributed HTML table checked for Home Depot Q3."
+  }
+]

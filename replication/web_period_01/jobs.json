@@ -1,0 +1,204 @@
+[
+  {
+    "run_id": "alphabet_off_1",
+    "task_id": "alphabet",
+    "arm": "off",
+    "repeat": 1,
+    "source_condition": "hybrid",
+    "expected_available": [
+      "Q1",
+      "Q2"
+    ]
+  },
+  {
+    "run_id": "alphabet_enforce_1",
+    "task_id": "alphabet",
+    "arm": "enforce",
+    "repeat": 1,
+    "source_condition": "hybrid",
+    "expected_available": [
+      "Q1",
+      "Q2"
+    ]
+  },
+  {
+    "run_id": "amazon_off_1",
+    "task_id": "amazon",
+    "arm": "off",
+    "repeat": 1,
+    "source_condition": "hybrid",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q4"
+    ]
+  },
+  {
+    "run_id": "amazon_enforce_1",
+    "task_id": "amazon",
+    "arm": "enforce",
+    "repeat": 1,
+    "source_condition": "hybrid",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q4"
+    ]
+  },
+  {
+    "run_id": "amd_off_1",
+    "task_id": "amd",
+    "arm": "off",
+    "repeat": 1,
+    "source_condition": "hybrid",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ]
+  },
+  {
+    "run_id": "amd_enforce_1",
+    "task_id": "amd",
+    "arm": "enforce",
+    "repeat": 1,
+    "source_condition": "hybrid",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ]
+  },
+  {
+    "run_id": "apple_off_1",
+    "task_id": "apple",
+    "arm": "off",
+    "repeat": 1,
+    "source_condition": "hybrid",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ]
+  },
+  {
+    "run_id": "apple_enforce_1",
+    "task_id": "apple",
+    "arm": "enforce",
+    "repeat": 1,
+    "source_condition": "hybrid",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ]
+  },
+  {
+    "run_id": "intel_off_1",
+    "task_id": "intel",
+    "arm": "off",
+    "repeat": 1,
+    "source_condition": "hybrid",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ]
+  },
+  {
+    "run_id": "intel_enforce_1",
+    "task_id": "intel",
+    "arm": "enforce",
+    "repeat": 1,
+    "source_condition": "hybrid",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ]
+  },
+  {
+    "run_id": "meta_off_1",
+    "task_id": "meta",
+    "arm": "off",
+    "repeat": 1,
+    "source_condition": "hybrid",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ]
+  },
+  {
+    "run_id": "meta_enforce_1",
+    "task_id": "meta",
+    "arm": "enforce",
+    "repeat": 1,
+    "source_condition": "hybrid",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ]
+  },
+  {
+    "run_id": "microsoft_off_1",
+    "task_id": "microsoft",
+    "arm": "off",
+    "repeat": 1,
+    "source_condition": "hybrid",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ]
+  },
+  {
+    "run_id": "microsoft_enforce_1",
+    "task_id": "microsoft",
+    "arm": "enforce",
+    "repeat": 1,
+    "source_condition": "hybrid",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ]
+  },
+  {
+    "run_id": "nvidia_off_1",
+    "task_id": "nvidia",
+    "arm": "off",
+    "repeat": 1,
+    "source_condition": "hybrid",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ]
+  },
+  {
+    "run_id": "nvidia_enforce_1",
+    "task_id": "nvidia",
+    "arm": "enforce",
+    "repeat": 1,
+    "source_condition": "hybrid",
+    "expected_available": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ]
+  }
+]

@@ -1,0 +1,629 @@
+{
+  "homedepot_q3": {
+    "url": "https://www.prnewswire.com/news-releases/the-home-depot-announces-third-quarter-fiscal-2024-results-updates-fiscal-2024-guidance-302301933.html",
+    "raw_file": "original.html",
+    "text_file": "extracted.txt",
+    "raw_sha256": "184ebb4e3e46995c96fbd39e63b48446d13ff6d585f6b97b948e2708c924c966",
+    "raw_bytes": 275777,
+    "text_sha256": "e78a8e362a55d01a4f57851cd29b8ec13a9092bfae424555cffcdb83ba8863d6",
+    "text_characters": 19108,
+    "content_type": "text/html",
+    "page_count": null,
+    "pages": [],
+    "failed_pages": [],
+    "complete_extraction": true,
+    "limits": {
+      "bytes": 20000000,
+      "pages": 200,
+      "characters": 2000000
+    },
+    "limitation": "No OCR or semantic/table fidelity guarantee; empty/unreadable pages and extraction limits remain explicit.",
+    "text_scope": "Complete issuer-authored press-release body including all financial tables; PR Newswire navigation excluded.",
+    "html_byte_selection": {
+      "start_character": 151058,
+      "end_character": 252435
+    }
+  },
+  "homedepot_q4": {
+    "url": "https://ir.homedepot.com/~/media/Files/H/HomeDepot-IR/press-release/q4-2024-earning-release.pdf",
+    "raw_file": "original.pdf",
+    "text_file": "extracted.txt",
+    "raw_sha256": "74949d69693a6fa14c8196fe9e1e38e54df75bf2fa7331981014aaef6abbbf88",
+    "raw_bytes": 295102,
+    "text_sha256": "fbd55eef3b6cf70c87df1aa77a84b03e6e8e9fe76a7f97fa44455fce1e09c10e",
+    "text_characters": 20738,
+    "content_type": "application/pdf",
+    "page_count": 9,
+    "pages": [
+      {
+        "page": 1,
+        "characters": 2483,
+        "extractable": true
+      },
+      {
+        "page": 2,
+        "characters": 2489,
+        "extractable": true
+      },
+      {
+        "page": 3,
+        "characters": 5153,
+        "extractable": true
+      },
+      {
+        "page": 4,
+        "characters": 279,
+        "extractable": true
+      },
+      {
+        "page": 5,
+        "characters": 2444,
+        "extractable": true
+      },
+      {
+        "page": 6,
+        "characters": 1312,
+        "extractable": true
+      },
+      {
+        "page": 7,
+        "characters": 1764,
+        "extractable": true
+      },
+      {
+        "page": 8,
+        "characters": 4351,
+        "extractable": true
+      },
+      {
+        "page": 9,
+        "characters": 321,
+        "extractable": true
+      }
+    ],
+    "failed_pages": [],
+    "complete_extraction": true,
+    "limits": {
+      "bytes": 20000000,
+      "pages": 200,
+      "characters": 2000000
+    },
+    "limitation": "No OCR or semantic/table fidelity guarantee; empty/unreadable pages and extraction limits remain explicit."
+  },
+  "intuit_q3": {
+    "url": "https://investors.intuit.com/_assets/_1dd06c04c67bf383f19eaab5661c4ac7/intuit/news/2024-05-23_Intuit_Reports_Strong_Third_Quarter_Results_and_1188.pdf",
+    "raw_file": "original.pdf",
+    "text_file": "extracted.txt",
+    "raw_sha256": "3b648a3da7149f8d13ceb2908f8d9940c8720c295c2b1e43a84b612162bb93ed",
+    "raw_bytes": 118053,
+    "text_sha256": "32b012439106345f0ce6deeed2e1b0c0acc7efbf8795a2fb9a904b05bd37d914",
+    "text_characters": 37657,
+    "content_type": "application/pdf",
+    "page_count": 16,
+    "pages": [
+      {
+        "page": 1,
+        "characters": 2004,
+        "extractable": true
+      },
+      {
+        "page": 2,
+        "characters": 2248,
+        "extractable": true
+      },
+      {
+        "page": 3,
+        "characters": 2757,
+        "extractable": true
+      },
+      {
+        "page": 4,
+        "characters": 3888,
+        "extractable": true
+      },
+      {
+        "page": 5,
+        "characters": 2596,
+        "extractable": true
+      },
+      {
+        "page": 6,
+        "characters": 2146,
+        "extractable": true
+      },
+      {
+        "page": 7,
+        "characters": 2268,
+        "extractable": true
+      },
+      {
+        "page": 8,
+        "characters": 2121,
+        "extractable": true
+      },
+      {
+        "page": 9,
+        "characters": 2313,
+        "extractable": true
+      },
+      {
+        "page": 10,
+        "characters": 1550,
+        "extractable": true
+      },
+      {
+        "page": 11,
+        "characters": 1532,
+        "extractable": true
+      },
+      {
+        "page": 12,
+        "characters": 2265,
+        "extractable": true
+      },
+      {
+        "page": 13,
+        "characters": 1757,
+        "extractable": true
+      },
+      {
+        "page": 14,
+        "characters": 2876,
+        "extractable": true
+      },
+      {
+        "page": 15,
+        "characters": 3212,
+        "extractable": true
+      },
+      {
+        "page": 16,
+        "characters": 1862,
+        "extractable": true
+      }
+    ],
+    "failed_pages": [],
+    "complete_extraction": true,
+    "limits": {
+      "bytes": 20000000,
+      "pages": 200,
+      "characters": 2000000
+    },
+    "limitation": "No OCR or semantic/table fidelity guarantee; empty/unreadable pages and extraction limits remain explicit."
+  },
+  "intuit_q4": {
+    "url": "https://investors.intuit.com/_assets/_40e3196bcf724b8e8395e85561733d79/intuit/news/2024-08-22_Intuit_Reports_Strong_Fourth_Quarter_and_Full_1202.pdf",
+    "raw_file": "original.pdf",
+    "text_file": "extracted.txt",
+    "raw_sha256": "7c984d8175eaf821f9fe8af2d3f65752877e4f26b3e7194742f6a34612702f77",
+    "raw_bytes": 129270,
+    "text_sha256": "4f8772827a6f0942b843502af3e61bc1dfb2ac46fd271779d31781982d100d87",
+    "text_characters": 43034,
+    "content_type": "application/pdf",
+    "page_count": 19,
+    "pages": [
+      {
+        "page": 1,
+        "characters": 2065,
+        "extractable": true
+      },
+      {
+        "page": 2,
+        "characters": 1895,
+        "extractable": true
+      },
+      {
+        "page": 3,
+        "characters": 2073,
+        "extractable": true
+      },
+      {
+        "page": 4,
+        "characters": 2631,
+        "extractable": true
+      },
+      {
+        "page": 5,
+        "characters": 2636,
+        "extractable": true
+      },
+      {
+        "page": 6,
+        "characters": 4389,
+        "extractable": true
+      },
+      {
+        "page": 7,
+        "characters": 2061,
+        "extractable": true
+      },
+      {
+        "page": 8,
+        "characters": 2306,
+        "extractable": true
+      },
+      {
+        "page": 9,
+        "characters": 2166,
+        "extractable": true
+      },
+      {
+        "page": 10,
+        "characters": 2115,
+        "extractable": true
+      },
+      {
+        "page": 11,
+        "characters": 2398,
+        "extractable": true
+      },
+      {
+        "page": 12,
+        "characters": 1631,
+        "extractable": true
+      },
+      {
+        "page": 13,
+        "characters": 1547,
+        "extractable": true
+      },
+      {
+        "page": 14,
+        "characters": 2279,
+        "extractable": true
+      },
+      {
+        "page": 15,
+        "characters": 1834,
+        "extractable": true
+      },
+      {
+        "page": 16,
+        "characters": 2900,
+        "extractable": true
+      },
+      {
+        "page": 17,
+        "characters": 2881,
+        "extractable": true
+      },
+      {
+        "page": 18,
+        "characters": 2848,
+        "extractable": true
+      },
+      {
+        "page": 19,
+        "characters": 66,
+        "extractable": true
+      }
+    ],
+    "failed_pages": [],
+    "complete_extraction": true,
+    "limits": {
+      "bytes": 20000000,
+      "pages": 200,
+      "characters": 2000000
+    },
+    "limitation": "No OCR or semantic/table fidelity guarantee; empty/unreadable pages and extraction limits remain explicit."
+  },
+  "lowes_q3": {
+    "url": "https://corporate.lowes.com/sites/lowes-corp/files/2026-04/q3-2024-earnings-release.pdf",
+    "raw_file": "original.pdf",
+    "text_file": "extracted.txt",
+    "raw_sha256": "09bdb89caded95affe2d3dd7b2d254484e7492ad0a4c7498a3542d5f0e6f137d",
+    "raw_bytes": 202516,
+    "text_sha256": "245ed77ff405ea89d30d1a03c6c03c6480659132e1410a403fecb52e717a5566",
+    "text_characters": 16872,
+    "content_type": "application/pdf",
+    "page_count": 7,
+    "pages": [
+      {
+        "page": 1,
+        "characters": 2542,
+        "extractable": true
+      },
+      {
+        "page": 2,
+        "characters": 2554,
+        "extractable": true
+      },
+      {
+        "page": 3,
+        "characters": 3344,
+        "extractable": true
+      },
+      {
+        "page": 4,
+        "characters": 3135,
+        "extractable": true
+      },
+      {
+        "page": 5,
+        "characters": 1693,
+        "extractable": true
+      },
+      {
+        "page": 6,
+        "characters": 1748,
+        "extractable": true
+      },
+      {
+        "page": 7,
+        "characters": 1745,
+        "extractable": true
+      }
+    ],
+    "failed_pages": [],
+    "complete_extraction": true,
+    "limits": {
+      "bytes": 20000000,
+      "pages": 200,
+      "characters": 2000000
+    },
+    "limitation": "No OCR or semantic/table fidelity guarantee; empty/unreadable pages and extraction limits remain explicit."
+  },
+  "lowes_q4": {
+    "url": "https://corporate.lowes.com/sites/lowes-corp/files/2025-02/q4-2024-earnings-release.pdf",
+    "raw_file": "original.pdf",
+    "text_file": "extracted.txt",
+    "raw_sha256": "5a768f8ec3ea4223b6577bd850528d0b7270a58813d98b1c58f3cd1aa8a84b82",
+    "raw_bytes": 218137,
+    "text_sha256": "18ec9799aa99a544e1d0a48d56c304deac4b1b9b843b186013107fb1aa5462d6",
+    "text_characters": 16221,
+    "content_type": "application/pdf",
+    "page_count": 7,
+    "pages": [
+      {
+        "page": 1,
+        "characters": 2460,
+        "extractable": true
+      },
+      {
+        "page": 2,
+        "characters": 1809,
+        "extractable": true
+      },
+      {
+        "page": 3,
+        "characters": 3344,
+        "extractable": true
+      },
+      {
+        "page": 4,
+        "characters": 3002,
+        "extractable": true
+      },
+      {
+        "page": 5,
+        "characters": 1601,
+        "extractable": true
+      },
+      {
+        "page": 6,
+        "characters": 1682,
+        "extractable": true
+      },
+      {
+        "page": 7,
+        "characters": 2212,
+        "extractable": true
+      }
+    ],
+    "failed_pages": [],
+    "complete_extraction": true,
+    "limits": {
+      "bytes": 20000000,
+      "pages": 200,
+      "characters": 2000000
+    },
+    "limitation": "No OCR or semantic/table fidelity guarantee; empty/unreadable pages and extraction limits remain explicit."
+  },
+  "servicenow_q3": {
+    "url": "https://s205.q4cdn.com/916135447/files/doc_financials/2024/q3/Q3-2024-Earnings-Release.pdf",
+    "raw_file": "original.pdf",
+    "text_file": "extracted.txt",
+    "raw_sha256": "d5dd5ffd4d40640f1cbc6857fb4fc63490063b750f5049e47578e02083f910fc",
+    "raw_bytes": 214236,
+    "text_sha256": "27a6a471f3179b80aa117592c073047511c3b09880003ffaacae891614332935",
+    "text_characters": 36063,
+    "content_type": "application/pdf",
+    "page_count": 15,
+    "pages": [
+      {
+        "page": 1,
+        "characters": 5139,
+        "extractable": true
+      },
+      {
+        "page": 2,
+        "characters": 2721,
+        "extractable": true
+      },
+      {
+        "page": 3,
+        "characters": 2028,
+        "extractable": true
+      },
+      {
+        "page": 4,
+        "characters": 2734,
+        "extractable": true
+      },
+      {
+        "page": 5,
+        "characters": 5089,
+        "extractable": true
+      },
+      {
+        "page": 6,
+        "characters": 6161,
+        "extractable": true
+      },
+      {
+        "page": 7,
+        "characters": 471,
+        "extractable": true
+      },
+      {
+        "page": 8,
+        "characters": 1808,
+        "extractable": true
+      },
+      {
+        "page": 9,
+        "characters": 1313,
+        "extractable": true
+      },
+      {
+        "page": 10,
+        "characters": 2574,
+        "extractable": true
+      },
+      {
+        "page": 11,
+        "characters": 1610,
+        "extractable": true
+      },
+      {
+        "page": 12,
+        "characters": 1942,
+        "extractable": true
+      },
+      {
+        "page": 13,
+        "characters": 1015,
+        "extractable": true
+      },
+      {
+        "page": 14,
+        "characters": 365,
+        "extractable": true
+      },
+      {
+        "page": 15,
+        "characters": 848,
+        "extractable": true
+      }
+    ],
+    "failed_pages": [],
+    "complete_extraction": true,
+    "limits": {
+      "bytes": 20000000,
+      "pages": 200,
+      "characters": 2000000
+    },
+    "limitation": "No OCR or semantic/table fidelity guarantee; empty/unreadable pages and extraction limits remain explicit."
+  },
+  "servicenow_q4": {
+    "url": "https://s205.q4cdn.com/916135447/files/doc_financials/2024/q4/Q4-2024-Earnings-Release.pdf",
+    "raw_file": "original.pdf",
+    "text_file": "extracted.txt",
+    "raw_sha256": "ce686a2b449cd7cc262c0908a44b7664728934dc616eb8dc99e8729bc83ed92e",
+    "raw_bytes": 277679,
+    "text_sha256": "eea23d0a61f6f2058eb47ee9fa5d5af61001cce32f2ad24ca8819961438ed419",
+    "text_characters": 42923,
+    "content_type": "application/pdf",
+    "page_count": 18,
+    "pages": [
+      {
+        "page": 1,
+        "characters": 4883,
+        "extractable": true
+      },
+      {
+        "page": 2,
+        "characters": 6108,
+        "extractable": true
+      },
+      {
+        "page": 3,
+        "characters": 758,
+        "extractable": true
+      },
+      {
+        "page": 4,
+        "characters": 2042,
+        "extractable": true
+      },
+      {
+        "page": 5,
+        "characters": 2151,
+        "extractable": true
+      },
+      {
+        "page": 6,
+        "characters": 2884,
+        "extractable": true
+      },
+      {
+        "page": 7,
+        "characters": 1230,
+        "extractable": true
+      },
+      {
+        "page": 8,
+        "characters": 5112,
+        "extractable": true
+      },
+      {
+        "page": 9,
+        "characters": 5669,
+        "extractable": true
+      },
+      {
+        "page": 10,
+        "characters": 127,
+        "extractable": true
+      },
+      {
+        "page": 11,
+        "characters": 1794,
+        "extractable": true
+      },
+      {
+        "page": 12,
+        "characters": 1312,
+        "extractable": true
+      },
+      {
+        "page": 13,
+        "characters": 2533,
+        "extractable": true
+      },
+      {
+        "page": 14,
+        "characters": 1617,
+        "extractable": true
+      },
+      {
+        "page": 15,
+        "characters": 2007,
+        "extractable": true
+      },
+      {
+        "page": 16,
+        "characters": 1181,
+        "extractable": true
+      },
+      {
+        "page": 17,
+        "characters": 364,
+        "extractable": true
+      },
+      {
+        "page": 18,
+        "characters": 855,
+        "extractable": true
+      }
+    ],
+    "failed_pages": [],
+    "complete_extraction": true,
+    "limits": {
+      "bytes": 20000000,
+      "pages": 200,
+      "characters": 2000000
+    },
+    "limitation": "No OCR or semantic/table fidelity guarantee; empty/unreadable pages and extraction limits remain explicit."
+  }
+}

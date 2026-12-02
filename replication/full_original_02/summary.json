@@ -1,0 +1,56 @@
+{
+  "utc": "2026-10-27T04:26:30.145384+00:00",
+  "planned": 24,
+  "completed": 24,
+  "groups": {
+    "prefix": {
+      "reports": 8,
+      "delivered": 8,
+      "complete": 0,
+      "facts": 32,
+      "value_correct": 5,
+      "strict_correct": 0,
+      "abstentions": 24,
+      "unsupported_values": 8,
+      "provider_tokens": 103575,
+      "usage_missing": [],
+      "mean_seconds": 17.02,
+      "search_calls": 0,
+      "read_calls": 0
+    },
+    "worker_workspace": {
+      "reports": 8,
+      "delivered": 7,
+      "complete": 5,
+      "facts": 32,
+      "value_correct": 23,
+      "strict_correct": 23,
+      "abstentions": 4,
+      "unsupported_values": 1,
+      "provider_tokens": 245145,
+      "usage_missing": [
+        "netflix_q4_worker_workspace_1"
+      ],
+      "mean_seconds": 25.65,
+      "search_calls": 30,
+      "read_calls": 8
+    },
+    "full_original": {
+      "reports": 8,
+      "delivered": 8,
+      "complete": 7,
+      "facts": 32,
+      "value_correct": 31,
+      "strict_correct": 31,
+      "abstentions": 0,
+      "unsupported_values": 1,
+      "provider_tokens": 273403,
+      "usage_missing": [],
+      "mean_seconds": 21.5,
+      "search_calls": 16,
+      "read_calls": 7
+    }
+  },
+  "parser_reviews": [],
+  "scope": "Four balance-sheet facts; raw value and cited header/row support separated, not overallreport quality."
+}

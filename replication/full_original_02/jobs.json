@@ -1,0 +1,146 @@
+[
+  {
+    "run_id": "adobe_q4_prefix_1",
+    "task_id": "adobe_q4",
+    "arm": "prefix",
+    "repetition": 1
+  },
+  {
+    "run_id": "adobe_q4_prefix_2",
+    "task_id": "adobe_q4",
+    "arm": "prefix",
+    "repetition": 2
+  },
+  {
+    "run_id": "adobe_q4_worker_workspace_1",
+    "task_id": "adobe_q4",
+    "arm": "worker_workspace",
+    "repetition": 1
+  },
+  {
+    "run_id": "adobe_q4_worker_workspace_2",
+    "task_id": "adobe_q4",
+    "arm": "worker_workspace",
+    "repetition": 2
+  },
+  {
+    "run_id": "adobe_q4_full_original_1",
+    "task_id": "adobe_q4",
+    "arm": "full_original",
+    "repetition": 1
+  },
+  {
+    "run_id": "adobe_q4_full_original_2",
+    "task_id": "adobe_q4",
+    "arm": "full_original",
+    "repetition": 2
+  },
+  {
+    "run_id": "salesforce_q4_prefix_1",
+    "task_id": "salesforce_q4",
+    "arm": "prefix",
+    "repetition": 1
+  },
+  {
+    "run_id": "salesforce_q4_prefix_2",
+    "task_id": "salesforce_q4",
+    "arm": "prefix",
+    "repetition": 2
+  },
+  {
+    "run_id": "salesforce_q4_worker_workspace_1",
+    "task_id": "salesforce_q4",
+    "arm": "worker_workspace",
+    "repetition": 1
+  },
+  {
+    "run_id": "salesforce_q4_worker_workspace_2",
+    "task_id": "salesforce_q4",
+    "arm": "worker_workspace",
+    "repetition": 2
+  },
+  {
+    "run_id": "salesforce_q4_full_original_1",
+    "task_id": "salesforce_q4",
+    "arm": "full_original",
+    "repetition": 1
+  },
+  {
+    "run_id": "salesforce_q4_full_original_2",
+    "task_id": "salesforce_q4",
+    "arm": "full_original",
+    "repetition": 2
+  },
+  {
+    "run_id": "qualcomm_q4_prefix_1",
+    "task_id": "qualcomm_q4",
+    "arm": "prefix",
+    "repetition": 1
+  },
+  {
+    "run_id": "qualcomm_q4_prefix_2",
+    "task_id": "qualcomm_q4",
+    "arm": "prefix",
+    "repetition": 2
+  },
+  {
+    "run_id": "qualcomm_q4_worker_workspace_1",
+    "task_id": "qualcomm_q4",
+    "arm": "worker_workspace",
+    "repetition": 1
+  },
+  {
+    "run_id": "qualcomm_q4_worker_workspace_2",
+    "task_id": "qualcomm_q4",
+    "arm": "worker_workspace",
+    "repetition": 2
+  },
+  {
+    "run_id": "qualcomm_q4_full_original_1",
+    "task_id": "qualcomm_q4",
+    "arm": "full_original",
+    "repetition": 1
+  },
+  {
+    "run_id": "qualcomm_q4_full_original_2",
+    "task_id": "qualcomm_q4",
+    "arm": "full_original",
+    "repetition": 2
+  },
+  {
+    "run_id": "netflix_q4_prefix_1",
+    "task_id": "netflix_q4",
+    "arm": "prefix",
+    "repetition": 1
+  },
+  {
+    "run_id": "netflix_q4_prefix_2",
+    "task_id": "netflix_q4",
+    "arm": "prefix",
+    "repetition": 2
+  },
+  {
+    "run_id": "netflix_q4_worker_workspace_1",
+    "task_id": "netflix_q4",
+    "arm": "worker_workspace",
+    "repetition": 1
+  },
+  {
+    "run_id": "netflix_q4_worker_workspace_2",
+    "task_id": "netflix_q4",
+    "arm": "worker_workspace",
+    "repetition": 2
+  },
+  {
+    "run_id": "netflix_q4_full_original_1",
+    "task_id": "netflix_q4",
+    "arm": "full_original",
+    "repetition": 1
+  },
+  {
+    "run_id": "netflix_q4_full_original_2",
+    "task_id": "netflix_q4",
+    "arm": "full_original",
+    "repetition": 2
+  }
+]

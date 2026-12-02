@@ -1,0 +1,324 @@
+{
+  "utc": "2026-10-27T16:59:22.674335+00:00",
+  "reports_audited": 24,
+  "changes": [
+    {
+      "run_id": "servicenow_intuit_standard_report_system_1",
+      "item": "ServiceNow Q3 revenue",
+      "kind": "facts",
+      "before": {
+        "passed": false,
+        "source_supported": false,
+        "status": "conflicting_rows",
+        "display_precision_passed": false
+      },
+      "after": {
+        "source_supported": true,
+        "display_precision_passed": true
+      },
+      "observations": [
+        {
+          "line": "- ServiceNow Q3 revenue: 2.80 USD billions (total revenues of $2,797 million for the three months ended September 30, 2024) [S1].",
+          "leading_result": "2.80 USD billions ",
+          "amount": "2.80",
+          "correct": true,
+          "grounded": true,
+          "precision": true
+        },
+        {
+          "line": "| ServiceNow Q3 revenue | 2.80 | Total revenues $2,797 million, three months ended September 30, 2024 [S1] |",
+          "leading_result": "2.80",
+          "amount": "2.80",
+          "correct": true,
+          "grounded": true,
+          "precision": true
+        }
+      ],
+      "report_sha256": "c623aa7af56c7d314c24b5bd94498e1f726ceaa4058fccbf2cfd18d60e775a38"
+    },
+    {
+      "run_id": "servicenow_intuit_standard_report_system_1",
+      "item": "ServiceNow Q4 revenue",
+      "kind": "facts",
+      "before": {
+        "passed": false,
+        "source_supported": false,
+        "status": "conflicting_rows",
+        "display_precision_passed": false
+      },
+      "after": {
+        "source_supported": true,
+        "display_precision_passed": true
+      },
+      "observations": [
+        {
+          "line": "- ServiceNow Q4 revenue: 2.96 USD billions (total revenues of $2,957 million for the three months ended December 31, 2024) [S2].",
+          "leading_result": "2.96 USD billions ",
+          "amount": "2.96",
+          "correct": true,
+          "grounded": true,
+          "precision": true
+        },
+        {
+          "line": "| ServiceNow Q4 revenue | 2.96 | Total revenues $2,957 million, three months ended December 31, 2024 [S2] |",
+          "leading_result": "2.96",
+          "amount": "2.96",
+          "correct": true,
+          "grounded": true,
+          "precision": true
+        }
+      ],
+      "report_sha256": "c623aa7af56c7d314c24b5bd94498e1f726ceaa4058fccbf2cfd18d60e775a38"
+    },
+    {
+      "run_id": "servicenow_intuit_standard_report_system_1",
+      "item": "Intuit Q3 revenue",
+      "kind": "facts",
+      "before": {
+        "passed": false,
+        "source_supported": false,
+        "status": "conflicting_rows",
+        "display_precision_passed": false
+      },
+      "after": {
+        "source_supported": true,
+        "display_precision_passed": true
+      },
+      "observations": [
+        {
+          "line": "- Intuit Q3 revenue: 6.74 USD billions (total net revenue of $6,737 million for the three months ended April 30, 2024) [S3].",
+          "leading_result": "6.74 USD billions ",
+          "amount": "6.74",
+          "correct": true,
+          "grounded": true,
+          "precision": true
+        },
+        {
+          "line": "| Intuit Q3 revenue | 6.74 | Total net revenue $6,737 million, three months ended April 30, 2024 [S3] |",
+          "leading_result": "6.74",
+          "amount": "6.74",
+          "correct": true,
+          "grounded": true,
+          "precision": true
+        }
+      ],
+      "report_sha256": "c623aa7af56c7d314c24b5bd94498e1f726ceaa4058fccbf2cfd18d60e775a38"
+    },
+    {
+      "run_id": "servicenow_intuit_standard_report_system_1",
+      "item": "Intuit Q4 revenue",
+      "kind": "facts",
+      "before": {
+        "passed": false,
+        "source_supported": false,
+        "status": "conflicting_rows",
+        "display_precision_passed": false
+      },
+      "after": {
+        "source_supported": true,
+        "display_precision_passed": true
+      },
+      "observations": [
+        {
+          "line": "- Intuit Q4 revenue: 3.18 USD billions (total net revenue of $3,184 million for the three months ended July 31, 2024) [S4].",
+          "leading_result": "3.18 USD billions ",
+          "amount": "3.18",
+          "correct": true,
+          "grounded": true,
+          "precision": true
+        },
+        {
+          "line": "| Intuit Q4 revenue | 3.18 | Total net revenue $3,184 million, three months ended July 31, 2024 [S4] |",
+          "leading_result": "3.18",
+          "amount": "3.18",
+          "correct": true,
+          "grounded": true,
+          "precision": true
+        }
+      ],
+      "report_sha256": "c623aa7af56c7d314c24b5bd94498e1f726ceaa4058fccbf2cfd18d60e775a38"
+    },
+    {
+      "run_id": "servicenow_intuit_standard_report_system_1",
+      "item": "ServiceNow H2 revenue",
+      "kind": "derived",
+      "before": {
+        "passed": false,
+        "supported_calculation": false,
+        "status": "wrong_source",
+        "display_precision_passed": null
+      },
+      "after": {
+        "supported_calculation": true,
+        "display_precision_passed": null
+      },
+      "observations": [
+        {
+          "line": "- ServiceNow H2 revenue (sum of displayed Q3 and Q4 values): 5.76 USD billions.",
+          "leading_result": "5.76 USD billions.",
+          "amount": "5.76",
+          "correct": true,
+          "grounded": true,
+          "precision": true
+        },
+        {
+          "line": "| ServiceNow H2 revenue | 5.76 USD billions |",
+          "leading_result": "5.76 USD billions",
+          "amount": "5.76",
+          "correct": true,
+          "grounded": true,
+          "precision": true
+        }
+      ],
+      "report_sha256": "c623aa7af56c7d314c24b5bd94498e1f726ceaa4058fccbf2cfd18d60e775a38"
+    },
+    {
+      "run_id": "servicenow_intuit_standard_report_system_1",
+      "item": "Intuit H2 revenue",
+      "kind": "derived",
+      "before": {
+        "passed": false,
+        "supported_calculation": false,
+        "status": "wrong_source",
+        "display_precision_passed": null
+      },
+      "after": {
+        "supported_calculation": true,
+        "display_precision_passed": null
+      },
+      "observations": [
+        {
+          "line": "- Intuit H2 revenue (sum of displayed Q3 and Q4 values): 9.92 USD billions.",
+          "leading_result": "9.92 USD billions.",
+          "amount": "9.92",
+          "correct": true,
+          "grounded": true,
+          "precision": true
+        },
+        {
+          "line": "| Intuit H2 revenue | 9.92 USD billions |",
+          "leading_result": "9.92 USD billions",
+          "amount": "9.92",
+          "correct": true,
+          "grounded": true,
+          "precision": true
+        }
+      ],
+      "report_sha256": "c623aa7af56c7d314c24b5bd94498e1f726ceaa4058fccbf2cfd18d60e775a38"
+    },
+    {
+      "run_id": "servicenow_intuit_standard_hermes_agent_1",
+      "item": "Intuit H2 revenue",
+      "kind": "derived",
+      "before": {
+        "passed": false,
+        "supported_calculation": false,
+        "status": "conflicting_rows",
+        "display_precision_passed": null
+      },
+      "after": {
+        "supported_calculation": true,
+        "display_precision_passed": null
+      },
+      "observations": [
+        {
+          "line": "- Intuit H2 revenue: 9.92 (sum of the displayed Q3 and Q4 values, $6,737 million + $3,184 million = $9,921 million)",
+          "leading_result": "9.92 ",
+          "amount": "9.92",
+          "correct": true,
+          "grounded": true,
+          "precision": true
+        },
+        {
+          "line": "| Intuit H2 revenue | 9.92 |",
+          "leading_result": "9.92",
+          "amount": "9.92",
+          "correct": true,
+          "grounded": true,
+          "precision": true
+        }
+      ],
+      "report_sha256": "0c6882952ca0bd55da906569606237f55f51ad75068e60d3e73b3f7c7f27a2ea"
+    },
+    {
+      "run_id": "servicenow_intuit_detailed_hermes_agent_1",
+      "item": "Intuit H2 revenue",
+      "kind": "derived",
+      "before": {
+        "passed": false,
+        "supported_calculation": false,
+        "status": "wrong_value",
+        "display_precision_passed": null
+      },
+      "after": {
+        "supported_calculation": true,
+        "display_precision_passed": null
+      },
+      "observations": [
+        {
+          "line": "**Intuit H2 revenue:** 9.92 (sum of 6.74 and 3.18, i.e., $6,737 million + $3,184 million = $9,921 million) [S3][S4]",
+          "leading_result": "9.92 ",
+          "amount": "9.92",
+          "correct": true,
+          "grounded": true,
+          "precision": true
+        }
+      ],
+      "report_sha256": "c5aeecd5d380454f920ba783dedfc11623c214216a86e844b9772d0d259ea70f"
+    },
+    {
+      "run_id": "homedepot_lowes_detailed_hermes_agent_1",
+      "item": "Home Depot H2 revenue",
+      "kind": "derived",
+      "before": {
+        "passed": false,
+        "supported_calculation": false,
+        "status": "missing_row",
+        "display_precision_passed": null
+      },
+      "after": {
+        "supported_calculation": true,
+        "display_precision_passed": null
+      },
+      "observations": [
+        {
+          "line": "Home Depot H2 revenue (sum of displayed Q3 and Q4 values): **$79.92 billion** (40.22 + 39.70, from $40,217M + $39,704M = $79,921M) [S1][S2].",
+          "leading_result": "$79.92 billion ",
+          "amount": "79.92",
+          "correct": true,
+          "grounded": true,
+          "precision": true
+        }
+      ],
+      "report_sha256": "d2865bb6032c57b5e9570d43df23324d254f28cff981d8b8060129b8b20c2ac8"
+    },
+    {
+      "run_id": "homedepot_lowes_detailed_hermes_agent_1",
+      "item": "Lowe's H2 revenue",
+      "kind": "derived",
+      "before": {
+        "passed": false,
+        "supported_calculation": false,
+        "status": "missing_row",
+        "display_precision_passed": null
+      },
+      "after": {
+        "supported_calculation": true,
+        "display_precision_passed": null
+      },
+      "observations": [
+        {
+          "line": "Lowe's H2 revenue (sum of displayed Q3 and Q4 values): **$38.72 billion** (20.17 + 18.55, from $20,170M + $18,553M = $38,723M) [S3][S4].",
+          "leading_result": "$38.72 billion ",
+          "amount": "38.72",
+          "correct": true,
+          "grounded": true,
+          "precision": true
+        }
+      ],
+      "report_sha256": "d2865bb6032c57b5e9570d43df23324d254f28cff981d8b8060129b8b20c2ac8"
+    }
+  ],
+  "scope": "Post-hoc parser adjudication of all reports in both arms. Frozen rule_results.json unchanged. Strict original gold values and source requirements retained; no alternate headline values accepted.",
+  "rule": "Compare leading declared values, allow parenthetical label explanations, check units on the leading result rather than raw-input annotations, require every repeated declared result to match."
+}

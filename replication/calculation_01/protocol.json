@@ -1,0 +1,42 @@
+{
+  "created_utc": "2026-10-26T13:17:28.956845+00:00",
+  "purpose": "Fix report arithmetic and local missing-evidence dependency handling; not broad quality evaluation.",
+  "companies": 8,
+  "unique_documents": 32,
+  "source_conditions": [
+    "hybrid:all4quarters",
+    "web_late:Q3Q4only"
+  ],
+  "repetitions": 2,
+  "arms": {
+    "planning_only": "Same runtime with explicit per-metric dependency and displayed-value planning instructions; no calculation tool.",
+    "tool": "Same planning instructions plus Decimal calculation tool and tool-use instructions. Values and dependency membership selected by model; no gold injected."
+  },
+  "planned_reports": 64,
+  "historical_baseline": "hybrid_02 selected32runs, descriptive only; current two-arm comparison is primary.",
+  "generator": "Qwen3.8-27B",
+  "temperature": 0.2,
+  "max_output_tokens_per_call": 12000,
+  "model_calls_max": 8,
+  "tool_calls_max": 6,
+  "calculation_tool_calls_max": 3,
+  "word_limit": null,
+  "compute_comparison": "Tool may add model/tool calls; report actual usage, not compute-matched.",
+  "scoring": "Same frozen 8 requirements as hybrid_02; copied evaluator includes identical-row deduplication. Own-quarter citations required. Failed deliveries remain in denominator.",
+  "primary": [
+    "All-eight requirement completion for full-evidence hybrid",
+    "Available derived facts correctly completed, with matching arithmetic and citations",
+    "H2 completion when only Q3/Q4 are available",
+    "Appropriate unavailability of H1/change/full-year peak when Q1/Q2 missing"
+  ],
+  "process_checks": [
+    "Tool called before report write",
+    "Model-supplied fact values equal selected source gold",
+    "Dependency membership matches requested metric, not a subset",
+    "Tool values carried into final report",
+    "Intermediate formula contradictions recorded separately"
+  ],
+  "full_body_review": "Prospectively inspect hybrid tool repeat1 for all8companies; current assistant, non-independent.",
+  "limitations": "Development data already diagnosed; not held-out generalization. Calculator validates arithmetic and citation existence, not semantic entailment or correct plan membership.",
+  "stop_rule": "Run all64conditions once, preserve failures, no quality reruns. Preflight fixture and native tool wiring tested before freeze. No changes to manuscript. Default production calculation_control remains off pending evaluation."
+}

@@ -1,0 +1,166 @@
+{
+  "utc": "2026-10-27T03:47:38.586600+00:00",
+  "planned": 32,
+  "completed": 32,
+  "groups": {
+    "prompt_only": {
+      "attempts": 16,
+      "nonempty_delivery": 16,
+      "valid_delivery": 16,
+      "strict_functional_success": 8,
+      "quantitative_contract_complete": 8,
+      "available_items": 112,
+      "available_correct": 102,
+      "missing_items": 32,
+      "missing_correct": 32,
+      "structure_compliant": 16,
+      "length_requested": 8,
+      "length_compliant": 8,
+      "source_mode_compliant": 16,
+      "provider_tokens": 503833,
+      "usage_missing": [],
+      "mean_model_calls": 3,
+      "mean_seconds": 13.31,
+      "save_rejections": 0,
+      "failed_runs": [
+        "adobe_salesforce_complete_prompt_only_2",
+        "broadcom_qualcomm_complete_prompt_only_1",
+        "broadcom_qualcomm_complete_prompt_only_2",
+        "broadcom_qualcomm_missing_BQ4_prompt_only_1",
+        "broadcom_qualcomm_missing_BQ4_prompt_only_2",
+        "costco_target_complete_prompt_only_2",
+        "costco_target_missing_BQ4_prompt_only_1",
+        "ibm_netflix_complete_prompt_only_2"
+      ]
+    },
+    "tool_checked": {
+      "attempts": 16,
+      "nonempty_delivery": 16,
+      "valid_delivery": 16,
+      "strict_functional_success": 16,
+      "quantitative_contract_complete": 16,
+      "available_items": 112,
+      "available_correct": 112,
+      "missing_items": 32,
+      "missing_correct": 32,
+      "structure_compliant": 16,
+      "length_requested": 8,
+      "length_compliant": 8,
+      "source_mode_compliant": 16,
+      "provider_tokens": 1258271,
+      "usage_missing": [],
+      "mean_model_calls": 4.3125,
+      "mean_seconds": 20.23,
+      "save_rejections": 3,
+      "failed_runs": []
+    }
+  },
+  "paired_by_task": [
+    {
+      "task": "adobe_salesforce_complete",
+      "arms": {
+        "prompt_only": {
+          "attempts": 2,
+          "complete": 1
+        },
+        "tool_checked": {
+          "attempts": 2,
+          "complete": 2
+        }
+      }
+    },
+    {
+      "task": "adobe_salesforce_missing_BQ4",
+      "arms": {
+        "prompt_only": {
+          "attempts": 2,
+          "complete": 2
+        },
+        "tool_checked": {
+          "attempts": 2,
+          "complete": 2
+        }
+      }
+    },
+    {
+      "task": "broadcom_qualcomm_complete",
+      "arms": {
+        "prompt_only": {
+          "attempts": 2,
+          "complete": 0
+        },
+        "tool_checked": {
+          "attempts": 2,
+          "complete": 2
+        }
+      }
+    },
+    {
+      "task": "broadcom_qualcomm_missing_BQ4",
+      "arms": {
+        "prompt_only": {
+          "attempts": 2,
+          "complete": 0
+        },
+        "tool_checked": {
+          "attempts": 2,
+          "complete": 2
+        }
+      }
+    },
+    {
+      "task": "costco_target_complete",
+      "arms": {
+        "prompt_only": {
+          "attempts": 2,
+          "complete": 1
+        },
+        "tool_checked": {
+          "attempts": 2,
+          "complete": 2
+        }
+      }
+    },
+    {
+      "task": "costco_target_missing_BQ4",
+      "arms": {
+        "prompt_only": {
+          "attempts": 2,
+          "complete": 1
+        },
+        "tool_checked": {
+          "attempts": 2,
+          "complete": 2
+        }
+      }
+    },
+    {
+      "task": "ibm_netflix_complete",
+      "arms": {
+        "prompt_only": {
+          "attempts": 2,
+          "complete": 1
+        },
+        "tool_checked": {
+          "attempts": 2,
+          "complete": 2
+        }
+      }
+    },
+    {
+      "task": "ibm_netflix_missing_BQ4",
+      "arms": {
+        "prompt_only": {
+          "attempts": 2,
+          "complete": 2
+        },
+        "tool_checked": {
+          "attempts": 2,
+          "complete": 2
+        }
+      }
+    }
+  ],
+  "parser_reviews": [],
+  "scope": "Development comparison on known corpus; fact/calculation, instruction compliance and delivery reported separately. No broad prose quality claim."
+}

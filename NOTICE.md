@@ -10,7 +10,8 @@ evaluation file and upstream README are omitted; retained adaptation metadata an
 scripts identify that historical supplementary evaluation. This is not a reproduction
 of the official InFoBench benchmark.
 
-Third-party release full texts, PDFs, source snapshots and raw model/operational
-records are omitted. Source URLs and the author's compact result decisions remain.
-No credentials or private model-service endpoint are included. All dependencies retain
-their respective licences and service conditions.
+The replication folder contains study protocols, task definitions, evaluated model
+reports, scoring records, and short supporting evidence. Each publisher retains
+rights to its own materials. The source restoration script retrieves the originals
+from the recorded public URLs. Operational logs, internal runtimes and credentials
+remain outside this publication.

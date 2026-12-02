@@ -1,0 +1,30 @@
+{
+  "started_utc": "2026-10-27T16:38:45.168278+00:00",
+  "workers": 2,
+  "order": [
+    "homedepot_lowes_brief_hermes_agent_1",
+    "homedepot_lowes_brief_report_system_1",
+    "homedepot_lowes_standard_hermes_agent_2",
+    "homedepot_lowes_missing_hermes_agent_2",
+    "servicenow_intuit_standard_report_system_1",
+    "servicenow_intuit_brief_hermes_agent_1",
+    "servicenow_intuit_missing_hermes_agent_2",
+    "servicenow_intuit_detailed_report_system_1",
+    "homedepot_lowes_standard_hermes_agent_1",
+    "homedepot_lowes_detailed_report_system_1",
+    "homedepot_lowes_standard_report_system_1",
+    "servicenow_intuit_missing_report_system_2",
+    "homedepot_lowes_missing_report_system_1",
+    "homedepot_lowes_missing_report_system_2",
+    "servicenow_intuit_brief_report_system_1",
+    "homedepot_lowes_detailed_hermes_agent_1",
+    "homedepot_lowes_standard_report_system_2",
+    "homedepot_lowes_missing_hermes_agent_1",
+    "servicenow_intuit_standard_report_system_2",
+    "servicenow_intuit_standard_hermes_agent_1",
+    "servicenow_intuit_missing_report_system_1",
+    "servicenow_intuit_missing_hermes_agent_1",
+    "servicenow_intuit_standard_hermes_agent_2",
+    "servicenow_intuit_detailed_hermes_agent_1"
+  ]
+}
