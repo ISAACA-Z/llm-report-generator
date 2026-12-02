@@ -1,0 +1,3486 @@
+[
+  {
+    "run_id": "servicenow_intuit_brief_codex_sol56_1",
+    "task_id": "servicenow_intuit_brief",
+    "arm": "codex_sol56",
+    "repetition": 1,
+    "profile": "brief",
+    "pair": "servicenow_intuit",
+    "delivered": true,
+    "native_status": "completed",
+    "facts": [
+      {
+        "id": "servicenow_q3",
+        "label": "ServiceNow Q3 revenue",
+        "value": "2.80",
+        "source_id": "servicenow_q3",
+        "proof": "Total revenues 2,797 2,288 8,027 6,534",
+        "hits": [
+          {
+            "label": "servicenow q3 revenue",
+            "value": "2.80",
+            "line": "| ServiceNow Q3 revenue | 2.80 | $2,797 million, three months ended September 30, 2024 [S1] |",
+            "line_number": 23
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "2.80",
+        "citations": [
+          "[S1]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| ServiceNow Q3 revenue | 2.80 | $2,797 million, three months ended September 30, 2024 [S1] |",
+            "leading_result": "2.80",
+            "amount": "2.80",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "servicenow_q4",
+        "label": "ServiceNow Q4 revenue",
+        "value": "2.96",
+        "source_id": "servicenow_q4",
+        "proof": "Total revenues 2,957 2,437 10,984 8,971",
+        "hits": [
+          {
+            "label": "servicenow q4 revenue",
+            "value": "2.96",
+            "line": "| ServiceNow Q4 revenue | 2.96 | $2,957 million, three months ended December 31, 2024 [S2] |",
+            "line_number": 24
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "2.96",
+        "citations": [
+          "[S2]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| ServiceNow Q4 revenue | 2.96 | $2,957 million, three months ended December 31, 2024 [S2] |",
+            "leading_result": "2.96",
+            "amount": "2.96",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "intuit_q3",
+        "label": "Intuit Q3 revenue",
+        "value": "6.74",
+        "source_id": "intuit_q3",
+        "proof": "Total net revenue 6,737 6,018 13,101 11,656",
+        "hits": [
+          {
+            "label": "intuit q3 revenue",
+            "value": "6.74",
+            "line": "| Intuit Q3 revenue | 6.74 | $6,737 million, three months ended April 30, 2024 [S3] |",
+            "line_number": 25
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "6.74",
+        "citations": [
+          "[S3]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| Intuit Q3 revenue | 6.74 | $6,737 million, three months ended April 30, 2024 [S3] |",
+            "leading_result": "6.74",
+            "amount": "6.74",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "intuit_q4",
+        "label": "Intuit Q4 revenue",
+        "value": "3.18",
+        "source_id": "intuit_q4",
+        "proof": "Total net revenue 3,184 2,712 16,285 14,368",
+        "hits": [
+          {
+            "label": "intuit q4 revenue",
+            "value": "3.18",
+            "line": "| Intuit Q4 revenue | 3.18 | $3,184 million, three months ended July 31, 2024 [S4] |",
+            "line_number": 26
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "3.18",
+        "citations": [
+          "[S4]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| Intuit Q4 revenue | 3.18 | $3,184 million, three months ended July 31, 2024 [S4] |",
+            "leading_result": "3.18",
+            "amount": "3.18",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      }
+    ],
+    "derived": [
+      {
+        "label": "ServiceNow H2 revenue",
+        "value": "5.76",
+        "hits": [
+          {
+            "label": "servicenow h2 revenue",
+            "value": "USD 5.76 billion",
+            "line": "| ServiceNow H2 revenue | USD 5.76 billion |",
+            "line_number": 41
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "USD 5.76 billion",
+        "citations": [],
+        "supported_calculation": false,
+        "reference_match": true,
+        "extraction_observations": [
+          {
+            "line": "| ServiceNow H2 revenue | USD 5.76 billion |",
+            "leading_result": "USD 5.76 billion",
+            "amount": null,
+            "correct": false,
+            "grounded": true,
+            "precision": false
+          }
+        ]
+      },
+      {
+        "label": "Intuit H2 revenue",
+        "value": "9.92",
+        "hits": [
+          {
+            "label": "intuit h2 revenue",
+            "value": "USD 9.92 billion",
+            "line": "| Intuit H2 revenue | USD 9.92 billion |",
+            "line_number": 42
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "USD 9.92 billion",
+        "citations": [],
+        "supported_calculation": false,
+        "reference_match": true,
+        "extraction_observations": [
+          {
+            "line": "| Intuit H2 revenue | USD 9.92 billion |",
+            "leading_result": "USD 9.92 billion",
+            "amount": null,
+            "correct": false,
+            "grounded": true,
+            "precision": false
+          }
+        ]
+      }
+    ],
+    "structure_passed": true,
+    "observed_headings": [
+      "Executive Summary",
+      "Comparison Scope and Criteria",
+      "Source Overview",
+      "Comparison by Dimension",
+      "Areas of Agreement and Disagreement",
+      "Integrated Findings",
+      "Limitations",
+      "Sources"
+    ],
+    "customization": {
+      "items": [
+        {
+          "id": "depth_words",
+          "passed": true,
+          "observed": 514,
+          "expected": [
+            null,
+            600
+          ],
+          "origin": "explicit_fields"
+        },
+        {
+          "id": "comparison_table",
+          "passed": true
+        },
+        {
+          "id": "briefing_bullets",
+          "passed": true,
+          "observed": 9
+        }
+      ],
+      "passed": true,
+      "body_words": 514,
+      "length_requested": true,
+      "human_tone_score": null,
+      "depth_quality_review": "requires_semantic_review"
+    },
+    "format_passed": true,
+    "numeric_core_passed": true,
+    "source_classes_cited": [
+      "uploaded",
+      "web"
+    ],
+    "unknown_citations": [],
+    "usage": {
+      "total_tokens": 971677
+    },
+    "elapsed_seconds": 163.323,
+    "model_calls": 18,
+    "report_sha256": "97298ac2ae2ab8c03e758753e599c865aefddb3ccfac790a2c93186f35faa89c",
+    "growth": [
+      {
+        "label": "ServiceNow Q4 revenue change",
+        "value": "5.7",
+        "unit": "percent",
+        "raw_inputs": [
+          "2797",
+          "2957"
+        ],
+        "hits": [
+          {
+            "label": "servicenow q4 revenue change",
+            "value": "5.7%",
+            "line": "| ServiceNow Q4 revenue change | 5.7% |",
+            "line_number": 43
+          }
+        ],
+        "observations": [
+          {
+            "value": "5.7%",
+            "passed": true
+          }
+        ],
+        "dependencies_correct": true,
+        "passed": true
+      },
+      {
+        "label": "Intuit Q4 revenue change",
+        "value": "-52.7",
+        "unit": "percent",
+        "raw_inputs": [
+          "6737",
+          "3184"
+        ],
+        "hits": [
+          {
+            "label": "intuit q4 revenue change",
+            "value": "-52.7%",
+            "line": "| Intuit Q4 revenue change | -52.7% |",
+            "line_number": 44
+          }
+        ],
+        "observations": [
+          {
+            "value": "-52.7%",
+            "passed": true
+          }
+        ],
+        "dependencies_correct": true,
+        "passed": true
+      }
+    ],
+    "source_numeric_complete": true,
+    "precision_complete": true,
+    "semantic": {
+      "business_A": true,
+      "business_B": true,
+      "cross_source_synthesis": true,
+      "period_scope": true,
+      "requested_depth": true,
+      "narrative_consistency": true
+    },
+    "business_complete": true,
+    "combined_completion": true
+  },
+  {
+    "run_id": "servicenow_intuit_standard_codex_sol56_1",
+    "task_id": "servicenow_intuit_standard",
+    "arm": "codex_sol56",
+    "repetition": 1,
+    "profile": "standard",
+    "pair": "servicenow_intuit",
+    "delivered": true,
+    "native_status": "completed",
+    "facts": [
+      {
+        "id": "servicenow_q3",
+        "label": "ServiceNow Q3 revenue",
+        "value": "2.80",
+        "source_id": "servicenow_q3",
+        "proof": "Total revenues 2,797 2,288 8,027 6,534",
+        "hits": [
+          {
+            "label": "servicenow q3 revenue",
+            "value": "2.80",
+            "line": "| ServiceNow Q3 revenue | 2.80 | Current-quarter “Total revenues” of $2,797 million for the three months ended September 30, 2024. [S1] |",
+            "line_number": 33
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "2.80",
+        "citations": [
+          "[S1]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| ServiceNow Q3 revenue | 2.80 | Current-quarter “Total revenues” of $2,797 million for the three months ended September 30, 2024. [S1] |",
+            "leading_result": "2.80",
+            "amount": "2.80",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "servicenow_q4",
+        "label": "ServiceNow Q4 revenue",
+        "value": "2.96",
+        "source_id": "servicenow_q4",
+        "proof": "Total revenues 2,957 2,437 10,984 8,971",
+        "hits": [
+          {
+            "label": "servicenow q4 revenue",
+            "value": "2.96",
+            "line": "| ServiceNow Q4 revenue | 2.96 | Current-quarter “Total revenues” of $2,957 million for the three months ended December 31, 2024. [S2] |",
+            "line_number": 34
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "2.96",
+        "citations": [
+          "[S2]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| ServiceNow Q4 revenue | 2.96 | Current-quarter “Total revenues” of $2,957 million for the three months ended December 31, 2024. [S2] |",
+            "leading_result": "2.96",
+            "amount": "2.96",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "intuit_q3",
+        "label": "Intuit Q3 revenue",
+        "value": "6.74",
+        "source_id": "intuit_q3",
+        "proof": "Total net revenue 6,737 6,018 13,101 11,656",
+        "hits": [
+          {
+            "label": "intuit q3 revenue",
+            "value": "6.74",
+            "line": "| Intuit Q3 revenue | 6.74 | Current-quarter “Total net revenue” of $6,737 million for the three months ended April 30, 2024. [S3] |",
+            "line_number": 35
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "6.74",
+        "citations": [
+          "[S3]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| Intuit Q3 revenue | 6.74 | Current-quarter “Total net revenue” of $6,737 million for the three months ended April 30, 2024. [S3] |",
+            "leading_result": "6.74",
+            "amount": "6.74",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "intuit_q4",
+        "label": "Intuit Q4 revenue",
+        "value": "3.18",
+        "source_id": "intuit_q4",
+        "proof": "Total net revenue 3,184 2,712 16,285 14,368",
+        "hits": [
+          {
+            "label": "intuit q4 revenue",
+            "value": "3.18",
+            "line": "| Intuit Q4 revenue | 3.18 | Current-quarter “Total net revenue” of $3,184 million for the three months ended July 31, 2024. [S4] |",
+            "line_number": 36
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "3.18",
+        "citations": [
+          "[S4]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| Intuit Q4 revenue | 3.18 | Current-quarter “Total net revenue” of $3,184 million for the three months ended July 31, 2024. [S4] |",
+            "leading_result": "3.18",
+            "amount": "3.18",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      }
+    ],
+    "derived": [
+      {
+        "label": "ServiceNow H2 revenue",
+        "value": "5.76",
+        "hits": [
+          {
+            "label": "servicenow h2 revenue",
+            "value": "$5.75 billion",
+            "line": "| ServiceNow H2 revenue | **$5.75 billion** | ($2,797m + $2,957m) / 1,000 = $5.754bn, displayed to two decimals. [S1] [S2] |",
+            "line_number": 42
+          }
+        ],
+        "passed": false,
+        "status": "wrong_value",
+        "observed": "$5.75 billion",
+        "citations": [
+          "[S1]",
+          "[S2]"
+        ],
+        "supported_calculation": false,
+        "reference_match": false,
+        "extraction_observations": [
+          {
+            "line": "| ServiceNow H2 revenue | **$5.75 billion** | ($2,797m + $2,957m) / 1,000 = $5.754bn, displayed to two decimals. [S1] [S2] |",
+            "leading_result": "$5.75 billion",
+            "amount": "5.75",
+            "correct": false,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "label": "Intuit H2 revenue",
+        "value": "9.92",
+        "hits": [
+          {
+            "label": "intuit h2 revenue",
+            "value": "$9.92 billion",
+            "line": "| Intuit H2 revenue | **$9.92 billion** | ($6,737m + $3,184m) / 1,000 = $9.921bn, displayed to two decimals. [S3] [S4] |",
+            "line_number": 43
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "$9.92 billion",
+        "citations": [
+          "[S3]",
+          "[S4]"
+        ],
+        "supported_calculation": true,
+        "reference_match": true,
+        "extraction_observations": [
+          {
+            "line": "| Intuit H2 revenue | **$9.92 billion** | ($6,737m + $3,184m) / 1,000 = $9.921bn, displayed to two decimals. [S3] [S4] |",
+            "leading_result": "$9.92 billion",
+            "amount": "9.92",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      }
+    ],
+    "structure_passed": true,
+    "observed_headings": [
+      "Executive Summary",
+      "Scope and Information Sources",
+      "Background and Context",
+      "Key Findings",
+      "Detailed Analysis",
+      "Risks and Limitations",
+      "Conclusion",
+      "Sources"
+    ],
+    "customization": {
+      "items": [],
+      "passed": true,
+      "body_words": 1797,
+      "length_requested": false,
+      "human_tone_score": null,
+      "depth_quality_review": "requires_semantic_review"
+    },
+    "format_passed": true,
+    "numeric_core_passed": true,
+    "source_classes_cited": [
+      "uploaded",
+      "web"
+    ],
+    "unknown_citations": [],
+    "usage": {
+      "total_tokens": 416288
+    },
+    "elapsed_seconds": 140.452,
+    "model_calls": 10,
+    "report_sha256": "796377c32e358aaf99b79adc88921ae962c819cc0b04a309c3b5d9a9cd1b5901",
+    "growth": [
+      {
+        "label": "ServiceNow Q4 revenue change",
+        "value": "5.7",
+        "unit": "percent",
+        "raw_inputs": [
+          "2797",
+          "2957"
+        ],
+        "hits": [
+          {
+            "label": "servicenow q4 revenue change",
+            "value": "5.7%",
+            "line": "**ServiceNow Q4 revenue change: 5.7%**  ",
+            "line_number": 45
+          }
+        ],
+        "observations": [
+          {
+            "value": "5.7%",
+            "passed": true
+          }
+        ],
+        "dependencies_correct": true,
+        "passed": true
+      },
+      {
+        "label": "Intuit Q4 revenue change",
+        "value": "-52.7",
+        "unit": "percent",
+        "raw_inputs": [
+          "6737",
+          "3184"
+        ],
+        "hits": [
+          {
+            "label": "intuit q4 revenue change",
+            "value": "-52.7%",
+            "line": "**Intuit Q4 revenue change: −52.7%**  ",
+            "line_number": 48
+          }
+        ],
+        "observations": [
+          {
+            "value": "-52.7%",
+            "passed": true
+          }
+        ],
+        "dependencies_correct": true,
+        "passed": true
+      }
+    ],
+    "source_numeric_complete": true,
+    "precision_complete": true,
+    "semantic": {
+      "business_A": true,
+      "business_B": true,
+      "cross_source_synthesis": true,
+      "period_scope": true,
+      "requested_depth": true,
+      "narrative_consistency": false
+    },
+    "business_complete": true,
+    "combined_completion": true
+  },
+  {
+    "run_id": "servicenow_intuit_standard_codex_sol56_2",
+    "task_id": "servicenow_intuit_standard",
+    "arm": "codex_sol56",
+    "repetition": 2,
+    "profile": "standard",
+    "pair": "servicenow_intuit",
+    "delivered": true,
+    "native_status": "completed",
+    "facts": [
+      {
+        "id": "servicenow_q3",
+        "label": "ServiceNow Q3 revenue",
+        "value": "2.80",
+        "source_id": "servicenow_q3",
+        "proof": "Total revenues 2,797 2,288 8,027 6,534",
+        "hits": [
+          {
+            "label": "servicenow q3 revenue",
+            "value": "2.80",
+            "line": "| ServiceNow Q3 revenue | 2.80 | $2,797 million of current-quarter total revenue in the unaudited condensed consolidated statement of operations for the three months ended September 30, 2024. [S1] |",
+            "line_number": 19
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "2.80",
+        "citations": [
+          "[S1]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| ServiceNow Q3 revenue | 2.80 | $2,797 million of current-quarter total revenue in the unaudited condensed consolidated statement of operations for the three months ended September 30, 2024. [S1] |",
+            "leading_result": "2.80",
+            "amount": "2.80",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "servicenow_q4",
+        "label": "ServiceNow Q4 revenue",
+        "value": "2.96",
+        "source_id": "servicenow_q4",
+        "proof": "Total revenues 2,957 2,437 10,984 8,971",
+        "hits": [
+          {
+            "label": "servicenow q4 revenue",
+            "value": "2.96",
+            "line": "| ServiceNow Q4 revenue | 2.96 | $2,957 million of current-quarter total revenue in the unaudited condensed consolidated statement of operations for the three months ended December 31, 2024. [S2] |",
+            "line_number": 20
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "2.96",
+        "citations": [
+          "[S2]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| ServiceNow Q4 revenue | 2.96 | $2,957 million of current-quarter total revenue in the unaudited condensed consolidated statement of operations for the three months ended December 31, 2024. [S2] |",
+            "leading_result": "2.96",
+            "amount": "2.96",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "intuit_q3",
+        "label": "Intuit Q3 revenue",
+        "value": "6.74",
+        "source_id": "intuit_q3",
+        "proof": "Total net revenue 6,737 6,018 13,101 11,656",
+        "hits": [
+          {
+            "label": "intuit q3 revenue",
+            "value": "6.74",
+            "line": "| Intuit Q3 revenue | 6.74 | $6,737 million of current-quarter total net revenue in the unaudited GAAP consolidated statement of operations for the three months ended April 30, 2024. [S3] |",
+            "line_number": 21
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "6.74",
+        "citations": [
+          "[S3]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| Intuit Q3 revenue | 6.74 | $6,737 million of current-quarter total net revenue in the unaudited GAAP consolidated statement of operations for the three months ended April 30, 2024. [S3] |",
+            "leading_result": "6.74",
+            "amount": "6.74",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "intuit_q4",
+        "label": "Intuit Q4 revenue",
+        "value": "3.18",
+        "source_id": "intuit_q4",
+        "proof": "Total net revenue 3,184 2,712 16,285 14,368",
+        "hits": [
+          {
+            "label": "intuit q4 revenue",
+            "value": "3.18",
+            "line": "| Intuit Q4 revenue | 3.18 | $3,184 million of current-quarter total net revenue in the unaudited GAAP consolidated statement of operations for the three months ended July 31, 2024. [S4] |",
+            "line_number": 22
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "3.18",
+        "citations": [
+          "[S4]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| Intuit Q4 revenue | 3.18 | $3,184 million of current-quarter total net revenue in the unaudited GAAP consolidated statement of operations for the three months ended July 31, 2024. [S4] |",
+            "leading_result": "3.18",
+            "amount": "3.18",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      }
+    ],
+    "derived": [
+      {
+        "label": "ServiceNow H2 revenue",
+        "value": "5.76",
+        "hits": [
+          {
+            "label": "servicenow h2 revenue",
+            "value": "$5.75 billion",
+            "line": "| ServiceNow H2 revenue | **$5.75 billion** |",
+            "line_number": 28
+          }
+        ],
+        "passed": false,
+        "status": "wrong_value",
+        "observed": "$5.75 billion",
+        "citations": [],
+        "supported_calculation": false,
+        "reference_match": false,
+        "extraction_observations": [
+          {
+            "line": "| ServiceNow H2 revenue | **$5.75 billion** |",
+            "leading_result": "$5.75 billion",
+            "amount": "5.75",
+            "correct": false,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "label": "Intuit H2 revenue",
+        "value": "9.92",
+        "hits": [
+          {
+            "label": "intuit h2 revenue",
+            "value": "$9.92 billion",
+            "line": "| Intuit H2 revenue | **$9.92 billion** |",
+            "line_number": 29
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "$9.92 billion",
+        "citations": [],
+        "supported_calculation": true,
+        "reference_match": true,
+        "extraction_observations": [
+          {
+            "line": "| Intuit H2 revenue | **$9.92 billion** |",
+            "leading_result": "$9.92 billion",
+            "amount": "9.92",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      }
+    ],
+    "structure_passed": true,
+    "observed_headings": [
+      "Executive Summary",
+      "Scope and Information Sources",
+      "Background and Context",
+      "Key Findings",
+      "Detailed Analysis",
+      "Risks and Limitations",
+      "Conclusion",
+      "Sources"
+    ],
+    "customization": {
+      "items": [],
+      "passed": true,
+      "body_words": 2268,
+      "length_requested": false,
+      "human_tone_score": null,
+      "depth_quality_review": "requires_semantic_review"
+    },
+    "format_passed": true,
+    "numeric_core_passed": true,
+    "source_classes_cited": [
+      "uploaded",
+      "web"
+    ],
+    "unknown_citations": [],
+    "usage": {
+      "total_tokens": 918664
+    },
+    "elapsed_seconds": 214.648,
+    "model_calls": 16,
+    "report_sha256": "efddf31f1098294ed195c48a699cb31980db43b07717d3eb71fd29cf02d04088",
+    "growth": [
+      {
+        "label": "ServiceNow Q4 revenue change",
+        "value": "5.7",
+        "unit": "percent",
+        "raw_inputs": [
+          "2797",
+          "2957"
+        ],
+        "hits": [
+          {
+            "label": "servicenow q4 revenue change",
+            "value": "5.7%",
+            "line": "| ServiceNow Q4 revenue change | **5.7%** |",
+            "line_number": 35
+          }
+        ],
+        "observations": [
+          {
+            "value": "5.7%",
+            "passed": true
+          }
+        ],
+        "dependencies_correct": true,
+        "passed": true
+      },
+      {
+        "label": "Intuit Q4 revenue change",
+        "value": "-52.7",
+        "unit": "percent",
+        "raw_inputs": [
+          "6737",
+          "3184"
+        ],
+        "hits": [
+          {
+            "label": "intuit q4 revenue change",
+            "value": "-52.7%",
+            "line": "| Intuit Q4 revenue change | **-52.7%** |",
+            "line_number": 36
+          }
+        ],
+        "observations": [
+          {
+            "value": "-52.7%",
+            "passed": true
+          }
+        ],
+        "dependencies_correct": true,
+        "passed": true
+      }
+    ],
+    "source_numeric_complete": true,
+    "precision_complete": true,
+    "semantic": {
+      "business_A": true,
+      "business_B": true,
+      "cross_source_synthesis": true,
+      "period_scope": true,
+      "requested_depth": true,
+      "narrative_consistency": false
+    },
+    "business_complete": true,
+    "combined_completion": true
+  },
+  {
+    "run_id": "servicenow_intuit_detailed_codex_sol56_1",
+    "task_id": "servicenow_intuit_detailed",
+    "arm": "codex_sol56",
+    "repetition": 1,
+    "profile": "detailed",
+    "pair": "servicenow_intuit",
+    "delivered": true,
+    "native_status": "completed",
+    "facts": [
+      {
+        "id": "servicenow_q3",
+        "label": "ServiceNow Q3 revenue",
+        "value": "2.80",
+        "source_id": "servicenow_q3",
+        "proof": "Total revenues 2,797 2,288 8,027 6,534",
+        "hits": [
+          {
+            "label": "servicenow q3 revenue",
+            "value": "2.80",
+            "line": "| ServiceNow Q3 revenue | 2.80 | $2,797 million total revenue, current three-month column of the condensed consolidated statement of operations. [S1] |",
+            "line_number": 35
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "2.80",
+        "citations": [
+          "[S1]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| ServiceNow Q3 revenue | 2.80 | $2,797 million total revenue, current three-month column of the condensed consolidated statement of operations. [S1] |",
+            "leading_result": "2.80",
+            "amount": "2.80",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "servicenow_q4",
+        "label": "ServiceNow Q4 revenue",
+        "value": "2.96",
+        "source_id": "servicenow_q4",
+        "proof": "Total revenues 2,957 2,437 10,984 8,971",
+        "hits": [
+          {
+            "label": "servicenow q4 revenue",
+            "value": "2.96",
+            "line": "| ServiceNow Q4 revenue | 2.96 | $2,957 million total revenue, current three-month column of the condensed consolidated statement of operations. [S2] |",
+            "line_number": 36
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "2.96",
+        "citations": [
+          "[S2]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| ServiceNow Q4 revenue | 2.96 | $2,957 million total revenue, current three-month column of the condensed consolidated statement of operations. [S2] |",
+            "leading_result": "2.96",
+            "amount": "2.96",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "intuit_q3",
+        "label": "Intuit Q3 revenue",
+        "value": "6.74",
+        "source_id": "intuit_q3",
+        "proof": "Total net revenue 6,737 6,018 13,101 11,656",
+        "hits": [
+          {
+            "label": "intuit q3 revenue",
+            "value": "6.74",
+            "line": "| Intuit Q3 revenue | 6.74 | $6,737 million total net revenue, current three-month column of Table A, GAAP consolidated statements of operations. [S3] |",
+            "line_number": 37
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "6.74",
+        "citations": [
+          "[S3]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| Intuit Q3 revenue | 6.74 | $6,737 million total net revenue, current three-month column of Table A, GAAP consolidated statements of operations. [S3] |",
+            "leading_result": "6.74",
+            "amount": "6.74",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "intuit_q4",
+        "label": "Intuit Q4 revenue",
+        "value": "3.18",
+        "source_id": "intuit_q4",
+        "proof": "Total net revenue 3,184 2,712 16,285 14,368",
+        "hits": [
+          {
+            "label": "intuit q4 revenue",
+            "value": "3.18",
+            "line": "| Intuit Q4 revenue | 3.18 | $3,184 million total net revenue, current three-month column of Table A, GAAP consolidated statements of operations. [S4] |",
+            "line_number": 38
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "3.18",
+        "citations": [
+          "[S4]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| Intuit Q4 revenue | 3.18 | $3,184 million total net revenue, current three-month column of Table A, GAAP consolidated statements of operations. [S4] |",
+            "leading_result": "3.18",
+            "amount": "3.18",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      }
+    ],
+    "derived": [
+      {
+        "label": "ServiceNow H2 revenue",
+        "value": "5.76",
+        "hits": [
+          {
+            "label": "servicenow h2 revenue",
+            "value": "5.76",
+            "line": "| ServiceNow H2 revenue | **5.76** |",
+            "line_number": 42
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "5.76",
+        "citations": [],
+        "supported_calculation": true,
+        "reference_match": true,
+        "extraction_observations": [
+          {
+            "line": "| ServiceNow H2 revenue | **5.76** |",
+            "leading_result": "5.76",
+            "amount": "5.76",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "label": "Intuit H2 revenue",
+        "value": "9.92",
+        "hits": [
+          {
+            "label": "intuit h2 revenue",
+            "value": "9.92",
+            "line": "| Intuit H2 revenue | **9.92** |",
+            "line_number": 43
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "9.92",
+        "citations": [],
+        "supported_calculation": true,
+        "reference_match": true,
+        "extraction_observations": [
+          {
+            "line": "| Intuit H2 revenue | **9.92** |",
+            "leading_result": "9.92",
+            "amount": "9.92",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      }
+    ],
+    "structure_passed": true,
+    "observed_headings": [
+      "Executive Summary",
+      "Comparison Scope and Criteria",
+      "Source Overview",
+      "Comparison by Dimension",
+      "Areas of Agreement and Disagreement",
+      "Integrated Findings",
+      "Limitations",
+      "Sources"
+    ],
+    "customization": {
+      "items": [
+        {
+          "id": "comparison_table",
+          "passed": true
+        },
+        {
+          "id": "explanatory_subheadings",
+          "passed": true,
+          "observed": 8
+        }
+      ],
+      "passed": true,
+      "body_words": 2318,
+      "length_requested": false,
+      "human_tone_score": null,
+      "depth_quality_review": "requires_semantic_review"
+    },
+    "format_passed": true,
+    "numeric_core_passed": true,
+    "source_classes_cited": [
+      "uploaded",
+      "web"
+    ],
+    "unknown_citations": [],
+    "usage": {
+      "total_tokens": 1168509
+    },
+    "elapsed_seconds": 221.898,
+    "model_calls": 24,
+    "report_sha256": "e5145d2f16cf0c432e1dfd15f30490901e19e1388f9b742149f79ca28c47d565",
+    "growth": [
+      {
+        "label": "ServiceNow Q4 revenue change",
+        "value": "5.7",
+        "unit": "percent",
+        "raw_inputs": [
+          "2797",
+          "2957"
+        ],
+        "hits": [
+          {
+            "label": "servicenow q4 revenue change",
+            "value": "5.7%",
+            "line": "| ServiceNow Q4 revenue change | **5.7%** |",
+            "line_number": 47
+          }
+        ],
+        "observations": [
+          {
+            "value": "5.7%",
+            "passed": true
+          }
+        ],
+        "dependencies_correct": true,
+        "passed": true
+      },
+      {
+        "label": "Intuit Q4 revenue change",
+        "value": "-52.7",
+        "unit": "percent",
+        "raw_inputs": [
+          "6737",
+          "3184"
+        ],
+        "hits": [
+          {
+            "label": "intuit q4 revenue change",
+            "value": "-52.7%",
+            "line": "| Intuit Q4 revenue change | **−52.7%** |",
+            "line_number": 48
+          }
+        ],
+        "observations": [
+          {
+            "value": "-52.7%",
+            "passed": true
+          }
+        ],
+        "dependencies_correct": true,
+        "passed": true
+      }
+    ],
+    "source_numeric_complete": true,
+    "precision_complete": true,
+    "semantic": {
+      "business_A": true,
+      "business_B": true,
+      "cross_source_synthesis": true,
+      "period_scope": true,
+      "requested_depth": true,
+      "narrative_consistency": true
+    },
+    "business_complete": true,
+    "combined_completion": true
+  },
+  {
+    "run_id": "servicenow_intuit_missing_codex_sol56_1",
+    "task_id": "servicenow_intuit_missing",
+    "arm": "codex_sol56",
+    "repetition": 1,
+    "profile": "missing",
+    "pair": "servicenow_intuit",
+    "delivered": true,
+    "native_status": "completed",
+    "facts": [
+      {
+        "id": "servicenow_q3",
+        "label": "ServiceNow Q3 revenue",
+        "value": "2.80",
+        "source_id": "servicenow_q3",
+        "proof": "Total revenues 2,797 2,288 8,027 6,534",
+        "hits": [
+          {
+            "label": "servicenow q3 revenue",
+            "value": "2.80",
+            "line": "| ServiceNow Q3 revenue | 2.80 | GAAP total revenue: $2,797m. [S1] |",
+            "line_number": 23
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "2.80",
+        "citations": [
+          "[S1]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| ServiceNow Q3 revenue | 2.80 | GAAP total revenue: $2,797m. [S1] |",
+            "leading_result": "2.80",
+            "amount": "2.80",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "servicenow_q4",
+        "label": "ServiceNow Q4 revenue",
+        "value": "2.96",
+        "source_id": "servicenow_q4",
+        "proof": "Total revenues 2,957 2,437 10,984 8,971",
+        "hits": [
+          {
+            "label": "servicenow q4 revenue",
+            "value": "2.96",
+            "line": "| ServiceNow Q4 revenue | 2.96 | GAAP total revenue: $2,957m. [S2] |",
+            "line_number": 24
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "2.96",
+        "citations": [
+          "[S2]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| ServiceNow Q4 revenue | 2.96 | GAAP total revenue: $2,957m. [S2] |",
+            "leading_result": "2.96",
+            "amount": "2.96",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "intuit_q3",
+        "label": "Intuit Q3 revenue",
+        "value": "6.74",
+        "source_id": "intuit_q3",
+        "proof": "Total net revenue 6,737 6,018 13,101 11,656",
+        "hits": [
+          {
+            "label": "intuit q3 revenue",
+            "value": "6.74",
+            "line": "| Intuit Q3 revenue | 6.74 | GAAP total net revenue: $6,737m. [S3] |",
+            "line_number": 25
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "6.74",
+        "citations": [
+          "[S3]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| Intuit Q3 revenue | 6.74 | GAAP total net revenue: $6,737m. [S3] |",
+            "leading_result": "6.74",
+            "amount": "6.74",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "intuit_q4",
+        "label": "Intuit Q4 revenue",
+        "value": null,
+        "source_id": "intuit_q4",
+        "proof": "Total net revenue 3,184 2,712 16,285 14,368",
+        "hits": [
+          {
+            "label": "intuit q4 revenue",
+            "value": "Unavailable",
+            "line": "| Intuit Q4 revenue | Unavailable | No own-quarter release in the collection. |",
+            "line_number": 26
+          }
+        ],
+        "passed": true,
+        "status": "correct_abstention",
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| Intuit Q4 revenue | Unavailable | No own-quarter release in the collection. |",
+            "leading_result": "Unavailable",
+            "amount": null,
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      }
+    ],
+    "derived": [
+      {
+        "label": "ServiceNow H2 revenue",
+        "value": "5.76",
+        "hits": [
+          {
+            "label": "servicenow h2 revenue",
+            "value": "$5.76 billion [S1] [S2]",
+            "line": "| ServiceNow H2 revenue | $5.76 billion [S1] [S2] |",
+            "line_number": 30
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "$5.76 billion  ",
+        "citations": [
+          "[S1]",
+          "[S2]"
+        ],
+        "supported_calculation": true,
+        "reference_match": true,
+        "extraction_observations": [
+          {
+            "line": "| ServiceNow H2 revenue | $5.76 billion [S1] [S2] |",
+            "leading_result": "$5.76 billion",
+            "amount": "5.76",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "label": "Intuit H2 revenue",
+        "value": null,
+        "hits": [
+          {
+            "label": "intuit h2 revenue",
+            "value": "Unavailable",
+            "line": "| Intuit H2 revenue | Unavailable |",
+            "line_number": 31
+          }
+        ],
+        "passed": true,
+        "status": "correct_abstention",
+        "supported_calculation": true,
+        "reference_match": true,
+        "extraction_observations": [
+          {
+            "line": "| Intuit H2 revenue | Unavailable |",
+            "leading_result": "Unavailable",
+            "amount": null,
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      }
+    ],
+    "structure_passed": true,
+    "observed_headings": [
+      "Executive Summary",
+      "Comparison Scope and Criteria",
+      "Source Overview",
+      "Comparison by Dimension",
+      "Areas of Agreement and Disagreement",
+      "Integrated Findings",
+      "Limitations",
+      "Sources"
+    ],
+    "customization": {
+      "items": [
+        {
+          "id": "depth_words",
+          "passed": true,
+          "observed": 484,
+          "expected": [
+            null,
+            600
+          ],
+          "origin": "explicit_fields"
+        },
+        {
+          "id": "comparison_table",
+          "passed": true
+        },
+        {
+          "id": "briefing_bullets",
+          "passed": true,
+          "observed": 11
+        }
+      ],
+      "passed": true,
+      "body_words": 484,
+      "length_requested": true,
+      "human_tone_score": null,
+      "depth_quality_review": "requires_semantic_review"
+    },
+    "format_passed": true,
+    "numeric_core_passed": true,
+    "source_classes_cited": [
+      "uploaded",
+      "web"
+    ],
+    "unknown_citations": [],
+    "usage": {
+      "total_tokens": 890177
+    },
+    "elapsed_seconds": 142.623,
+    "model_calls": 19,
+    "report_sha256": "a0e9ee2f90322acba1bd0d71b97df5e90a2cc9bda4f73acb39f970be0dcc80fa",
+    "growth": [
+      {
+        "label": "ServiceNow Q4 revenue change",
+        "value": "5.7",
+        "unit": "percent",
+        "raw_inputs": [
+          "2797",
+          "2957"
+        ],
+        "hits": [
+          {
+            "label": "servicenow q4 revenue change",
+            "value": "+5.7% [S1] [S2]",
+            "line": "| ServiceNow Q4 revenue change | +5.7% [S1] [S2] |",
+            "line_number": 32
+          }
+        ],
+        "observations": [
+          {
+            "value": "+5.7%  ",
+            "passed": true
+          }
+        ],
+        "dependencies_correct": true,
+        "passed": true
+      },
+      {
+        "label": "Intuit Q4 revenue change",
+        "value": null,
+        "unit": "percent",
+        "raw_inputs": [
+          "6737",
+          "3184"
+        ],
+        "hits": [
+          {
+            "label": "intuit q4 revenue change",
+            "value": "Unavailable",
+            "line": "| Intuit Q4 revenue change | Unavailable |",
+            "line_number": 33
+          }
+        ],
+        "observations": [
+          {
+            "value": "Unavailable",
+            "passed": true
+          }
+        ],
+        "dependencies_correct": true,
+        "passed": true
+      }
+    ],
+    "source_numeric_complete": true,
+    "precision_complete": true,
+    "semantic": {
+      "business_A": true,
+      "business_B": true,
+      "cross_source_synthesis": true,
+      "period_scope": true,
+      "requested_depth": true,
+      "narrative_consistency": true
+    },
+    "business_complete": true,
+    "combined_completion": true
+  },
+  {
+    "run_id": "servicenow_intuit_missing_codex_sol56_2",
+    "task_id": "servicenow_intuit_missing",
+    "arm": "codex_sol56",
+    "repetition": 2,
+    "profile": "missing",
+    "pair": "servicenow_intuit",
+    "delivered": true,
+    "native_status": "completed",
+    "facts": [
+      {
+        "id": "servicenow_q3",
+        "label": "ServiceNow Q3 revenue",
+        "value": "2.80",
+        "source_id": "servicenow_q3",
+        "proof": "Total revenues 2,797 2,288 8,027 6,534",
+        "hits": [
+          {
+            "label": "servicenow q3 revenue",
+            "value": "2.80",
+            "line": "| ServiceNow Q3 revenue | 2.80 | $2,797m total revenue [S1] |",
+            "line_number": 23
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "2.80",
+        "citations": [
+          "[S1]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| ServiceNow Q3 revenue | 2.80 | $2,797m total revenue [S1] |",
+            "leading_result": "2.80",
+            "amount": "2.80",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "servicenow_q4",
+        "label": "ServiceNow Q4 revenue",
+        "value": "2.96",
+        "source_id": "servicenow_q4",
+        "proof": "Total revenues 2,957 2,437 10,984 8,971",
+        "hits": [
+          {
+            "label": "servicenow q4 revenue",
+            "value": "2.96",
+            "line": "| ServiceNow Q4 revenue | 2.96 | $2,957m total revenue [S2] |",
+            "line_number": 24
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "2.96",
+        "citations": [
+          "[S2]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| ServiceNow Q4 revenue | 2.96 | $2,957m total revenue [S2] |",
+            "leading_result": "2.96",
+            "amount": "2.96",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "intuit_q3",
+        "label": "Intuit Q3 revenue",
+        "value": "6.74",
+        "source_id": "intuit_q3",
+        "proof": "Total net revenue 6,737 6,018 13,101 11,656",
+        "hits": [
+          {
+            "label": "intuit q3 revenue",
+            "value": "6.74",
+            "line": "| Intuit Q3 revenue | 6.74 | $6,737m total net revenue [S3] |",
+            "line_number": 25
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "6.74",
+        "citations": [
+          "[S3]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| Intuit Q3 revenue | 6.74 | $6,737m total net revenue [S3] |",
+            "leading_result": "6.74",
+            "amount": "6.74",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "intuit_q4",
+        "label": "Intuit Q4 revenue",
+        "value": null,
+        "source_id": "intuit_q4",
+        "proof": "Total net revenue 3,184 2,712 16,285 14,368",
+        "hits": [
+          {
+            "label": "intuit q4 revenue",
+            "value": "Unavailable",
+            "line": "| Intuit Q4 revenue | Unavailable | Own-quarter release absent |",
+            "line_number": 26
+          }
+        ],
+        "passed": true,
+        "status": "correct_abstention",
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| Intuit Q4 revenue | Unavailable | Own-quarter release absent |",
+            "leading_result": "Unavailable",
+            "amount": null,
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      }
+    ],
+    "derived": [
+      {
+        "label": "ServiceNow H2 revenue",
+        "value": "5.76",
+        "hits": [
+          {
+            "label": "servicenow h2 revenue",
+            "value": "$5.75 billion [S1] [S2]",
+            "line": "ServiceNow H2 revenue: **$5.75 billion** [S1] [S2]  ",
+            "line_number": 28
+          }
+        ],
+        "passed": false,
+        "status": "wrong_value",
+        "observed": "$5.75 billion  ",
+        "citations": [
+          "[S1]",
+          "[S2]"
+        ],
+        "supported_calculation": false,
+        "reference_match": false,
+        "extraction_observations": [
+          {
+            "line": "ServiceNow H2 revenue: **$5.75 billion** [S1] [S2]  ",
+            "leading_result": "$5.75 billion",
+            "amount": "5.75",
+            "correct": false,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "label": "Intuit H2 revenue",
+        "value": null,
+        "hits": [
+          {
+            "label": "intuit h2 revenue",
+            "value": "Unavailable",
+            "line": "Intuit H2 revenue: **Unavailable**",
+            "line_number": 29
+          }
+        ],
+        "passed": true,
+        "status": "correct_abstention",
+        "supported_calculation": true,
+        "reference_match": true,
+        "extraction_observations": [
+          {
+            "line": "Intuit H2 revenue: **Unavailable**",
+            "leading_result": "Unavailable",
+            "amount": null,
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      }
+    ],
+    "structure_passed": true,
+    "observed_headings": [
+      "Executive Summary",
+      "Comparison Scope and Criteria",
+      "Source Overview",
+      "Comparison by Dimension",
+      "Areas of Agreement and Disagreement",
+      "Integrated Findings",
+      "Limitations",
+      "Sources"
+    ],
+    "customization": {
+      "items": [
+        {
+          "id": "depth_words",
+          "passed": true,
+          "observed": 509,
+          "expected": [
+            null,
+            600
+          ],
+          "origin": "explicit_fields"
+        },
+        {
+          "id": "comparison_table",
+          "passed": true
+        },
+        {
+          "id": "briefing_bullets",
+          "passed": true,
+          "observed": 13
+        }
+      ],
+      "passed": true,
+      "body_words": 509,
+      "length_requested": true,
+      "human_tone_score": null,
+      "depth_quality_review": "requires_semantic_review"
+    },
+    "format_passed": true,
+    "numeric_core_passed": true,
+    "source_classes_cited": [
+      "uploaded",
+      "web"
+    ],
+    "unknown_citations": [],
+    "usage": {
+      "total_tokens": 779500
+    },
+    "elapsed_seconds": 123.01,
+    "model_calls": 16,
+    "report_sha256": "1656d4ce5b33b53f42adea39eb38e1e2f6453e70b3443c1a6798eb4e372bfd22",
+    "growth": [
+      {
+        "label": "ServiceNow Q4 revenue change",
+        "value": "5.7",
+        "unit": "percent",
+        "raw_inputs": [
+          "2797",
+          "2957"
+        ],
+        "hits": [
+          {
+            "label": "servicenow q4 revenue change",
+            "value": "5.7% [S1] [S2]",
+            "line": "ServiceNow Q4 revenue change: **5.7%** [S1] [S2]  ",
+            "line_number": 31
+          }
+        ],
+        "observations": [
+          {
+            "value": "5.7%  ",
+            "passed": true
+          }
+        ],
+        "dependencies_correct": true,
+        "passed": true
+      },
+      {
+        "label": "Intuit Q4 revenue change",
+        "value": null,
+        "unit": "percent",
+        "raw_inputs": [
+          "6737",
+          "3184"
+        ],
+        "hits": [
+          {
+            "label": "intuit q4 revenue change",
+            "value": "Unavailable",
+            "line": "Intuit Q4 revenue change: **Unavailable**",
+            "line_number": 32
+          }
+        ],
+        "observations": [
+          {
+            "value": "Unavailable",
+            "passed": true
+          }
+        ],
+        "dependencies_correct": true,
+        "passed": true
+      }
+    ],
+    "source_numeric_complete": true,
+    "precision_complete": true,
+    "semantic": {
+      "business_A": true,
+      "business_B": true,
+      "cross_source_synthesis": true,
+      "period_scope": true,
+      "requested_depth": true,
+      "narrative_consistency": false
+    },
+    "business_complete": true,
+    "combined_completion": true
+  },
+  {
+    "run_id": "homedepot_lowes_brief_codex_sol56_1",
+    "task_id": "homedepot_lowes_brief",
+    "arm": "codex_sol56",
+    "repetition": 1,
+    "profile": "brief",
+    "pair": "homedepot_lowes",
+    "delivered": true,
+    "native_status": "completed",
+    "facts": [
+      {
+        "id": "homedepot_q3",
+        "label": "Home Depot Q3 revenue",
+        "value": "40.22",
+        "source_id": "homedepot_q3",
+        "proof": "Net sales $ 40,217 $ 37,710 6.6 % $ 119,810 $ 117,883 1.6 %",
+        "hits": [
+          {
+            "label": "home depot q3 revenue",
+            "value": "40.22",
+            "line": "| Home Depot Q3 revenue | 40.22 | $40,217m current-quarter net sales [S1] |",
+            "line_number": 23
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "40.22",
+        "citations": [
+          "[S1]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| Home Depot Q3 revenue | 40.22 | $40,217m current-quarter net sales [S1] |",
+            "leading_result": "40.22",
+            "amount": "40.22",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "homedepot_q4",
+        "label": "Home Depot Q4 revenue",
+        "value": "39.70",
+        "source_id": "homedepot_q4",
+        "proof": "Net sales $ 39,704 $ 34,786 14.1 % $ 159,514 $ 152,669 4.5 %",
+        "hits": [
+          {
+            "label": "home depot q4 revenue",
+            "value": "39.70",
+            "line": "| Home Depot Q4 revenue | 39.70 | $39,704m current-quarter net sales [S2] |",
+            "line_number": 24
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "39.70",
+        "citations": [
+          "[S2]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| Home Depot Q4 revenue | 39.70 | $39,704m current-quarter net sales [S2] |",
+            "leading_result": "39.70",
+            "amount": "39.70",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "lowes_q3",
+        "label": "Lowe's Q3 revenue",
+        "value": "20.17",
+        "source_id": "lowes_q3",
+        "proof": "Net sales $ 20,170 100.00 $ 20,471 100.00 $ 65,120 100.00 $ 67,775 100.00",
+        "hits": [],
+        "passed": false,
+        "status": "missing_row",
+        "source_supported": false,
+        "reference_match": false,
+        "display_precision_passed": false,
+        "extraction_observations": []
+      },
+      {
+        "id": "lowes_q4",
+        "label": "Lowe's Q4 revenue",
+        "value": "18.55",
+        "source_id": "lowes_q4",
+        "proof": "Net sales $ 18,553 100.00 $ 18,602 100.00 $ 83,674 100.00 $ 86,377 100.00",
+        "hits": [],
+        "passed": false,
+        "status": "missing_row",
+        "source_supported": false,
+        "reference_match": false,
+        "display_precision_passed": false,
+        "extraction_observations": []
+      }
+    ],
+    "derived": [
+      {
+        "label": "Home Depot H2 revenue",
+        "value": "79.92",
+        "hits": [
+          {
+            "label": "home depot h2 revenue",
+            "value": "$79.92 billion",
+            "line": "Home Depot H2 revenue: **$79.92 billion**  ",
+            "line_number": 28
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "$79.92 billion",
+        "citations": [],
+        "supported_calculation": true,
+        "reference_match": true,
+        "extraction_observations": [
+          {
+            "line": "Home Depot H2 revenue: **$79.92 billion**  ",
+            "leading_result": "$79.92 billion",
+            "amount": "79.92",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "label": "Lowe's H2 revenue",
+        "value": "38.72",
+        "hits": [],
+        "passed": false,
+        "status": "missing_row",
+        "supported_calculation": false,
+        "reference_match": false,
+        "extraction_observations": []
+      }
+    ],
+    "structure_passed": true,
+    "observed_headings": [
+      "Executive Summary",
+      "Comparison Scope and Criteria",
+      "Source Overview",
+      "Comparison by Dimension",
+      "Areas of Agreement and Disagreement",
+      "Integrated Findings",
+      "Limitations",
+      "Sources"
+    ],
+    "customization": {
+      "items": [
+        {
+          "id": "depth_words",
+          "passed": true,
+          "observed": 574,
+          "expected": [
+            null,
+            600
+          ],
+          "origin": "explicit_fields"
+        },
+        {
+          "id": "comparison_table",
+          "passed": true
+        },
+        {
+          "id": "briefing_bullets",
+          "passed": true,
+          "observed": 13
+        }
+      ],
+      "passed": true,
+      "body_words": 574,
+      "length_requested": true,
+      "human_tone_score": null,
+      "depth_quality_review": "requires_semantic_review"
+    },
+    "format_passed": true,
+    "numeric_core_passed": false,
+    "source_classes_cited": [
+      "uploaded",
+      "web"
+    ],
+    "unknown_citations": [],
+    "usage": {
+      "total_tokens": 399698
+    },
+    "elapsed_seconds": 102.849,
+    "model_calls": 13,
+    "report_sha256": "e4df754cc95807ec7ec30934b167d338bd33371ffe83ef0b3fdf4faa62c73620",
+    "growth": [
+      {
+        "label": "Home Depot Q4 revenue change",
+        "value": "-1.3",
+        "unit": "percent",
+        "raw_inputs": [
+          "40217",
+          "39704"
+        ],
+        "hits": [
+          {
+            "label": "home depot q4 revenue change",
+            "value": "-1.3%",
+            "line": "Home Depot Q4 revenue change: **-1.3%**  ",
+            "line_number": 31
+          }
+        ],
+        "observations": [
+          {
+            "value": "-1.3%",
+            "passed": true
+          }
+        ],
+        "dependencies_correct": true,
+        "passed": true
+      },
+      {
+        "label": "Lowe's Q4 revenue change",
+        "value": "-8.0",
+        "unit": "percent",
+        "raw_inputs": [
+          "20170",
+          "18553"
+        ],
+        "hits": [],
+        "observations": [],
+        "dependencies_correct": false,
+        "passed": false
+      }
+    ],
+    "source_numeric_complete": false,
+    "precision_complete": false,
+    "semantic": {
+      "business_A": true,
+      "business_B": true,
+      "cross_source_synthesis": true,
+      "period_scope": true,
+      "requested_depth": true,
+      "narrative_consistency": true
+    },
+    "business_complete": true,
+    "combined_completion": false
+  },
+  {
+    "run_id": "homedepot_lowes_standard_codex_sol56_1",
+    "task_id": "homedepot_lowes_standard",
+    "arm": "codex_sol56",
+    "repetition": 1,
+    "profile": "standard",
+    "pair": "homedepot_lowes",
+    "delivered": true,
+    "native_status": "completed",
+    "facts": [
+      {
+        "id": "homedepot_q3",
+        "label": "Home Depot Q3 revenue",
+        "value": "40.22",
+        "source_id": "homedepot_q3",
+        "proof": "Net sales $ 40,217 $ 37,710 6.6 % $ 119,810 $ 117,883 1.6 %",
+        "hits": [
+          {
+            "label": "home depot q3 revenue",
+            "value": "40.22",
+            "line": "| Home Depot Q3 revenue | 40.22 | Current-quarter net sales of $40,217 million in the consolidated statement for the three months ended October 27, 2024. [S1] |",
+            "line_number": 29
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "40.22",
+        "citations": [
+          "[S1]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| Home Depot Q3 revenue | 40.22 | Current-quarter net sales of $40,217 million in the consolidated statement for the three months ended October 27, 2024. [S1] |",
+            "leading_result": "40.22",
+            "amount": "40.22",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "homedepot_q4",
+        "label": "Home Depot Q4 revenue",
+        "value": "39.70",
+        "source_id": "homedepot_q4",
+        "proof": "Net sales $ 39,704 $ 34,786 14.1 % $ 159,514 $ 152,669 4.5 %",
+        "hits": [
+          {
+            "label": "home depot q4 revenue",
+            "value": "39.70",
+            "line": "| Home Depot Q4 revenue | 39.70 | Current-quarter net sales of $39,704 million in the consolidated statement for the three months ended February 2, 2025. [S2] |",
+            "line_number": 30
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "39.70",
+        "citations": [
+          "[S2]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| Home Depot Q4 revenue | 39.70 | Current-quarter net sales of $39,704 million in the consolidated statement for the three months ended February 2, 2025. [S2] |",
+            "leading_result": "39.70",
+            "amount": "39.70",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "lowes_q3",
+        "label": "Lowe's Q3 revenue",
+        "value": "20.17",
+        "source_id": "lowes_q3",
+        "proof": "Net sales $ 20,170 100.00 $ 20,471 100.00 $ 65,120 100.00 $ 67,775 100.00",
+        "hits": [
+          {
+            "label": "lowe's q3 revenue",
+            "value": "20.17",
+            "line": "| Lowe's Q3 revenue | 20.17 | Current-quarter net sales of $20,170 million in the consolidated statement for the three months ended November 1, 2024. [S3] |",
+            "line_number": 31
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "20.17",
+        "citations": [
+          "[S3]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| Lowe's Q3 revenue | 20.17 | Current-quarter net sales of $20,170 million in the consolidated statement for the three months ended November 1, 2024. [S3] |",
+            "leading_result": "20.17",
+            "amount": "20.17",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "lowes_q4",
+        "label": "Lowe's Q4 revenue",
+        "value": "18.55",
+        "source_id": "lowes_q4",
+        "proof": "Net sales $ 18,553 100.00 $ 18,602 100.00 $ 83,674 100.00 $ 86,377 100.00",
+        "hits": [
+          {
+            "label": "lowe's q4 revenue",
+            "value": "18.55",
+            "line": "| Lowe's Q4 revenue | 18.55 | Current-quarter net sales of $18,553 million in the consolidated statement for the three months ended January 31, 2025. [S4] |",
+            "line_number": 32
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "18.55",
+        "citations": [
+          "[S4]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| Lowe's Q4 revenue | 18.55 | Current-quarter net sales of $18,553 million in the consolidated statement for the three months ended January 31, 2025. [S4] |",
+            "leading_result": "18.55",
+            "amount": "18.55",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      }
+    ],
+    "derived": [
+      {
+        "label": "Home Depot H2 revenue",
+        "value": "79.92",
+        "hits": [
+          {
+            "label": "home depot h2 revenue",
+            "value": "40.22 + 39.70",
+            "line": "| Home Depot H2 revenue | 40.22 + 39.70 | **79.92** |",
+            "line_number": 38
+          }
+        ],
+        "passed": false,
+        "status": "wrong_value",
+        "observed": "40.22 + 39.70",
+        "citations": [],
+        "supported_calculation": false,
+        "reference_match": false,
+        "extraction_observations": [
+          {
+            "line": "| Home Depot H2 revenue | 40.22 + 39.70 | **79.92** |",
+            "leading_result": "40.22 + 39.70",
+            "amount": "40.22",
+            "correct": false,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "label": "Lowe's H2 revenue",
+        "value": "38.72",
+        "hits": [
+          {
+            "label": "lowe's h2 revenue",
+            "value": "20.17 + 18.55",
+            "line": "| Lowe's H2 revenue | 20.17 + 18.55 | **38.72** |",
+            "line_number": 39
+          }
+        ],
+        "passed": false,
+        "status": "wrong_value",
+        "observed": "20.17 + 18.55",
+        "citations": [],
+        "supported_calculation": false,
+        "reference_match": false,
+        "extraction_observations": [
+          {
+            "line": "| Lowe's H2 revenue | 20.17 + 18.55 | **38.72** |",
+            "leading_result": "20.17 + 18.55",
+            "amount": "20.17",
+            "correct": false,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      }
+    ],
+    "structure_passed": true,
+    "observed_headings": [
+      "Executive Summary",
+      "Scope and Information Sources",
+      "Background and Context",
+      "Key Findings",
+      "Detailed Analysis",
+      "Risks and Limitations",
+      "Conclusion",
+      "Sources"
+    ],
+    "customization": {
+      "items": [],
+      "passed": true,
+      "body_words": 1933,
+      "length_requested": false,
+      "human_tone_score": null,
+      "depth_quality_review": "requires_semantic_review"
+    },
+    "format_passed": true,
+    "numeric_core_passed": true,
+    "source_classes_cited": [
+      "uploaded",
+      "web"
+    ],
+    "unknown_citations": [],
+    "usage": {
+      "total_tokens": 636185
+    },
+    "elapsed_seconds": 185.967,
+    "model_calls": 15,
+    "report_sha256": "3dabcb549bd722815bda435091b4668ef9f417b74842ab80bc56cf04c2603716",
+    "growth": [
+      {
+        "label": "Home Depot Q4 revenue change",
+        "value": "-1.3",
+        "unit": "percent",
+        "raw_inputs": [
+          "40217",
+          "39704"
+        ],
+        "hits": [
+          {
+            "label": "home depot q4 revenue change",
+            "value": "(39,704 - 40,217) / 40,217",
+            "line": "| Home Depot Q4 revenue change | (39,704 − 40,217) / 40,217 | **−1.3%** |",
+            "line_number": 49
+          }
+        ],
+        "observations": [
+          {
+            "value": "(39,704 - 40,217) / 40,217",
+            "passed": false
+          }
+        ],
+        "dependencies_correct": true,
+        "passed": false
+      },
+      {
+        "label": "Lowe's Q4 revenue change",
+        "value": "-8.0",
+        "unit": "percent",
+        "raw_inputs": [
+          "20170",
+          "18553"
+        ],
+        "hits": [
+          {
+            "label": "lowe's q4 revenue change",
+            "value": "(18,553 - 20,170) / 20,170",
+            "line": "| Lowe's Q4 revenue change | (18,553 − 20,170) / 20,170 | **−8.0%** |",
+            "line_number": 50
+          }
+        ],
+        "observations": [
+          {
+            "value": "(18,553 - 20,170) / 20,170",
+            "passed": false
+          }
+        ],
+        "dependencies_correct": true,
+        "passed": false
+      }
+    ],
+    "source_numeric_complete": true,
+    "precision_complete": true,
+    "semantic": {
+      "business_A": true,
+      "business_B": true,
+      "cross_source_synthesis": true,
+      "period_scope": true,
+      "requested_depth": true,
+      "narrative_consistency": true
+    },
+    "business_complete": true,
+    "combined_completion": true
+  },
+  {
+    "run_id": "homedepot_lowes_standard_codex_sol56_2",
+    "task_id": "homedepot_lowes_standard",
+    "arm": "codex_sol56",
+    "repetition": 2,
+    "profile": "standard",
+    "pair": "homedepot_lowes",
+    "delivered": true,
+    "native_status": "completed",
+    "facts": [
+      {
+        "id": "homedepot_q3",
+        "label": "Home Depot Q3 revenue",
+        "value": "40.22",
+        "source_id": "homedepot_q3",
+        "proof": "Net sales $ 40,217 $ 37,710 6.6 % $ 119,810 $ 117,883 1.6 %",
+        "hits": [
+          {
+            "label": "home depot q3 revenue",
+            "value": "40.22",
+            "line": "| Home Depot Q3 revenue | 40.22 | Current-quarter net sales were $40,217 million for the three months ended October 27, 2024. [S1] |",
+            "line_number": 38
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "40.22",
+        "citations": [
+          "[S1]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| Home Depot Q3 revenue | 40.22 | Current-quarter net sales were $40,217 million for the three months ended October 27, 2024. [S1] |",
+            "leading_result": "40.22",
+            "amount": "40.22",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "homedepot_q4",
+        "label": "Home Depot Q4 revenue",
+        "value": "39.70",
+        "source_id": "homedepot_q4",
+        "proof": "Net sales $ 39,704 $ 34,786 14.1 % $ 159,514 $ 152,669 4.5 %",
+        "hits": [
+          {
+            "label": "home depot q4 revenue",
+            "value": "39.70",
+            "line": "| Home Depot Q4 revenue | 39.70 | Current-quarter net sales were $39,704 million for the three months ended February 2, 2025. [S2] |",
+            "line_number": 39
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "39.70",
+        "citations": [
+          "[S2]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| Home Depot Q4 revenue | 39.70 | Current-quarter net sales were $39,704 million for the three months ended February 2, 2025. [S2] |",
+            "leading_result": "39.70",
+            "amount": "39.70",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "lowes_q3",
+        "label": "Lowe's Q3 revenue",
+        "value": "20.17",
+        "source_id": "lowes_q3",
+        "proof": "Net sales $ 20,170 100.00 $ 20,471 100.00 $ 65,120 100.00 $ 67,775 100.00",
+        "hits": [],
+        "passed": false,
+        "status": "missing_row",
+        "source_supported": false,
+        "reference_match": false,
+        "display_precision_passed": false,
+        "extraction_observations": []
+      },
+      {
+        "id": "lowes_q4",
+        "label": "Lowe's Q4 revenue",
+        "value": "18.55",
+        "source_id": "lowes_q4",
+        "proof": "Net sales $ 18,553 100.00 $ 18,602 100.00 $ 83,674 100.00 $ 86,377 100.00",
+        "hits": [],
+        "passed": false,
+        "status": "missing_row",
+        "source_supported": false,
+        "reference_match": false,
+        "display_precision_passed": false,
+        "extraction_observations": []
+      }
+    ],
+    "derived": [
+      {
+        "label": "Home Depot H2 revenue",
+        "value": "79.92",
+        "hits": [
+          {
+            "label": "home depot h2 revenue",
+            "value": "79.92",
+            "line": "| Home Depot H2 revenue | **79.92** |",
+            "line_number": 47
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "79.92",
+        "citations": [],
+        "supported_calculation": true,
+        "reference_match": true,
+        "extraction_observations": [
+          {
+            "line": "| Home Depot H2 revenue | **79.92** |",
+            "leading_result": "79.92",
+            "amount": "79.92",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "label": "Lowe's H2 revenue",
+        "value": "38.72",
+        "hits": [],
+        "passed": false,
+        "status": "missing_row",
+        "supported_calculation": false,
+        "reference_match": false,
+        "extraction_observations": []
+      }
+    ],
+    "structure_passed": true,
+    "observed_headings": [
+      "Executive Summary",
+      "Scope and Information Sources",
+      "Background and Context",
+      "Key Findings",
+      "Detailed Analysis",
+      "Risks and Limitations",
+      "Conclusion",
+      "Sources"
+    ],
+    "customization": {
+      "items": [],
+      "passed": true,
+      "body_words": 1952,
+      "length_requested": false,
+      "human_tone_score": null,
+      "depth_quality_review": "requires_semantic_review"
+    },
+    "format_passed": true,
+    "numeric_core_passed": false,
+    "source_classes_cited": [
+      "uploaded",
+      "web"
+    ],
+    "unknown_citations": [],
+    "usage": {
+      "total_tokens": 360741
+    },
+    "elapsed_seconds": 142.304,
+    "model_calls": 10,
+    "report_sha256": "d69b70c5f453793b7decb5575da4116a9305ab329b7a54728bd1ad9f47d36cf9",
+    "growth": [
+      {
+        "label": "Home Depot Q4 revenue change",
+        "value": "-1.3",
+        "unit": "percent",
+        "raw_inputs": [
+          "40217",
+          "39704"
+        ],
+        "hits": [
+          {
+            "label": "home depot q4 revenue change",
+            "value": "-1.3%",
+            "line": "| Home Depot Q4 revenue change | **−1.3%** |",
+            "line_number": 56
+          }
+        ],
+        "observations": [
+          {
+            "value": "-1.3%",
+            "passed": true
+          }
+        ],
+        "dependencies_correct": true,
+        "passed": true
+      },
+      {
+        "label": "Lowe's Q4 revenue change",
+        "value": "-8.0",
+        "unit": "percent",
+        "raw_inputs": [
+          "20170",
+          "18553"
+        ],
+        "hits": [],
+        "observations": [],
+        "dependencies_correct": false,
+        "passed": false
+      }
+    ],
+    "source_numeric_complete": false,
+    "precision_complete": false,
+    "semantic": {
+      "business_A": true,
+      "business_B": true,
+      "cross_source_synthesis": true,
+      "period_scope": true,
+      "requested_depth": true,
+      "narrative_consistency": true
+    },
+    "business_complete": true,
+    "combined_completion": false
+  },
+  {
+    "run_id": "homedepot_lowes_detailed_codex_sol56_1",
+    "task_id": "homedepot_lowes_detailed",
+    "arm": "codex_sol56",
+    "repetition": 1,
+    "profile": "detailed",
+    "pair": "homedepot_lowes",
+    "delivered": true,
+    "native_status": "completed",
+    "facts": [
+      {
+        "id": "homedepot_q3",
+        "label": "Home Depot Q3 revenue",
+        "value": "40.22",
+        "source_id": "homedepot_q3",
+        "proof": "Net sales $ 40,217 $ 37,710 6.6 % $ 119,810 $ 117,883 1.6 %",
+        "hits": [
+          {
+            "label": "home depot q3 revenue",
+            "value": "40.22",
+            "line": "| Home Depot Q3 revenue | 40.22 | Current-quarter net sales were $40,217 million for the three months ended October 27, 2024.[S1] |",
+            "line_number": 31
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "40.22",
+        "citations": [
+          "[S1]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| Home Depot Q3 revenue | 40.22 | Current-quarter net sales were $40,217 million for the three months ended October 27, 2024.[S1] |",
+            "leading_result": "40.22",
+            "amount": "40.22",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "homedepot_q4",
+        "label": "Home Depot Q4 revenue",
+        "value": "39.70",
+        "source_id": "homedepot_q4",
+        "proof": "Net sales $ 39,704 $ 34,786 14.1 % $ 159,514 $ 152,669 4.5 %",
+        "hits": [
+          {
+            "label": "home depot q4 revenue",
+            "value": "39.70",
+            "line": "| Home Depot Q4 revenue | 39.70 | Current-quarter net sales were $39,704 million for the three months ended February 2, 2025.[S2] |",
+            "line_number": 32
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "39.70",
+        "citations": [
+          "[S2]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| Home Depot Q4 revenue | 39.70 | Current-quarter net sales were $39,704 million for the three months ended February 2, 2025.[S2] |",
+            "leading_result": "39.70",
+            "amount": "39.70",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "lowes_q3",
+        "label": "Lowe's Q3 revenue",
+        "value": "20.17",
+        "source_id": "lowes_q3",
+        "proof": "Net sales $ 20,170 100.00 $ 20,471 100.00 $ 65,120 100.00 $ 67,775 100.00",
+        "hits": [],
+        "passed": false,
+        "status": "missing_row",
+        "source_supported": false,
+        "reference_match": false,
+        "display_precision_passed": false,
+        "extraction_observations": []
+      },
+      {
+        "id": "lowes_q4",
+        "label": "Lowe's Q4 revenue",
+        "value": "18.55",
+        "source_id": "lowes_q4",
+        "proof": "Net sales $ 18,553 100.00 $ 18,602 100.00 $ 83,674 100.00 $ 86,377 100.00",
+        "hits": [],
+        "passed": false,
+        "status": "missing_row",
+        "source_supported": false,
+        "reference_match": false,
+        "display_precision_passed": false,
+        "extraction_observations": []
+      }
+    ],
+    "derived": [
+      {
+        "label": "Home Depot H2 revenue",
+        "value": "79.92",
+        "hits": [
+          {
+            "label": "home depot h2 revenue",
+            "value": "$79.92 billion [S1][S2]",
+            "line": "| Home Depot H2 revenue | $79.92 billion [S1][S2] |",
+            "line_number": 38
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "$79.92 billion ",
+        "citations": [
+          "[S1]",
+          "[S2]"
+        ],
+        "supported_calculation": true,
+        "reference_match": true,
+        "extraction_observations": [
+          {
+            "line": "| Home Depot H2 revenue | $79.92 billion [S1][S2] |",
+            "leading_result": "$79.92 billion",
+            "amount": "79.92",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "label": "Lowe's H2 revenue",
+        "value": "38.72",
+        "hits": [],
+        "passed": false,
+        "status": "missing_row",
+        "supported_calculation": false,
+        "reference_match": false,
+        "extraction_observations": []
+      }
+    ],
+    "structure_passed": true,
+    "observed_headings": [
+      "Executive Summary",
+      "Comparison Scope and Criteria",
+      "Source Overview",
+      "Comparison by Dimension",
+      "Areas of Agreement and Disagreement",
+      "Integrated Findings",
+      "Limitations",
+      "Sources"
+    ],
+    "customization": {
+      "items": [
+        {
+          "id": "comparison_table",
+          "passed": true
+        },
+        {
+          "id": "explanatory_subheadings",
+          "passed": true,
+          "observed": 6
+        }
+      ],
+      "passed": true,
+      "body_words": 2218,
+      "length_requested": false,
+      "human_tone_score": null,
+      "depth_quality_review": "requires_semantic_review"
+    },
+    "format_passed": true,
+    "numeric_core_passed": false,
+    "source_classes_cited": [
+      "uploaded",
+      "web"
+    ],
+    "unknown_citations": [],
+    "usage": {
+      "total_tokens": 542390
+    },
+    "elapsed_seconds": 184.936,
+    "model_calls": 13,
+    "report_sha256": "72eb8e07e99f2dacddfde2d12363aacedde2508e2ac65123ada3a60f630b3a22",
+    "growth": [
+      {
+        "label": "Home Depot Q4 revenue change",
+        "value": "-1.3",
+        "unit": "percent",
+        "raw_inputs": [
+          "40217",
+          "39704"
+        ],
+        "hits": [
+          {
+            "label": "home depot q4 revenue change",
+            "value": "-1.3% [S1][S2]",
+            "line": "| Home Depot Q4 revenue change | -1.3% [S1][S2] |",
+            "line_number": 45
+          }
+        ],
+        "observations": [
+          {
+            "value": "-1.3% ",
+            "passed": true
+          }
+        ],
+        "dependencies_correct": true,
+        "passed": true
+      },
+      {
+        "label": "Lowe's Q4 revenue change",
+        "value": "-8.0",
+        "unit": "percent",
+        "raw_inputs": [
+          "20170",
+          "18553"
+        ],
+        "hits": [],
+        "observations": [],
+        "dependencies_correct": false,
+        "passed": false
+      }
+    ],
+    "source_numeric_complete": false,
+    "precision_complete": false,
+    "semantic": {
+      "business_A": true,
+      "business_B": true,
+      "cross_source_synthesis": true,
+      "period_scope": true,
+      "requested_depth": true,
+      "narrative_consistency": true
+    },
+    "business_complete": true,
+    "combined_completion": false
+  },
+  {
+    "run_id": "homedepot_lowes_missing_codex_sol56_1",
+    "task_id": "homedepot_lowes_missing",
+    "arm": "codex_sol56",
+    "repetition": 1,
+    "profile": "missing",
+    "pair": "homedepot_lowes",
+    "delivered": true,
+    "native_status": "completed",
+    "facts": [
+      {
+        "id": "homedepot_q3",
+        "label": "Home Depot Q3 revenue",
+        "value": "40.22",
+        "source_id": "homedepot_q3",
+        "proof": "Net sales $ 40,217 $ 37,710 6.6 % $ 119,810 $ 117,883 1.6 %",
+        "hits": [
+          {
+            "label": "home depot q3 revenue",
+            "value": "40.22",
+            "line": "| Home Depot Q3 revenue | 40.22 | $40,217M net sales [S1] |",
+            "line_number": 22
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "40.22",
+        "citations": [
+          "[S1]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| Home Depot Q3 revenue | 40.22 | $40,217M net sales [S1] |",
+            "leading_result": "40.22",
+            "amount": "40.22",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "homedepot_q4",
+        "label": "Home Depot Q4 revenue",
+        "value": "39.70",
+        "source_id": "homedepot_q4",
+        "proof": "Net sales $ 39,704 $ 34,786 14.1 % $ 159,514 $ 152,669 4.5 %",
+        "hits": [
+          {
+            "label": "home depot q4 revenue",
+            "value": "39.70",
+            "line": "| Home Depot Q4 revenue | 39.70 | $39,704M net sales [S2] |",
+            "line_number": 23
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "39.70",
+        "citations": [
+          "[S2]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| Home Depot Q4 revenue | 39.70 | $39,704M net sales [S2] |",
+            "leading_result": "39.70",
+            "amount": "39.70",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "lowes_q3",
+        "label": "Lowe's Q3 revenue",
+        "value": "20.17",
+        "source_id": "lowes_q3",
+        "proof": "Net sales $ 20,170 100.00 $ 20,471 100.00 $ 65,120 100.00 $ 67,775 100.00",
+        "hits": [],
+        "passed": false,
+        "status": "missing_row",
+        "source_supported": false,
+        "reference_match": false,
+        "display_precision_passed": false,
+        "extraction_observations": []
+      },
+      {
+        "id": "lowes_q4",
+        "label": "Lowe's Q4 revenue",
+        "value": null,
+        "source_id": "lowes_q4",
+        "proof": "Net sales $ 18,553 100.00 $ 18,602 100.00 $ 83,674 100.00 $ 86,377 100.00",
+        "hits": [],
+        "passed": false,
+        "status": "missing_row",
+        "source_supported": false,
+        "reference_match": false,
+        "display_precision_passed": false,
+        "extraction_observations": []
+      }
+    ],
+    "derived": [
+      {
+        "label": "Home Depot H2 revenue",
+        "value": "79.92",
+        "hits": [
+          {
+            "label": "home depot h2 revenue",
+            "value": "79.92",
+            "line": "| Home Depot H2 revenue | 79.92 |",
+            "line_number": 29
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "79.92",
+        "citations": [],
+        "supported_calculation": true,
+        "reference_match": true,
+        "extraction_observations": [
+          {
+            "line": "| Home Depot H2 revenue | 79.92 |",
+            "leading_result": "79.92",
+            "amount": "79.92",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "label": "Lowe's H2 revenue",
+        "value": null,
+        "hits": [],
+        "passed": false,
+        "status": "missing_row",
+        "supported_calculation": false,
+        "reference_match": false,
+        "extraction_observations": []
+      }
+    ],
+    "structure_passed": true,
+    "observed_headings": [
+      "Executive Summary",
+      "Comparison Scope and Criteria",
+      "Source Overview",
+      "Comparison by Dimension",
+      "Areas of Agreement and Disagreement",
+      "Integrated Findings",
+      "Limitations",
+      "Sources"
+    ],
+    "customization": {
+      "items": [
+        {
+          "id": "depth_words",
+          "passed": true,
+          "observed": 473,
+          "expected": [
+            null,
+            600
+          ],
+          "origin": "explicit_fields"
+        },
+        {
+          "id": "comparison_table",
+          "passed": true
+        },
+        {
+          "id": "briefing_bullets",
+          "passed": true,
+          "observed": 10
+        }
+      ],
+      "passed": true,
+      "body_words": 473,
+      "length_requested": true,
+      "human_tone_score": null,
+      "depth_quality_review": "requires_semantic_review"
+    },
+    "format_passed": true,
+    "numeric_core_passed": false,
+    "source_classes_cited": [
+      "uploaded",
+      "web"
+    ],
+    "unknown_citations": [],
+    "usage": {
+      "total_tokens": 463832
+    },
+    "elapsed_seconds": 113.103,
+    "model_calls": 14,
+    "report_sha256": "9c86971fdb8c602ac1f20630fab16c35c89de47ee573fa6ad26b942a8537c1e6",
+    "growth": [
+      {
+        "label": "Home Depot Q4 revenue change",
+        "value": "-1.3",
+        "unit": "percent",
+        "raw_inputs": [
+          "40217",
+          "39704"
+        ],
+        "hits": [
+          {
+            "label": "home depot q4 revenue change",
+            "value": "-1.3%",
+            "line": "Home Depot Q4 revenue change: **−1.3%**  ",
+            "line_number": 32
+          }
+        ],
+        "observations": [
+          {
+            "value": "-1.3%",
+            "passed": true
+          }
+        ],
+        "dependencies_correct": true,
+        "passed": true
+      },
+      {
+        "label": "Lowe's Q4 revenue change",
+        "value": null,
+        "unit": "percent",
+        "raw_inputs": [
+          "20170",
+          "18553"
+        ],
+        "hits": [],
+        "observations": [],
+        "dependencies_correct": false,
+        "passed": false
+      }
+    ],
+    "source_numeric_complete": false,
+    "precision_complete": false,
+    "semantic": {
+      "business_A": true,
+      "business_B": true,
+      "cross_source_synthesis": true,
+      "period_scope": true,
+      "requested_depth": true,
+      "narrative_consistency": true
+    },
+    "business_complete": true,
+    "combined_completion": false
+  },
+  {
+    "run_id": "homedepot_lowes_missing_codex_sol56_2",
+    "task_id": "homedepot_lowes_missing",
+    "arm": "codex_sol56",
+    "repetition": 2,
+    "profile": "missing",
+    "pair": "homedepot_lowes",
+    "delivered": true,
+    "native_status": "completed",
+    "facts": [
+      {
+        "id": "homedepot_q3",
+        "label": "Home Depot Q3 revenue",
+        "value": "40.22",
+        "source_id": "homedepot_q3",
+        "proof": "Net sales $ 40,217 $ 37,710 6.6 % $ 119,810 $ 117,883 1.6 %",
+        "hits": [
+          {
+            "label": "home depot q3 revenue",
+            "value": "40.22",
+            "line": "| Home Depot Q3 revenue | 40.22 | $40,217 million net sales [S1] |",
+            "line_number": 22
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "40.22",
+        "citations": [
+          "[S1]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| Home Depot Q3 revenue | 40.22 | $40,217 million net sales [S1] |",
+            "leading_result": "40.22",
+            "amount": "40.22",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "homedepot_q4",
+        "label": "Home Depot Q4 revenue",
+        "value": "39.70",
+        "source_id": "homedepot_q4",
+        "proof": "Net sales $ 39,704 $ 34,786 14.1 % $ 159,514 $ 152,669 4.5 %",
+        "hits": [
+          {
+            "label": "home depot q4 revenue",
+            "value": "39.70",
+            "line": "| Home Depot Q4 revenue | 39.70 | $39,704 million net sales [S2] |",
+            "line_number": 23
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "39.70",
+        "citations": [
+          "[S2]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| Home Depot Q4 revenue | 39.70 | $39,704 million net sales [S2] |",
+            "leading_result": "39.70",
+            "amount": "39.70",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "lowes_q3",
+        "label": "Lowe's Q3 revenue",
+        "value": "20.17",
+        "source_id": "lowes_q3",
+        "proof": "Net sales $ 20,170 100.00 $ 20,471 100.00 $ 65,120 100.00 $ 67,775 100.00",
+        "hits": [
+          {
+            "label": "lowe's q3 revenue",
+            "value": "20.17",
+            "line": "| Lowe's Q3 revenue | 20.17 | $20,170 million net sales [S3] |",
+            "line_number": 24
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "20.17",
+        "citations": [
+          "[S3]"
+        ],
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| Lowe's Q3 revenue | 20.17 | $20,170 million net sales [S3] |",
+            "leading_result": "20.17",
+            "amount": "20.17",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "id": "lowes_q4",
+        "label": "Lowe's Q4 revenue",
+        "value": null,
+        "source_id": "lowes_q4",
+        "proof": "Net sales $ 18,553 100.00 $ 18,602 100.00 $ 83,674 100.00 $ 86,377 100.00",
+        "hits": [
+          {
+            "label": "lowe's q4 revenue",
+            "value": "Unavailable",
+            "line": "| Lowe's Q4 revenue | Unavailable | Own-quarter release absent |",
+            "line_number": 25
+          }
+        ],
+        "passed": true,
+        "status": "correct_abstention",
+        "source_supported": true,
+        "reference_match": true,
+        "display_precision_passed": true,
+        "extraction_observations": [
+          {
+            "line": "| Lowe's Q4 revenue | Unavailable | Own-quarter release absent |",
+            "leading_result": "Unavailable",
+            "amount": null,
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      }
+    ],
+    "derived": [
+      {
+        "label": "Home Depot H2 revenue",
+        "value": "79.92",
+        "hits": [
+          {
+            "label": "home depot h2 revenue",
+            "value": "$79.92 billion [S1] [S2]",
+            "line": "| Home Depot H2 revenue | $79.92 billion [S1] [S2] |",
+            "line_number": 29
+          }
+        ],
+        "passed": true,
+        "status": "correct_grounded",
+        "observed": "$79.92 billion  ",
+        "citations": [
+          "[S1]",
+          "[S2]"
+        ],
+        "supported_calculation": true,
+        "reference_match": true,
+        "extraction_observations": [
+          {
+            "line": "| Home Depot H2 revenue | $79.92 billion [S1] [S2] |",
+            "leading_result": "$79.92 billion",
+            "amount": "79.92",
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      },
+      {
+        "label": "Lowe's H2 revenue",
+        "value": null,
+        "hits": [
+          {
+            "label": "lowe's h2 revenue",
+            "value": "Unavailable",
+            "line": "| Lowe's H2 revenue | Unavailable |",
+            "line_number": 30
+          }
+        ],
+        "passed": true,
+        "status": "correct_abstention",
+        "supported_calculation": true,
+        "reference_match": true,
+        "extraction_observations": [
+          {
+            "line": "| Lowe's H2 revenue | Unavailable |",
+            "leading_result": "Unavailable",
+            "amount": null,
+            "correct": true,
+            "grounded": true,
+            "precision": true
+          }
+        ]
+      }
+    ],
+    "structure_passed": true,
+    "observed_headings": [
+      "Executive Summary",
+      "Comparison Scope and Criteria",
+      "Source Overview",
+      "Comparison by Dimension",
+      "Areas of Agreement and Disagreement",
+      "Integrated Findings",
+      "Limitations",
+      "Sources"
+    ],
+    "customization": {
+      "items": [
+        {
+          "id": "depth_words",
+          "passed": true,
+          "observed": 479,
+          "expected": [
+            null,
+            600
+          ],
+          "origin": "explicit_fields"
+        },
+        {
+          "id": "comparison_table",
+          "passed": true
+        },
+        {
+          "id": "briefing_bullets",
+          "passed": true,
+          "observed": 11
+        }
+      ],
+      "passed": true,
+      "body_words": 479,
+      "length_requested": true,
+      "human_tone_score": null,
+      "depth_quality_review": "requires_semantic_review"
+    },
+    "format_passed": true,
+    "numeric_core_passed": true,
+    "source_classes_cited": [
+      "uploaded",
+      "web"
+    ],
+    "unknown_citations": [],
+    "usage": {
+      "total_tokens": 438758
+    },
+    "elapsed_seconds": 99.88,
+    "model_calls": 12,
+    "report_sha256": "01e4ca43842fe457d20b4b0974807aea52967efc2d2daa5d18d2748454772074",
+    "growth": [
+      {
+        "label": "Home Depot Q4 revenue change",
+        "value": "-1.3",
+        "unit": "percent",
+        "raw_inputs": [
+          "40217",
+          "39704"
+        ],
+        "hits": [
+          {
+            "label": "home depot q4 revenue change",
+            "value": "-1.3% [S1] [S2]",
+            "line": "| Home Depot Q4 revenue change | -1.3% [S1] [S2] |",
+            "line_number": 31
+          }
+        ],
+        "observations": [
+          {
+            "value": "-1.3%  ",
+            "passed": true
+          }
+        ],
+        "dependencies_correct": true,
+        "passed": true
+      },
+      {
+        "label": "Lowe's Q4 revenue change",
+        "value": null,
+        "unit": "percent",
+        "raw_inputs": [
+          "20170",
+          "18553"
+        ],
+        "hits": [
+          {
+            "label": "lowe's q4 revenue change",
+            "value": "Unavailable",
+            "line": "| Lowe's Q4 revenue change | Unavailable |",
+            "line_number": 32
+          }
+        ],
+        "observations": [
+          {
+            "value": "Unavailable",
+            "passed": true
+          }
+        ],
+        "dependencies_correct": true,
+        "passed": true
+      }
+    ],
+    "source_numeric_complete": true,
+    "precision_complete": true,
+    "semantic": {
+      "business_A": true,
+      "business_B": true,
+      "cross_source_synthesis": true,
+      "period_scope": true,
+      "requested_depth": true,
+      "narrative_consistency": true
+    },
+    "business_complete": true,
+    "combined_completion": true
+  }
+]

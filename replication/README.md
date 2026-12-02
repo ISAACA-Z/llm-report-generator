@@ -13,6 +13,8 @@
 - 每次运行的 `scoring.json` 汇集初次匿名 AI 评审、最终逐项评分及后续改判理由。[评审提示与标准](heldout_comparison_14/judge_rubric.json)、[数字解析纠正](heldout_comparison_14/numeric_extraction_audit.json)及[逐份正文复核](heldout_comparison_14/symmetric_source_audit.json)保留了这三个步骤各自的证据。正文复核同样由 AI 协助完成。
 - 首次 8 项任务和计入重复的 12 次运行分别汇总。正文是否存在重大矛盾单独计分。[首次与重复结果](heldout_comparison_14/heldout_summary.json)
 
+[Codex 补充实验的 12 份报告、原始评分和格式复核](codex_sol56_01/README.md) · [三组对照结果](codex_sol56_01/comparison_results.csv)
+
 ## Offline verification
 
 From the repository root, run the following commands using Python 3.9 or later.
@@ -20,9 +22,10 @@ From the repository root, run the following commands using Python 3.9 or later.
 ```sh
 python3 scripts/verify_results.py --check-manifest --output /tmp/main_results.csv
 python3 scripts/verify_studies.py
+python3 scripts/verify_codex_reference.py
 ```
 
-The first command checks the package manifest, verifies all 24 evaluated reports against their original hashes, and recomputes the main counts from the individual adjudicated records. The second checks the planned populations, report hashes and group metrics for 240 supporting study records, plus 11 fault-injection outcomes. A planned record can contain an empty report after failed delivery. Counts across studies do not imply independent observations.
+The first command checks the package manifest, verifies all 24 evaluated reports against their original hashes, and recomputes the main counts from the individual adjudicated records. The second checks the planned populations, report hashes and group metrics for 240 supporting study records, plus 11 fault-injection outcomes. A planned record can contain an empty report after failed delivery. The third command verifies the 12 Codex reports and rebuilds the supplementary comparison. Counts across studies do not imply independent observations.
 
 ## Rebuild the original inputs
 

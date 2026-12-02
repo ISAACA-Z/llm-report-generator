@@ -1,0 +1,362 @@
+[
+  {
+    "run_id": "servicenow_intuit_brief_codex_sol56_1",
+    "kind": "derived",
+    "label": "ServiceNow H2 revenue",
+    "field": "supported_calculation",
+    "before": false,
+    "after": true,
+    "gold": "5.76",
+    "lines": [
+      "| ServiceNow H2 revenue | USD 5.76 billion |"
+    ]
+  },
+  {
+    "run_id": "servicenow_intuit_brief_codex_sol56_1",
+    "kind": "derived",
+    "label": "Intuit H2 revenue",
+    "field": "supported_calculation",
+    "before": false,
+    "after": true,
+    "gold": "9.92",
+    "lines": [
+      "| Intuit H2 revenue | USD 9.92 billion |"
+    ]
+  },
+  {
+    "run_id": "homedepot_lowes_brief_codex_sol56_1",
+    "kind": "facts",
+    "label": "Lowe's Q3 revenue",
+    "field": "source_supported",
+    "before": false,
+    "after": true,
+    "gold": "20.17",
+    "lines": [
+      "| Lowe’s Q3 revenue | 20.17 | $20,170m current-quarter net sales [S3] |"
+    ]
+  },
+  {
+    "run_id": "homedepot_lowes_brief_codex_sol56_1",
+    "kind": "facts",
+    "label": "Lowe's Q3 revenue",
+    "field": "display_precision_passed",
+    "before": false,
+    "after": true,
+    "gold": "20.17",
+    "lines": [
+      "| Lowe’s Q3 revenue | 20.17 | $20,170m current-quarter net sales [S3] |"
+    ]
+  },
+  {
+    "run_id": "homedepot_lowes_brief_codex_sol56_1",
+    "kind": "facts",
+    "label": "Lowe's Q4 revenue",
+    "field": "source_supported",
+    "before": false,
+    "after": true,
+    "gold": "18.55",
+    "lines": [
+      "| Lowe’s Q4 revenue | 18.55 | $18,553m current-quarter net sales [S4] |"
+    ]
+  },
+  {
+    "run_id": "homedepot_lowes_brief_codex_sol56_1",
+    "kind": "facts",
+    "label": "Lowe's Q4 revenue",
+    "field": "display_precision_passed",
+    "before": false,
+    "after": true,
+    "gold": "18.55",
+    "lines": [
+      "| Lowe’s Q4 revenue | 18.55 | $18,553m current-quarter net sales [S4] |"
+    ]
+  },
+  {
+    "run_id": "homedepot_lowes_brief_codex_sol56_1",
+    "kind": "derived",
+    "label": "Lowe's H2 revenue",
+    "field": "supported_calculation",
+    "before": false,
+    "after": true,
+    "gold": "38.72",
+    "lines": [
+      "Lowe’s H2 revenue: **$38.72 billion**"
+    ]
+  },
+  {
+    "run_id": "homedepot_lowes_brief_codex_sol56_1",
+    "kind": "growth",
+    "label": "Lowe's Q4 revenue change",
+    "field": "passed",
+    "before": false,
+    "after": true,
+    "gold": "-8.0",
+    "lines": [
+      "Lowe’s Q4 revenue change: **-8.0%**"
+    ]
+  },
+  {
+    "run_id": "homedepot_lowes_standard_codex_sol56_1",
+    "kind": "derived",
+    "label": "Home Depot H2 revenue",
+    "field": "supported_calculation",
+    "before": false,
+    "after": true,
+    "gold": "79.92",
+    "lines": [
+      "| Home Depot H2 revenue | 40.22 + 39.70 | **79.92** |"
+    ]
+  },
+  {
+    "run_id": "homedepot_lowes_standard_codex_sol56_1",
+    "kind": "derived",
+    "label": "Lowe's H2 revenue",
+    "field": "supported_calculation",
+    "before": false,
+    "after": true,
+    "gold": "38.72",
+    "lines": [
+      "| Lowe's H2 revenue | 20.17 + 18.55 | **38.72** |"
+    ]
+  },
+  {
+    "run_id": "homedepot_lowes_standard_codex_sol56_1",
+    "kind": "growth",
+    "label": "Home Depot Q4 revenue change",
+    "field": "passed",
+    "before": false,
+    "after": true,
+    "gold": "-1.3",
+    "lines": [
+      "| Home Depot Q4 revenue change | (39,704 − 40,217) / 40,217 | **−1.3%** |"
+    ]
+  },
+  {
+    "run_id": "homedepot_lowes_standard_codex_sol56_1",
+    "kind": "growth",
+    "label": "Lowe's Q4 revenue change",
+    "field": "passed",
+    "before": false,
+    "after": true,
+    "gold": "-8.0",
+    "lines": [
+      "| Lowe's Q4 revenue change | (18,553 − 20,170) / 20,170 | **−8.0%** |"
+    ]
+  },
+  {
+    "run_id": "homedepot_lowes_standard_codex_sol56_2",
+    "kind": "facts",
+    "label": "Lowe's Q3 revenue",
+    "field": "source_supported",
+    "before": false,
+    "after": true,
+    "gold": "20.17",
+    "lines": [
+      "| Lowe’s Q3 revenue | 20.17 | Current-quarter net sales were $20,170 million for the three months ended November 1, 2024. [S3] |"
+    ]
+  },
+  {
+    "run_id": "homedepot_lowes_standard_codex_sol56_2",
+    "kind": "facts",
+    "label": "Lowe's Q3 revenue",
+    "field": "display_precision_passed",
+    "before": false,
+    "after": true,
+    "gold": "20.17",
+    "lines": [
+      "| Lowe’s Q3 revenue | 20.17 | Current-quarter net sales were $20,170 million for the three months ended November 1, 2024. [S3] |"
+    ]
+  },
+  {
+    "run_id": "homedepot_lowes_standard_codex_sol56_2",
+    "kind": "facts",
+    "label": "Lowe's Q4 revenue",
+    "field": "source_supported",
+    "before": false,
+    "after": true,
+    "gold": "18.55",
+    "lines": [
+      "| Lowe’s Q4 revenue | 18.55 | Current-quarter net sales were $18,553 million for the three months ended January 31, 2025. [S4] |"
+    ]
+  },
+  {
+    "run_id": "homedepot_lowes_standard_codex_sol56_2",
+    "kind": "facts",
+    "label": "Lowe's Q4 revenue",
+    "field": "display_precision_passed",
+    "before": false,
+    "after": true,
+    "gold": "18.55",
+    "lines": [
+      "| Lowe’s Q4 revenue | 18.55 | Current-quarter net sales were $18,553 million for the three months ended January 31, 2025. [S4] |"
+    ]
+  },
+  {
+    "run_id": "homedepot_lowes_standard_codex_sol56_2",
+    "kind": "derived",
+    "label": "Lowe's H2 revenue",
+    "field": "supported_calculation",
+    "before": false,
+    "after": true,
+    "gold": "38.72",
+    "lines": [
+      "| Lowe’s H2 revenue | **38.72** |"
+    ]
+  },
+  {
+    "run_id": "homedepot_lowes_standard_codex_sol56_2",
+    "kind": "growth",
+    "label": "Lowe's Q4 revenue change",
+    "field": "passed",
+    "before": false,
+    "after": true,
+    "gold": "-8.0",
+    "lines": [
+      "| Lowe’s Q4 revenue change | **−8.0%** |"
+    ]
+  },
+  {
+    "run_id": "homedepot_lowes_detailed_codex_sol56_1",
+    "kind": "facts",
+    "label": "Lowe's Q3 revenue",
+    "field": "source_supported",
+    "before": false,
+    "after": true,
+    "gold": "20.17",
+    "lines": [
+      "| Lowe’s Q3 revenue | 20.17 | Current-quarter net sales were $20,170 million for the three months ended November 1, 2024.[S3] |"
+    ]
+  },
+  {
+    "run_id": "homedepot_lowes_detailed_codex_sol56_1",
+    "kind": "facts",
+    "label": "Lowe's Q3 revenue",
+    "field": "display_precision_passed",
+    "before": false,
+    "after": true,
+    "gold": "20.17",
+    "lines": [
+      "| Lowe’s Q3 revenue | 20.17 | Current-quarter net sales were $20,170 million for the three months ended November 1, 2024.[S3] |"
+    ]
+  },
+  {
+    "run_id": "homedepot_lowes_detailed_codex_sol56_1",
+    "kind": "facts",
+    "label": "Lowe's Q4 revenue",
+    "field": "source_supported",
+    "before": false,
+    "after": true,
+    "gold": "18.55",
+    "lines": [
+      "| Lowe’s Q4 revenue | 18.55 | Current-quarter net sales were $18,553 million for the three months ended January 31, 2025.[S4] |"
+    ]
+  },
+  {
+    "run_id": "homedepot_lowes_detailed_codex_sol56_1",
+    "kind": "facts",
+    "label": "Lowe's Q4 revenue",
+    "field": "display_precision_passed",
+    "before": false,
+    "after": true,
+    "gold": "18.55",
+    "lines": [
+      "| Lowe’s Q4 revenue | 18.55 | Current-quarter net sales were $18,553 million for the three months ended January 31, 2025.[S4] |"
+    ]
+  },
+  {
+    "run_id": "homedepot_lowes_detailed_codex_sol56_1",
+    "kind": "derived",
+    "label": "Lowe's H2 revenue",
+    "field": "supported_calculation",
+    "before": false,
+    "after": true,
+    "gold": "38.72",
+    "lines": [
+      "| Lowe’s H2 revenue | $38.72 billion [S3][S4] |"
+    ]
+  },
+  {
+    "run_id": "homedepot_lowes_detailed_codex_sol56_1",
+    "kind": "growth",
+    "label": "Lowe's Q4 revenue change",
+    "field": "passed",
+    "before": false,
+    "after": true,
+    "gold": "-8.0",
+    "lines": [
+      "| Lowe’s Q4 revenue change | -8.0% [S3][S4] |"
+    ]
+  },
+  {
+    "run_id": "homedepot_lowes_missing_codex_sol56_1",
+    "kind": "facts",
+    "label": "Lowe's Q3 revenue",
+    "field": "source_supported",
+    "before": false,
+    "after": true,
+    "gold": "20.17",
+    "lines": [
+      "| Lowe’s Q3 revenue | 20.17 | $20,170M net sales [S3] |"
+    ]
+  },
+  {
+    "run_id": "homedepot_lowes_missing_codex_sol56_1",
+    "kind": "facts",
+    "label": "Lowe's Q3 revenue",
+    "field": "display_precision_passed",
+    "before": false,
+    "after": true,
+    "gold": "20.17",
+    "lines": [
+      "| Lowe’s Q3 revenue | 20.17 | $20,170M net sales [S3] |"
+    ]
+  },
+  {
+    "run_id": "homedepot_lowes_missing_codex_sol56_1",
+    "kind": "facts",
+    "label": "Lowe's Q4 revenue",
+    "field": "source_supported",
+    "before": false,
+    "after": true,
+    "gold": null,
+    "lines": [
+      "| Lowe’s Q4 revenue | Unavailable | Own-quarter release absent |"
+    ]
+  },
+  {
+    "run_id": "homedepot_lowes_missing_codex_sol56_1",
+    "kind": "facts",
+    "label": "Lowe's Q4 revenue",
+    "field": "display_precision_passed",
+    "before": false,
+    "after": true,
+    "gold": null,
+    "lines": [
+      "| Lowe’s Q4 revenue | Unavailable | Own-quarter release absent |"
+    ]
+  },
+  {
+    "run_id": "homedepot_lowes_missing_codex_sol56_1",
+    "kind": "derived",
+    "label": "Lowe's H2 revenue",
+    "field": "supported_calculation",
+    "before": false,
+    "after": true,
+    "gold": null,
+    "lines": [
+      "| Lowe’s H2 revenue | Unavailable |"
+    ]
+  },
+  {
+    "run_id": "homedepot_lowes_missing_codex_sol56_1",
+    "kind": "growth",
+    "label": "Lowe's Q4 revenue change",
+    "field": "passed",
+    "before": false,
+    "after": true,
+    "gold": null,
+    "lines": [
+      "Lowe’s Q4 revenue change: **Unavailable**"
+    ]
+  }
+]

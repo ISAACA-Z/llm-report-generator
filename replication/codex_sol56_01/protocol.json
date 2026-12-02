@@ -1,0 +1,12 @@
+{
+  "model": "gpt-5.6-sol",
+  "reasoning_effort": "high",
+  "cli": "0.172.0",
+  "timeout_seconds": 900,
+  "budget": "Native Codex CLI wall-clock ceiling. Per-response output and native iteration caps are not matched. Retain all attempts.",
+  "web_search": "disabled",
+  "comparison": "Eight frozen tasks and four prespecified repeats. Reuse historical arms. Same user JSON, source files and helper. No previous outputs or reference data placed in workspaces.",
+  "evaluator": "Original frozen deterministic evaluation, extraction audit, blinded DeepSeek rubric and evidence audit. No regeneration for quality.",
+  "input_manifest_sha256": "4ea5c7dc7478d10e06220a5a81fd81e03562ee2ace10a6c98332a4ecfb19c87f",
+  "runner_sha256": "3faa26715e41dd9d77b8d7a233eedf02d48c5f44ef699d0cebaf6c5d7d3154b0"
+}

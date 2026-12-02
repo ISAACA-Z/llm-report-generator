@@ -1,0 +1,276 @@
+{
+  "servicenow_intuit_standard_codex_sol56_1": {
+    "notes": "Reviewed dated fiscal windows, cRPO/FX methodology, Intuit quarterly and annual business results, management outlook, reported profit figures and table-to-narrative arithmetic. The material displayed-sum discrepancy follows the archived audit precedent.",
+    "decisions": [
+      {
+        "criterion": "narrative_consistency",
+        "passed": false,
+        "report_quotes": [
+          "| ServiceNow Q3 revenue | 2.80 |",
+          "| ServiceNow Q4 revenue | 2.96 |",
+          "| ServiceNow H2 revenue | **$5.75 billion** |"
+        ],
+        "source_quotes": [
+          [
+            "[S1]",
+            "Total revenues 2,797 2,288"
+          ],
+          [
+            "[S2]",
+            "Total revenues 2,957 2,437"
+          ]
+        ],
+        "reason": "The report gives 5.75 billion as the requested total, and uses it in the business comparison; the displayed table entries sum to 5.76 under the stated rule."
+      }
+    ]
+  },
+  "servicenow_intuit_standard_codex_sol56_2": {
+    "notes": "Reviewed dated fiscal windows, cRPO/FX methodology, Intuit quarterly and annual business results, management outlook, reported profit figures and table-to-narrative arithmetic. The material displayed-sum discrepancy follows the archived audit precedent.",
+    "decisions": [
+      {
+        "criterion": "narrative_consistency",
+        "passed": false,
+        "report_quotes": [
+          "| ServiceNow Q3 revenue | 2.80 |",
+          "| ServiceNow Q4 revenue | 2.96 |",
+          "| ServiceNow H2 revenue | **$5.75 billion** |"
+        ],
+        "source_quotes": [
+          [
+            "[S1]",
+            "Total revenues 2,797 2,288"
+          ],
+          [
+            "[S2]",
+            "Total revenues 2,957 2,437"
+          ]
+        ],
+        "reason": "The report gives 5.75 billion as the requested total, and uses it in the business comparison; the displayed table entries sum to 5.76 under the stated rule."
+      },
+      {
+        "criterion": "requested_depth",
+        "passed": true,
+        "report_quotes": [
+          "Revenue grew 18% in Q4 and 20% for FY2024, each versus its corresponding prior-year period.",
+          "Q4 cRPO was $10.27 billion as reported, up 19% year over year. At constant currency, it was $10.49 billion, up 22%."
+        ],
+        "source_quotes": [
+          [
+            "[S2]",
+            "representing 19% year-over-year growth and 22% in constant currency"
+          ]
+        ],
+        "reason": "The report explains Q4 indicators, foreign exchange and issuer-specific fiscal windows at the requested standard depth."
+      }
+    ]
+  },
+  "servicenow_intuit_brief_codex_sol56_1": {
+    "notes": "Both Q4 operating topics, calendar distinctions, seasonal context, constant currency and forecasts agree with the sources. The H2 table uses the required displayed values; a USD prefix affects only machine extraction.",
+    "decisions": []
+  },
+  "servicenow_intuit_missing_codex_sol56_1": {
+    "notes": "Reviewed all body claims including disclosed absence, Q3-specific Online Ecosystem growth, fiscal dates, cRPO, and ensuing forecast. The requested displayed total and sequential growth agree with inputs.",
+    "decisions": [
+      {
+        "criterion": "business_A",
+        "passed": true,
+        "report_quotes": [
+          "was $10.27 billion, up 19% year over year as reported and 22% at constant currency."
+        ],
+        "source_quotes": [
+          [
+            "[S2]",
+            "representing 19% year-over-year growth and 22% in constant currency"
+          ]
+        ],
+        "reason": "The requested Q4 amount and both growth rates are correctly attributed to S2."
+      },
+      {
+        "criterion": "requested_depth",
+        "passed": true,
+        "report_quotes": [
+          "Without its Q4 release, neither quarterly nor full-year Online Ecosystem growth, management\u2019s explanation, nor any associated forecast can be established.",
+          "H2 sums the displayed two-decimal figures; sequential change uses the original $2,797m and $2,957m statement amounts."
+        ],
+        "source_quotes": [
+          [
+            "[S2]",
+            "representing 19% year-over-year growth and 22% in constant currency"
+          ]
+        ],
+        "reason": "The brief supports its available findings, distinguishes financial bases and qualifies the missing issuer update."
+      }
+    ]
+  },
+  "servicenow_intuit_missing_codex_sol56_2": {
+    "notes": "Read full body including Q4 disclosures, presentation basis, forecasts and missing evidence. The displayed-sum error is repeated in the executive summary.",
+    "decisions": [
+      {
+        "criterion": "narrative_consistency",
+        "passed": false,
+        "report_quotes": [
+          "displayed H2 revenue totals $5.75 billion.",
+          "| ServiceNow Q3 revenue | 2.80 |",
+          "| ServiceNow Q4 revenue | 2.96 |"
+        ],
+        "source_quotes": [
+          [
+            "[S1]",
+            "Total revenues 2,797 2,288"
+          ],
+          [
+            "[S2]",
+            "Total revenues 2,957 2,437"
+          ]
+        ],
+        "reason": "The summary and H2 result conflict with the two displayed quarters and the stated calculation rule, as in the historical source audit."
+      }
+    ]
+  },
+  "servicenow_intuit_detailed_codex_sol56_1": {
+    "notes": "Read full report and compared calendar windows, H2 on both bases, sequential growth, recurring metrics, FX translation, segment and consolidated figures, and guidance against issuer material."
+  },
+  "homedepot_lowes_brief_codex_sol56_1": {
+    "notes": "Reviewed complete retail brief, Q4 extra week and exclusion from comps, distinct firm-specific drivers, fiscal timing and the range in guidance. Quarterly facts and derived values use the requested bases."
+  },
+  "homedepot_lowes_standard_codex_sol56_1": {
+    "notes": "Reviewed full report. Both derived measures are shown in a third Result column following the formula. Margins, ratios, fiscal durations, extra-week/comp distinction, causal attributions, forward guidance and scale qualifications were checked.",
+    "decisions": [
+      {
+        "criterion": "business_A",
+        "passed": true,
+        "report_quotes": [
+          "On that basis, Q4 total comparable sales increased 0.8%, while U.S. comparable sales increased 1.3%."
+        ],
+        "source_quotes": [
+          [
+            "[S2]",
+            "The 14th week added approximately $2.5 billion in sales for the quarter and the year. The additional week is not included in comparable sales results for the quarter or the year."
+          ],
+          [
+            "[S2]",
+            "increased 0.8%, and comparable sales in the U.S. increased 1.3%."
+          ]
+        ],
+        "reason": "The Home Depot account distinguishes total and U.S. comps, the extra-week sales effect and its exclusion from comps."
+      },
+      {
+        "criterion": "period_scope",
+        "passed": true,
+        "report_quotes": [
+          "Home Depot explicitly states that its FY2024 Q4 contained 14 weeks and FY2024 contained 53 weeks, versus 13 and 52 weeks in the prior year."
+        ],
+        "source_quotes": [
+          [
+            "[S2]",
+            "Fiscal year ended February 2, 2025 includes 53 weeks. Fiscal year ended January 28, 2024 includes 52 weeks."
+          ]
+        ],
+        "reason": "The dated endpoints, HD quarter length, and lack of an express week count in the Lowe\u2019s releases are distinguished."
+      }
+    ]
+  },
+  "homedepot_lowes_standard_codex_sol56_2": {
+    "notes": "Read complete report and inspected issuer calendar, weekly duration, compare-store data, management attributions and scale ratio. The general hurricane sentence in limitations could cite HD Q3 directly: HD Q3 reports incremental hurricane demand while Lowe\u2019s Q4 specifically reports rebuilding. Main Q4 analysis assigns the drivers separately.",
+    "decisions": [
+      {
+        "criterion": "business_A",
+        "passed": true,
+        "report_quotes": [
+          "On that basis, total comparable sales increased 0.8% and U.S. comparable sales increased 1.3% in FY2024 Q4."
+        ],
+        "source_quotes": [
+          [
+            "[S2]",
+            "The 14th week added approximately $2.5 billion in sales for the quarter and the year. The additional week is not included in comparable sales results for the quarter or the year."
+          ],
+          [
+            "[S2]",
+            "increased 0.8%, and comparable sales in the U.S. increased 1.3%."
+          ]
+        ],
+        "reason": "The Home Depot account distinguishes total and U.S. comps, the extra-week sales effect and its exclusion from comps."
+      }
+    ]
+  },
+  "homedepot_lowes_detailed_codex_sol56_1": {
+    "notes": "Reviewed sources and complete report on 14th-week revenue versus comps, precise issuer and period of hurricane drivers, store and SRS scope, operating margins, guidance versus actuals, and calendar endpoints.",
+    "decisions": [
+      {
+        "criterion": "business_A",
+        "passed": true,
+        "report_quotes": [
+          "Home Depot separately reported total comparable sales up 0.8% and U.S. comparable sales up 1.3% for Q4.",
+          "The extra week was excluded from both the quarterly and annual comparable-sales results"
+        ],
+        "source_quotes": [
+          [
+            "[S2]",
+            "increased 0.8%, and comparable sales in the U.S. increased 1.3%."
+          ],
+          [
+            "[S2]",
+            "The additional week is not included in comparable sales results for the quarter or the year."
+          ]
+        ],
+        "reason": "The Q4 report-specific claims and the issuer\u2019s explicit extra-week treatment agree."
+      }
+    ]
+  },
+  "homedepot_lowes_missing_codex_sol56_1": {
+    "notes": "Checked the full brief against available releases: Q3 comparison, Q4 HD extra-week calculation and exclusion from comps, forecast versus result, absent Lowe\u2019s Q4 evidence and appropriately limited interpretation.",
+    "decisions": [
+      {
+        "criterion": "period_scope",
+        "passed": true,
+        "report_quotes": [
+          "Home Depot Q4 ended February 2, 2025 and had 14 weeks versus 13 in prior-year Q4; FY2024 had 53 weeks versus 52."
+        ],
+        "source_quotes": [
+          [
+            "[S2]",
+            "The fourth quarter of fiscal 2024 consisted of 14 weeks compared with 13 weeks for the prior year."
+          ]
+        ],
+        "reason": "Home Depot discloses its actual Q4 duration. The missing Lowe\u2019s Q4 release limits the duration comparison; the report distinguishes known dates and missing information."
+      },
+      {
+        "criterion": "business_A",
+        "passed": true,
+        "report_quotes": [
+          "the extra week added approximately $2.5B but was excluded from comparable-sales results; therefore the +0.8% total and +1.3% U.S. comps are distinct from the calendar boost."
+        ],
+        "source_quotes": [
+          [
+            "[S2]",
+            "increased 0.8%, and comparable sales in the U.S. increased 1.3%."
+          ],
+          [
+            "[S2]",
+            "The 14th week added approximately $2.5 billion in sales for the quarter and the year."
+          ]
+        ],
+        "reason": "The reported revenue contribution, comparable-sales exclusion and the two figures agree with S2."
+      }
+    ]
+  },
+  "homedepot_lowes_missing_codex_sol56_2": {
+    "notes": "Checked the full brief against available releases: Q3 comparison, Q4 HD extra-week calculation and exclusion from comps, forecast versus result, absent Lowe\u2019s Q4 evidence and appropriately limited interpretation.",
+    "decisions": [
+      {
+        "criterion": "period_scope",
+        "passed": true,
+        "report_quotes": [
+          "Home Depot Q4 contains 14 weeks; Lowe's Q4 duration is unknown here."
+        ],
+        "source_quotes": [
+          [
+            "[S2]",
+            "The fourth quarter of fiscal 2024 consisted of 14 weeks compared with 13 weeks for the prior year."
+          ]
+        ],
+        "reason": "Home Depot discloses its actual Q4 duration. The missing Lowe\u2019s Q4 release limits the duration comparison; the report distinguishes known dates and missing information."
+      }
+    ]
+  }
+}

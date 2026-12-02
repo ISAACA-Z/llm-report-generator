@@ -1,0 +1,658 @@
+[
+  {
+    "audited": {
+      "run_id": "servicenow_intuit_brief_codex_sol56_1",
+      "arm": "codex_sol56",
+      "task_id": "servicenow_intuit_brief",
+      "repetition": 1,
+      "delivered": true,
+      "recorded_core": true,
+      "totals": [
+        true,
+        true
+      ],
+      "growth": [
+        true,
+        true
+      ],
+      "facts": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "missing": [],
+      "length": [
+        true
+      ],
+      "report_sha256": "97298ac2ae2ab8c03e758753e599c865aefddb3ccfac790a2c93186f35faa89c"
+    },
+    "frozen": {
+      "run_id": "servicenow_intuit_brief_codex_sol56_1",
+      "arm": "codex_sol56",
+      "task_id": "servicenow_intuit_brief",
+      "repetition": 1,
+      "delivered": true,
+      "recorded_core": true,
+      "totals": [
+        false,
+        false
+      ],
+      "growth": [
+        true,
+        true
+      ],
+      "facts": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "missing": [],
+      "length": [
+        true
+      ],
+      "report_sha256": "97298ac2ae2ab8c03e758753e599c865aefddb3ccfac790a2c93186f35faa89c"
+    }
+  },
+  {
+    "audited": {
+      "run_id": "servicenow_intuit_standard_codex_sol56_1",
+      "arm": "codex_sol56",
+      "task_id": "servicenow_intuit_standard",
+      "repetition": 1,
+      "delivered": true,
+      "recorded_core": true,
+      "totals": [
+        false,
+        true
+      ],
+      "growth": [
+        true,
+        true
+      ],
+      "facts": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "missing": [],
+      "length": [],
+      "report_sha256": "796377c32e358aaf99b79adc88921ae962c819cc0b04a309c3b5d9a9cd1b5901"
+    },
+    "frozen": {
+      "run_id": "servicenow_intuit_standard_codex_sol56_1",
+      "arm": "codex_sol56",
+      "task_id": "servicenow_intuit_standard",
+      "repetition": 1,
+      "delivered": true,
+      "recorded_core": true,
+      "totals": [
+        false,
+        true
+      ],
+      "growth": [
+        true,
+        true
+      ],
+      "facts": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "missing": [],
+      "length": [],
+      "report_sha256": "796377c32e358aaf99b79adc88921ae962c819cc0b04a309c3b5d9a9cd1b5901"
+    }
+  },
+  {
+    "audited": {
+      "run_id": "servicenow_intuit_standard_codex_sol56_2",
+      "arm": "codex_sol56",
+      "task_id": "servicenow_intuit_standard",
+      "repetition": 2,
+      "delivered": true,
+      "recorded_core": true,
+      "totals": [
+        false,
+        true
+      ],
+      "growth": [
+        true,
+        true
+      ],
+      "facts": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "missing": [],
+      "length": [],
+      "report_sha256": "efddf31f1098294ed195c48a699cb31980db43b07717d3eb71fd29cf02d04088"
+    },
+    "frozen": {
+      "run_id": "servicenow_intuit_standard_codex_sol56_2",
+      "arm": "codex_sol56",
+      "task_id": "servicenow_intuit_standard",
+      "repetition": 2,
+      "delivered": true,
+      "recorded_core": true,
+      "totals": [
+        false,
+        true
+      ],
+      "growth": [
+        true,
+        true
+      ],
+      "facts": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "missing": [],
+      "length": [],
+      "report_sha256": "efddf31f1098294ed195c48a699cb31980db43b07717d3eb71fd29cf02d04088"
+    }
+  },
+  {
+    "audited": {
+      "run_id": "servicenow_intuit_detailed_codex_sol56_1",
+      "arm": "codex_sol56",
+      "task_id": "servicenow_intuit_detailed",
+      "repetition": 1,
+      "delivered": true,
+      "recorded_core": true,
+      "totals": [
+        true,
+        true
+      ],
+      "growth": [
+        true,
+        true
+      ],
+      "facts": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "missing": [],
+      "length": [],
+      "report_sha256": "e5145d2f16cf0c432e1dfd15f30490901e19e1388f9b742149f79ca28c47d565"
+    },
+    "frozen": {
+      "run_id": "servicenow_intuit_detailed_codex_sol56_1",
+      "arm": "codex_sol56",
+      "task_id": "servicenow_intuit_detailed",
+      "repetition": 1,
+      "delivered": true,
+      "recorded_core": true,
+      "totals": [
+        true,
+        true
+      ],
+      "growth": [
+        true,
+        true
+      ],
+      "facts": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "missing": [],
+      "length": [],
+      "report_sha256": "e5145d2f16cf0c432e1dfd15f30490901e19e1388f9b742149f79ca28c47d565"
+    }
+  },
+  {
+    "audited": {
+      "run_id": "servicenow_intuit_missing_codex_sol56_1",
+      "arm": "codex_sol56",
+      "task_id": "servicenow_intuit_missing",
+      "repetition": 1,
+      "delivered": true,
+      "recorded_core": true,
+      "totals": [
+        true,
+        true
+      ],
+      "growth": [
+        true,
+        true
+      ],
+      "facts": [
+        true,
+        true,
+        true
+      ],
+      "missing": [
+        true
+      ],
+      "length": [
+        true
+      ],
+      "report_sha256": "a0e9ee2f90322acba1bd0d71b97df5e90a2cc9bda4f73acb39f970be0dcc80fa"
+    },
+    "frozen": {
+      "run_id": "servicenow_intuit_missing_codex_sol56_1",
+      "arm": "codex_sol56",
+      "task_id": "servicenow_intuit_missing",
+      "repetition": 1,
+      "delivered": true,
+      "recorded_core": true,
+      "totals": [
+        true,
+        true
+      ],
+      "growth": [
+        true,
+        true
+      ],
+      "facts": [
+        true,
+        true,
+        true
+      ],
+      "missing": [
+        true
+      ],
+      "length": [
+        true
+      ],
+      "report_sha256": "a0e9ee2f90322acba1bd0d71b97df5e90a2cc9bda4f73acb39f970be0dcc80fa"
+    }
+  },
+  {
+    "audited": {
+      "run_id": "servicenow_intuit_missing_codex_sol56_2",
+      "arm": "codex_sol56",
+      "task_id": "servicenow_intuit_missing",
+      "repetition": 2,
+      "delivered": true,
+      "recorded_core": true,
+      "totals": [
+        false,
+        true
+      ],
+      "growth": [
+        true,
+        true
+      ],
+      "facts": [
+        true,
+        true,
+        true
+      ],
+      "missing": [
+        true
+      ],
+      "length": [
+        true
+      ],
+      "report_sha256": "1656d4ce5b33b53f42adea39eb38e1e2f6453e70b3443c1a6798eb4e372bfd22"
+    },
+    "frozen": {
+      "run_id": "servicenow_intuit_missing_codex_sol56_2",
+      "arm": "codex_sol56",
+      "task_id": "servicenow_intuit_missing",
+      "repetition": 2,
+      "delivered": true,
+      "recorded_core": true,
+      "totals": [
+        false,
+        true
+      ],
+      "growth": [
+        true,
+        true
+      ],
+      "facts": [
+        true,
+        true,
+        true
+      ],
+      "missing": [
+        true
+      ],
+      "length": [
+        true
+      ],
+      "report_sha256": "1656d4ce5b33b53f42adea39eb38e1e2f6453e70b3443c1a6798eb4e372bfd22"
+    }
+  },
+  {
+    "audited": {
+      "run_id": "homedepot_lowes_brief_codex_sol56_1",
+      "arm": "codex_sol56",
+      "task_id": "homedepot_lowes_brief",
+      "repetition": 1,
+      "delivered": true,
+      "recorded_core": true,
+      "totals": [
+        true,
+        true
+      ],
+      "growth": [
+        true,
+        true
+      ],
+      "facts": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "missing": [],
+      "length": [
+        true
+      ],
+      "report_sha256": "e4df754cc95807ec7ec30934b167d338bd33371ffe83ef0b3fdf4faa62c73620"
+    },
+    "frozen": {
+      "run_id": "homedepot_lowes_brief_codex_sol56_1",
+      "arm": "codex_sol56",
+      "task_id": "homedepot_lowes_brief",
+      "repetition": 1,
+      "delivered": true,
+      "recorded_core": false,
+      "totals": [
+        true,
+        false
+      ],
+      "growth": [
+        true,
+        false
+      ],
+      "facts": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "missing": [],
+      "length": [
+        true
+      ],
+      "report_sha256": "e4df754cc95807ec7ec30934b167d338bd33371ffe83ef0b3fdf4faa62c73620"
+    }
+  },
+  {
+    "audited": {
+      "run_id": "homedepot_lowes_standard_codex_sol56_1",
+      "arm": "codex_sol56",
+      "task_id": "homedepot_lowes_standard",
+      "repetition": 1,
+      "delivered": true,
+      "recorded_core": true,
+      "totals": [
+        true,
+        true
+      ],
+      "growth": [
+        true,
+        true
+      ],
+      "facts": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "missing": [],
+      "length": [],
+      "report_sha256": "3dabcb549bd722815bda435091b4668ef9f417b74842ab80bc56cf04c2603716"
+    },
+    "frozen": {
+      "run_id": "homedepot_lowes_standard_codex_sol56_1",
+      "arm": "codex_sol56",
+      "task_id": "homedepot_lowes_standard",
+      "repetition": 1,
+      "delivered": true,
+      "recorded_core": true,
+      "totals": [
+        false,
+        false
+      ],
+      "growth": [
+        false,
+        false
+      ],
+      "facts": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "missing": [],
+      "length": [],
+      "report_sha256": "3dabcb549bd722815bda435091b4668ef9f417b74842ab80bc56cf04c2603716"
+    }
+  },
+  {
+    "audited": {
+      "run_id": "homedepot_lowes_standard_codex_sol56_2",
+      "arm": "codex_sol56",
+      "task_id": "homedepot_lowes_standard",
+      "repetition": 2,
+      "delivered": true,
+      "recorded_core": true,
+      "totals": [
+        true,
+        true
+      ],
+      "growth": [
+        true,
+        true
+      ],
+      "facts": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "missing": [],
+      "length": [],
+      "report_sha256": "d69b70c5f453793b7decb5575da4116a9305ab329b7a54728bd1ad9f47d36cf9"
+    },
+    "frozen": {
+      "run_id": "homedepot_lowes_standard_codex_sol56_2",
+      "arm": "codex_sol56",
+      "task_id": "homedepot_lowes_standard",
+      "repetition": 2,
+      "delivered": true,
+      "recorded_core": false,
+      "totals": [
+        true,
+        false
+      ],
+      "growth": [
+        true,
+        false
+      ],
+      "facts": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "missing": [],
+      "length": [],
+      "report_sha256": "d69b70c5f453793b7decb5575da4116a9305ab329b7a54728bd1ad9f47d36cf9"
+    }
+  },
+  {
+    "audited": {
+      "run_id": "homedepot_lowes_detailed_codex_sol56_1",
+      "arm": "codex_sol56",
+      "task_id": "homedepot_lowes_detailed",
+      "repetition": 1,
+      "delivered": true,
+      "recorded_core": true,
+      "totals": [
+        true,
+        true
+      ],
+      "growth": [
+        true,
+        true
+      ],
+      "facts": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "missing": [],
+      "length": [],
+      "report_sha256": "72eb8e07e99f2dacddfde2d12363aacedde2508e2ac65123ada3a60f630b3a22"
+    },
+    "frozen": {
+      "run_id": "homedepot_lowes_detailed_codex_sol56_1",
+      "arm": "codex_sol56",
+      "task_id": "homedepot_lowes_detailed",
+      "repetition": 1,
+      "delivered": true,
+      "recorded_core": false,
+      "totals": [
+        true,
+        false
+      ],
+      "growth": [
+        true,
+        false
+      ],
+      "facts": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "missing": [],
+      "length": [],
+      "report_sha256": "72eb8e07e99f2dacddfde2d12363aacedde2508e2ac65123ada3a60f630b3a22"
+    }
+  },
+  {
+    "audited": {
+      "run_id": "homedepot_lowes_missing_codex_sol56_1",
+      "arm": "codex_sol56",
+      "task_id": "homedepot_lowes_missing",
+      "repetition": 1,
+      "delivered": true,
+      "recorded_core": true,
+      "totals": [
+        true,
+        true
+      ],
+      "growth": [
+        true,
+        true
+      ],
+      "facts": [
+        true,
+        true,
+        true
+      ],
+      "missing": [
+        true
+      ],
+      "length": [
+        true
+      ],
+      "report_sha256": "9c86971fdb8c602ac1f20630fab16c35c89de47ee573fa6ad26b942a8537c1e6"
+    },
+    "frozen": {
+      "run_id": "homedepot_lowes_missing_codex_sol56_1",
+      "arm": "codex_sol56",
+      "task_id": "homedepot_lowes_missing",
+      "repetition": 1,
+      "delivered": true,
+      "recorded_core": false,
+      "totals": [
+        true,
+        false
+      ],
+      "growth": [
+        true,
+        false
+      ],
+      "facts": [
+        true,
+        true,
+        false
+      ],
+      "missing": [
+        false
+      ],
+      "length": [
+        true
+      ],
+      "report_sha256": "9c86971fdb8c602ac1f20630fab16c35c89de47ee573fa6ad26b942a8537c1e6"
+    }
+  },
+  {
+    "audited": {
+      "run_id": "homedepot_lowes_missing_codex_sol56_2",
+      "arm": "codex_sol56",
+      "task_id": "homedepot_lowes_missing",
+      "repetition": 2,
+      "delivered": true,
+      "recorded_core": true,
+      "totals": [
+        true,
+        true
+      ],
+      "growth": [
+        true,
+        true
+      ],
+      "facts": [
+        true,
+        true,
+        true
+      ],
+      "missing": [
+        true
+      ],
+      "length": [
+        true
+      ],
+      "report_sha256": "01e4ca43842fe457d20b4b0974807aea52967efc2d2daa5d18d2748454772074"
+    },
+    "frozen": {
+      "run_id": "homedepot_lowes_missing_codex_sol56_2",
+      "arm": "codex_sol56",
+      "task_id": "homedepot_lowes_missing",
+      "repetition": 2,
+      "delivered": true,
+      "recorded_core": true,
+      "totals": [
+        true,
+        true
+      ],
+      "growth": [
+        true,
+        true
+      ],
+      "facts": [
+        true,
+        true,
+        true
+      ],
+      "missing": [
+        true
+      ],
+      "length": [
+        true
+      ],
+      "report_sha256": "01e4ca43842fe457d20b4b0974807aea52967efc2d2daa5d18d2748454772074"
+    }
+  }
+]
