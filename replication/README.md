@@ -1,6 +1,6 @@
 # Dissertation replication data · 论文实验数据
 
-[逐次查看主对照的报告和评分 / Browse the 24 main reports and their scores](heldout_comparison_14/README.md) · [Experiment recordings](../walkthroughs/README.md) · [中文录像索引](../walkthroughs/README.zh-CN.md)
+[逐次查看主对照的报告和评分 / Browse the 24 main reports and their scores](heldout_comparison_14/README.md) · [Report Studio demo](../walkthroughs/README.md) · [中文演示说明](../walkthroughs/README.zh-CN.md)
 
 主对照取自 4 家公司的 8 份季度财报。两个系统收到相同的任务和相同的可用原文。8 个不同任务覆盖两对公司及四种写作或材料条件。每组另外重复 4 次预先选定的任务，两组合计 24 次。全部实验累计使用的 64 份材料列在[跨实验来源清单](../results/source_inventory.json)中。
 

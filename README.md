@@ -4,7 +4,7 @@
 
 Browse the 24 main reports and their scores, reconstruct the original evidence and judge inputs, and inspect the supporting results for each Chapter 6 table. [Dissertation replication data](replication/README.md)
 
-[中文说明](README.zh-CN.md) · [Watch Report Studio and the experiment recordings](walkthroughs/README.md)
+[中文说明](README.zh-CN.md) · [Demo inputs and instructions](walkthroughs/README.md)
 
 This repository contains the project source and recorded evaluation results for an MSc dissertation. The system uses uploaded documents and web or API evidence to generate English reports with configurable structure, style and depth. It records citations, validates supported calculations and provides a local interface for inspecting and exporting reports.
 

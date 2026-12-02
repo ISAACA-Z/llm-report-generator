@@ -1,6 +1,6 @@
 # Reproduce and verify the dissertation results
 
-[Experimental design, report browser, source restoration and Chapter 6 table index](replication/README.md) · [Watch the recorded verification and evidence walkthroughs](walkthroughs/README.md)
+[Experimental design, report browser, source restoration and Chapter 6 table index](replication/README.md) · [Report Studio generation demo](walkthroughs/README.md)
 
 Run from the repository root with Python 3.9 or later.
 
