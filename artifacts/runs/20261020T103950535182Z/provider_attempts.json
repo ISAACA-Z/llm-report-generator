@@ -1,0 +1,17 @@
+[
+  {
+    "attempt": 1,
+    "serialized_input_utf8_bytes": 4394,
+    "max_output_tokens": 6000
+  },
+  {
+    "attempt": 2,
+    "serialized_input_utf8_bytes": 7170,
+    "max_output_tokens": 6000
+  },
+  {
+    "attempt": 3,
+    "serialized_input_utf8_bytes": 1032,
+    "max_output_tokens": 6000
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "run_id": "20261020T103950535182Z",
+  "status": "succeeded",
+  "usage": {
+    "input_tokens": 4092,
+    "output_tokens": 1117,
+    "total_tokens": 5209,
+    "model_calls": 3,
+    "tool_calls": 2
+  },
+  "elapsed_seconds": 7.697,
+  "model_calls": 3,
+  "embedding_calls": 0,
+  "automatic_passed": true,
+  "error_code": null,
+  "started_at": "2026-10-20T10:39:50.536424+00:00",
+  "raw_report_sha256": "9b262c3e1c0709183f05d99f141794311944558e144ec3e82056090b9fd129d9",
+  "code": {
+    "sha256": "0ff7819778029cedfd951c57e0a0b9fd77ea9f2b3263f1ec98e776cddd0e55ec"
+  },
+  "runtime": {
+    "sha256": "963367dd1f27733fbe0d65127206ffa81191f8b9ef68961fe10c636ce6cabb2c"
+  }
+}

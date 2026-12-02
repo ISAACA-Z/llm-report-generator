@@ -1,0 +1,37 @@
+{
+  "type": "assistant_development_spot_check",
+  "independent_human_audit": false,
+  "checks": [
+    {
+      "claim": "Assets 2025-01-26 USD111601000000",
+      "supported_by_returned_snapshot": true
+    },
+    {
+      "claim": "Assets 2024-01-28 USD65728000000",
+      "supported_by_returned_snapshot": true
+    },
+    {
+      "claim": "Assets 2024-10-27 USD96013000000",
+      "supported_by_returned_snapshot": true
+    },
+    {
+      "claim": "Approximately USD45.9 billion / 70 percent increase",
+      "supported_by_calculation": true,
+      "difference": 45873000000,
+      "percentage": 69.79217380720546
+    }
+  ],
+  "issues": [
+    {
+      "scope": "raw_report Sources",
+      "issue": "Model wrote retrieved 2025-02-27, confusing query cutoff with retrieval date. Display report Sources uses actual 2026-10-20 timestamp from ledger."
+    },
+    {
+      "scope": "Detailed Analysis",
+      "issue": "Year-over-year change described as reported fact; the difference is derived from reported balances, not separately returned."
+    }
+  ],
+  "raw_report_preserved": true,
+  "automatic_revision_calls": 0,
+  "full_fact_validation": false
+}

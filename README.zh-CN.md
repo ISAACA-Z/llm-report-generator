@@ -2,7 +2,7 @@
 
 按任务查看 24 份主实验报告、评分理由和改判记录，恢复原始实验输入，并按论文第六章的表号查阅各辅助实验。 [论文实验数据与复现指南](replication/README.md)
 
-[English README](README.md) · [观看四段实验复现录像](walkthroughs/README.md)
+[English README](README.md) · [观看原版英文系统与实验复现录像](walkthroughs/README.zh-CN.md)
 
 本仓库收录一项硕士论文研究的项目源码和已记录的实验结果。系统结合上传文档、网页和 API 证据，按指定结构、风格和详略生成英文报告，记录引文、核验有证据支撑的计算，并提供本地界面供查阅和导出报告。
 

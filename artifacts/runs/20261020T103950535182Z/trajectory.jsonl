@@ -1,0 +1,10 @@
+{"type": "model_started", "timestamp": 0.005112875020131469}
+{"type": "model_completed", "timestamp": 0.6398652089992538}
+{"type": "tool_requested", "timestamp": 0.6401419169269502, "data": {"tool_call": {"name": "sec_company_facts"}}}
+{"type": "tool_completed", "timestamp": 1.2892382090212777}
+{"type": "model_started", "timestamp": 1.29278608399909}
+{"type": "model_completed", "timestamp": 7.106716125039384}
+{"type": "tool_requested", "timestamp": 7.107147500035353, "data": {"tool_call": {"name": "write_file"}}}
+{"type": "tool_completed", "timestamp": 7.111080875038169}
+{"type": "model_started", "timestamp": 7.115464417031035}
+{"type": "model_completed", "timestamp": 7.228656874969602}

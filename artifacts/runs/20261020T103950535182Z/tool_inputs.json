@@ -1,0 +1,12 @@
+[
+  {
+    "name": "sec_company_facts",
+    "arguments": {
+      "identifier": "1045810",
+      "concept": "Assets",
+      "before": "2025-02-27",
+      "limit": 4
+    },
+    "started_at": "2026-10-20T10:39:51.633204+00:00"
+  }
+]

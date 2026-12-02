@@ -1,0 +1,43 @@
+{
+  "automatic": {
+    "missing_headings": [],
+    "wrong_heading_levels": [],
+    "duplicate_headings": [],
+    "section_order_correct": true,
+    "unknown_citations": [],
+    "has_body_citations": true,
+    "body_cited_documents": [
+      "financial:e15f359c4c19911ea31b161e6ea581008be3f420d7f6aef50e66f84522da1dee"
+    ],
+    "finish_reason": "stop",
+    "factual_support_review": "pending_manual_review",
+    "mechanical_checks_passed": true,
+    "report_generation_finish_reason": "tool_calls"
+  },
+  "customization": {
+    "items": [
+      {
+        "id": "depth_words",
+        "passed": true,
+        "observed": 425,
+        "expected": [
+          250,
+          500
+        ]
+      }
+    ],
+    "passed": true,
+    "human_tone_score": null
+  },
+  "selected_documents": [],
+  "body_cited_source_kinds": [
+    "web"
+  ],
+  "source_mode_passed": true,
+  "selected_document_body_coverage": true,
+  "report_current": true,
+  "assistant_development_review": "not_performed",
+  "actual_human_review": "pending",
+  "factual_support_validated": false,
+  "automatic_passed": true
+}

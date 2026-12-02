@@ -1,0 +1,35 @@
+[
+  {
+    "source_kind": "web",
+    "access_method": "financial_api",
+    "tool_name": "sec_company_facts",
+    "document_id": "financial:e15f359c4c19911ea31b161e6ea581008be3f420d7f6aef50e66f84522da1dee",
+    "title": "SEC NVIDIA CORP — Assets",
+    "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+    "retrieval_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json#query=e15f359c4c19911ea31b161e6ea581008be3f420d7f6aef50e66f84522da1dee",
+    "text_sha256": "543984da3bc08a3e22c8174e25256de327d4856657ca8b01c10b0841cfe4ad92",
+    "snapshot_sha256": "543984da3bc08a3e22c8174e25256de327d4856657ca8b01c10b0841cfe4ad92",
+    "char_start": 0,
+    "char_end": 1064,
+    "chunk_id": "financial:e15f359c4c19911ea31b161e6ea581008be3f420d7f6aef50e66f84522da1dee:543984da3bc08a3e22c8174e25256de327d4856657ca8b01c10b0841cfe4ad92",
+    "evidence_id": "financial:e15f359c4c19911ea31b161e6ea581008be3f420d7f6aef50e66f84522da1dee:543984da3bc08a3e22c8174e25256de327d4856657ca8b01c10b0841cfe4ad92",
+    "raw_response_path": "financial_response_001.txt",
+    "raw_response_sha256": "e13049e41136f2158595ca83982d798e244d3747d13488366d736b40a27d5fe2",
+    "retrieved_at": "2026-10-20T10:39:51.633204+00:00",
+    "truncated": false,
+    "publication_date_status": "record_specific",
+    "cutoff_eligibility": "requires_record_review",
+    "citation": "[S1]",
+    "source_id": "[S1]",
+    "_identity": [
+      "web",
+      "financial:e15f359c4c19911ea31b161e6ea581008be3f420d7f6aef50e66f84522da1dee",
+      "543984da3bc08a3e22c8174e25256de327d4856657ca8b01c10b0841cfe4ad92",
+      0,
+      1064
+    ],
+    "text": "{\"arguments\":{\"before\":\"2025-02-27\",\"concept\":\"Assets\",\"identifier\":\"1045810\",\"limit\":4},\"data\":{\"cik\":\"0001045810\",\"concept\":\"Assets\",\"description\":\"Sum of the carrying amounts as of the balance sheet date of all assets that are recognized. Assets are probable future economic benefits obtained or controlled by an entity as a result of past transactions or events.\",\"entity\":\"NVIDIA CORP\",\"facts\":[{\"accn\":\"0001045810-25-000023\",\"end\":\"2025-01-26\",\"filed\":\"2025-02-26\",\"form\":\"10-K\",\"fp\":\"FY\",\"fy\":2025,\"unit\":\"USD\",\"val\":111601000000},{\"accn\":\"0001045810-25-000023\",\"end\":\"2024-01-28\",\"filed\":\"2025-02-26\",\"form\":\"10-K\",\"fp\":\"FY\",\"frame\":\"CY2023Q4I\",\"fy\":2025,\"unit\":\"USD\",\"val\":65728000000},{\"accn\":\"0001045810-24-000316\",\"end\":\"2024-10-27\",\"filed\":\"2024-11-20\",\"form\":\"10-Q\",\"fp\":\"Q3\",\"frame\":\"CY2024Q3I\",\"fy\":2025,\"unit\":\"USD\",\"val\":96013000000},{\"accn\":\"0001045810-24-000316\",\"end\":\"2024-01-28\",\"filed\":\"2024-11-20\",\"form\":\"10-Q\",\"fp\":\"Q3\",\"fy\":2025,\"unit\":\"USD\",\"val\":65728000000}],\"label\":\"Assets\"},\"projection_truncated\":false,\"tool\":\"sec_company_facts\"}",
+    "excerpt_sha256": "543984da3bc08a3e22c8174e25256de327d4856657ca8b01c10b0841cfe4ad92",
+    "fact_support_verified": false
+  }
+]
