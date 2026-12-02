@@ -1,5 +1,7 @@
 # 基于大语言模型的报告生成系统
 
+[观看原版英文 Report Studio 现场生成一份报告（42 秒）](walkthroughs/live-generation.mp4)
+
 按任务查看 24 份主实验报告、评分理由和改判记录，恢复原始实验输入，并按论文第六章的表号查阅各辅助实验。 [论文实验数据与复现指南](replication/README.md)
 
 [English README](README.md) · [观看原版英文系统与实验复现录像](walkthroughs/README.zh-CN.md)

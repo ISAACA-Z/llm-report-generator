@@ -1,0 +1,98 @@
+{
+  "automatic": {
+    "missing_headings": [],
+    "wrong_heading_levels": [],
+    "duplicate_headings": [],
+    "section_order_correct": true,
+    "unknown_citations": [],
+    "has_body_citations": true,
+    "body_cited_documents": [
+      "upload_e13049e41136f215_1"
+    ],
+    "finish_reason": "stop",
+    "factual_support_review": "pending_manual_review",
+    "mechanical_checks_passed": true,
+    "report_generation_finish_reason": "tool_calls"
+  },
+  "customization": {
+    "items": [
+      {
+        "id": "depth_words",
+        "passed": true,
+        "observed": 351,
+        "expected": [
+          null,
+          450
+        ],
+        "origin": "explicit_fields"
+      },
+      {
+        "id": "briefing_bullets",
+        "passed": true,
+        "observed": 20
+      }
+    ],
+    "passed": true,
+    "body_words": 351,
+    "length_requested": true,
+    "human_tone_score": null,
+    "depth_quality_review": "requires_semantic_review"
+  },
+  "structured_validation": {
+    "candidate": "validation_checks/001_candidate.md",
+    "sha256": "78e86b5704e482bdfcf2abfb7a48efa9598301ac91823e75a0c10fe7993376a2",
+    "passed": true,
+    "issues": [],
+    "labelled_result_checks": [
+      {
+        "label": "FY2025 year-end total assets (2025-01-26)",
+        "line": 18,
+        "passed": true
+      },
+      {
+        "label": "FY2024 year-end total assets (2024-01-28)",
+        "line": 19,
+        "passed": true
+      },
+      {
+        "label": "Year-over-year change in total assets",
+        "line": 5,
+        "passed": true
+      },
+      {
+        "label": "Year-over-year change in total assets",
+        "line": 20,
+        "passed": true
+      },
+      {
+        "label": "Year-over-year percent change in total assets",
+        "line": 21,
+        "passed": true
+      }
+    ],
+    "bound_labels": [
+      "fy2024 year-end total assets (2024-01-28)",
+      "fy2025 year-end total assets (2025-01-26)",
+      "year-over-year change in total assets",
+      "year-over-year percent change in total assets"
+    ],
+    "source_policy": {
+      "own_quarter_release": false,
+      "origin": "not_requested"
+    },
+    "scope": "Canonical table results (labelled lines when no table exists) and explicit own-quarter-release rule; not unrestricted prose entailment or input-value truth."
+  },
+  "selected_documents": [
+    "upload_e13049e41136f215_1"
+  ],
+  "body_cited_source_kinds": [
+    "uploaded"
+  ],
+  "source_mode_passed": true,
+  "selected_document_body_coverage": true,
+  "report_current": true,
+  "assistant_development_review": "not_performed",
+  "actual_human_review": "pending",
+  "factual_support_validated": false,
+  "automatic_passed": true
+}

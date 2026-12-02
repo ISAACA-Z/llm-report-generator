@@ -1,5 +1,7 @@
 # LLM-Based Report Generator
 
+[Watch a report being generated in the original English Report Studio (42 seconds)](walkthroughs/live-generation.mp4)
+
 Browse the 24 main reports and their scores, reconstruct the original evidence and judge inputs, and inspect the supporting results for each Chapter 6 table. [Dissertation replication data](replication/README.md)
 
 [中文说明](README.zh-CN.md) · [Watch Report Studio and the experiment recordings](walkthroughs/README.md)

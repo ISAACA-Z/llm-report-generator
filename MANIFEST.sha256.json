@@ -3,8 +3,8 @@
   ".gitignore": "66b1da8efcc29245b3ee9f106aa6c925cee772c127b7f3627e40e6b697ab9c81",
   "NOTICE.md": "1241630fb01916db9d0551bdc545ae10bef4a5987c3631ff6e8ee1e6b29fb8a0",
   "PUBLIC_CONTENTS.json": "fdb78a681a25a865beb79f5679970558fb563431f7e4488fb22379dae8d4adc4",
-  "README.md": "772dc6b4e07085cd9c6d3dd1c61bed9ec7aadac2ec1a15e1c310317bd93ac975",
-  "README.zh-CN.md": "960362f60214ffdc11fb5c0cdba87271849313d00a65c55a77e646180e255ba7",
+  "README.md": "fc587f88d952f09faad9b27e4ba4201a69eb0401d988d2dfa622a5d8a93287c0",
+  "README.zh-CN.md": "7137a4f4d69688e4fc8626ee1a69c4b400db7cdd20613fb00f77fdd6183cab97",
   "RELEASE_REVIEW.md": "06075bbdb7ecd9b6a50b82aef598921842902073153a786c23f9783fcfa0de7d",
   "REPRODUCE.md": "2e3e7813b222961c96a7f74fbd1f34bf97d8bc2e7c54863bc02ddcb676aac5b1",
   "analysis/add_dissertation_cases_v2.py": "7052bad14b6cdc770fce96253f65a6dfc47ced09261aa0c43b2e4a156f29b159",
@@ -683,7 +683,13 @@
   "walkthroughs/02-codex.mp4": "bea3ce908abaa6af461c9ab66d22b9970c88b656d5c726cb024180f7f1a48de8",
   "walkthroughs/03-sources.mp4": "500dfbc2b49676f01053881355bc47a4e32e9eb0c0d41b9d27fe058fd05981ba",
   "walkthroughs/04-checks.mp4": "a4c2e3bfec62face36783559c152d273dcde1da04c8846bba96c3784c39aed30",
-  "walkthroughs/README.md": "a6ed24318ea180c7c2dd7e17eed0c5209596b08a357df861eda0346ea72f988b",
-  "walkthroughs/README.zh-CN.md": "3cb61115fc5ef539cce1fc854081172fd3df7ee2867d699a768a94078edef0b5",
-  "walkthroughs/record.py": "1ee67203e251ee7e8fa497108c46a2e75d000c5900999d18a92c14c4adb7a37a"
+  "walkthroughs/README.md": "8941c5cd65f071db2ace4e2b30f7386d1f0820de2a915d515a9d4b56ae602643",
+  "walkthroughs/README.zh-CN.md": "d7accab1bee80b54c64c960dd0e7f94e0ccfc672938352e5b4d96668a9840cc7",
+  "walkthroughs/generation-example/audit.json": "d24ada1f21497a7be68e6689a414e340f93f97496a0a09f3d95f6923086a32d4",
+  "walkthroughs/generation-example/report.md": "84833ca60ea2286f213f2e1deb5ee4bdde0103e3ce3367fb5a2eaf26dbce8e83",
+  "walkthroughs/generation-example/request.json": "0c07ad7759b613cc93f872eb629004e3f0d514ce9bc690662cbdea5add2cecea",
+  "walkthroughs/generation-example/run-record.json": "75a81d7402b6ed30342299365cf0c41b691ca21522ee8ef11cfadbf538e06fed",
+  "walkthroughs/live-generation.mp4": "85ab739e0ec7a431bfd847eb31ff6b1a0181d902747ff5b262b911b495543b04",
+  "walkthroughs/record.py": "1ee67203e251ee7e8fa497108c46a2e75d000c5900999d18a92c14c4adb7a37a",
+  "walkthroughs/record_generation.py": "a912ebbd03948c74cb3d49f003db40b2c6fd7afd04338de86638065dde4eb248"
 }

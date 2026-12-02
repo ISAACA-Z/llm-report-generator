@@ -1,0 +1,11 @@
+{
+  "task": "Write a short factual NVIDIA balance-sheet briefing using the uploaded SEC company-facts snapshot. Give the latest fiscal year-end and prior fiscal year-end total assets in USD. Distinguish reporting dates from filing dates and cite the source. Do not add duplicate filings or infer causes for changes in assets.",
+  "language": "English",
+  "structure": "standard_analysis",
+  "style": "concise_briefing",
+  "depth": "brief",
+  "source_mode": "uploaded_only",
+  "output_format": "markdown",
+  "min_words": null,
+  "max_words": 450
+}

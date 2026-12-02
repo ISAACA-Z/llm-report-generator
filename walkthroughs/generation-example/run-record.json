@@ -1,0 +1,33 @@
+{
+  "application_commit": "1bb1869c0e6b06b0ec0a16620b37401149c2da62",
+  "recorded_example": {
+    "run_id": "ui_e845033a27ae42499c1bf0f077e5948e",
+    "status": "succeeded",
+    "model": "Qwen3.8-27B",
+    "model_calls": 4,
+    "embedding_calls": 1,
+    "elapsed_seconds": 11.562,
+    "automatic_passed": true,
+    "error_code": null,
+    "input_name": "nvidia_sec_assets.txt",
+    "input_sha256": "e13049e41136f2158595ca83982d798e244d3747d13488366d736b40a27d5fe2",
+    "report_sha256": "84833ca60ea2286f213f2e1deb5ee4bdde0103e3ce3367fb5a2eaf26dbce8e83",
+    "body_words": 351,
+    "source_count": 1,
+    "idle_seconds_removed": 0
+  },
+  "earlier_attempt": {
+    "run_id": "ui_a1dc571e43d4492b8d6e0fd9bdfc2f37",
+    "status": "failed",
+    "model": "Qwen3.8-27B",
+    "model_calls": 4,
+    "embedding_calls": 7,
+    "elapsed_seconds": 21.157,
+    "automatic_passed": false,
+    "error_code": "request_budget_exceeded",
+    "task_id": "servicenow_intuit_brief",
+    "source_mode": "uploaded_only",
+    "uploaded_files": 4,
+    "report_bytes": 0
+  }
+}
