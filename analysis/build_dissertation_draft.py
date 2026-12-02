@@ -74,7 +74,7 @@ def build(lang):
     for st in doc.styles:
         for border in list(st.element.iter(qn('w:pBdr'))):border.getparent().remove(border)
     footer=sec.footer.paragraphs[0];footer.alignment=WD_ALIGN_PARAGRAPH.CENTER;field(footer,'PAGE','1')
-    doc.core_properties.author='ZHANG YUXUAN';doc.core_properties.title='LLM-Based Report Generator' if lang=='en' else '基于大语言模型的报告生成系统'
+    doc.core_properties.author='';doc.core_properties.title='LLM-Based Report Generator' if lang=='en' else '基于大语言模型的报告生成系统'
     doc.core_properties.subject='Multi-source integration and structure, style and depth customization'
     lines=text.splitlines();i=0;cover=True
     while i<len(lines):
