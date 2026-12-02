@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><title>实验复现 · Evidence walkthrough</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172e34;--green:#006952;--paper:#f8f8f4;--line:#d4ded8}
+body{margin:0;background:var(--paper);color:var(--ink);font:22px -apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC",sans-serif}
+header{height:83px;padding:0 52px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;font-size:20px}
+header strong{font-weight:650}header span,.path,nav small,.mono{font:17px ui-monospace,Menlo,monospace}
+main{display:grid;grid-template-columns:264px minmax(0,1fr);gap:46px;margin:40px 52px}
+h1{font-size:29px;line-height:1.25;letter-spacing:-1px;margin:0 0 28px;font-weight:700}
+nav button{width:100%;background:none;text-align:left;border:0;border-left:3px solid var(--line);padding:11px 15px;color:#526360;font-size:23px}
+nav button.active{background:#e5efe7;border-color:var(--green);color:var(--ink);font-weight:650}
+nav small{display:block;color:#526d63;font-size:15px;margin-bottom:3px}
+#actions{display:flex;gap:12px;min-height:48px;margin-bottom:23px}
+#actions button{font:inherit;font-size:19px;background:white;border:1px solid #acbdb2;border-radius:5px;padding:7px 17px;color:#27493c}
+#actions button.chosen{background:var(--green);color:white}
+article{border:1px solid var(--line);background:white;border-radius:8px;overflow:hidden;min-height:390px}
+.path{padding:17px 23px;background:#eaf0e9;color:#254437;font-size:17px;line-height:1.35;overflow-wrap:anywhere}
+h2{font-size:31px;margin:26px 24px 18px;line-height:1.2}
+table{width:calc(100% - 48px);border-collapse:collapse;margin:0 24px 24px;font-size:21px}
+th{text-align:left;font-size:17px;color:#546b64;font-weight:600;padding:8px}
+td{padding:12px 8px;border-top:1px solid var(--line);overflow-wrap:anywhere;line-height:1.35}
+tr.focus:hover{background:#f8eccf;outline:1px solid #dfbc6c}
+footer{position:absolute;bottom:0;left:0;right:0;background:#18362e;color:#fff;padding:23px 52px;min-height:99px;display:flex;align-items:center;font-size:25px;line-height:1.5}
+#pointer{position:fixed;pointer-events:none;z-index:5;top:0;left:0;width:42px;height:42px;transform:translate(-100px,-100px);border-radius:50%;border:2px solid #bc7c1c;background:#ffd06840}
+#pointer:after{content:"";position:absolute;left:19px;top:19px;width:17px;height:23px;background:#15352d;clip-path:polygon(0 0,100% 62%,57% 66%,38% 100%)}
+#pointer.press{background:#ffc554b8;border-width:4px}
+</style>
+<header><strong>ISAACA-Z / llm-report-generator</strong><span>论文复现 &nbsp; / &nbsp; Public experiment archive</span></header>
+<main><aside><h1 id="series"></h1><nav></nav></aside>
+<section><div id="actions"></div><article><div class="path" id="source">replication/README.md</div><h2 id="title"></h2><table><thead></thead><tbody></tbody></table></article></section></main>
+<footer id="caption"></footer><div id="pointer"></div>
+<script>
+const q=s=>document.querySelector(s);
+function element(tag,text,parent){const e=document.createElement(tag);e.textContent=text;parent.append(e);return e}
+function setup(title, chapters){
+ q("#series").textContent=title;
+ function select(i){
+  const [ref,label,actions]=chapters[i];
+  Array.from(q("nav").children).forEach((b,k)=>b.classList.toggle("active",k===i));
+  q("#actions").replaceChildren();q("thead").replaceChildren();q("tbody").replaceChildren();
+  q("article").removeAttribute("data-loaded");
+  q("#source").textContent=ref;q("#title").textContent=label;
+  q("#caption").textContent="选择操作，运行公开脚本或打开记录。";
+  actions.forEach((name,j)=>{
+   const b=element("button",name,q("#actions"));
+   b.onclick=async()=>{
+    q("article").removeAttribute("data-loaded");q("#caption").textContent="正在读取实验数据…";
+    Array.from(q("#actions").children).forEach(x=>x.classList.toggle("chosen",x===b));
+    const data=await window.loadStep(i,j);
+    q("#source").textContent=data.source;q("#title").textContent=data.title;q("#caption").textContent=data.caption;
+    q("thead").replaceChildren();q("tbody").replaceChildren();
+    const head=element("tr","",q("thead"));data.columns.forEach(c=>element("th",c,head));
+    data.rows.forEach((row,k)=>{const tr=element("tr","",q("tbody"));if(k===data.focus)tr.className="focus";row.forEach(c=>element("td",c,tr))});
+    q("article").setAttribute("data-loaded",i+"-"+j);
+   }
+  })
+ }
+ chapters.forEach(([ref,label],i)=>{const b=element("button","",q("nav"));element("small",ref,b);element("span",label,b);b.onclick=()=>select(i)});
+ select(0)
+}
+addEventListener("mousemove",e=>{q("#pointer").style.transform="translate("+(e.clientX-21)+"px,"+(e.clientY-21)+"px)"});
+addEventListener("mousedown",()=>{q("#pointer").classList.add("press");setTimeout(()=>q("#pointer").classList.remove("press"),360)});
+</script></html>
